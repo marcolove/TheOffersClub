@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B07R4CNDRM",
+  "source": "curated",
+  "origin": "csv",
+  "asin": "B07R4CNDRM",
+  "niche": "casa",
+  "title": "American Crew Matte Clay cera per capelli uomo 85g",
+  "url": "https://link.amazon/B03oaMwVv",
+  "image": "https://m.media-amazon.com/images/I/71hjO2pckBL._AC_SX522_.jpg",
+  "price": null,
+  "old_price": null,
+  "discount": null,
+  "note": "Tenuta medio-alta e finish opaco",
+  "brand": "",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B07R4CNDRM?tag=theoffersclub-21",
+  "price_date": "",
+  "seen": "2026-12-08T16:41:00.603640+00:00"
+ },
+ {
   "key": "amz:B09GVHN99N",
   "source": "curated",
   "origin": "csv",
