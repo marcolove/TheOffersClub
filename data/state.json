@@ -6,42 +6,7 @@
   "amz:B09GVHN99N": "2026-12-08T18:26:04.069616+00:00"
  },
  "hub_pin_id": 10,
- "live": {
-  "amz:B0F22BB4BV": {
-   "posted": "2026-12-08T18:10:20.687272+00:00",
-   "origin": "csv",
-   "asin": "B0F22BB4BV",
-   "price": null,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/717jA4SIMqL._AC_SX522_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 86,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n🍽️ <b>Breeze Men Dry Protection deodorante squeeze 6x100ml</b>\n⭐ Confezione da 6 per fare scorta\n\n🔎 <a href=\"https://link.amazon/B06GAAyxt\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Link affiliato · prezzo soggetto a variazioni</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B09GVHN99N": {
-   "posted": "2026-12-08T18:26:04.069616+00:00",
-   "origin": "csv",
-   "asin": "B09GVHN99N",
-   "price": null,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/71cdMWRbeWL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 87,
-     "kind": "photo",
-     "text": "🧺 <b>Alpro Protein 50g bevanda alla soia gusto cioccolato 8x1L</b>\n👉 Vegetale e ad alto contenuto proteico\n\n🛒 <a href=\"https://link.amazon/B069pulIU\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Link affiliato Amazon · verifica il prezzo sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  }
- },
+ "live": {},
  "pins": {
   "tech": 7,
   "casa": 57,
