@@ -101,7 +101,9 @@
   "amz:B0FKBJL68H": "2026-12-12T13:51:26.491243+00:00",
   "amz:B08SWPMJPK": "2026-12-12T13:51:26.491243+00:00",
   "amz:B004XYLH5Q": "2026-12-12T13:51:26.491243+00:00",
-  "amz:B077462NSR": "2026-12-12T14:12:18.883273+00:00"
+  "amz:B077462NSR": "2026-12-12T14:12:18.883273+00:00",
+  "amz:B0DMVMZCYZ": "2026-12-12T14:31:09.198191+00:00",
+  "amz:B005SP2LWW": "2026-12-12T14:31:09.198191+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2223,6 +2225,40 @@
      "id": 102,
      "kind": "photo",
      "text": "☕ <b>Amazon Basics - Batterie alcaline Mono D, 1.5 volt</b>\n\n💶 <b>19,81 €</b> <s>26,61 €</s>\n📉 <b>-26%</b> · risparmi 6,80 €\n\n👉 <a href=\"https://www.amazon.it/dp/B077462NSR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DMVMZCYZ": {
+   "posted": "2026-12-12T14:31:09.198191+00:00",
+   "origin": "api",
+   "asin": "B0DMVMZCYZ",
+   "price": 199.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/416PyFGogML._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 103,
+     "kind": "photo",
+     "text": "🪴 <b>Kraftsman Impastatrice Planetaria in Metallo Solido</b>\n\n💸 Scende a <b>199,99 €</b> (era <s>299,99 €</s>)\n📉 <b>-33%</b> · risparmi 100,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DMVMZCYZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B005SP2LWW": {
+   "posted": "2026-12-12T14:31:09.198191+00:00",
+   "origin": "api",
+   "asin": "B005SP2LWW",
+   "price": 35.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41y+PqzgKUL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 24,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n🎈 <b>Boba Fascia Porta Bebè Elastica, Cotone, Neonato, Grigio</b>\n\n💸 <b>35,99 €</b> <s>49,95 €</s>\n📉 Risparmi 13,96 € (<b>-28%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B005SP2LWW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
