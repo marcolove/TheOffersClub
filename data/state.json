@@ -8,7 +8,9 @@
   "amz:B0H2F9WBRZ": "2026-12-12T07:23:27.809284+00:00",
   "amz:B0BVBDQMZH": "2026-12-12T07:23:27.809284+00:00",
   "amz:B0HHF8QNC5": "2026-12-12T07:38:11.317702+00:00",
-  "amz:B0B2C5G4ML": "2026-12-12T07:38:11.317702+00:00"
+  "amz:B0B2C5G4ML": "2026-12-12T07:38:11.317702+00:00",
+  "amz:B0C468T3TM": "2026-12-12T08:08:12.258020+00:00",
+  "amz:B0H2LFDTN3": "2026-12-12T08:08:12.258020+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -121,6 +123,47 @@
      "id": 19,
      "kind": "photo",
      "text": "🤑 <b>Levi's 501 Jeans for Women, Jeans, Donna, Hollow Days, 28W / 32L</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>46,20 €</b> anziché <s>120,00 €</s>\n📉 <b>-62%</b> · risparmi 73,80 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0B2C5G4ML?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C468T3TM": {
+   "posted": "2026-12-12T08:08:12.258020+00:00",
+   "origin": "api",
+   "asin": "B0C468T3TM",
+   "price": 25.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51ZhNZY9OKL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 8,
+     "kind": "photo",
+     "text": "🧸 <b>Huggies Little Movers, 150 Pannolini, Taglia 4 (7-18 Kg)</b>\n\n💰 <b>25,99 €</b> <s>44,99 €</s>\n🤑 <b>-42%</b>, risparmi 19,00 €\n\n🛒 https://www.amazon.it/dp/B0C468T3TM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 20,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n💣 <b>Huggies Little Movers, 150 Pannolini, Taglia 4 (7-18 Kg)</b>\n\n💶 <b>A 25,99 €</b> invece di <s>44,99 €</s>\n🤑 <b>-42%</b>, risparmi 19,00 €\n\n🛒 https://www.amazon.it/dp/B0C468T3TM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H2LFDTN3": {
+   "posted": "2026-12-12T08:08:12.258020+00:00",
+   "origin": "api",
+   "asin": "B0H2LFDTN3",
+   "price": 608.96,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Lhh61LxXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 11,
+     "kind": "photo",
+     "text": "🕹️ <b>GMKtec K15 AI Mini PC Oculink con processore Intel Core Ultra 5 125U</b>\n\n🏷️ <b>A 608,96 €</b> invece di <s>848,96 €</s>\n🤑 <b>-28%</b>, risparmi 240,00 €\n\n🛍️ https://www.amazon.it/dp/B0H2LFDTN3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
