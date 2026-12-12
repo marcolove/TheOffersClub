@@ -4,7 +4,9 @@
   "amz:B0BQCTF5BW": "2026-12-08T16:57:20.973550+00:00",
   "amz:B0F22BB4BV": "2026-12-08T18:10:20.687272+00:00",
   "amz:B09GVHN99N": "2026-12-08T18:26:04.069616+00:00",
-  "amz:B07JW44MJG": "2026-12-12T07:07:50.701585+00:00"
+  "amz:B07JW44MJG": "2026-12-12T07:07:50.701585+00:00",
+  "amz:B0H2F9WBRZ": "2026-12-12T07:23:27.809284+00:00",
+  "amz:B0BVBDQMZH": "2026-12-12T07:23:27.809284+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -28,6 +30,47 @@
      "id": 16,
      "kind": "photo",
      "text": "Questo vola via\n😱 <b>LEE - Jeans Uomo - Vestibilità Dritta Regular - Extreme Motion</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>36,01 €</b> <s>75,00 €</s>\n🔻 Sconto <b>52%</b> · 38,99 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B07JW44MJG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H2F9WBRZ": {
+   "posted": "2026-12-12T07:23:27.809284+00:00",
+   "origin": "api",
+   "asin": "B0H2F9WBRZ",
+   "price": 187.78,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/518l8iEvXSL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 9,
+     "kind": "photo",
+     "text": "🎧 <b>Proiettore 4K【Google TV 14】Proiettores Auto Focus e 6D Keystone</b>\n\n💸 Ora a <b>187,78 €</b>, prima <s>319,99 €</s>\n📉 Risparmi 132,21 € (<b>-41%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0H2F9WBRZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 17,
+     "kind": "photo",
+     "text": "🚨 <b>Proiettore 4K【Google TV 14】Proiettores Auto Focus e 6D Keystone</b>\n\n💶 <b>187,78 €</b> <s>319,99 €</s>\n🤑 <b>-41%</b>, risparmi 132,21 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H2F9WBRZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BVBDQMZH": {
+   "posted": "2026-12-12T07:23:27.809284+00:00",
+   "origin": "api",
+   "asin": "B0BVBDQMZH",
+   "price": 119.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51b9W+kJz9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 9,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🪛 <b>LEHMANN Missouri Idropulitrice ad Alta Pressione con Pompa in</b>\n\n💸 <b>119,99 €</b> <s>159,99 €</s>\n📉 <b>-25%</b> · risparmi 40,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BVBDQMZH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
