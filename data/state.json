@@ -20,7 +20,8 @@
   "amz:B0F4KPQ6H7": "2026-12-12T09:10:11.032941+00:00",
   "amz:B00I2QCU7U": "2026-12-12T09:10:11.032941+00:00",
   "amz:B094QJNYY2": "2026-12-12T09:10:11.032941+00:00",
-  "amz:B0F8GJFF9M": "2026-12-12T09:10:11.032941+00:00"
+  "amz:B0F8GJFF9M": "2026-12-12T09:10:11.032941+00:00",
+  "amz:B0G1V2SRD3": "2026-12-12T09:24:22.225288+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -393,6 +394,30 @@
      "id": 10,
      "kind": "photo",
      "text": "🔨 <b>SEESII 6-in-1 Tagliasiepi a Batteria per Potatura</b>\n\n💸 <b>149,99 €</b> <s>199,99 €</s>\n🔻 Sconto <b>25%</b> · 50,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0F8GJFF9M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0G1V2SRD3": {
+   "posted": "2026-12-12T09:24:22.225288+00:00",
+   "origin": "api",
+   "asin": "B0G1V2SRD3",
+   "price": 20.36,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41yByDmtnxL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 11,
+     "kind": "photo",
+     "text": "🤑 <b>Hot Wheels Attacco del Coccodrillo Playset e Macchinina in scala 1:64</b>\n\n💶 <b>A 20,36 €</b> invece di <s>32,99 €</s>\n🔻 Sconto <b>38%</b> · 12,63 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0G1V2SRD3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 28,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🤑 <b>Hot Wheels Attacco del Coccodrillo Playset e Macchinina in scala 1:64</b>\n\n🏷️ <b>20,36 €</b> <s>32,99 €</s>\n🔻 Sconto <b>38%</b> · 12,63 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0G1V2SRD3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]

@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0G1V2SRD3",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0G1V2SRD3",
+  "niche": "bimbi",
+  "title": "Hot Wheels Attacco del Coccodrillo Playset e Macchinina in scala 1:64 | Fai correre le macchinine sulla pista per battere il coccodrillo e non farti ' mangiare, JHL93",
+  "url": "https://www.amazon.it/dp/B0G1V2SRD3?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41yByDmtnxL._SL500_.jpg",
+  "price": 20.36,
+  "old_price": 32.99,
+  "discount": 38,
+  "note": "",
+  "brand": "Hot Wheels",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0G1V2SRD3?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "12/12",
+  "seen": "2026-12-12T09:24:22.225288+00:00"
+ },
+ {
   "key": "amz:B0F8GJFF9M",
   "source": "amazon",
   "origin": "api",
