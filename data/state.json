@@ -192,7 +192,9 @@
   "amz:B07CZDMRXC": "2026-12-12T21:07:57.627440+00:00",
   "amz:B092TNMFYB": "2026-12-12T21:32:10.594994+00:00",
   "amz:B01ET4MXR0": "2026-12-12T21:32:10.594994+00:00",
-  "amz:B0BXYK15H2": "2026-12-12T21:32:10.594994+00:00"
+  "amz:B0BXYK15H2": "2026-12-12T21:32:10.594994+00:00",
+  "amz:B08NT2SZK7": "2026-12-12T21:55:32.182229+00:00",
+  "amz:B0F5Q82HHH": "2026-12-12T21:55:32.182229+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4324,6 +4326,47 @@
      "id": 159,
      "kind": "photo",
      "text": "Offerta top di oggi\n💣 <b>Nespresso MACCHINA INISSIA E 100 CAPSULE</b>\n\n💸 <b>94,90 €</b> anziché <s>146,90 €</s>\n🔻 Sconto <b>35%</b> · 52,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BXYK15H2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08NT2SZK7": {
+   "posted": "2026-12-12T21:55:32.182229+00:00",
+   "origin": "api",
+   "asin": "B08NT2SZK7",
+   "price": 47.93,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31L8nSlbQbL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 28,
+     "kind": "photo",
+     "text": "💣 <b>BLACK+DECKER SEGA A GATTUCCIO A FILO 750W Velocità variabile 0-2800</b>\n\n💰 <b>47,93 €</b> <s>89,95 €</s>\n📉 Risparmi 42,02 € (<b>-47%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B08NT2SZK7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 160,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n⚡ <b>BLACK+DECKER SEGA A GATTUCCIO A FILO 750W Velocità variabile 0-2800</b>\n\n💸 Ora a <b>47,93 €</b>, prima <s>89,95 €</s>\n📉 <b>-47%</b> · risparmi 42,02 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08NT2SZK7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F5Q82HHH": {
+   "posted": "2026-12-12T21:55:32.182229+00:00",
+   "origin": "api",
+   "asin": "B0F5Q82HHH",
+   "price": 80.39,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41zvwcbw0BL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 42,
+     "kind": "photo",
+     "text": "🎧 <b>YUNZII QL75 Tastiera Meccanica Wireless Typewriter (rosa</b>\n\n💰 <b>80,39 €</b> anziché <s>119,99 €</s>\n🤑 <b>-33%</b>, risparmi 39,60 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F5Q82HHH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
