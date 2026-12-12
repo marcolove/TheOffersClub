@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0FJY1CCQW",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0FJY1CCQW",
+  "niche": "tech",
+  "title": "Battlefield 6 Standard Edition XBOX Series X | Videogiochi | Italiano",
+  "url": "https://www.amazon.it/dp/B0FJY1CCQW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/51Y9LMfTHUL._SL500_.jpg",
+  "price": 18.89,
+  "old_price": 59.99,
+  "discount": 69,
+  "note": "",
+  "brand": "Electronic Arts",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0FJY1CCQW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "12/12",
+  "seen": "2026-12-12T13:08:47.631618+00:00"
+ },
+ {
   "key": "amz:B0FCBSHBZ7",
   "source": "amazon",
   "origin": "api",
