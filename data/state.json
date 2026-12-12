@@ -131,7 +131,9 @@
   "amz:B01M6V6QNG": "2026-12-12T16:50:56.724452+00:00",
   "amz:B07FMM2W12": "2026-12-12T17:10:05.760171+00:00",
   "amz:B0F91652KM": "2026-12-12T17:10:05.760171+00:00",
-  "amz:B0F2Y4661Q": "2026-12-12T17:32:27.674372+00:00"
+  "amz:B0F2Y4661Q": "2026-12-12T17:32:27.674372+00:00",
+  "amz:B0HBPDSQ47": "2026-12-12T17:54:17.324514+00:00",
+  "amz:B09LMDDZR7": "2026-12-12T17:54:17.324514+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -1363,30 +1365,6 @@
      "id": 55,
      "kind": "photo",
      "text": "Prezzo da non perdere\n🧽 <b>TEMPO DI SALDI Bilancia Elettronica Digitale Professionale Min. 5 Gr</b>\n\n🏷️ <b>A 28,15 €</b> invece di <s>50,90 €</s>\n📉 Risparmi 22,75 € (<b>-45%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B00OV28GHM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B00IYEESUM": {
-   "posted": "2026-12-12T11:37:35.664333+00:00",
-   "origin": "api",
-   "asin": "B00IYEESUM",
-   "price": 44.34,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31FqZMYqT7L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 16,
-     "kind": "photo",
-     "text": "🔥 <b>Einhell Avvitatore per cartongesso a impulsi TH-DY 500 E | 500 W</b>\n\n💰 Ora a <b>44,34 €</b>, prima <s>72,95 €</s>\n🤑 <b>-39%</b>, risparmi 28,61 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B00IYEESUM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 56,
-     "kind": "photo",
-     "text": "🪚 <b>Einhell Avvitatore per cartongesso a impulsi TH-DY 500 E | 500 W</b>\n\n🏷️ Scende a <b>44,34 €</b> (era <s>72,95 €</s>)\n📉 Risparmi 28,61 € (<b>-39%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B00IYEESUM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -2872,6 +2850,47 @@
      "id": 105,
      "kind": "photo",
      "text": "⚡ <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Liquid Cotton con</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>38,80 €</b> <s>89,90 €</s>\n🤑 <b>-57%</b>, risparmi 51,10 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F2Y4661Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HBPDSQ47": {
+   "posted": "2026-12-12T17:54:17.324514+00:00",
+   "origin": "api",
+   "asin": "B0HBPDSQ47",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/415a3CW5U6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 31,
+     "kind": "photo",
+     "text": "🧼 <b>Asciugacapelli Professionale Ionico, Phon Capelli 160.000 giri/min</b>\n\n💰 <b>A 59,99 €</b> invece di <s>169,99 €</s>\n📉 Risparmi 110,00 € (<b>-65%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HBPDSQ47?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 106,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n⚡ <b>Asciugacapelli Professionale Ionico, Phon Capelli 160.000 giri/min</b>\n\n💰 <b>59,99 €</b> <s>169,99 €</s>\n🤑 <b>-65%</b>, risparmi 110,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HBPDSQ47?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09LMDDZR7": {
+   "posted": "2026-12-12T17:54:17.324514+00:00",
+   "origin": "api",
+   "asin": "B09LMDDZR7",
+   "price": 28.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31xDDX8MdbL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 33,
+     "kind": "photo",
+     "text": "👗 <b>DANISH ENDURANCE Giacca a Vento Uomo, Traspirante, Grigio, M</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Scende a <b>28,95 €</b> (era <s>40,95 €</s>)\n📉 <b>-29%</b> · risparmi 12,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B09LMDDZR7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
