@@ -103,7 +103,10 @@
   "amz:B004XYLH5Q": "2026-12-12T13:51:26.491243+00:00",
   "amz:B077462NSR": "2026-12-12T14:12:18.883273+00:00",
   "amz:B0DMVMZCYZ": "2026-12-12T14:31:09.198191+00:00",
-  "amz:B005SP2LWW": "2026-12-12T14:31:09.198191+00:00"
+  "amz:B005SP2LWW": "2026-12-12T14:31:09.198191+00:00",
+  "amz:B00YUIM2J0": "2026-12-12T14:51:20.020047+00:00",
+  "amz:B086W46FKH": "2026-12-12T14:51:20.020047+00:00",
+  "amz:B0DHVPZPZK": "2026-12-12T14:51:20.020047+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2259,6 +2262,71 @@
      "id": 24,
      "kind": "photo",
      "text": "Nuovo arrivo nel club\n🎈 <b>Boba Fascia Porta Bebè Elastica, Cotone, Neonato, Grigio</b>\n\n💸 <b>35,99 €</b> <s>49,95 €</s>\n📉 Risparmi 13,96 € (<b>-28%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B005SP2LWW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B00YUIM2J0": {
+   "posted": "2026-12-12T14:51:20.020047+00:00",
+   "origin": "api",
+   "asin": "B00YUIM2J0",
+   "price": 179.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/312--AALpyL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 29,
+     "kind": "photo",
+     "text": "🤑 <b>Logitech G G29 Driving Force volante da corsa per PS5, PS4, PC, Mac</b>\n\n💸 <b>179,00 €</b> anziché <s>349,99 €</s>\n📉 <b>-49%</b> · risparmi 170,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B00YUIM2J0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 87,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n⚡ <b>Logitech G G29 Driving Force volante da corsa per PS5, PS4, PC, Mac</b>\n\n🏷️ Scende a <b>179,00 €</b> (era <s>349,99 €</s>)\n🔻 Sconto <b>49%</b> · 170,99 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B00YUIM2J0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B086W46FKH": {
+   "posted": "2026-12-12T14:51:20.020047+00:00",
+   "origin": "api",
+   "asin": "B086W46FKH",
+   "price": 15.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41OV17HLGVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 28,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🔥 <b>Reebok Maryna Reggiseno Sportivo Donna</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>15,99 €</b> anziché <s>28,00 €</s>\n📉 Risparmi 12,01 € (<b>-43%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B086W46FKH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 88,
+     "kind": "photo",
+     "text": "😱 <b>Reebok Maryna Reggiseno Sportivo Donna</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>15,99 €</b> anziché <s>28,00 €</s>\n📉 Risparmi 12,01 € (<b>-43%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B086W46FKH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DHVPZPZK": {
+   "posted": "2026-12-12T14:51:20.020047+00:00",
+   "origin": "api",
+   "asin": "B0DHVPZPZK",
+   "price": 49.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41tiyY5SlLL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 24,
+     "kind": "photo",
+     "text": "🩺 <b>BOB AND BRAD TheraPanel Pistola Massaggio Muscolare 4 Teste</b>\n\n💸 Ora a <b>49,99 €</b>, prima <s>75,99 €</s>\n📉 <b>-34%</b> · risparmi 26,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DHVPZPZK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
