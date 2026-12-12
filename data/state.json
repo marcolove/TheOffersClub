@@ -128,7 +128,9 @@
   "amz:B0CKZ8BBBN": "2026-12-12T16:34:50.030683+00:00",
   "amz:B00M9B66BU": "2026-12-12T16:50:56.724452+00:00",
   "amz:B0CZXPQVGZ": "2026-12-12T16:50:56.724452+00:00",
-  "amz:B01M6V6QNG": "2026-12-12T16:50:56.724452+00:00"
+  "amz:B01M6V6QNG": "2026-12-12T16:50:56.724452+00:00",
+  "amz:B07FMM2W12": "2026-12-12T17:10:05.760171+00:00",
+  "amz:B0F91652KM": "2026-12-12T17:10:05.760171+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2797,6 +2799,54 @@
      "id": 108,
      "kind": "photo",
      "text": "🧼 <b>Klarstein Lucia Morena - Robot da Cucina, Impastatrice</b>\n\n💸 Ora a <b>109,99 €</b>, prima <s>158,98 €</s>\n📉 <b>-31%</b> · risparmi 48,99 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B01M6V6QNG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07FMM2W12": {
+   "posted": "2026-12-12T17:10:05.760171+00:00",
+   "origin": "api",
+   "asin": "B07FMM2W12",
+   "price": 44.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41A6dJOLXXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 29,
+     "kind": "photo",
+     "text": "🚂 <b>Philips Avent DECT Audio Baby Monitor, audio bidirezionale</b>\n\n💸 <b>44,99 €</b> <s>89,99 €</s>\n🤑 <b>-50%</b>, risparmi 45,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07FMM2W12?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 103,
+     "kind": "photo",
+     "text": "Non capita spesso\n😱 <b>Philips Avent DECT Audio Baby Monitor, audio bidirezionale</b>\n\n💰 <b>44,99 €</b> <s>89,99 €</s>\n🤑 <b>-50%</b>, risparmi 45,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07FMM2W12?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F91652KM": {
+   "posted": "2026-12-12T17:10:05.760171+00:00",
+   "origin": "api",
+   "asin": "B0F91652KM",
+   "price": 119.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51sZucKgFbL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 23,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🪛 <b>Greenworks 24V Trapano Avvitatore a Batteria 45Nm + 220Nm Avvitatore</b>\n\n💸 Scende a <b>119,99 €</b> (era <s>229,99 €</s>)\n🤑 <b>-48%</b>, risparmi 110,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F91652KM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 104,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n💣 <b>Greenworks 24V Trapano Avvitatore a Batteria 45Nm + 220Nm Avvitatore</b>\n\n💸 <b>119,99 €</b> <s>229,99 €</s>\n📉 <b>-48%</b> · risparmi 110,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F91652KM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
