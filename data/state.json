@@ -84,7 +84,14 @@
   "amz:B0GY4M2J1T": "2026-12-12T12:32:09.664204+00:00",
   "amz:B0GY4DVDWM": "2026-12-12T12:32:09.664204+00:00",
   "amz:B0HC7FDGSW": "2026-12-12T12:32:09.664204+00:00",
-  "amz:B0FDGCDXCZ": "2026-12-12T12:32:09.664204+00:00"
+  "amz:B0FDGCDXCZ": "2026-12-12T12:32:09.664204+00:00",
+  "amz:B0CB6T1ZP6": "2026-12-12T12:55:12.533655+00:00",
+  "amz:B09PW4JLRT": "2026-12-12T12:55:12.533655+00:00",
+  "amz:B0FX3D9HC3": "2026-12-12T12:55:12.533655+00:00",
+  "amz:B012ZZP0VQ": "2026-12-12T12:55:12.533655+00:00",
+  "amz:B012ZZP160": "2026-12-12T12:55:12.533655+00:00",
+  "amz:B0FKYRF6JX": "2026-12-12T12:55:12.533655+00:00",
+  "amz:B0FCBSHBZ7": "2026-12-12T12:55:12.533655+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -1789,30 +1796,6 @@
     }
    ]
   },
-  "amz:B0GY4DVDWM": {
-   "posted": "2026-12-12T12:32:09.664204+00:00",
-   "origin": "api",
-   "asin": "B0GY4DVDWM",
-   "price": 159.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/419VmhUGObL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 25,
-     "kind": "photo",
-     "text": "Non capita spesso\n⚡ <b>Smartphone realme P4 Lite 4G, 4GB+256GB, Display LCD HD 120Hz 6,8\"</b>\n\n💸 <b>A 159,99 €</b> invece di <s>259,99 €</s>\n🤑 <b>-38%</b>, risparmi 100,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GY4DVDWM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 72,
-     "kind": "photo",
-     "text": "😱 <b>Smartphone realme P4 Lite 4G, 4GB+256GB, Display LCD HD 120Hz 6,8\"</b>\n\n💰 Ora a <b>159,99 €</b>, prima <s>259,99 €</s>\n📉 <b>-38%</b> · risparmi 100,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GY4DVDWM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HC7FDGSW": {
    "posted": "2026-12-12T12:32:09.664204+00:00",
    "origin": "api",
@@ -1843,6 +1826,160 @@
      "id": 25,
      "kind": "photo",
      "text": "👗 <b>Litherday Pigiama Uomo Invernale a Maniche Lunghe con Pantaloni a</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 19,99 €</b> invece di <s>29,99 €</s>\n🔻 Sconto <b>33%</b> · 10,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0FDGCDXCZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CB6T1ZP6": {
+   "posted": "2026-12-12T12:55:12.533655+00:00",
+   "origin": "api",
+   "asin": "B0CB6T1ZP6",
+   "price": 6.55,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31QruFLWPDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 21,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🔥 <b>Wella Professionals Fusion Shampoo</b>\n\n💶 <b>6,55 €</b> anziché <s>18,10 €</s>\n📉 Risparmi 11,55 € (<b>-64%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0CB6T1ZP6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 73,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n⚡ <b>Wella Professionals Fusion Shampoo</b>\n\n💰 <b>6,55 €</b> anziché <s>18,10 €</s>\n📉 <b>-64%</b> · risparmi 11,55 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CB6T1ZP6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09PW4JLRT": {
+   "posted": "2026-12-12T12:55:12.533655+00:00",
+   "origin": "api",
+   "asin": "B09PW4JLRT",
+   "price": 11.25,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31bA++38cTL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 22,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n😱 <b>Wella Professionals FUSION Intense Repair Mask (150ml) Maschera</b>\n\n💶 Scende a <b>11,25 €</b> (era <s>22,90 €</s>)\n📉 <b>-51%</b> · risparmi 11,65 €\n\n👉 <a href=\"https://www.amazon.it/dp/B09PW4JLRT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 74,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🦷 <b>Wella Professionals FUSION Intense Repair Mask (150ml) Maschera</b>\n\n💸 <b>11,25 €</b> <s>22,90 €</s>\n🔻 Sconto <b>51%</b> · 11,65 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B09PW4JLRT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FX3D9HC3": {
+   "posted": "2026-12-12T12:55:12.533655+00:00",
+   "origin": "api",
+   "asin": "B0FX3D9HC3",
+   "price": 55.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41-n-I0N+NL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 26,
+     "kind": "photo",
+     "text": "👟 <b>The North Face Reversible Perrito Hooded Giacca per bambina Timeless</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 55,00 €</b> invece di <s>110,00 €</s>\n🤑 <b>-50%</b>, risparmi 55,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FX3D9HC3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 75,
+     "kind": "photo",
+     "text": "🧥 <b>The North Face Reversible Perrito Hooded Giacca per bambina Timeless</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>55,00 €</b>, prima <s>110,00 €</s>\n🤑 <b>-50%</b>, risparmi 55,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FX3D9HC3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B012ZZP0VQ": {
+   "posted": "2026-12-12T12:55:12.533655+00:00",
+   "origin": "api",
+   "asin": "B012ZZP0VQ",
+   "price": 17.94,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31MSZLY9yaL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 99,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🚨 <b>POLLY Umidificatore Ambiente Bambini 300ml con Luce Notturna e Timer</b>\n\n💸 Scende a <b>17,94 €</b> (era <s>29,90 €</s>)\n📉 <b>-40%</b> · risparmi 11,96 €\n\n👉 <a href=\"https://www.amazon.it/dp/B012ZZP0VQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 76,
+     "kind": "photo",
+     "text": "🚨 <b>POLLY Umidificatore Ambiente Bambini 300ml con Luce Notturna e Timer</b>\n\n💶 Ora a <b>17,94 €</b>, prima <s>29,90 €</s>\n🔻 Sconto <b>40%</b> · 11,96 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B012ZZP0VQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B012ZZP160": {
+   "posted": "2026-12-12T12:55:12.533655+00:00",
+   "origin": "api",
+   "asin": "B012ZZP160",
+   "price": 17.94,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/317YfRB8MqL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 100,
+     "kind": "photo",
+     "text": "Non capita spesso\n⚡ <b>MARLIN Umidificatore Ambiente Bambini 300ml con Luce Notturna e Timer</b>\n\n💰 <b>17,94 €</b> anziché <s>29,90 €</s>\n🔻 Sconto <b>40%</b> · 11,96 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B012ZZP160?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 77,
+     "kind": "photo",
+     "text": "🧽 <b>MARLIN Umidificatore Ambiente Bambini 300ml con Luce Notturna e Timer</b>\n\n💰 <b>17,94 €</b> <s>29,90 €</s>\n📉 Risparmi 11,96 € (<b>-40%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B012ZZP160?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FKYRF6JX": {
+   "posted": "2026-12-12T12:55:12.533655+00:00",
+   "origin": "api",
+   "asin": "B0FKYRF6JX",
+   "price": 24.93,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51rpkBF7JHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 21,
+     "kind": "photo",
+     "text": "🚂 <b>TYCOLE City Caffè Set di Costruzione per Adulti Bambini e Bambine 6</b>\n\n💶 <b>24,93 €</b> <s>34,99 €</s>\n📉 Risparmi 10,06 € (<b>-29%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FKYRF6JX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FCBSHBZ7": {
+   "posted": "2026-12-12T12:55:12.533655+00:00",
+   "origin": "api",
+   "asin": "B0FCBSHBZ7",
+   "price": 104.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51LutT1F7mL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 26,
+     "kind": "photo",
+     "text": "🎧 <b>STUDIOFINIX - Altoparlanti Bluetooth da soffitto da 10 cm, 320 W</b>\n\n💰 Scende a <b>104,99 €</b> (era <s>139,99 €</s>)\n🤑 <b>-25%</b>, risparmi 35,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FCBSHBZ7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
