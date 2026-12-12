@@ -25,7 +25,10 @@
   "amz:B0CL9625YG": "2026-12-12T09:41:58.558132+00:00",
   "amz:B0H1HD149C": "2026-12-12T09:41:58.558132+00:00",
   "amz:B0DXLBZF4Q": "2026-12-12T09:41:58.558132+00:00",
-  "amz:B09JKN7N2F": "2026-12-12T09:41:58.558132+00:00"
+  "amz:B09JKN7N2F": "2026-12-12T09:41:58.558132+00:00",
+  "amz:B07MT6B3TH": "2026-12-12T09:56:51.498630+00:00",
+  "amz:B0FXX6XRQ6": "2026-12-12T09:56:51.498630+00:00",
+  "amz:B07FZJ176C": "2026-12-12T09:56:51.498630+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -511,6 +514,64 @@
      "id": 12,
      "kind": "photo",
      "text": "👕 <b>KEFITEVD Giacche Sci Donna Calda Imbottitura Cappotti Invernali Donna</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>65,68 €</b> <s>90,98 €</s>\n📉 Risparmi 25,30 € (<b>-28%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09JKN7N2F?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07MT6B3TH": {
+   "posted": "2026-12-12T09:56:51.498630+00:00",
+   "origin": "api",
+   "asin": "B07MT6B3TH",
+   "price": 99.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41oo0T8Jt5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 11,
+     "kind": "photo",
+     "text": "Non capita spesso\n😱 <b>Einhell Original Starter Kit con 2 batterie da 3,0 Ah e Twincharger</b>\n\n🏷️ <b>A 99,99 €</b> invece di <s>174,95 €</s>\n📉 <b>-43%</b> · risparmi 74,96 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07MT6B3TH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 32,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🪜 <b>Einhell Original Starter Kit con 2 batterie da 3,0 Ah e Twincharger</b>\n\n💰 <b>99,99 €</b> anziché <s>174,95 €</s>\n🤑 <b>-43%</b>, risparmi 74,96 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07MT6B3TH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FXX6XRQ6": {
+   "posted": "2026-12-12T09:56:51.498630+00:00",
+   "origin": "api",
+   "asin": "B0FXX6XRQ6",
+   "price": 279.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41QLpUFL46L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 90,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n🧺 <b>Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo 23.000Pa</b>\n\n💰 <b>A 279,99 €</b> invece di <s>399,96 €</s>\n🤑 <b>-30%</b>, risparmi 119,97 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FXX6XRQ6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07FZJ176C": {
+   "posted": "2026-12-12T09:56:51.498630+00:00",
+   "origin": "api",
+   "asin": "B07FZJ176C",
+   "price": 18.69,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Q9Oq3cmaL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 13,
+     "kind": "photo",
+     "text": "👖 <b>RIIQIICHY Sciarpa Regalo Donna Compleanno Invernale Grigio Pashmina</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>18,69 €</b>, prima <s>25,99 €</s>\n🔻 Sconto <b>28%</b> · 7,30 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B07FZJ176C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
