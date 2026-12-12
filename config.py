@@ -44,7 +44,7 @@ LAMPO_MIN_DISCOUNT = 60                      # non usato (canale Lampo chiuso)
 PRICE_MAX_AGE_HOURS = 24                     # il sito non mostra prezzi più vecchi di N ore (regola Amazon)
 EXPIRE_AUTO_HOURS = 0                        # 0 = i post del CSV non scadono mai da soli
 TRACK_DAYS = 3                               # giorni in cui il bot ricontrolla i post via API
-AMAZON_MAX_SEARCHES_PER_ROUND = 8            # tetto di ricerche per giro (solo canali che devono pubblicare)
+AMAZON_MAX_SEARCHES_PER_ROUND = 12            # tetto di ricerche per giro (solo canali che devono pubblicare)
 AMAZON_TRIES_PER_NICHE = 2                   # se una ricerca non dà offerte utili, riprova con un'altra parola
 AMAZON_MAX_PAGE = 3                          # pagina dei risultati scelta a caso tra 1 e N (prodotti sempre diversi)
 AMAZON_KEYWORD_MEMORY = 40                   # non ripete le ultime N parole chiave cercate
