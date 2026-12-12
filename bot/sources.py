@@ -245,7 +245,11 @@ def _search(api, **kw):
               f"ricerca senza filtri")
         return api.search_items(**kw)
     except Exception as e:
-        if kw.get("search_index", "All") == "All":
+        # nessun risultato o limite di richieste: riprovare in "All" sprecherebbe una richiesta
+        msg = f"{type(e).__name__} {e}".lower()
+        if kw.get("search_index", "All") == "All" or any(
+                s in msg for s in ("notfound", "not found", "noresult", "no result", "toomany",
+                                   "too many", "throttl", "429", "quota")):
             raise
         print(f"[amazon-api] categoria {kw['search_index']} non valida per '{kw.get('keywords')}' "
               f"({e}): riprovo in All")
@@ -253,33 +257,92 @@ def _search(api, **kw):
         return api.search_items(**kw, **extra)
 
 
-def from_amazon_api(tag):
+def _pick_keyword(niche_id, avoid=()):
+    """Una parola chiave della nicchia (top_keywords pesano di più), evitando quelle usate di recente."""
+    ni = config.NICHES[niche_id]
+    w_top = getattr(config, "TOP_KEYWORD_WEIGHT", 1)
+    top = set(ni.get("top_keywords", []))
+    pool = [(kw, w_top if kw in top else 1) for kw in ni["keywords"] if kw not in avoid]
+    if not pool:                                    # tutte usate di recente: si ricomincia
+        pool = [(kw, w_top if kw in top else 1) for kw in ni["keywords"]]
+    if not pool:
+        return None
+    items, weights = zip(*pool)
+    return random.choices(items, weights=weights, k=1)[0]
+
+
+def _run_search(api, niche_id, kw, page, flt, tag):
+    """Una ricerca: restituisce la lista di offerte (vuota se nessun risultato o errore)."""
+    idx = search_index(niche_id, kw)
+    try:
+        res = _search(api, keywords=kw, search_index=idx, item_count=10, item_page=page, _filters=flt)
+        items = getattr(res, "items", None) or []
+    except Exception as e:                          # nessun risultato o limite superato
+        print(f"[amazon-api] {niche_id}/{kw} [{idx}] p{page}: {e}")
+        items = []
+    time.sleep(1.1)                                 # massimo 1 richiesta al secondo
+    out = [o for o in (_parse_amazon_item(it, niche_id, tag) for it in items) if o]
+    return out, idx
+
+
+def from_amazon_api(tag, wanted=None, skip_keys=None, accept=None, state=None):
+    """Ricerche MIRATE: solo per i canali che in questo giro possono pubblicare.
+    - wanted:    {nicchia: post da pubblicare}; None = tutte le nicchie, 1 post ciascuna
+    - skip_keys: offerte già pubblicate (non contano come trovate)
+    - accept:    filtro di qualità del bot (sconto, risparmio, prezzo minimo, ricambi)
+    - state:     state.json, per ricordare le parole chiave usate di recente
+    Per ogni canale: pagina dei risultati a caso (1..AMAZON_MAX_PAGE) per non ritrovare sempre
+    gli stessi 10 prodotti; se la ricerca non dà offerte utili, si riprova con un'altra parola
+    (fino a AMAZON_TRIES_PER_NICHE). Tetto totale: AMAZON_MAX_SEARCHES_PER_ROUND."""
     api = _api(tag)
     if not api:
         print("[amazon-api] credenziali assenti: salto (normale prima delle 10 vendite)")
         return []
-    # Poche ricerche per giro: il limite di richieste dipende dalle vendite fatte via API
-    n = getattr(config, "AMAZON_SEARCHES_PER_ROUND", 3)
+    wanted = dict(wanted) if wanted else {n: 1 for n in config.NICHES}
+    skip_keys = set(skip_keys or ())
+    accept = accept or (lambda o: True)
+    tries = max(1, getattr(config, "AMAZON_TRIES_PER_NICHE", 2))
+    budget = getattr(config, "AMAZON_MAX_SEARCHES_PER_ROUND", 8)
+    max_page = max(1, getattr(config, "AMAZON_MAX_PAGE", 3))
+    memory = getattr(config, "AMAZON_KEYWORD_MEMORY", 40)
+    recent = list((state or {}).get("kw_recent", []))
     flt = _filters(getattr(config, "MIN_DISCOUNT", 0))
-    offers = []
-    for niche_id, kw in pick_searches(n):
-        idx = search_index(niche_id, kw)
-        try:
-            res = _search(api, keywords=kw, search_index=idx, item_count=10, _filters=flt)
-            items = getattr(res, "items", None) or []
-        except Exception as e:                      # nessun risultato o limite superato
-            print(f"[amazon-api] {niche_id}/{kw} [{idx}]: {e}")
-            continue
-        n_ok = 0
-        for it in items:
-            o = _parse_amazon_item(it, niche_id, tag)
-            if o:
-                offers.append(o)
-                n_ok += 1
-        print(f"[amazon-api] {niche_id}/{kw} [{idx}]: {n_ok} prodotti")
-        time.sleep(1.1)                             # massimo 1 richiesta al secondo
-    print(f"[amazon-api] trovate {len(offers)} offerte"
-          f"{' (filtri Amazon: ' + str(flt) + ')' if flt and _FILTERS_OK else ''}")
+
+    niches = [n for n, k in wanted.items() if k > 0 and n in config.NICHES]
+    random.shuffle(niches)
+    offers, used, stats = [], 0, {}
+    # giro a rotazione: prima un tentativo per ogni canale, poi i secondi tentativi a chi è a secco
+    for attempt in range(tries):
+        for nid in niches:
+            if used >= budget:
+                break
+            if stats.get(nid, 0) >= wanted[nid]:
+                continue
+            kw = _pick_keyword(nid, avoid=set(recent))
+            if not kw:
+                continue
+            page = random.randint(1, max_page)
+            found, idx = _run_search(api, nid, kw, page, flt, tag)
+            used += 1
+            if not found and page > 1 and used < budget:   # pagina oltre la fine: torna alla prima
+                page = 1
+                found, idx = _run_search(api, nid, kw, page, flt, tag)
+                used += 1
+            good = [o for o in found if o["key"] not in skip_keys and accept(o)]
+            print(f"[amazon-api] {nid}/{kw} [{idx}] p{page}: {len(found)} prodotti, {len(good)} utili")
+            offers += found
+            skip_keys.update(o["key"] for o in good)         # stesso prodotto da due ricerche: conta una volta
+            stats[nid] = stats.get(nid, 0) + len(good)
+            recent.append(kw)
+        if used >= budget:
+            break
+
+    if state is not None:
+        state["kw_recent"] = recent[-memory:]
+    dry = [n for n in niches if not stats.get(n)]
+    print(f"[amazon-api] {used} ricerche, {len(offers)} prodotti"
+          f"{' (filtri Amazon: ' + str(flt) + ')' if flt and _FILTERS_OK else ''}"
+          f"{'; senza offerte utili: ' + ', '.join(dry) if dry else ''}")
     return offers
 
 
@@ -588,8 +651,8 @@ def from_ebay():
     return offers
 
 
-def collect_all(tag):
-    offers = from_amazon_api(tag)
+def collect_all(tag, wanted=None, skip_keys=None, accept=None, state=None):
+    offers = from_amazon_api(tag, wanted, skip_keys, accept, state)
     if not offers:                       # finché non c'è l'API usa la lista CSV
         offers = from_curated_csv(tag)
     offers += from_ebay()
