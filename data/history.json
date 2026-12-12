@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B07JW44MJG",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B07JW44MJG",
+  "niche": "moda",
+  "title": "LEE - Jeans Uomo - Vestibilità Dritta Regular - Extreme Motion - Maddox",
+  "url": "https://www.amazon.it/dp/B07JW44MJG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31NNe97yQXL._SL500_.jpg",
+  "price": 36.01,
+  "old_price": 75.0,
+  "discount": 52,
+  "note": "Prezzo e sconto possono variare in base a taglia e colore",
+  "brand": "Lee",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B07JW44MJG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "12/12",
+  "seen": "2026-12-12T07:07:50.701585+00:00"
+ },
+ {
   "key": "amz:B09GVHN99N",
   "source": "curated",
   "origin": "csv",

@@ -3,10 +3,36 @@
   "amz:B07R4CNDRM": "2026-12-08T16:41:00.603640+00:00",
   "amz:B0BQCTF5BW": "2026-12-08T16:57:20.973550+00:00",
   "amz:B0F22BB4BV": "2026-12-08T18:10:20.687272+00:00",
-  "amz:B09GVHN99N": "2026-12-08T18:26:04.069616+00:00"
+  "amz:B09GVHN99N": "2026-12-08T18:26:04.069616+00:00",
+  "amz:B07JW44MJG": "2026-12-12T07:07:50.701585+00:00"
  },
  "hub_pin_id": 10,
- "live": {},
+ "live": {
+  "amz:B07JW44MJG": {
+   "posted": "2026-12-12T07:07:50.701585+00:00",
+   "origin": "api",
+   "asin": "B07JW44MJG",
+   "price": 36.01,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31NNe97yQXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 7,
+     "kind": "photo",
+     "text": "Questo vola via\n👜 <b>LEE - Jeans Uomo - Vestibilità Dritta Regular - Extreme Motion</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>36,01 €</b> <s>75,00 €</s>\n📉 <b>-52%</b> · risparmi 38,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07JW44MJG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 16,
+     "kind": "photo",
+     "text": "Questo vola via\n😱 <b>LEE - Jeans Uomo - Vestibilità Dritta Regular - Extreme Motion</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>36,01 €</b> <s>75,00 €</s>\n🔻 Sconto <b>52%</b> · 38,99 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B07JW44MJG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  }
+ },
  "pins": {
   "tech": 7,
   "casa": 57,
@@ -14,5 +40,6 @@
   "persona": 6,
   "moda": 5,
   "bimbi": 6
- }
+ },
+ "last_price_refresh": "2026-12-12T07:07:50.701585+00:00"
 }
