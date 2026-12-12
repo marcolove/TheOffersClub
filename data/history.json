@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B09RP56GBF",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B09RP56GBF",
+  "niche": "bimbi",
+  "title": "Gabby's Dollhouse, La sala da bagno di Siregatta, mini playset stanze della casa, giochi per bambini dai 3 anni in su",
+  "url": "https://www.amazon.it/dp/B09RP56GBF?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/51kfz1m0n4L._SL500_.jpg",
+  "price": 14.7,
+  "old_price": 25.0,
+  "discount": 41,
+  "note": "",
+  "brand": "DREAMWORKS GABBY'S DOLLHOUSE",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B09RP56GBF?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "12/12",
+  "seen": "2026-12-12T08:54:37.035369+00:00"
+ },
+ {
   "key": "amz:B0H1H3DCRX",
   "source": "amazon",
   "origin": "api",

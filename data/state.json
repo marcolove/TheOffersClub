@@ -15,7 +15,8 @@
   "amz:B0FM3PSFMY": "2026-12-12T08:24:07.470631+00:00",
   "amz:B07F831WGV": "2026-12-12T08:33:36.362696+00:00",
   "amz:B07HCM573N": "2026-12-12T08:41:43.250955+00:00",
-  "amz:B0H1H3DCRX": "2026-12-12T08:41:43.250955+00:00"
+  "amz:B0H1H3DCRX": "2026-12-12T08:41:43.250955+00:00",
+  "amz:B09RP56GBF": "2026-12-12T08:54:37.035369+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -275,6 +276,30 @@
      "id": 12,
      "kind": "photo",
      "text": "🕹️ <b>Flowhole 60000mAh Power Bank Grande Capacità Campeggio Caricatore</b>\n\n💶 Ora a <b>34,29 €</b>, prima <s>49,99 €</s>\n🤑 <b>-31%</b>, risparmi 15,70 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H1H3DCRX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09RP56GBF": {
+   "posted": "2026-12-12T08:54:37.035369+00:00",
+   "origin": "api",
+   "asin": "B09RP56GBF",
+   "price": 14.7,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51kfz1m0n4L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 10,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🎈 <b>Gabby's Dollhouse, La sala da bagno di Siregatta</b>\n\n💰 <b>A 14,70 €</b> invece di <s>25,00 €</s>\n📉 <b>-41%</b> · risparmi 10,30 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B09RP56GBF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 24,
+     "kind": "photo",
+     "text": "🤑 <b>Gabby's Dollhouse, La sala da bagno di Siregatta</b>\n\n💰 Ora a <b>14,70 €</b>, prima <s>25,00 €</s>\n🤑 <b>-41%</b>, risparmi 10,30 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09RP56GBF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
