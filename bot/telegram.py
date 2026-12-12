@@ -2,7 +2,6 @@
 import html
 import json
 import random
-import re
 import time
 
 import requests
@@ -220,7 +219,7 @@ HUB_PROMO_LINES = [
     ("🗂️ Tutte le categorie in un posto solo: {a}", "apri l'Hub"),
 ]
 
-# Riga del link: emoji + link corto visibile (toccandolo si apre direttamente l'app).
+# Riga del link: il testo è sempre "Apri su Amazon" (o eBay) e il link è nascosto dietro.
 # Cambia solo l'emoji davanti.
 LINK_EMOJIS = ["👉", "🛒", "🔎", "🛍️"]
 
@@ -244,26 +243,10 @@ def short_title(t, n=70):
     return cut[:cut.rfind(" ")].strip() if " " in cut else cut
 
 
-_ASIN_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})")
-_TAG_RE = re.compile(r"[?&]tag=([^&#]+)")
-
-
-def short_url(url):
-    """Link Amazon nella forma più corta valida: https://amazon.it/dp/ASIN?tag=TAG
-    (toglie www, linkCode, th, psc, ecc.). Link già corti (amzn.to, link.amazon) e link
-    non Amazon restano come sono."""
-    if "amazon." not in url:
-        return url
-    a, t = _ASIN_RE.search(url), _TAG_RE.search(url)
-    if not a:
-        return url
-    host = re.match(r"https?://(?:www\.)?([^/]+)", url).group(1)
-    return f"https://{host}/dp/{a.group(1)}" + (f"?tag={t.group(1)}" if t else "")
-
-
 def link_line(o):
-    """Link corto e visibile: toccandolo si apre direttamente l'app Amazon/eBay."""
-    return f'{_pick(LINK_EMOJIS)} {html.escape(short_url(o["url"]), quote=False)}'
+    """'👉 Apri su Amazon' cliccabile: nel post non si vede l'indirizzo del link."""
+    store = "eBay" if o.get("source") == "ebay" else "Amazon"
+    return f'{_pick(LINK_EMOJIS)} <a href="{html.escape(o["url"], quote=True)}">Apri su {store}</a>'
 
 
 def hub_promo():
@@ -324,12 +307,10 @@ def format_offer(o, niche, for_hub=False):
 
 
 def expired_text(text, label):
-    """Inserisce la riga di scadenza subito sotto la riga del link, prima del resto.
-    Riconosce sia il formato nuovo (link visibile) sia il vecchio ("Apri su ...")."""
+    """Inserisce la riga di scadenza subito sotto "Apri su ...", prima del resto."""
     lines = text.split("\n")
     for i, ln in enumerate(lines):
-        if ("Apri su " in ln and "<a href" in ln) or (
-                any(ln.startswith(em) for em in LINK_EMOJIS) and "http" in ln):
+        if "Apri su " in ln and "<a href" in ln:
             return "\n".join(lines[:i + 1] + ["", label] + lines[i + 1:])
     if len(lines) >= 2 and lines[-2] == "":                     # post vecchio formato: prima del footer
         return "\n".join(lines[:-2] + ["", label] + lines[-2:])
