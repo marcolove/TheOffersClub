@@ -3,21 +3,15 @@ import html
 import json
 import random
 import time
-
 import requests
-
 import config
 from bot import images
-
 API = "https://api.telegram.org/bot{token}/{method}"
 CAPTION_MAX = 950          # limite Telegram 1024: resta spazio per la riga "offerta terminata"
-
-
 class Telegram:
     def __init__(self, token, dry_run=False):
         self.token, self.dry = token, dry_run
         self.last_error = ""
-
     def call(self, method, files=None, **data):
         self.last_error = ""
         if self.dry:
@@ -47,7 +41,6 @@ class Telegram:
                 print(f"  [telegram] errore {method} su {data.get('chat_id')}: {self.last_error}")
             return None
         return None
-
     # ------------------------------------------------------------------ pubblicazione
     def post_offer(self, chat_id, text, image="", markup=None, preview_url=""):
         """Foto (formato fisso, preparata dal bot) con didascalia: nessuna anteprima del link,
@@ -77,7 +70,6 @@ class Telegram:
         if res:
             res["_kind"] = "text"
         return res
-
     # ------------------------------------------------------------------ offerta terminata
     def mark_expired(self, msg, new_text, image_url="", image_label=""):
         """Modifica un post già pubblicato: testo con la riga di scadenza e, se è una foto,
@@ -100,7 +92,6 @@ class Telegram:
         # post già modificato o cancellato a mano: va bene così, non riprovare
         gone = any(s in self.last_error for s in ("message is not modified", "message to edit not found"))
         return bool(res) or gone
-
     # ------------------------------------------------------------------ messaggi fissati
     def current_pinned_id(self, chat_id):
         """ID del messaggio attualmente fissato nel canale (None se non c'è o in caso di errore)."""
@@ -108,24 +99,20 @@ class Telegram:
         if res and isinstance(res.get("pinned_message"), dict):
             return res["pinned_message"].get("message_id")
         return None
-
     def upsert_pinned(self, chat_id, text, message_id=None, fixed=None):
         """Aggiorna il messaggio fissato di un canale MODIFICANDOLO. Non ne manda mai uno nuovo,
         tranne il caso in cui nel canale non ci sia proprio nessun messaggio fissato.
-
         Ordine: 1) ID impostato a mano (fixed, es. HUB_PIN_ID in config.py);
                 2) messaggio fissato attualmente nel canale (letto da Telegram);
                 3) ID salvato in state.json.
         Se la modifica fallisce (rete, limiti, ecc.) non fa nulla: riproverà al giro dopo."""
         if self.dry:
             return message_id
-
         pinned_now = self.current_pinned_id(chat_id)
         if pinned_now is None and self.last_error:      # getChat fallito: non rischiare doppioni
             print(f"  [telegram] messaggio fissato di {chat_id} non verificabile "
                   f"({self.last_error}): salto")
             return message_id
-
         target = fixed or pinned_now or message_id
         if target:
             self.call("editMessageText", chat_id=chat_id, message_id=target, text=text,
@@ -133,7 +120,6 @@ class Telegram:
             if self.last_error and "message is not modified" not in self.last_error:
                 print(f"  [telegram] messaggio fissato di {chat_id} non aggiornato: {self.last_error}")
             return target                                # in ogni caso: MAI un nuovo messaggio
-
         # Nessun messaggio fissato nel canale e nessun ID noto: lo crea una sola volta
         res = self.call("sendMessage", chat_id=chat_id, text=text, parse_mode="HTML",
                         disable_web_page_preview="true")
@@ -143,18 +129,12 @@ class Telegram:
             print(f"  [telegram] creato messaggio fissato in {chat_id} (id {res['message_id']})")
             return res["message_id"]
         return message_id
-
-
 def eur(x):
     return f"{x:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
-
-
 def channel_link(channel, label):
     """Testo cliccabile verso il canale: si vede il nome (label), non lo @username."""
     username = channel.lstrip("@")
     return f'<a href="https://t.me/{html.escape(username)}">{html.escape(label, quote=False)}</a>'
-
-
 # ------------------------------------------------------------------ Varietà dei post
 # Emoji a tema per nicchia (chiave = id nicchia in config.NICHES). Si possono
 # sovrascrivere aggiungendo "emojis": [...] alla nicchia in config.py.
@@ -167,7 +147,6 @@ THEME_EMOJIS = {
 HOT_EMOJIS = ["🔥", "💣", "🚨", "⚡", "😱", "🤑"]
 PRICE_EMOJIS = ["💰", "💶", "🏷️", "💸"]
 NOTE_EMOJIS = ["✅", "👉", "💡", "⭐", "📌"]
-
 # Frasi di apertura (usate a caso circa metà delle volte)
 OPENERS = [
     "Occhio a questo 👀", "Da tenere d'occhio", "Segnalazione del giorno", "Per chi lo cercava",
@@ -177,7 +156,6 @@ OPENERS_HOT = [
     "Sconto pazzesco!", "Questo vola via", "Prezzo da non perdere", "Ribasso forte!",
     "Non capita spesso", "Offerta top di oggi",
 ]
-
 # Righe prezzo: {p}=prezzo, {o}=prezzo vecchio
 PRICE_TEMPLATES = [
     "{e} <b>A {p}</b> invece di <s>{o}</s>",
@@ -186,7 +164,6 @@ PRICE_TEMPLATES = [
     "{e} <b>{p}</b> <s>{o}</s>",
     "{e} Scende a <b>{p}</b> (era <s>{o}</s>)",
 ]
-
 # Riga sconto + risparmio: compare SEMPRE quando c'è uno sconto. {d}=%, {s}=euro risparmiati
 SAVING_TEMPLATES = [
     "📉 <b>-{d}%</b> · risparmi {s}",
@@ -194,7 +171,6 @@ SAVING_TEMPLATES = [
     "🤑 <b>-{d}%</b>, risparmi {s}",
     "📉 Risparmi {s} (<b>-{d}%</b>)",
 ]
-
 # Avviso affiliato: sempre presente, in una sola riga. {dt} = data del prezzo
 DISCLOSURES = [
     "<i>Link affiliato · prezzo soggetto a variazioni</i>",
@@ -207,7 +183,6 @@ DISCLOSURES_DATED = [
     "<i>Prezzo del {dt} · #affiliato · verifica sulla pagina</i>",
     "<i>Prezzo rilevato il {dt} · link affiliato · può cambiare</i>",
 ]
-
 # Riga che rimanda all'Hub, sotto ogni post dei canali tematici. {a} = parte cliccabile.
 # Si può cambiare l'elenco da config.py con HUB_PROMO_LINES = [("testo con {a}", "parte cliccabile"), ...]
 HUB_PROMO_LINES = [
@@ -218,18 +193,12 @@ HUB_PROMO_LINES = [
     ("📢 Il club ha anche altri canali: {a}", "scoprili tutti"),
     ("🗂️ Tutte le categorie in un posto solo: {a}", "apri l'Hub"),
 ]
-
-# Riga del link: il testo è sempre "Apri su Amazon" (o eBay) e il link è nascosto dietro.
+# Riga del link: emoji + link visibile per intero (toccandolo si apre direttamente l'app).
 # Cambia solo l'emoji davanti.
 LINK_EMOJIS = ["👉", "🛒", "🔎", "🛍️"]
-
 CTA_BUTTONS = ["🛒 Vedi su {s}", "👉 Vai all'offerta", "🔎 Scopri su {s}", "🛍️ Apri su {s}", "🛒 Vedi l'offerta"]
-
-
 def _pick(lst):
     return random.choice(lst) if lst else ""
-
-
 def short_title(t, n=70):
     """Titolo breve (i titoli dell'API Amazon sono lunghissimi)."""
     t = t.strip()
@@ -241,14 +210,9 @@ def short_title(t, n=70):
         if i >= 25:
             return cut[:i].strip()
     return cut[:cut.rfind(" ")].strip() if " " in cut else cut
-
-
 def link_line(o):
-    """'👉 Apri su Amazon' cliccabile: nel post non si vede l'indirizzo del link."""
-    store = "eBay" if o.get("source") == "ebay" else "Amazon"
-    return f'{_pick(LINK_EMOJIS)} <a href="{html.escape(o["url"], quote=True)}">Apri su {store}</a>'
-
-
+    """Link visibile per intero: toccandolo si apre direttamente l'app Amazon/eBay."""
+    return f'{_pick(LINK_EMOJIS)} {html.escape(o["url"], quote=False)}'
 def hub_promo():
     """Riga breve che porta all'Hub (vuota se HUB_PROMO = False in config.py)."""
     if not getattr(config, "HUB_PROMO", True):
@@ -258,8 +222,6 @@ def hub_promo():
         return ""
     tpl, label = _pick(getattr(config, "HUB_PROMO_LINES", HUB_PROMO_LINES))
     return tpl.format(a=channel_link(hub, label))
-
-
 def format_offer(o, niche, for_hub=False):
     """Stesso formato per tutte le fonti (CSV, API Amazon, eBay).
     for_hub=True: copia inoltrata sull'Hub (o sul canale Lampo)."""
@@ -270,7 +232,6 @@ def format_offer(o, niche, for_hub=False):
     nid = next((k for k, v in config.NICHES.items() if v is niche), "")
     theme = niche.get("emojis") or THEME_EMOJIS.get(nid) or [niche.get("emoji", "🛒")]
     icon = _pick(HOT_EMOJIS) if hot and random.random() < 0.7 else _pick(theme)
-
     lines = []
     if random.random() < 0.5:                                   # apertura solo a volte
         lines.append(e(_pick(OPENERS_HOT if hot else OPENERS)))
@@ -304,19 +265,17 @@ def format_offer(o, niche, for_hub=False):
         foot = _pick(DISCLOSURES)
     lines += ["", foot]
     return "\n".join(lines)
-
-
 def expired_text(text, label):
-    """Inserisce la riga di scadenza subito sotto "Apri su ...", prima del resto."""
+    """Inserisce la riga di scadenza subito sotto la riga del link, prima del resto.
+    Riconosce sia il formato nuovo (link visibile) sia il vecchio ("Apri su ...")."""
     lines = text.split("\n")
     for i, ln in enumerate(lines):
-        if "Apri su " in ln and "<a href" in ln:
+        if ("Apri su " in ln and "<a href" in ln) or (
+                any(ln.startswith(em) for em in LINK_EMOJIS) and "http" in ln):
             return "\n".join(lines[:i + 1] + ["", label] + lines[i + 1:])
     if len(lines) >= 2 and lines[-2] == "":                     # post vecchio formato: prima del footer
         return "\n".join(lines[:-2] + ["", label] + lines[-2:])
     return f"{text}\n\n{label}"
-
-
 def build_markup(o, tag=""):
     """Bottoni sotto al post (solo se POST_STYLE = "bottoni")."""
     if getattr(config, "POST_STYLE", "testo") != "bottoni":
@@ -327,12 +286,8 @@ def build_markup(o, tag=""):
     if is_amazon and tag and getattr(config, "PRIME_BUTTON", False):
         rows.append([{"text": "👑 Prova Prime gratis", "url": f"https://www.amazon.it/provaprime?tag={tag}"}])
     return {"inline_keyboard": rows}
-
-
 def _site_link(url, label):
     return f'<a href="{html.escape(url, quote=True)}">{html.escape(label, quote=False)}</a>'
-
-
 def format_hub_pinned(site_url):
     e = lambda x: html.escape(x, quote=False)
     site_url = (site_url or "").rstrip("/")
@@ -351,8 +306,6 @@ def format_hub_pinned(site_url):
         lines += ["", f"🌐 Tutte le offerte anche sul sito: {_site_link(site_url + '/', 'apri il sito')}"]
     lines += ["", f"<i>{e(config.DISCLOSURE)}</i>"]
     return "\n".join(lines)
-
-
 def format_niche_pinned(niche, site_url):
     """Messaggio fissato di un canale tematico: cosa c'è nel canale, sito, rimando all'Hub."""
     e = lambda x: html.escape(x, quote=False)
