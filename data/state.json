@@ -130,7 +130,8 @@
   "amz:B0CZXPQVGZ": "2026-12-12T16:50:56.724452+00:00",
   "amz:B01M6V6QNG": "2026-12-12T16:50:56.724452+00:00",
   "amz:B07FMM2W12": "2026-12-12T17:10:05.760171+00:00",
-  "amz:B0F91652KM": "2026-12-12T17:10:05.760171+00:00"
+  "amz:B0F91652KM": "2026-12-12T17:10:05.760171+00:00",
+  "amz:B0F2Y4661Q": "2026-12-12T17:32:27.674372+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2847,6 +2848,30 @@
      "id": 104,
      "kind": "photo",
      "text": "Sconto pazzesco!\n💣 <b>Greenworks 24V Trapano Avvitatore a Batteria 45Nm + 220Nm Avvitatore</b>\n\n💸 <b>119,99 €</b> <s>229,99 €</s>\n📉 <b>-48%</b> · risparmi 110,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F91652KM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F2Y4661Q": {
+   "posted": "2026-12-12T17:32:27.674372+00:00",
+   "origin": "api",
+   "asin": "B0F2Y4661Q",
+   "price": 38.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31cgD5luyHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 32,
+     "kind": "photo",
+     "text": "👠 <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Liquid Cotton con</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 38,80 €</b> invece di <s>89,90 €</s>\n📉 Risparmi 51,10 € (<b>-57%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F2Y4661Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 105,
+     "kind": "photo",
+     "text": "⚡ <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Liquid Cotton con</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>38,80 €</b> <s>89,90 €</s>\n🤑 <b>-57%</b>, risparmi 51,10 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F2Y4661Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]

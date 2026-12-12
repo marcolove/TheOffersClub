@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0F2Y4661Q",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0F2Y4661Q",
+  "niche": "moda",
+  "title": "Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Liquid Cotton con Chiusura con Bottoni, Blu (Breezy Blue), L",
+  "url": "https://www.amazon.it/dp/B0F2Y4661Q?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31cgD5luyHL._SL500_.jpg",
+  "price": 38.8,
+  "old_price": 89.9,
+  "discount": 57,
+  "note": "Prezzo e sconto possono variare in base a taglia e colore",
+  "brand": "Tommy Hilfiger",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0F2Y4661Q?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "12/12",
+  "seen": "2026-12-12T17:32:27.674372+00:00"
+ },
+ {
   "key": "amz:B0F91652KM",
   "source": "amazon",
   "origin": "api",
