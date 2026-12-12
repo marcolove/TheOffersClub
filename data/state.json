@@ -33,7 +33,11 @@
   "amz:B0GFWR816P": "2026-12-12T10:10:08.640129+00:00",
   "amz:B09BW39ZSQ": "2026-12-12T10:10:08.640129+00:00",
   "amz:B0B2BXP9BF": "2026-12-12T10:25:59.138253+00:00",
-  "amz:B0DKTWWK9L": "2026-12-12T10:25:59.138253+00:00"
+  "amz:B0DKTWWK9L": "2026-12-12T10:25:59.138253+00:00",
+  "amz:B0DGPSZVW3": "2026-12-12T10:42:25.474448+00:00",
+  "amz:B0G39STNPP": "2026-12-12T10:42:25.474448+00:00",
+  "amz:B0BLCMXJMH": "2026-12-12T10:42:25.474448+00:00",
+  "amz:B08221SD6W": "2026-12-12T10:42:25.474448+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -690,6 +694,95 @@
      "id": 36,
      "kind": "photo",
      "text": "📱 <b>ProTactic Lite BP 150 AW III Lowepro, Accesso Superiore e Laterale</b>\n\n💸 <b>110,99 €</b> <s>179,99 €</s>\n📉 Risparmi 69,00 € (<b>-38%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0DKTWWK9L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DGPSZVW3": {
+   "posted": "2026-12-12T10:42:25.474448+00:00",
+   "origin": "api",
+   "asin": "B0DGPSZVW3",
+   "price": 7.66,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Q05yObu8L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 11,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n😱 <b>medicube Collagen Jelly Cream</b>\n\n💶 <b>A 7,66 €</b> invece di <s>16,74 €</s>\n📉 Risparmi 9,08 € (<b>-54%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DGPSZVW3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 37,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🩺 <b>medicube Collagen Jelly Cream</b>\n\n🏷️ Ora a <b>7,66 €</b>, prima <s>16,74 €</s>\n📉 <b>-54%</b> · risparmi 9,08 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DGPSZVW3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0G39STNPP": {
+   "posted": "2026-12-12T10:42:25.474448+00:00",
+   "origin": "api",
+   "asin": "B0G39STNPP",
+   "price": 10.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31ooVA3PN2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 91,
+     "kind": "photo",
+     "text": "🤑 <b>Led Sottopensile Cucina, 2 Pezzi 15cm Armadio Led con Sensore di</b>\n\n💸 Scende a <b>10,99 €</b> (era <s>19,99 €</s>)\n🔻 Sconto <b>45%</b> · 9,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0G39STNPP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 38,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n💣 <b>Led Sottopensile Cucina, 2 Pezzi 15cm Armadio Led con Sensore di</b>\n\n🏷️ Ora a <b>10,99 €</b>, prima <s>19,99 €</s>\n📉 Risparmi 9,00 € (<b>-45%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0G39STNPP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BLCMXJMH": {
+   "posted": "2026-12-12T10:42:25.474448+00:00",
+   "origin": "api",
+   "asin": "B0BLCMXJMH",
+   "price": 42.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41DnlQ6FhKL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 15,
+     "kind": "photo",
+     "text": "⌚ <b>PUMA Rebound V6, Scarpe da ginnastica Unisex</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>42,00 €</b>, prima <s>74,95 €</s>\n📉 Risparmi 32,95 € (<b>-44%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0BLCMXJMH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 39,
+     "kind": "photo",
+     "text": "Ribasso forte!\n👠 <b>PUMA Rebound V6, Scarpe da ginnastica Unisex</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>42,00 €</b> <s>74,95 €</s>\n🤑 <b>-44%</b>, risparmi 32,95 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BLCMXJMH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08221SD6W": {
+   "posted": "2026-12-12T10:42:25.474448+00:00",
+   "origin": "api",
+   "asin": "B08221SD6W",
+   "price": 136.98,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/413NC1VMkzL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 12,
+     "kind": "photo",
+     "text": "Scelto per voi\n🪜 <b>Bosch Professional 06019H5202 GSR 18V-55-Avvitatore Senza Batteria</b>\n⚠️ Batteria e caricatore NON inclusi\n\n💰 <b>A 136,98 €</b> invece di <s>196,99 €</s>\n📉 <b>-30%</b> · risparmi 60,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08221SD6W?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
