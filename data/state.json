@@ -31,7 +31,9 @@
   "amz:B07FZJ176C": "2026-12-12T09:56:51.498630+00:00",
   "amz:B0HJ1NY46Q": "2026-12-12T10:10:08.640129+00:00",
   "amz:B0GFWR816P": "2026-12-12T10:10:08.640129+00:00",
-  "amz:B09BW39ZSQ": "2026-12-12T10:10:08.640129+00:00"
+  "amz:B09BW39ZSQ": "2026-12-12T10:10:08.640129+00:00",
+  "amz:B0B2BXP9BF": "2026-12-12T10:25:59.138253+00:00",
+  "amz:B0DKTWWK9L": "2026-12-12T10:25:59.138253+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -640,6 +642,54 @@
      "id": 10,
      "kind": "photo",
      "text": "💅 <b>Sapiens Olio Barba Uomo 50 ml</b>\n\n🏷️ Ora a <b>10,99 €</b>, prima <s>14,99 €</s>\n🤑 <b>-27%</b>, risparmi 4,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B09BW39ZSQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0B2BXP9BF": {
+   "posted": "2026-12-12T10:25:59.138253+00:00",
+   "origin": "api",
+   "asin": "B0B2BXP9BF",
+   "price": 46.73,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41XZxh7550L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 14,
+     "kind": "photo",
+     "text": "🚨 <b>Levi's 501 Jeans for Women, Jeans, Donna, Shout Out Stone, 29W / 30L</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>46,73 €</b>, prima <s>110,00 €</s>\n🔻 Sconto <b>58%</b> · 63,27 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0B2BXP9BF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 35,
+     "kind": "photo",
+     "text": "👠 <b>Levi's 501 Jeans for Women, Jeans, Donna, Shout Out Stone, 29W / 30L</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>46,73 €</b> (era <s>110,00 €</s>)\n📉 <b>-58%</b> · risparmi 63,27 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0B2BXP9BF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DKTWWK9L": {
+   "posted": "2026-12-12T10:25:59.138253+00:00",
+   "origin": "api",
+   "asin": "B0DKTWWK9L",
+   "price": 110.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41eF1em07HL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 16,
+     "kind": "photo",
+     "text": "Questo vola via\n🕹️ <b>ProTactic Lite BP 150 AW III Lowepro, Accesso Superiore e Laterale</b>\n\n🏷️ <b>110,99 €</b> anziché <s>179,99 €</s>\n🤑 <b>-38%</b>, risparmi 69,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DKTWWK9L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 36,
+     "kind": "photo",
+     "text": "📱 <b>ProTactic Lite BP 150 AW III Lowepro, Accesso Superiore e Laterale</b>\n\n💸 <b>110,99 €</b> <s>179,99 €</s>\n📉 Risparmi 69,00 € (<b>-38%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0DKTWWK9L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
