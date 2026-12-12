@@ -122,7 +122,10 @@
   "amz:B09V7Z4TJG": "2026-12-12T16:09:22.158060+00:00",
   "amz:B0FGFPG8D9": "2026-12-12T16:09:22.158060+00:00",
   "amz:B07KGL5DS9": "2026-12-12T16:09:22.158060+00:00",
-  "amz:B0D7PXXV97": "2026-12-12T16:09:22.158060+00:00"
+  "amz:B0D7PXXV97": "2026-12-12T16:09:22.158060+00:00",
+  "amz:B08WMTXJVF": "2026-12-12T16:34:50.030683+00:00",
+  "amz:B0D4QPS116": "2026-12-12T16:34:50.030683+00:00",
+  "amz:B0CKZ8BBBN": "2026-12-12T16:34:50.030683+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2661,6 +2664,71 @@
      "id": 106,
      "kind": "photo",
      "text": "🏠 <b>Segbeauty Dispenser Sapone Cucina, 4 Pezzi 500ml Dispenser Doccia</b>\n\n💸 Ora a <b>19,99 €</b>, prima <s>27,99 €</s>\n🔻 Sconto <b>29%</b> · 8,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D7PXXV97?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08WMTXJVF": {
+   "posted": "2026-12-12T16:34:50.030683+00:00",
+   "origin": "api",
+   "asin": "B08WMTXJVF",
+   "price": 49.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41cGMfVOwyL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 29,
+     "kind": "photo",
+     "text": "🔥 <b>BaByliss Piastra Capelli Straight And Curl Brilliance</b>\n\n💸 Ora a <b>49,90 €</b>, prima <s>99,90 €</s>\n🔻 Sconto <b>50%</b> · 50,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08WMTXJVF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 99,
+     "kind": "photo",
+     "text": "Questo vola via\n🤑 <b>BaByliss Piastra Capelli Straight And Curl Brilliance</b>\n\n💶 <b>49,90 €</b> <s>99,90 €</s>\n📉 <b>-50%</b> · risparmi 50,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08WMTXJVF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D4QPS116": {
+   "posted": "2026-12-12T16:34:50.030683+00:00",
+   "origin": "api",
+   "asin": "B0D4QPS116",
+   "price": 64.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31HcHDhySOL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 107,
+     "kind": "photo",
+     "text": "🤑 <b>Redchef Set Pentole Induzione con manici rimovibili, 16 pezzi</b>\n\n💶 Ora a <b>64,99 €</b>, prima <s>119,99 €</s>\n📉 Risparmi 55,00 € (<b>-46%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D4QPS116?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 100,
+     "kind": "photo",
+     "text": "Non capita spesso\n🤑 <b>Redchef Set Pentole Induzione con manici rimovibili, 16 pezzi</b>\n\n🏷️ Ora a <b>64,99 €</b>, prima <s>119,99 €</s>\n📉 <b>-46%</b> · risparmi 55,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D4QPS116?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CKZ8BBBN": {
+   "posted": "2026-12-12T16:34:50.030683+00:00",
+   "origin": "api",
+   "asin": "B0CKZ8BBBN",
+   "price": 28.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/4184r+9gTEL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 28,
+     "kind": "photo",
+     "text": "🎲 <b>Umatoll Bici Senza Pedali 1 Anno, Giochi Bambini 1-2 Anni</b>\n\n💰 Ora a <b>28,49 €</b>, prima <s>39,99 €</s>\n📉 <b>-29%</b> · risparmi 11,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CKZ8BBBN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
