@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B07CZDMRXC",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B07CZDMRXC",
+  "niche": "moda",
+  "title": "PUMA Unisex Icra Trainer SD Low Top Sneaker, Peacoat-Puma White, 42.5 EU",
+  "url": "https://www.amazon.it/dp/B07CZDMRXC?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/3182sqVvk+L._SL500_.jpg",
+  "price": 25.15,
+  "old_price": 54.95,
+  "discount": 54,
+  "note": "Prezzo e sconto possono variare in base a taglia e colore",
+  "brand": "PUMA",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B07CZDMRXC?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "12/12",
+  "seen": "2026-12-12T21:07:57.627440+00:00"
+ },
+ {
   "key": "amz:B0HDXMFB5F",
   "source": "amazon",
   "origin": "api",

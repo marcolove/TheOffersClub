@@ -188,7 +188,8 @@
   "amz:B07G2ZKK65": "2026-12-12T20:52:29.473699+00:00",
   "amz:B0DCK9C5RV": "2026-12-12T20:52:29.473699+00:00",
   "amz:B004220C6E": "2026-12-12T20:52:29.473699+00:00",
-  "amz:B0HDXMFB5F": "2026-12-12T20:52:29.473699+00:00"
+  "amz:B0HDXMFB5F": "2026-12-12T20:52:29.473699+00:00",
+  "amz:B07CZDMRXC": "2026-12-12T21:07:57.627440+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4224,6 +4225,30 @@
      "id": 40,
      "kind": "photo",
      "text": "🖥️ <b>Rugged Smartphone 5G Android 16, 36GB+256GB/2TB, 50MP+32MP</b>\n\n💸 Ora a <b>299,99 €</b>, prima <s>439,99 €</s>\n🔻 Sconto <b>32%</b> · 140,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HDXMFB5F?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07CZDMRXC": {
+   "posted": "2026-12-12T21:07:57.627440+00:00",
+   "origin": "api",
+   "asin": "B07CZDMRXC",
+   "price": 25.15,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/3182sqVvk+L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 46,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n😱 <b>PUMA Unisex Icra Trainer SD Low Top Sneaker, Peacoat-Puma White</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 25,15 €</b> invece di <s>54,95 €</s>\n📉 Risparmi 29,80 € (<b>-54%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07CZDMRXC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 156,
+     "kind": "photo",
+     "text": "💣 <b>PUMA Unisex Icra Trainer SD Low Top Sneaker, Peacoat-Puma White</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>25,15 €</b> <s>54,95 €</s>\n🤑 <b>-54%</b>, risparmi 29,80 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07CZDMRXC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
