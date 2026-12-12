@@ -92,7 +92,10 @@
   "amz:B012ZZP160": "2026-12-12T12:55:12.533655+00:00",
   "amz:B0FKYRF6JX": "2026-12-12T12:55:12.533655+00:00",
   "amz:B0FCBSHBZ7": "2026-12-12T12:55:12.533655+00:00",
-  "amz:B0FJY1CCQW": "2026-12-12T13:08:47.631618+00:00"
+  "amz:B0FJY1CCQW": "2026-12-12T13:08:47.631618+00:00",
+  "amz:B0G49WLC2D": "2026-12-12T13:32:51.740448+00:00",
+  "amz:B06XCBPFRN": "2026-12-12T13:32:51.740448+00:00",
+  "amz:B0F2B623TL": "2026-12-12T13:32:51.740448+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2005,6 +2008,78 @@
      "id": 78,
      "kind": "photo",
      "text": "🚨 <b>Battlefield 6 Standard Edition XBOX Series X | Videogiochi | Italiano</b>\n\n💶 Scende a <b>18,89 €</b> (era <s>59,99 €</s>)\n📉 <b>-69%</b> · risparmi 41,10 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FJY1CCQW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0G49WLC2D": {
+   "posted": "2026-12-12T13:32:51.740448+00:00",
+   "origin": "api",
+   "asin": "B0G49WLC2D",
+   "price": 18.78,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/413EqkJpNsL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 22,
+     "kind": "photo",
+     "text": "💣 <b>Cranio Creations - Nome in Codice, Back to Hogwarts</b>\n\n💸 Scende a <b>18,78 €</b> (era <s>32,99 €</s>)\n🤑 <b>-43%</b>, risparmi 14,21 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0G49WLC2D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 79,
+     "kind": "photo",
+     "text": "⚡ <b>Cranio Creations - Nome in Codice, Back to Hogwarts</b>\n\n🏷️ Ora a <b>18,78 €</b>, prima <s>32,99 €</s>\n📉 Risparmi 14,21 € (<b>-43%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0G49WLC2D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B06XCBPFRN": {
+   "posted": "2026-12-12T13:32:51.740448+00:00",
+   "origin": "api",
+   "asin": "B06XCBPFRN",
+   "price": 34.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31YD8R4auZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 17,
+     "kind": "photo",
+     "text": "🔩 <b>STANLEY Cassetta portautensili mobile Essential, STST1-80151</b>\n\n💰 Ora a <b>34,95 €</b>, prima <s>59,00 €</s>\n📉 Risparmi 24,05 € (<b>-41%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B06XCBPFRN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 80,
+     "kind": "photo",
+     "text": "🤑 <b>STANLEY Cassetta portautensili mobile Essential, STST1-80151</b>\n\n💶 <b>34,95 €</b> <s>59,00 €</s>\n🔻 Sconto <b>41%</b> · 24,05 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B06XCBPFRN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F2B623TL": {
+   "posted": "2026-12-12T13:32:51.740448+00:00",
+   "origin": "api",
+   "asin": "B0F2B623TL",
+   "price": 7.54,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41yYp6STZqL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 23,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n⚡ <b>NIVEA Q10 Crema Corpo Rassodante + Rigenerante, 400 ml</b>\n\n💰 <b>A 7,54 €</b> invece di <s>11,69 €</s>\n🤑 <b>-36%</b>, risparmi 4,15 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F2B623TL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 81,
+     "kind": "photo",
+     "text": "🚨 <b>NIVEA Q10 Crema Corpo Rassodante + Rigenerante, 400 ml</b>\n\n💰 <b>7,54 €</b> <s>11,69 €</s>\n📉 <b>-36%</b> · risparmi 4,15 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F2B623TL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
