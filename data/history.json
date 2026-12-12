@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B07F831WGV",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B07F831WGV",
+  "niche": "moda",
+  "title": "Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Intimo, Multicolore (C-Black/Blu/Blu), M",
+  "url": "https://www.amazon.it/dp/B07F831WGV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31tNlVQQrkL._SL500_.jpg",
+  "price": 25.1,
+  "old_price": 44.9,
+  "discount": 44,
+  "note": "Prezzo e sconto possono variare in base a taglia e colore",
+  "brand": "Calvin Klein",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B07F831WGV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "12/12",
+  "seen": "2026-12-12T08:33:36.362696+00:00"
+ },
+ {
   "key": "amz:B0FM3PSFMY",
   "source": "amazon",
   "origin": "api",
