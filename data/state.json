@@ -13,7 +13,9 @@
   "amz:B0H2LFDTN3": "2026-12-12T08:08:12.258020+00:00",
   "amz:B01EOX0B6Q": "2026-12-12T08:24:07.470631+00:00",
   "amz:B0FM3PSFMY": "2026-12-12T08:24:07.470631+00:00",
-  "amz:B07F831WGV": "2026-12-12T08:33:36.362696+00:00"
+  "amz:B07F831WGV": "2026-12-12T08:33:36.362696+00:00",
+  "amz:B07HCM573N": "2026-12-12T08:41:43.250955+00:00",
+  "amz:B0H1H3DCRX": "2026-12-12T08:41:43.250955+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -232,6 +234,47 @@
      "id": 22,
      "kind": "photo",
      "text": "🤑 <b>Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Intimo</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>25,10 €</b> (era <s>44,90 €</s>)\n📉 Risparmi 19,80 € (<b>-44%</b>)\n\n🔎 https://amazon.it/dp/B07F831WGV?tag=theoffersclub-21\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07HCM573N": {
+   "posted": "2026-12-12T08:41:43.250955+00:00",
+   "origin": "api",
+   "asin": "B07HCM573N",
+   "price": 23.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/5199M0AyfDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 88,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n⚡ <b>VARTA Pile AA, Confezione scorta da 100, Industrial Pro, alcaline</b>\n\n💰 <b>A 23,00 €</b> invece di <s>39,99 €</s>\n📉 Risparmi 16,99 € (<b>-42%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B07HCM573N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 23,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n💣 <b>VARTA Pile AA, Confezione scorta da 100, Industrial Pro, alcaline</b>\n\n💶 Scende a <b>23,00 €</b> (era <s>39,99 €</s>)\n🤑 <b>-42%</b>, risparmi 16,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07HCM573N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H1H3DCRX": {
+   "posted": "2026-12-12T08:41:43.250955+00:00",
+   "origin": "api",
+   "asin": "B0H1H3DCRX",
+   "price": 34.29,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31W7ERuqf-L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 12,
+     "kind": "photo",
+     "text": "🕹️ <b>Flowhole 60000mAh Power Bank Grande Capacità Campeggio Caricatore</b>\n\n💶 Ora a <b>34,29 €</b>, prima <s>49,99 €</s>\n🤑 <b>-31%</b>, risparmi 15,70 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H1H3DCRX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
