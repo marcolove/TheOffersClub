@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B077462NSR",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B077462NSR",
+  "niche": "casa",
+  "title": "Amazon Basics - Batterie alcaline Mono D, 1.5 volt, per uso quotidiano, confezione da 24 (l’aspetto potrebbe variare dall’immagine)",
+  "url": "https://www.amazon.it/dp/B077462NSR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41mfdOxZGHL._SL500_.jpg",
+  "price": 19.81,
+  "old_price": 26.61,
+  "discount": 26,
+  "note": "",
+  "brand": "Amazon Basics",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B077462NSR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "12/12",
+  "seen": "2026-12-12T14:12:18.883273+00:00"
+ },
+ {
   "key": "amz:B004XYLH5Q",
   "source": "amazon",
   "origin": "api",

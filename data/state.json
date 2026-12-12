@@ -100,7 +100,8 @@
   "amz:B0HN1R3W3T": "2026-12-12T13:51:26.491243+00:00",
   "amz:B0FKBJL68H": "2026-12-12T13:51:26.491243+00:00",
   "amz:B08SWPMJPK": "2026-12-12T13:51:26.491243+00:00",
-  "amz:B004XYLH5Q": "2026-12-12T13:51:26.491243+00:00"
+  "amz:B004XYLH5Q": "2026-12-12T13:51:26.491243+00:00",
+  "amz:B077462NSR": "2026-12-12T14:12:18.883273+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2205,6 +2206,23 @@
      "id": 86,
      "kind": "photo",
      "text": "🔥 <b>Huggies Little Swimmers, 20 Pannolini Costumino</b>\n\n🏷️ <b>A 10,82 €</b> invece di <s>16,59 €</s>\n📉 Risparmi 5,77 € (<b>-35%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B004XYLH5Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B077462NSR": {
+   "posted": "2026-12-12T14:12:18.883273+00:00",
+   "origin": "api",
+   "asin": "B077462NSR",
+   "price": 19.81,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41mfdOxZGHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 102,
+     "kind": "photo",
+     "text": "☕ <b>Amazon Basics - Batterie alcaline Mono D, 1.5 volt</b>\n\n💶 <b>19,81 €</b> <s>26,61 €</s>\n📉 <b>-26%</b> · risparmi 6,80 €\n\n👉 <a href=\"https://www.amazon.it/dp/B077462NSR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
