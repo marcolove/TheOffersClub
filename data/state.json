@@ -267,7 +267,10 @@
   "amz:B0CB6V8ZPT": "2026-12-13T16:07:59.151855+00:00",
   "amz:B0DKXYH18Q": "2026-12-13T16:34:54.689211+00:00",
   "amz:B0CDCPL4Y2": "2026-12-13T16:34:54.689211+00:00",
-  "amz:B0CYTC4VY8": "2026-12-13T17:07:32.688772+00:00"
+  "amz:B0CYTC4VY8": "2026-12-13T17:07:32.688772+00:00",
+  "amz:B0FQTKPKYK": "2026-12-13T17:34:16.372191+00:00",
+  "amz:B0CKBLFY4Y": "2026-12-13T17:34:16.372191+00:00",
+  "amz:B09PHSWWSF": "2026-12-13T17:34:16.372191+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5605,6 +5608,64 @@
      "id": 202,
      "kind": "photo",
      "text": "⚡ <b>adidas Uomo Ultimashow 2.0 Shoes, Core Black/Carbon/Core Black</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 36,00 €</b> invece di <s>60,00 €</s>\n🔻 Sconto <b>40%</b> · 24,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CYTC4VY8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FQTKPKYK": {
+   "posted": "2026-12-13T17:34:16.372191+00:00",
+   "origin": "api",
+   "asin": "B0FQTKPKYK",
+   "price": 279.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41SD3Du1A6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 127,
+     "kind": "photo",
+     "text": "Non capita spesso\n🔥 <b>Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo 23.000Pa</b>\n\n🏷️ <b>A 279,99 €</b> invece di <s>999,99 €</s>\n🔻 Sconto <b>72%</b> · 720,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FQTKPKYK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 203,
+     "kind": "photo",
+     "text": "💣 <b>Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo 23.000Pa</b>\n\n💰 Scende a <b>279,99 €</b> (era <s>999,99 €</s>)\n📉 Risparmi 720,00 € (<b>-72%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FQTKPKYK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CKBLFY4Y": {
+   "posted": "2026-12-13T17:34:16.372191+00:00",
+   "origin": "api",
+   "asin": "B0CKBLFY4Y",
+   "price": 54.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31HLxxNEk2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 55,
+     "kind": "photo",
+     "text": "🪀 <b>Foppapedretti Seggiolino Auto Clever I-Size</b>\n\n🏷️ Scende a <b>54,99 €</b> (era <s>79,90 €</s>)\n📉 <b>-31%</b> · risparmi 24,91 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CKBLFY4Y?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09PHSWWSF": {
+   "posted": "2026-12-13T17:34:16.372191+00:00",
+   "origin": "api",
+   "asin": "B09PHSWWSF",
+   "price": 23.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31leDcNbBlL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 36,
+     "kind": "photo",
+     "text": "🪛 <b>Amazon Basics by SKIL avvitatore elettrico da 3,6V (4V max)</b>\n\n💰 <b>A 23,30 €</b> invece di <s>33,28 €</s>\n🔻 Sconto <b>30%</b> · 9,98 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B09PHSWWSF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
