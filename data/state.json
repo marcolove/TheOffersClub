@@ -248,7 +248,11 @@
   "amz:B07S9S9G5T": "2026-12-13T12:35:10.838443+00:00",
   "amz:B07S6NRVHW": "2026-12-13T12:35:10.838443+00:00",
   "amz:B0HLDCG575": "2026-12-13T12:35:10.838443+00:00",
-  "amz:B0HMHT4N68": "2026-12-13T12:35:10.838443+00:00"
+  "amz:B0HMHT4N68": "2026-12-13T12:35:10.838443+00:00",
+  "amz:B08XMRVJSD": "2026-12-13T12:53:57.675596+00:00",
+  "amz:B0CWLSBYZG": "2026-12-13T12:53:57.675596+00:00",
+  "amz:B0GQ2Q4QYP": "2026-12-13T12:53:57.675596+00:00",
+  "amz:B0FPXJHZMY": "2026-12-13T12:53:57.675596+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5326,6 +5330,88 @@
      "id": 52,
      "kind": "photo",
      "text": "Scelto per voi\n🎲 <b>fezawio Tablet Android 17, Gemini AI, 64GB, tastiera e mouse, viola</b>\n\n💸 Scende a <b>109,39 €</b> (era <s>159,99 €</s>)\n📉 Risparmi 50,60 € (<b>-32%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HMHT4N68?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08XMRVJSD": {
+   "posted": "2026-12-13T12:53:57.675596+00:00",
+   "origin": "api",
+   "asin": "B08XMRVJSD",
+   "price": 9.39,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21y9WX+GLFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 52,
+     "kind": "photo",
+     "text": "Questo vola via\n🩺 <b>Rilastil Sun System Stick Transparente SPF50+ Protezione Solare Viso</b>\n\n💶 <b>9,39 €</b> <s>18,90 €</s>\n📉 Risparmi 9,51 € (<b>-50%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B08XMRVJSD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 190,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n💣 <b>Rilastil Sun System Stick Transparente SPF50+ Protezione Solare Viso</b>\n\n💰 <b>A 9,39 €</b> invece di <s>18,90 €</s>\n🤑 <b>-50%</b>, risparmi 9,51 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08XMRVJSD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CWLSBYZG": {
+   "posted": "2026-12-13T12:53:57.675596+00:00",
+   "origin": "api",
+   "asin": "B0CWLSBYZG",
+   "price": 16.48,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31IWBMhNs6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 122,
+     "kind": "photo",
+     "text": "Questo vola via\n😱 <b>Relaxdays Portarotolo da Parete in Cucina</b>\n\n💶 Ora a <b>16,48 €</b>, prima <s>29,99 €</s>\n🔻 Sconto <b>45%</b> · 13,51 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0CWLSBYZG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 191,
+     "kind": "photo",
+     "text": "🔥 <b>Relaxdays Portarotolo da Parete in Cucina</b>\n\n💸 Scende a <b>16,48 €</b> (era <s>29,99 €</s>)\n🔻 Sconto <b>45%</b> · 13,51 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CWLSBYZG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GQ2Q4QYP": {
+   "posted": "2026-12-13T12:53:57.675596+00:00",
+   "origin": "api",
+   "asin": "B0GQ2Q4QYP",
+   "price": 13.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31HFNLG3ejL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 53,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n🦷 <b>medicube Sunscreen No Cast Just Dew PDRN Hydrating UV Sun Serum</b>\n\n💸 <b>13,90 €</b> anziché <s>20,79 €</s>\n📉 <b>-33%</b> · risparmi 6,89 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GQ2Q4QYP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FPXJHZMY": {
+   "posted": "2026-12-13T12:53:57.675596+00:00",
+   "origin": "api",
+   "asin": "B0FPXJHZMY",
+   "price": 74.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31jCod1CmXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 60,
+     "kind": "photo",
+     "text": "🎒 <b>Polo Club Cappotto Ultraleggero da Donna in Blu Scuro con ricamo e</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>74,90 €</b>, prima <s>99,90 €</s>\n📉 Risparmi 25,00 € (<b>-25%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FPXJHZMY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
