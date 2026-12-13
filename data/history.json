@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0DGGJWXFP",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0DGGJWXFP",
+  "niche": "bimbi",
+  "title": "Tiny Love Roll With Me Gymini, Palestrina Bambini, Tiny Rockers | Palestrina con Musica Rock & Roll, 0–36 Mesi, 20 Attività, Gioco Musicale Interattivo, Archi Regolabili",
+  "url": "https://www.amazon.it/dp/B0DGGJWXFP?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41Zmf8O867L._SL500_.jpg",
+  "price": 39.99,
+  "old_price": 69.99,
+  "discount": 43,
+  "note": "",
+  "brand": "Tiny Love",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0DGGJWXFP?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "13/12",
+  "seen": "2026-12-13T15:52:49.935606+00:00"
+ },
+ {
   "key": "amz:B0DX2DSS25",
   "source": "amazon",
   "origin": "api",
@@ -2827,15 +2846,16 @@
   "title": "Regenerate Siero Avanzato NR-5™ e Gel Attivatore, Trattamento Mensile per Denti Bianchi e Protezione Smalto, Aiuta a Rigenerare lo Smalto Dentale, 2x16ml",
   "url": "https://www.amazon.it/dp/B01LA1XSYM?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/411XMAp-cgL._SL500_.jpg",
-  "price": 11.99,
-  "old_price": 17.32,
-  "discount": 31,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Regenerate",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B01LA1XSYM?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
-  "seen": "2026-12-12T15:34:54.296232+00:00"
+  "seen": "2026-12-12T15:34:54.296232+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B07BP1P1PT",
@@ -2846,15 +2866,16 @@
   "title": "STANLEY Nivel láser verde en cruz CUBIX™. Alcance 16m per chi cerca qualità e praticità, per uso pratico e risultati affidabili",
   "url": "https://www.amazon.it/dp/B07BP1P1PT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41+hurYbUSL._SL500_.jpg",
-  "price": 82.44,
-  "old_price": 149.0,
-  "discount": 45,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "STANLEY",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B07BP1P1PT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
-  "seen": "2026-12-12T15:34:54.296232+00:00"
+  "seen": "2026-12-12T15:34:54.296232+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B07NGR3ZFD",
