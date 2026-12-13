@@ -25,7 +25,7 @@ MAX_HOUR = 22
 # Nelle ore di punta il bot pubblica di più, nelle altre meno (ora italiana).
 PEAK_HOURS = [12, 13, 19, 20, 21]            # pranzo e sera
 PEAK_MAX_POSTS = 2                           # post massimi per canale a giro nelle ore di punta
-OFFPEAK_POST_CHANCE = 1                    # fuori punta: probabilità di pubblicare a ogni giro
+OFFPEAK_POST_CHANCE = 0.6                    # fuori punta: probabilità di pubblicare a ogni giro
 # ------------------------------------------------------------------ Parole chiave prioritarie
 # Le parole in "top_keywords" di ogni nicchia vengono cercate TOP_KEYWORD_WEIGHT volte più spesso
 # (prodotti che vendono di più: consumabili, marchi noti). Non cambiano l'equilibrio tra canali.
@@ -45,7 +45,7 @@ PRICE_MAX_AGE_HOURS = 24                     # il sito non mostra prezzi più ve
 EXPIRE_AUTO_HOURS = 0                        # 0 = i post del CSV non scadono mai da soli
 TRACK_DAYS = 3                               # giorni in cui il bot ricontrolla i post via API
 AMAZON_MAX_SEARCHES_PER_ROUND = 30            # tetto di ricerche per giro (solo canali che devono pubblicare)
-AMAZON_TRIES_PER_NICHE = 5                   # se una ricerca non dà offerte utili, riprova con un'altra parola
+AMAZON_TRIES_PER_NICHE = 3                   # se una ricerca non dà offerte utili, riprova con un'altra parola
 AMAZON_MAX_PAGE = 5                          # pagina dei risultati scelta a caso tra 1 e N (prodotti sempre diversi)
 AMAZON_KEYWORD_MEMORY = 40                   # non ripete le ultime N parole chiave cercate
 PRIME_BUTTON = True                          # bottone "Prova Prime gratis" (solo con POST_STYLE = "bottoni")
