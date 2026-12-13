@@ -266,7 +266,8 @@
   "amz:B0DGGJWXFP": "2026-12-13T15:52:49.935606+00:00",
   "amz:B0CB6V8ZPT": "2026-12-13T16:07:59.151855+00:00",
   "amz:B0DKXYH18Q": "2026-12-13T16:34:54.689211+00:00",
-  "amz:B0CDCPL4Y2": "2026-12-13T16:34:54.689211+00:00"
+  "amz:B0CDCPL4Y2": "2026-12-13T16:34:54.689211+00:00",
+  "amz:B0CYTC4VY8": "2026-12-13T17:07:32.688772+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5580,6 +5581,30 @@
      "id": 201,
      "kind": "photo",
      "text": "Non capita spesso\n🚨 <b>De'Longhi Rivelia Perfetto EXAM440.35.B Macchina da Caffè Automatica</b>\n\n💶 <b>489,99 €</b> anziché <s>799,00 €</s>\n📉 <b>-39%</b> · risparmi 309,01 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CDCPL4Y2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CYTC4VY8": {
+   "posted": "2026-12-13T17:07:32.688772+00:00",
+   "origin": "api",
+   "asin": "B0CYTC4VY8",
+   "price": 36.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31XVu6D7ZXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 62,
+     "kind": "photo",
+     "text": "🚨 <b>adidas Uomo Ultimashow 2.0 Shoes, Core Black/Carbon/Core Black</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>36,00 €</b> <s>60,00 €</s>\n🔻 Sconto <b>40%</b> · 24,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CYTC4VY8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 202,
+     "kind": "photo",
+     "text": "⚡ <b>adidas Uomo Ultimashow 2.0 Shoes, Core Black/Carbon/Core Black</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 36,00 €</b> invece di <s>60,00 €</s>\n🔻 Sconto <b>40%</b> · 24,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CYTC4VY8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
