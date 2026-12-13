@@ -255,7 +255,8 @@
   "amz:B0FPXJHZMY": "2026-12-13T12:53:57.675596+00:00",
   "amz:B08H4R221Z": "2026-12-13T13:09:22.327075+00:00",
   "amz:B08P4MX9LY": "2026-12-13T13:09:22.327075+00:00",
-  "amz:B0BQ217VXY": "2026-12-13T13:09:22.327075+00:00"
+  "amz:B0BQ217VXY": "2026-12-13T13:09:22.327075+00:00",
+  "amz:B0CS4TX5WS": "2026-12-13T13:35:40.674662+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5476,6 +5477,30 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CS4TX5WS": {
+   "posted": "2026-12-13T13:35:40.674662+00:00",
+   "origin": "api",
+   "asin": "B0CS4TX5WS",
+   "price": 59.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31m+ZNe7gvL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 53,
+     "kind": "photo",
+     "text": "⚡ <b>Marsupio Stokke Limas, Floral Beige (OCS)</b>\n\n💸 <b>A 59,95 €</b> invece di <s>139,00 €</s>\n🔻 Sconto <b>57%</b> · 79,05 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CS4TX5WS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 193,
+     "kind": "photo",
+     "text": "🎲 <b>Marsupio Stokke Limas, Floral Beige (OCS)</b>\n\n💸 <b>59,95 €</b> <s>139,00 €</s>\n📉 Risparmi 79,05 € (<b>-57%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CS4TX5WS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5486,5 +5511,5 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-13T07:10:23.753190+00:00"
+ "last_price_refresh": "2026-12-13T13:35:40.674662+00:00"
 }

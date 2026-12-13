@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0CS4TX5WS",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0CS4TX5WS",
+  "niche": "bimbi",
+  "title": "Marsupio Stokke Limas, Floral Beige (OCS) - Marsupio per neonati con mezza fibbia - Tre opzioni di trasporto - Sicuro, dalla nascita fino a 15 kg",
+  "url": "https://www.amazon.it/dp/B0CS4TX5WS?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31m+ZNe7gvL._SL500_.jpg",
+  "price": 59.95,
+  "old_price": 139.0,
+  "discount": 57,
+  "note": "",
+  "brand": "Stokke",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0CS4TX5WS?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "13/12",
+  "seen": "2026-12-13T13:35:40.674662+00:00"
+ },
+ {
   "key": "amz:B0BQ217VXY",
   "source": "amazon",
   "origin": "api",
@@ -3053,15 +3072,16 @@
   "title": "NIVEA Q10 Crema Corpo Rassodante + Rigenerante, 400 ml | Crema Corpo Idratante e Rassodante con Q10, Acido Ialuronico e Burro di Karitè, Per Seno, Braccia, Pancia, Glutei e Gambe",
   "url": "https://www.amazon.it/dp/B0F2B623TL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41yYp6STZqL._SL500_.jpg",
-  "price": 7.54,
-  "old_price": 11.69,
-  "discount": 36,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "NIVEA",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0F2B623TL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
-  "seen": "2026-12-12T13:32:51.740448+00:00"
+  "seen": "2026-12-12T13:32:51.740448+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B06XCBPFRN",
@@ -3072,15 +3092,16 @@
   "title": "STANLEY Cassetta portautensili mobile Essential, STST1-80151 | Vano extra large, vassoio portautensili portatile, cassetta portautensili di medie dimensioni, 2 scomparti organizer",
   "url": "https://www.amazon.it/dp/B06XCBPFRN?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31YD8R4auZL._SL500_.jpg",
-  "price": 34.95,
-  "old_price": 59.0,
-  "discount": 41,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "STANLEY",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B06XCBPFRN?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
-  "seen": "2026-12-12T13:32:51.740448+00:00"
+  "seen": "2026-12-12T13:32:51.740448+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0G49WLC2D",
@@ -3091,15 +3112,16 @@
   "title": "Cranio Creations - Nome in Codice, Back to Hogwarts | Una Nuova Esperienza Ispirata al Mondo Magico - 4-8 Giocatori - Party Game - 15 Min - Età 10+ - Edizione in Lingua Italiana",
   "url": "https://www.amazon.it/dp/B0G49WLC2D?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/413EqkJpNsL._SL500_.jpg",
-  "price": 18.78,
-  "old_price": 32.99,
-  "discount": 43,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Cranio Creations",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0G49WLC2D?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
-  "seen": "2026-12-12T13:32:51.740448+00:00"
+  "seen": "2026-12-12T13:32:51.740448+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FJY1CCQW",
