@@ -309,7 +309,14 @@
   "amz:B09NQ5NN7D": "2026-12-13T19:32:32.675357+00:00",
   "amz:B0FZCBBVDK": "2026-12-13T19:32:32.675357+00:00",
   "amz:B0GWN51F5G": "2026-12-13T19:32:32.675357+00:00",
-  "amz:B075X3RXH2": "2026-12-13T19:32:32.675357+00:00"
+  "amz:B075X3RXH2": "2026-12-13T19:32:32.675357+00:00",
+  "amz:B09GJW3MXK": "2026-12-13T19:52:43.855243+00:00",
+  "amz:B09TG217WQ": "2026-12-13T19:52:43.855243+00:00",
+  "amz:B07W7MJ46M": "2026-12-13T19:52:43.855243+00:00",
+  "amz:B0DPQV18TH": "2026-12-13T19:52:43.855243+00:00",
+  "amz:B0F4M62QDY": "2026-12-13T19:52:43.855243+00:00",
+  "amz:B093X61137": "2026-12-13T19:52:43.855243+00:00",
+  "amz:B07JZ7ZVD3": "2026-12-13T19:52:43.855243+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6519,6 +6526,167 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B09GJW3MXK": {
+   "posted": "2026-12-13T19:52:43.855243+00:00",
+   "origin": "api",
+   "asin": "B09GJW3MXK",
+   "price": 59.51,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21kKCjuXd1L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 137,
+     "kind": "photo",
+     "text": "😱 <b>SEVERIN Forno a Microonde, 20 Litri, 800W</b>\n\n🏷️ <b>A 59,51 €</b> invece di <s>169,90 €</s>\n🔻 Sconto <b>65%</b> · 110,39 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B09GJW3MXK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 231,
+     "kind": "photo",
+     "text": "☕ <b>SEVERIN Forno a Microonde, 20 Litri, 800W</b>\n\n🏷️ <b>59,51 €</b> anziché <s>169,90 €</s>\n🔻 Sconto <b>65%</b> · 110,39 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09GJW3MXK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09TG217WQ": {
+   "posted": "2026-12-13T19:52:43.855243+00:00",
+   "origin": "api",
+   "asin": "B09TG217WQ",
+   "price": 9.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41l31pQqVVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 66,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🔥 <b>Mag Ricarica Integratore Magnesio Vitamina B6 per Stanchezza</b>\n\n💰 Ora a <b>9,90 €</b>, prima <s>19,90 €</s>\n📉 <b>-50%</b> · risparmi 10,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09TG217WQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 232,
+     "kind": "photo",
+     "text": "🔥 <b>Mag Ricarica Integratore Magnesio Vitamina B6 per Stanchezza</b>\n\n🏷️ Scende a <b>9,90 €</b> (era <s>19,90 €</s>)\n📉 <b>-50%</b> · risparmi 10,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B09TG217WQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07W7MJ46M": {
+   "posted": "2026-12-13T19:52:43.855243+00:00",
+   "origin": "api",
+   "asin": "B07W7MJ46M",
+   "price": 85.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Vl5r7CwCL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 62,
+     "kind": "photo",
+     "text": "🚨 <b>Logitech G G502 X PLUS Wireless Gaming Mouse</b>\n\n💸 Ora a <b>85,49 €</b>, prima <s>149,99 €</s>\n🔻 Sconto <b>43%</b> · 64,50 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B07W7MJ46M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 233,
+     "kind": "photo",
+     "text": "🚨 <b>Logitech G G502 X PLUS Wireless Gaming Mouse</b>\n\n🏷️ <b>A 85,49 €</b> invece di <s>149,99 €</s>\n🔻 Sconto <b>43%</b> · 64,50 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B07W7MJ46M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DPQV18TH": {
+   "posted": "2026-12-13T19:52:43.855243+00:00",
+   "origin": "api",
+   "asin": "B0DPQV18TH",
+   "price": 110.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41AlWfHXE5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 60,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n⭐ <b>Mattel Disney Princess Collezione Principesse set 13 bambole alla</b>\n\n💸 Ora a <b>110,99 €</b>, prima <s>194,99 €</s>\n📉 Risparmi 84,00 € (<b>-43%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DPQV18TH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 234,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n⚡ <b>Mattel Disney Princess Collezione Principesse set 13 bambole alla</b>\n\n💰 Scende a <b>110,99 €</b> (era <s>194,99 €</s>)\n🤑 <b>-43%</b>, risparmi 84,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DPQV18TH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F4M62QDY": {
+   "posted": "2026-12-13T19:52:43.855243+00:00",
+   "origin": "api",
+   "asin": "B0F4M62QDY",
+   "price": 67.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/316cVBAaBaL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 70,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💣 <b>New Balance 574 Scarpe da Ginnastica</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>67,99 €</b> (era <s>120,00 €</s>)\n🔻 Sconto <b>43%</b> · 52,01 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F4M62QDY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 235,
+     "kind": "photo",
+     "text": "Questo vola via\n🚨 <b>New Balance 574 Scarpe da Ginnastica</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>67,99 €</b> anziché <s>120,00 €</s>\n📉 <b>-43%</b> · risparmi 52,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F4M62QDY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B093X61137": {
+   "posted": "2026-12-13T19:52:43.855243+00:00",
+   "origin": "api",
+   "asin": "B093X61137",
+   "price": 42.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31m+98klZEL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 71,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🤑 <b>New Balance 574v3, Scarpe da Ginnastica, Navy, 34.5 EU</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 42,00 €</b> invece di <s>70,00 €</s>\n📉 Risparmi 28,00 € (<b>-40%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B093X61137?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 236,
+     "kind": "photo",
+     "text": "🧥 <b>New Balance 574v3, Scarpe da Ginnastica, Navy, 34.5 EU</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>42,00 €</b> <s>70,00 €</s>\n📉 <b>-40%</b> · risparmi 28,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B093X61137?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07JZ7ZVD3": {
+   "posted": "2026-12-13T19:52:43.855243+00:00",
+   "origin": "api",
+   "asin": "B07JZ7ZVD3",
+   "price": 59.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41FkOe2w7RL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 138,
+     "kind": "photo",
+     "text": "☕ <b>Cecotec Microondas de 20 Litros ProClean 3140 Mirror. 700 W con 6</b>\n\n💶 <b>A 59,90 €</b> invece di <s>89,90 €</s>\n🔻 Sconto <b>33%</b> · 30,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B07JZ7ZVD3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6529,5 +6697,5 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-13T13:35:40.674662+00:00"
+ "last_price_refresh": "2026-12-13T19:52:43.855243+00:00"
 }
