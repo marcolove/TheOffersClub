@@ -201,7 +201,10 @@
   "amz:B0BYP63YCW": "2026-12-13T07:53:25.368850+00:00",
   "amz:B0GRJM8K8R": "2026-12-13T08:51:29.740501+00:00",
   "amz:B0D3XDNXSZ": "2026-12-13T08:51:29.740501+00:00",
-  "amz:B08G1RSDZJ": "2026-12-13T09:12:21.728280+00:00"
+  "amz:B08G1RSDZJ": "2026-12-13T09:12:21.728280+00:00",
+  "amz:B0H762BFXJ": "2026-12-13T09:31:19.225472+00:00",
+  "amz:B0FJY1NJ58": "2026-12-13T09:31:19.225472+00:00",
+  "amz:B0D31P81MM": "2026-12-13T09:31:19.225472+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4315,6 +4318,71 @@
      "id": 162,
      "kind": "photo",
      "text": "Offerta top di oggi\n💣 <b>Moulinex DJ5201 Moulinette Essential, 4 Lame Affilate, Trita</b>\n\n💸 <b>24,90 €</b> anziché <s>44,99 €</s>\n📉 Risparmi 20,09 € (<b>-45%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08G1RSDZJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H762BFXJ": {
+   "posted": "2026-12-13T09:31:19.225472+00:00",
+   "origin": "api",
+   "asin": "B0H762BFXJ",
+   "price": 439.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41-h9s3mRVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 44,
+     "kind": "photo",
+     "text": "🎧 <b>Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100</b>\n\n💰 Scende a <b>439,00 €</b> (era <s>799,00 €</s>)\n🔻 Sconto <b>45%</b> · 360,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0H762BFXJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 163,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💣 <b>Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100</b>\n\n💶 <b>A 439,00 €</b> invece di <s>799,00 €</s>\n📉 Risparmi 360,00 € (<b>-45%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H762BFXJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FJY1NJ58": {
+   "posted": "2026-12-13T09:31:19.225472+00:00",
+   "origin": "api",
+   "asin": "B0FJY1NJ58",
+   "price": 24.7,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41vlfFxrDkL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 43,
+     "kind": "photo",
+     "text": "Non capita spesso\n🦷 <b>UFC Ultimate K.O. Profumo Uomo Confezione 2 Pezzi</b>\n\n💰 Scende a <b>24,70 €</b> (era <s>38,72 €</s>)\n🔻 Sconto <b>36%</b> · 14,02 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FJY1NJ58?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 164,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🧼 <b>UFC Ultimate K.O. Profumo Uomo Confezione 2 Pezzi</b>\n\n💰 Ora a <b>24,70 €</b>, prima <s>38,72 €</s>\n🤑 <b>-36%</b>, risparmi 14,02 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FJY1NJ58?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D31P81MM": {
+   "posted": "2026-12-13T09:31:19.225472+00:00",
+   "origin": "api",
+   "asin": "B0D31P81MM",
+   "price": 82.01,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41YWymY-1aL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 43,
+     "kind": "photo",
+     "text": "🎨 <b>GRACO - Myavo Passeggino leggero con chiusura veloce e parapioggia</b>\n\n💰 <b>82,01 €</b> <s>109,99 €</s>\n📉 Risparmi 27,98 € (<b>-25%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D31P81MM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
