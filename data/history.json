@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0HFJTPH2Z",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0HFJTPH2Z",
+  "niche": "persona",
+  "title": "ELEHOT-Store Massaggiatore Wireless 8D, 3 Modalità per Collo e Schiena | 2 Livelli di Calore, Allevia Dolori a Collo, Spalle e Schiena, Design Ergonomico, Idea Regalo",
+  "url": "https://www.amazon.it/dp/B0HFJTPH2Z?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/418in2TpoYL._SL500_.jpg",
+  "price": 29.99,
+  "old_price": 49.99,
+  "discount": 40,
+  "note": "",
+  "brand": "ELEHOT-Store",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0HFJTPH2Z?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "13/12",
+  "seen": "2026-12-13T17:55:00.640877+00:00"
+ },
+ {
   "key": "amz:B09PHSWWSF",
   "source": "amazon",
   "origin": "api",
@@ -2620,15 +2639,16 @@
   "title": "DANISH ENDURANCE Giacca a Vento Uomo, Traspirante, Grigio, M | Giacca a vento leggera, traspirante e ripiegabile, con cappuccio regolabile, per running, trekking e ciclismo",
   "url": "https://www.amazon.it/dp/B09LMDDZR7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31xDDX8MdbL._SL500_.jpg",
-  "price": 28.95,
-  "old_price": 40.95,
-  "discount": 29,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "DANISH ENDURANCE",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B09LMDDZR7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
-  "seen": "2026-12-12T17:54:17.324514+00:00"
+  "seen": "2026-12-12T17:54:17.324514+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HBPDSQ47",
@@ -2639,15 +2659,16 @@
   "title": "Asciugacapelli Professionale Ionico, Phon Capelli 160.000 giri/min, Asciugatura Rapida, Protegge il Cuoio Capelluto, Leggero e Silenzioso, con Diffusore e Beccuccio Magnetici",
   "url": "https://www.amazon.it/dp/B0HBPDSQ47?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/415a3CW5U6L._SL500_.jpg",
-  "price": 59.99,
-  "old_price": 169.99,
-  "discount": 65,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "aowoka",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0HBPDSQ47?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
-  "seen": "2026-12-12T17:54:17.324514+00:00"
+  "seen": "2026-12-12T17:54:17.324514+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0F2Y4661Q",

@@ -270,7 +270,8 @@
   "amz:B0CYTC4VY8": "2026-12-13T17:07:32.688772+00:00",
   "amz:B0FQTKPKYK": "2026-12-13T17:34:16.372191+00:00",
   "amz:B0CKBLFY4Y": "2026-12-13T17:34:16.372191+00:00",
-  "amz:B09PHSWWSF": "2026-12-13T17:34:16.372191+00:00"
+  "amz:B09PHSWWSF": "2026-12-13T17:34:16.372191+00:00",
+  "amz:B0HFJTPH2Z": "2026-12-13T17:55:00.640877+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5666,6 +5667,30 @@
      "id": 36,
      "kind": "photo",
      "text": "🪛 <b>Amazon Basics by SKIL avvitatore elettrico da 3,6V (4V max)</b>\n\n💰 <b>A 23,30 €</b> invece di <s>33,28 €</s>\n🔻 Sconto <b>30%</b> · 9,98 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B09PHSWWSF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HFJTPH2Z": {
+   "posted": "2026-12-13T17:55:00.640877+00:00",
+   "origin": "api",
+   "asin": "B0HFJTPH2Z",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/418in2TpoYL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 57,
+     "kind": "photo",
+     "text": "💄 <b>ELEHOT-Store Massaggiatore Wireless 8D</b>\n\n🏷️ Scende a <b>29,99 €</b> (era <s>49,99 €</s>)\n🔻 Sconto <b>40%</b> · 20,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0HFJTPH2Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 204,
+     "kind": "photo",
+     "text": "Questo vola via\n😱 <b>ELEHOT-Store Massaggiatore Wireless 8D</b>\n\n💶 <b>29,99 €</b> anziché <s>49,99 €</s>\n🔻 Sconto <b>40%</b> · 20,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0HFJTPH2Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
