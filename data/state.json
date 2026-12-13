@@ -218,7 +218,16 @@
   "amz:B0G543WCHM": "2026-12-13T11:11:09.274982+00:00",
   "amz:B0G1M78QR8": "2026-12-13T11:11:09.274982+00:00",
   "amz:B0FDH3BFXW": "2026-12-13T11:11:09.274982+00:00",
-  "amz:B0FW4ZZ4R8": "2026-12-13T11:11:09.274982+00:00"
+  "amz:B0FW4ZZ4R8": "2026-12-13T11:11:09.274982+00:00",
+  "amz:B0HFM19SMP": "2026-12-13T11:32:31.336222+00:00",
+  "amz:B0HMW9NWQK": "2026-12-13T11:32:31.336222+00:00",
+  "amz:B0GCJ61YHF": "2026-12-13T11:32:31.336222+00:00",
+  "amz:B0DL5CKG31": "2026-12-13T11:32:31.336222+00:00",
+  "amz:B0HKK87766": "2026-12-13T11:32:31.336222+00:00",
+  "amz:B08P9W1DQ1": "2026-12-13T11:32:31.336222+00:00",
+  "amz:B0DPXGDC8C": "2026-12-13T11:32:31.336222+00:00",
+  "amz:B0F7XVSPTN": "2026-12-13T11:32:31.336222+00:00",
+  "amz:B06WD7Z8GD": "2026-12-13T11:32:31.336222+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4483,30 +4492,6 @@
     }
    ]
   },
-  "amz:B07SRHC9NP": {
-   "posted": "2026-12-13T10:32:53.853923+00:00",
-   "origin": "api",
-   "asin": "B07SRHC9NP",
-   "price": 13.8,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/515DaschX8L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 44,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🍼 <b>Lisciani Giochi - Carotina Lavagna led</b>\n\n💰 Scende a <b>13,80 €</b> (era <s>24,99 €</s>)\n📉 <b>-45%</b> · risparmi 11,19 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07SRHC9NP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 167,
-     "kind": "photo",
-     "text": "😱 <b>Lisciani Giochi - Carotina Lavagna led</b>\n\n💰 Ora a <b>13,80 €</b>, prima <s>24,99 €</s>\n🔻 Sconto <b>45%</b> · 11,19 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07SRHC9NP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B01F9ZT2ZE": {
    "posted": "2026-12-13T10:51:28.215330+00:00",
    "origin": "api",
@@ -4691,6 +4676,201 @@
      "id": 45,
      "kind": "photo",
      "text": "Occhio a questo 👀\n🦷 <b>HEYMKGO Set di 40 Pennelli Make Up Professionali</b>\n\n💶 Ora a <b>21,65 €</b>, prima <s>29,99 €</s>\n📉 Risparmi 8,34 € (<b>-28%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FW4ZZ4R8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HFM19SMP": {
+   "posted": "2026-12-13T11:32:31.336222+00:00",
+   "origin": "api",
+   "asin": "B0HFM19SMP",
+   "price": 56.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/416G9gLUw7L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 46,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🧴 <b>Asciugacapelli Professionale Ionico, Phon Capelli 160.000 giri/min</b>\n\n💰 <b>56,99 €</b> anziché <s>169,99 €</s>\n🤑 <b>-66%</b>, risparmi 113,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HFM19SMP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 173,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🤑 <b>Asciugacapelli Professionale Ionico, Phon Capelli 160.000 giri/min</b>\n\n💸 <b>56,99 €</b> <s>169,99 €</s>\n📉 <b>-66%</b> · risparmi 113,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HFM19SMP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HMW9NWQK": {
+   "posted": "2026-12-13T11:32:31.336222+00:00",
+   "origin": "api",
+   "asin": "B0HMW9NWQK",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ynXtbzi9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 47,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🔥 <b>Asciugacapelli Ionico 180,000 RPM Phon Capelli Professionale 500</b>\n\n💸 <b>59,99 €</b> <s>159,99 €</s>\n🤑 <b>-63%</b>, risparmi 100,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HMW9NWQK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 174,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🤑 <b>Asciugacapelli Ionico 180,000 RPM Phon Capelli Professionale 500</b>\n\n🏷️ Scende a <b>59,99 €</b> (era <s>159,99 €</s>)\n🤑 <b>-63%</b>, risparmi 100,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HMW9NWQK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GCJ61YHF": {
+   "posted": "2026-12-13T11:32:31.336222+00:00",
+   "origin": "api",
+   "asin": "B0GCJ61YHF",
+   "price": 70.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31+U63rICHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 52,
+     "kind": "photo",
+     "text": "⚡ <b>Guess Noelle II - Borsa a Spalla Donna con Zip</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>70,99 €</b>, prima <s>125,00 €</s>\n🤑 <b>-43%</b>, risparmi 54,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GCJ61YHF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 175,
+     "kind": "photo",
+     "text": "Questo vola via\n🕶️ <b>Guess Noelle II - Borsa a Spalla Donna con Zip</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>70,99 €</b> anziché <s>125,00 €</s>\n📉 <b>-43%</b> · risparmi 54,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GCJ61YHF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DL5CKG31": {
+   "posted": "2026-12-13T11:32:31.336222+00:00",
+   "origin": "api",
+   "asin": "B0DL5CKG31",
+   "price": 88.24,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41rqmGDlgwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 32,
+     "kind": "photo",
+     "text": "💣 <b>7500A con compressore d'aria da 180PSI, ricarica rapida da 65W</b>\n\n🏷️ Scende a <b>88,24 €</b> (era <s>149,99 €</s>)\n📉 <b>-41%</b> · risparmi 61,75 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DL5CKG31?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 176,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🔧 <b>7500A con compressore d'aria da 180PSI, ricarica rapida da 65W</b>\n\n💶 <b>88,24 €</b> <s>149,99 €</s>\n🤑 <b>-41%</b>, risparmi 61,75 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DL5CKG31?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HKK87766": {
+   "posted": "2026-12-13T11:32:31.336222+00:00",
+   "origin": "api",
+   "asin": "B0HKK87766",
+   "price": 99.98,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/412cJgOMx6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 119,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🧼 <b>Krups Mini Maestro, Macchina Caffè Espresso Manuale 20 Bar, Chai</b>\n\n💶 Ora a <b>99,98 €</b>, prima <s>159,99 €</s>\n📉 Risparmi 60,01 € (<b>-38%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0HKK87766?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 177,
+     "kind": "photo",
+     "text": "🤑 <b>Krups Mini Maestro, Macchina Caffè Espresso Manuale 20 Bar, Chai</b>\n\n🏷️ Scende a <b>99,98 €</b> (era <s>159,99 €</s>)\n📉 Risparmi 60,01 € (<b>-38%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HKK87766?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08P9W1DQ1": {
+   "posted": "2026-12-13T11:32:31.336222+00:00",
+   "origin": "api",
+   "asin": "B08P9W1DQ1",
+   "price": 166.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/510819p3kTL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 46,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n⚡ <b>KESSER® Carrozzina 3in1 Loops, Carrozzina Combinata con navicella</b>\n\n🏷️ Scende a <b>166,80 €</b> (era <s>257,80 €</s>)\n🔻 Sconto <b>35%</b> · 91,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B08P9W1DQ1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 178,
+     "kind": "photo",
+     "text": "Non capita spesso\n⚡ <b>KESSER® Carrozzina 3in1 Loops, Carrozzina Combinata con navicella</b>\n\n💶 Scende a <b>166,80 €</b> (era <s>257,80 €</s>)\n📉 <b>-35%</b> · risparmi 91,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08P9W1DQ1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DPXGDC8C": {
+   "posted": "2026-12-13T11:32:31.336222+00:00",
+   "origin": "api",
+   "asin": "B0DPXGDC8C",
+   "price": 132.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31S7fdGmsUL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 47,
+     "kind": "photo",
+     "text": "Per chi lo cercava\n🎨 <b>Bebeconfort Zephir Passeggino da Viaggio Compatto, 0-22 kg</b>\n\n🏷️ <b>A 132,99 €</b> invece di <s>199,99 €</s>\n🔻 Sconto <b>34%</b> · 67,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DPXGDC8C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F7XVSPTN": {
+   "posted": "2026-12-13T11:32:31.336222+00:00",
+   "origin": "api",
+   "asin": "B0F7XVSPTN",
+   "price": 105.65,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31b+Ir7y83L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 53,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n👕 <b>GUESS Borsa Noelle II Luxury Satchel-hwbg9672070 GUESS Noelle Ii</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>105,65 €</b> (era <s>155,00 €</s>)\n📉 Risparmi 49,35 € (<b>-32%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F7XVSPTN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B06WD7Z8GD": {
+   "posted": "2026-12-13T11:32:31.336222+00:00",
+   "origin": "api",
+   "asin": "B06WD7Z8GD",
+   "price": 146.52,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41DzfV-QjXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 120,
+     "kind": "photo",
+     "text": "Segnalazione del giorno\n🍳 <b>De'Longhi Dedica EC685.R Macchina Caffè Espresso Manuale</b>\n\n🏷️ Scende a <b>146,52 €</b> (era <s>203,99 €</s>)\n📉 Risparmi 57,47 € (<b>-28%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B06WD7Z8GD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
