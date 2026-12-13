@@ -243,7 +243,12 @@
   "amz:B0GRTYPSDT": "2026-12-13T12:08:59.356847+00:00",
   "amz:B0HJ3144TX": "2026-12-13T12:08:59.356847+00:00",
   "amz:B0BGXML34N": "2026-12-13T12:08:59.356847+00:00",
-  "amz:B0DH2HJJML": "2026-12-13T12:08:59.356847+00:00"
+  "amz:B0DH2HJJML": "2026-12-13T12:08:59.356847+00:00",
+  "amz:B0B5T4JN5N": "2026-12-13T12:35:10.838443+00:00",
+  "amz:B07S9S9G5T": "2026-12-13T12:35:10.838443+00:00",
+  "amz:B07S6NRVHW": "2026-12-13T12:35:10.838443+00:00",
+  "amz:B0HLDCG575": "2026-12-13T12:35:10.838443+00:00",
+  "amz:B0HMHT4N68": "2026-12-13T12:35:10.838443+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5215,6 +5220,112 @@
      "id": 34,
      "kind": "photo",
      "text": "⚙️ <b>Aspirabriciole Senza Fili</b>\n\n🏷️ Scende a <b>27,78 €</b> (era <s>36,97 €</s>)\n📉 Risparmi 9,19 € (<b>-25%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DH2HJJML?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0B5T4JN5N": {
+   "posted": "2026-12-13T12:35:10.838443+00:00",
+   "origin": "api",
+   "asin": "B0B5T4JN5N",
+   "price": 24.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ddv4a-MPL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 51,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🚨 <b>Clinique Blended Face Powder, Loose Setting Powder cipria in polvere</b>\n\n💸 Scende a <b>24,30 €</b> (era <s>54,50 €</s>)\n🤑 <b>-55%</b>, risparmi 30,20 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0B5T4JN5N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 187,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n💅 <b>Clinique Blended Face Powder, Loose Setting Powder cipria in polvere</b>\n\n💰 <b>24,30 €</b> anziché <s>54,50 €</s>\n🔻 Sconto <b>55%</b> · 30,20 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0B5T4JN5N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07S9S9G5T": {
+   "posted": "2026-12-13T12:35:10.838443+00:00",
+   "origin": "api",
+   "asin": "B07S9S9G5T",
+   "price": 30.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31d3Q95yDkS._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 58,
+     "kind": "photo",
+     "text": "👗 <b>PUMA Sneakers Anzarun Lite Unisex, White-White, 44 EU</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>30,00 €</b>, prima <s>59,95 €</s>\n📉 Risparmi 29,95 € (<b>-50%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B07S9S9G5T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 188,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🧥 <b>PUMA Sneakers Anzarun Lite Unisex, White-White, 44 EU</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>30,00 €</b> <s>59,95 €</s>\n📉 Risparmi 29,95 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07S9S9G5T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07S6NRVHW": {
+   "posted": "2026-12-13T12:35:10.838443+00:00",
+   "origin": "api",
+   "asin": "B07S6NRVHW",
+   "price": 30.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/2168IQFHHDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 59,
+     "kind": "photo",
+     "text": "⚡ <b>PUMA Sneakers Anzarun Lite Unisex, Black-Black, 43 EU</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>30,95 €</b> anziché <s>59,95 €</s>\n📉 <b>-48%</b> · risparmi 29,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07S6NRVHW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 189,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n💣 <b>PUMA Sneakers Anzarun Lite Unisex, Black-Black, 43 EU</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>30,95 €</b> anziché <s>59,95 €</s>\n🤑 <b>-48%</b>, risparmi 29,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07S6NRVHW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HLDCG575": {
+   "posted": "2026-12-13T12:35:10.838443+00:00",
+   "origin": "api",
+   "asin": "B0HLDCG575",
+   "price": 109.39,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/5189ID5NfEL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 51,
+     "kind": "photo",
+     "text": "Segnalazione del giorno\n🧩 <b>GOODTEL Tablet Android 15 10.1 Pollici 128GB EVA Custodia 360° Verde</b>\n\n🏷️ Ora a <b>109,39 €</b>, prima <s>159,99 €</s>\n🔻 Sconto <b>32%</b> · 50,60 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HLDCG575?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HMHT4N68": {
+   "posted": "2026-12-13T12:35:10.838443+00:00",
+   "origin": "api",
+   "asin": "B0HMHT4N68",
+   "price": 109.39,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51VAzxc8iCL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 52,
+     "kind": "photo",
+     "text": "Scelto per voi\n🎲 <b>fezawio Tablet Android 17, Gemini AI, 64GB, tastiera e mouse, viola</b>\n\n💸 Scende a <b>109,39 €</b> (era <s>159,99 €</s>)\n📉 Risparmi 50,60 € (<b>-32%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HMHT4N68?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
