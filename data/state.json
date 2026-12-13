@@ -336,7 +336,9 @@
   "amz:B08XZ6T7F5": "2026-12-13T20:51:13.787603+00:00",
   "amz:1780559364": "2026-12-13T20:51:13.787603+00:00",
   "amz:B083YCWH65": "2026-12-13T20:51:13.787603+00:00",
-  "amz:B075V1ZSLY": "2026-12-13T20:51:13.787603+00:00"
+  "amz:B075V1ZSLY": "2026-12-13T20:51:13.787603+00:00",
+  "amz:B0B4JQS1Y9": "2026-12-13T21:34:09.869824+00:00",
+  "amz:B0H1VBBDRG": "2026-12-13T21:34:09.869824+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5059,23 +5061,6 @@
     }
    ]
   },
-  "amz:B0HJ3144TX": {
-   "posted": "2026-12-13T12:08:59.356847+00:00",
-   "origin": "api",
-   "asin": "B0HJ3144TX",
-   "price": 23.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31taOzdMVWL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 121,
-     "kind": "photo",
-     "text": "🧺 <b>Lagostina Ingenio Mineralis Black</b>\n\n💸 <b>23,90 €</b> <s>33,90 €</s>\n📉 Risparmi 10,00 € (<b>-29%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HJ3144TX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0BGXML34N": {
    "posted": "2026-12-13T12:08:59.356847+00:00",
    "origin": "api",
@@ -7101,6 +7086,47 @@
      "id": 251,
      "kind": "photo",
      "text": "Prezzo da non perdere\n🤑 <b>HUION Inspiroy H640P Tavoletta Grafica con 8 Tasti Express</b>\n\n💶 <b>29,73 €</b> anziché <s>49,99 €</s>\n🔻 Sconto <b>41%</b> · 20,26 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B075V1ZSLY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0B4JQS1Y9": {
+   "posted": "2026-12-13T21:34:09.869824+00:00",
+   "origin": "api",
+   "asin": "B0B4JQS1Y9",
+   "price": 29.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21w-ANjtgVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 73,
+     "kind": "photo",
+     "text": "Non capita spesso\n😱 <b>Elie Saab Girl of Now Lovely 30 ml, Eau de Parfum per Donna</b>\n\n💸 <b>29,90 €</b> <s>69,00 €</s>\n📉 <b>-57%</b> · risparmi 39,10 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0B4JQS1Y9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 252,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🤑 <b>Elie Saab Girl of Now Lovely 30 ml, Eau de Parfum per Donna</b>\n\n🏷️ <b>A 29,90 €</b> invece di <s>69,00 €</s>\n🔻 Sconto <b>57%</b> · 39,10 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0B4JQS1Y9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H1VBBDRG": {
+   "posted": "2026-12-13T21:34:09.869824+00:00",
+   "origin": "api",
+   "asin": "B0H1VBBDRG",
+   "price": 21.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/413VmdUVKNL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 64,
+     "kind": "photo",
+     "text": "Scelto per voi\n🎈 <b>Unnivoll Sacco Nanna Invernale 0-6 Mesi</b>\n\n💶 Ora a <b>21,99 €</b>, prima <s>31,99 €</s>\n📉 Risparmi 10,00 € (<b>-31%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H1VBBDRG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
