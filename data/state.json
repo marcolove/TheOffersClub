@@ -259,7 +259,8 @@
   "amz:B0CS4TX5WS": "2026-12-13T13:35:40.674662+00:00",
   "amz:B0GWMW2FLR": "2026-12-13T14:09:00.126949+00:00",
   "amz:B0FVSPYPLR": "2026-12-13T14:52:51.963121+00:00",
-  "amz:B0FC2TBG5K": "2026-12-13T14:52:51.963121+00:00"
+  "amz:B0FC2TBG5K": "2026-12-13T14:52:51.963121+00:00",
+  "amz:B099NCF89V": "2026-12-13T15:12:26.397159+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5494,6 +5495,30 @@
      "id": 54,
      "kind": "photo",
      "text": "Scelto per voi\n🎮 <b>OSRAM SMART+ ZIGBEE Presa di corrente EU Nero</b>\n\n💰 <b>17,99 €</b> <s>24,95 €</s>\n📉 <b>-28%</b> · risparmi 6,96 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FC2TBG5K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B099NCF89V": {
+   "posted": "2026-12-13T15:12:26.397159+00:00",
+   "origin": "api",
+   "asin": "B099NCF89V",
+   "price": 26.01,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/416Ox9EejrS._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 124,
+     "kind": "photo",
+     "text": "🔥 <b>Gabel Wonderland Completo Letto Singolo</b>\n\n💸 <b>A 26,01 €</b> invece di <s>49,41 €</s>\n📉 Risparmi 23,40 € (<b>-47%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B099NCF89V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 195,
+     "kind": "photo",
+     "text": "☕ <b>Gabel Wonderland Completo Letto Singolo</b>\n\n🏷️ Scende a <b>26,01 €</b> (era <s>49,41 €</s>)\n📉 Risparmi 23,40 € (<b>-47%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B099NCF89V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
