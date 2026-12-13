@@ -260,7 +260,9 @@
   "amz:B0GWMW2FLR": "2026-12-13T14:09:00.126949+00:00",
   "amz:B0FVSPYPLR": "2026-12-13T14:52:51.963121+00:00",
   "amz:B0FC2TBG5K": "2026-12-13T14:52:51.963121+00:00",
-  "amz:B099NCF89V": "2026-12-13T15:12:26.397159+00:00"
+  "amz:B099NCF89V": "2026-12-13T15:12:26.397159+00:00",
+  "amz:B0GMHKTTY1": "2026-12-13T15:32:54.065284+00:00",
+  "amz:B0DX2DSS25": "2026-12-13T15:32:54.065284+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5519,6 +5521,54 @@
      "id": 195,
      "kind": "photo",
      "text": "☕ <b>Gabel Wonderland Completo Letto Singolo</b>\n\n🏷️ Scende a <b>26,01 €</b> (era <s>49,41 €</s>)\n📉 Risparmi 23,40 € (<b>-47%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B099NCF89V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GMHKTTY1": {
+   "posted": "2026-12-13T15:32:54.065284+00:00",
+   "origin": "api",
+   "asin": "B0GMHKTTY1",
+   "price": 45.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/417vzWe3yTL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 35,
+     "kind": "photo",
+     "text": "😱 <b>𝟏𝟏𝟎𝟎𝟎𝐀 Booster Avviamento Auto</b>\n\n🏷️ <b>45,99 €</b> <s>156,99 €</s>\n🔻 Sconto <b>71%</b> · 111,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0GMHKTTY1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 196,
+     "kind": "photo",
+     "text": "Non capita spesso\n🔥 <b>𝟏𝟏𝟎𝟎𝟎𝐀 Booster Avviamento Auto</b>\n\n💰 <b>45,99 €</b> anziché <s>156,99 €</s>\n📉 <b>-71%</b> · risparmi 111,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GMHKTTY1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DX2DSS25": {
+   "posted": "2026-12-13T15:32:54.065284+00:00",
+   "origin": "api",
+   "asin": "B0DX2DSS25",
+   "price": 14.16,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31iIq6FTSKL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 125,
+     "kind": "photo",
+     "text": "Questo vola via\n☕ <b>Girmi SB04 Sbattitore Elettrico, 150W</b>\n\n🏷️ <b>14,16 €</b> anziché <s>27,90 €</s>\n📉 Risparmi 13,74 € (<b>-49%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DX2DSS25?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 197,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🛋️ <b>Girmi SB04 Sbattitore Elettrico, 150W</b>\n\n🏷️ <b>14,16 €</b> <s>27,90 €</s>\n📉 Risparmi 13,74 € (<b>-49%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DX2DSS25?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
