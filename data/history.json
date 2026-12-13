@@ -3419,15 +3419,16 @@
   "title": "RIIQIICHY Sciarpa Regalo Donna Compleanno Invernale Grigio Pashmina Scialle Caldo Sciarpone Inverno Stola Elegante",
   "url": "https://www.amazon.it/dp/B07FZJ176C?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41Q9Oq3cmaL._SL500_.jpg",
-  "price": 18.69,
-  "old_price": 25.99,
-  "discount": 28,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "RIIQIICHY",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B07FZJ176C?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
-  "seen": "2026-12-12T09:56:51.498630+00:00"
+  "seen": "2026-12-12T09:56:51.498630+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FXX6XRQ6",
@@ -3458,15 +3459,16 @@
   "title": "Einhell Original Starter Kit con 2 batterie da 3,0 Ah e Twincharger | 18 V | 900 W | 2 batterie + Twincharger | 60 min di tempo di ricarica | PXC | Li-Ion | Gestione ricarica | Indicatore LED",
   "url": "https://www.amazon.it/dp/B07MT6B3TH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41oo0T8Jt5L._SL500_.jpg",
-  "price": 99.99,
-  "old_price": 174.95,
-  "discount": 43,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Einhell",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B07MT6B3TH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
-  "seen": "2026-12-12T09:56:51.498630+00:00"
+  "seen": "2026-12-12T09:56:51.498630+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B09JKN7N2F",
