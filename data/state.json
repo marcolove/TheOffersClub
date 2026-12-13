@@ -204,7 +204,10 @@
   "amz:B08G1RSDZJ": "2026-12-13T09:12:21.728280+00:00",
   "amz:B0H762BFXJ": "2026-12-13T09:31:19.225472+00:00",
   "amz:B0FJY1NJ58": "2026-12-13T09:31:19.225472+00:00",
-  "amz:B0D31P81MM": "2026-12-13T09:31:19.225472+00:00"
+  "amz:B0D31P81MM": "2026-12-13T09:31:19.225472+00:00",
+  "amz:B08953B1BX": "2026-12-13T09:52:06.484011+00:00",
+  "amz:B07XMD25RT": "2026-12-13T09:52:06.484011+00:00",
+  "amz:B0GF9MQC57": "2026-12-13T09:52:06.484011+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4383,6 +4386,64 @@
      "id": 43,
      "kind": "photo",
      "text": "🎨 <b>GRACO - Myavo Passeggino leggero con chiusura veloce e parapioggia</b>\n\n💰 <b>82,01 €</b> <s>109,99 €</s>\n📉 Risparmi 27,98 € (<b>-25%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D31P81MM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08953B1BX": {
+   "posted": "2026-12-13T09:52:06.484011+00:00",
+   "origin": "api",
+   "asin": "B08953B1BX",
+   "price": 59.07,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/310iNfpmsqL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 49,
+     "kind": "photo",
+     "text": "👜 <b>Geox D Rawelle A, Stivaletti Donna, Nero (C9999/Black), 37 EU</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 59,07 €</b> invece di <s>109,90 €</s>\n🤑 <b>-46%</b>, risparmi 50,83 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08953B1BX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 165,
+     "kind": "photo",
+     "text": "💣 <b>Geox D Rawelle A, Stivaletti Donna, Nero (C9999/Black), 37 EU</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 59,07 €</b> invece di <s>109,90 €</s>\n📉 <b>-46%</b> · risparmi 50,83 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08953B1BX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07XMD25RT": {
+   "posted": "2026-12-13T09:52:06.484011+00:00",
+   "origin": "api",
+   "asin": "B07XMD25RT",
+   "price": 10.77,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/311nRAA3K2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 118,
+     "kind": "photo",
+     "text": "🪴 <b>Amazon Basics Macinacaffè elettrico, nero</b>\n\n💸 <b>10,77 €</b> anziché <s>15,38 €</s>\n🔻 Sconto <b>30%</b> · 4,61 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B07XMD25RT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GF9MQC57": {
+   "posted": "2026-12-13T09:52:06.484011+00:00",
+   "origin": "api",
+   "asin": "B0GF9MQC57",
+   "price": 97.45,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/316NkqvUxQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 45,
+     "kind": "photo",
+     "text": "Per chi lo cercava\n⌨️ <b>Majority Bowfell Axis Atmos 200W Soundbar per TV con Subwoofer Senza</b>\n\n🏷️ Scende a <b>97,45 €</b> (era <s>139,95 €</s>)\n📉 <b>-30%</b> · risparmi 42,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GF9MQC57?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
