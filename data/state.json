@@ -316,7 +316,12 @@
   "amz:B0DPQV18TH": "2026-12-13T19:52:43.855243+00:00",
   "amz:B0F4M62QDY": "2026-12-13T19:52:43.855243+00:00",
   "amz:B093X61137": "2026-12-13T19:52:43.855243+00:00",
-  "amz:B07JZ7ZVD3": "2026-12-13T19:52:43.855243+00:00"
+  "amz:B07JZ7ZVD3": "2026-12-13T19:52:43.855243+00:00",
+  "amz:B0F1C881C3": "2026-12-13T20:11:49.131667+00:00",
+  "amz:B001T6OPZ0": "2026-12-13T20:11:49.131667+00:00",
+  "amz:B001SQLI9C": "2026-12-13T20:11:49.131667+00:00",
+  "amz:B000C213ZM": "2026-12-13T20:11:49.131667+00:00",
+  "amz:B0CDTYM1NB": "2026-12-13T20:11:49.131667+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3678,30 +3683,6 @@
     }
    ]
   },
-  "amz:B0002HY1GA": {
-   "posted": "2026-12-12T19:55:37.590389+00:00",
-   "origin": "api",
-   "asin": "B0002HY1GA",
-   "price": 10.19,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/512v7WOZ3ZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 36,
-     "kind": "photo",
-     "text": "🤑 <b>Playmobil 3209 Familia Paseo con Buggy</b>\n\n🏷️ Scende a <b>10,19 €</b> (era <s>17,90 €</s>)\n📉 <b>-43%</b> · risparmi 7,71 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0002HY1GA?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 141,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🤑 <b>Playmobil 3209 Familia Paseo con Buggy</b>\n\n🏷️ Scende a <b>10,19 €</b> (era <s>17,90 €</s>)\n📉 <b>-43%</b> · risparmi 7,71 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0002HY1GA?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0FN3GMM26": {
    "posted": "2026-12-12T19:55:37.590389+00:00",
    "origin": "api",
@@ -3756,30 +3737,6 @@
      "id": 37,
      "kind": "photo",
      "text": "Per chi lo cercava\n🧱 <b>FIGURINE BAIETI SERIA 25</b>\n\n💰 <b>10,20 €</b> anziché <s>14,99 €</s>\n🤑 <b>-32%</b>, risparmi 4,79 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CP9SZRNK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0D8WD78ND": {
-   "posted": "2026-12-12T20:08:15.861492+00:00",
-   "origin": "api",
-   "asin": "B0D8WD78ND",
-   "price": 26.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51gEjpmgMbL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 113,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n😱 <b>Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 150 Caps</b>\n\n💰 <b>26,99 €</b> <s>75,99 €</s>\n🔻 Sconto <b>64%</b> · 49,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0D8WD78ND?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 143,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🛋️ <b>Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 150 Caps</b>\n\n💶 <b>A 26,99 €</b> invece di <s>75,99 €</s>\n🔻 Sconto <b>64%</b> · 49,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D8WD78ND?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -6684,6 +6641,119 @@
      "id": 138,
      "kind": "photo",
      "text": "☕ <b>Cecotec Microondas de 20 Litros ProClean 3140 Mirror. 700 W con 6</b>\n\n💶 <b>A 59,90 €</b> invece di <s>89,90 €</s>\n🔻 Sconto <b>33%</b> · 30,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B07JZ7ZVD3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F1C881C3": {
+   "posted": "2026-12-13T20:11:49.131667+00:00",
+   "origin": "api",
+   "asin": "B0F1C881C3",
+   "price": 65.23,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31V4nsV8vwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 67,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🚨 <b>BOSS Bottled Beyond Eau de Parfum da Uomo</b>\n\n💶 <b>65,23 €</b> anziché <s>158,00 €</s>\n📉 Risparmi 92,77 € (<b>-59%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F1C881C3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 237,
+     "kind": "photo",
+     "text": "🔥 <b>BOSS Bottled Beyond Eau de Parfum da Uomo</b>\n\n💰 Ora a <b>65,23 €</b>, prima <s>158,00 €</s>\n🔻 Sconto <b>59%</b> · 92,77 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F1C881C3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B001T6OPZ0": {
+   "posted": "2026-12-13T20:11:49.131667+00:00",
+   "origin": "api",
+   "asin": "B001T6OPZ0",
+   "price": 71.19,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/413UnouUSzL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 72,
+     "kind": "photo",
+     "text": "🤑 <b>Fossil Orologio Coachman da uomo, movimento cronografo al quarzo</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 71,19 €</b> invece di <s>169,00 €</s>\n🤑 <b>-58%</b>, risparmi 97,81 €\n\n👉 <a href=\"https://www.amazon.it/dp/B001T6OPZ0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 238,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n⚡ <b>Fossil Orologio Coachman da uomo, movimento cronografo al quarzo</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>71,19 €</b>, prima <s>169,00 €</s>\n🤑 <b>-58%</b>, risparmi 97,81 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B001T6OPZ0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B001SQLI9C": {
+   "posted": "2026-12-13T20:11:49.131667+00:00",
+   "origin": "api",
+   "asin": "B001SQLI9C",
+   "price": 78.39,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41LVYqd85FL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 73,
+     "kind": "photo",
+     "text": "😱 <b>Fossil Orologio Coachman da uomo, movimento cronografo al quarzo</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>78,39 €</b> (era <s>169,00 €</s>)\n🔻 Sconto <b>54%</b> · 90,61 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B001SQLI9C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 239,
+     "kind": "photo",
+     "text": "🕶️ <b>Fossil Orologio Coachman da uomo, movimento cronografo al quarzo</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>78,39 €</b>, prima <s>169,00 €</s>\n📉 <b>-54%</b> · risparmi 90,61 €\n\n👉 <a href=\"https://www.amazon.it/dp/B001SQLI9C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B000C213ZM": {
+   "posted": "2026-12-13T20:11:49.131667+00:00",
+   "origin": "api",
+   "asin": "B000C213ZM",
+   "price": 24.35,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31XdF+gdkuL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 68,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n😱 <b>Guy Laroche Drakkar Noir Eau de Toilette, profumo uomo intenso</b>\n\n💰 <b>24,35 €</b> <s>49,00 €</s>\n🔻 Sconto <b>50%</b> · 24,65 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B000C213ZM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 240,
+     "kind": "photo",
+     "text": "🔥 <b>Guy Laroche Drakkar Noir Eau de Toilette, profumo uomo intenso</b>\n\n💰 <b>24,35 €</b> <s>49,00 €</s>\n🤑 <b>-50%</b>, risparmi 24,65 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B000C213ZM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CDTYM1NB": {
+   "posted": "2026-12-13T20:11:49.131667+00:00",
+   "origin": "api",
+   "asin": "B0CDTYM1NB",
+   "price": 159.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41s0Jl2DpXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 61,
+     "kind": "photo",
+     "text": "🚂 <b>Babysense HD Video Baby Monitor con Telecamera per Luce Notturna e</b>\n\n💸 <b>A 159,99 €</b> invece di <s>234,99 €</s>\n📉 <b>-32%</b> · risparmi 75,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CDTYM1NB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
