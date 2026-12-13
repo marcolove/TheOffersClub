@@ -256,7 +256,8 @@
   "amz:B08H4R221Z": "2026-12-13T13:09:22.327075+00:00",
   "amz:B08P4MX9LY": "2026-12-13T13:09:22.327075+00:00",
   "amz:B0BQ217VXY": "2026-12-13T13:09:22.327075+00:00",
-  "amz:B0CS4TX5WS": "2026-12-13T13:35:40.674662+00:00"
+  "amz:B0CS4TX5WS": "2026-12-13T13:35:40.674662+00:00",
+  "amz:B0GWMW2FLR": "2026-12-13T14:09:00.126949+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5498,6 +5499,30 @@
      "id": 193,
      "kind": "photo",
      "text": "🎲 <b>Marsupio Stokke Limas, Floral Beige (OCS)</b>\n\n💸 <b>59,95 €</b> <s>139,00 €</s>\n📉 Risparmi 79,05 € (<b>-57%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CS4TX5WS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GWMW2FLR": {
+   "posted": "2026-12-13T14:09:00.126949+00:00",
+   "origin": "api",
+   "asin": "B0GWMW2FLR",
+   "price": 599.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51tExSA64AL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 53,
+     "kind": "photo",
+     "text": "🔌 <b>LG Mini RGB 55 Pollici, Serie MRGB87 2026 Smart TV 4K</b>\n\n🏷️ <b>599,00 €</b> <s>1.399,00 €</s>\n🤑 <b>-57%</b>, risparmi 800,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GWMW2FLR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 194,
+     "kind": "photo",
+     "text": "🔥 <b>LG Mini RGB 55 Pollici, Serie MRGB87 2026 Smart TV 4K</b>\n\n🏷️ <b>599,00 €</b> anziché <s>1.399,00 €</s>\n📉 Risparmi 800,00 € (<b>-57%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GWMW2FLR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]

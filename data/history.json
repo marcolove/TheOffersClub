@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0GWMW2FLR",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0GWMW2FLR",
+  "niche": "tech",
+  "title": "LG Mini RGB 55 Pollici, Serie MRGB87 2026 Smart TV 4K - 55MRGB87B6B | RGB Primary Color Pro, DualColor 100% DCI-P3/Adobe RGB, Dolby Vision & Atmos, WebOS con Gemini, Motion Booster 288",
+  "url": "https://www.amazon.it/dp/B0GWMW2FLR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/51tExSA64AL._SL500_.jpg",
+  "price": 599.0,
+  "old_price": 1399.0,
+  "discount": 57,
+  "note": "",
+  "brand": "LG",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0GWMW2FLR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "13/12",
+  "seen": "2026-12-13T14:09:00.126949+00:00"
+ },
+ {
   "key": "amz:B0CS4TX5WS",
   "source": "amazon",
   "origin": "api",
