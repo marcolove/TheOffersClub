@@ -200,7 +200,8 @@
   "amz:B0BYTBYVMM": "2026-12-13T07:10:23.753190+00:00",
   "amz:B0BYP63YCW": "2026-12-13T07:53:25.368850+00:00",
   "amz:B0GRJM8K8R": "2026-12-13T08:51:29.740501+00:00",
-  "amz:B0D3XDNXSZ": "2026-12-13T08:51:29.740501+00:00"
+  "amz:B0D3XDNXSZ": "2026-12-13T08:51:29.740501+00:00",
+  "amz:B08G1RSDZJ": "2026-12-13T09:12:21.728280+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4290,6 +4291,30 @@
      "id": 43,
      "kind": "photo",
      "text": "📱 <b>KETOTEK KT3100BL Termostato Digitale con Attacco HD per Terrario</b>\n\n💰 <b>19,80 €</b> <s>27,99 €</s>\n📉 <b>-29%</b> · risparmi 8,19 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D3XDNXSZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08G1RSDZJ": {
+   "posted": "2026-12-13T09:12:21.728280+00:00",
+   "origin": "api",
+   "asin": "B08G1RSDZJ",
+   "price": 24.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31WtpjFYGzL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 117,
+     "kind": "photo",
+     "text": "🤑 <b>Moulinex DJ5201 Moulinette Essential, 4 Lame Affilate, Trita</b>\n\n💶 <b>24,90 €</b> anziché <s>44,99 €</s>\n📉 Risparmi 20,09 € (<b>-45%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B08G1RSDZJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 162,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n💣 <b>Moulinex DJ5201 Moulinette Essential, 4 Lame Affilate, Trita</b>\n\n💸 <b>24,90 €</b> anziché <s>44,99 €</s>\n📉 Risparmi 20,09 € (<b>-45%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08G1RSDZJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
