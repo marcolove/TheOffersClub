@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0H5WBNPGJ",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0H5WBNPGJ",
+  "niche": "casa",
+  "title": "FRESKO Frullatore a Immersione 1000W, Velocità Regolabile, 4 Accessori | Frullatore in Acciaio Inox con Protezione per Pentole, Frullatore Manuale per Alimenti per Bambini, Zuppe, Smoothies, H9",
+  "url": "https://www.amazon.it/dp/B0H5WBNPGJ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41VsxawdcCL._SL500_.jpg",
+  "price": 37.99,
+  "old_price": 54.99,
+  "discount": 31,
+  "note": "",
+  "brand": "Fresko",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0H5WBNPGJ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "14/12",
+  "seen": "2026-12-14T10:52:00.753405+00:00"
+ },
+ {
   "key": "amz:B000Y8ZGCA",
   "source": "amazon",
   "origin": "api",
@@ -2676,15 +2695,16 @@
   "title": "Anker Prime TB5 Docking Station 140W, Dock USB C Thunderbolt 5 a 14 Porte | Ricarica Max, Velocità Fino a 120Gbps, LED Amb, Sistema di Raffreddamento, Display Fino a 8K per Laptop Thunderbolt 5/4.",
   "url": "https://www.amazon.it/dp/B0DTK2Y4XW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31mp9hI5ZcL._SL500_.jpg",
-  "price": 286.69,
-  "old_price": 419.0,
-  "discount": 32,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Anker",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DTK2Y4XW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
-  "seen": "2026-12-13T10:51:28.215330+00:00"
+  "seen": "2026-12-13T10:51:28.215330+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FNJWY5D8",
@@ -2715,15 +2735,16 @@
   "title": "Wella Professionals OIL REFLECTIONS Hair Mask (150ml) | Luminous Reboost Nourishing Maschera per Capelli - Per Capelli Luminosi e Setosi",
   "url": "https://www.amazon.it/dp/B01F9ZT2ZE?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31cwIGNVi2L._SL500_.jpg",
-  "price": 10.49,
-  "old_price": 27.0,
-  "discount": 61,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Wella Professionals",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B01F9ZT2ZE?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
-  "seen": "2026-12-13T10:51:28.215330+00:00"
+  "seen": "2026-12-13T10:51:28.215330+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B07SRHC9NP",
@@ -7272,25 +7293,5 @@
   "preview_url": "https://www.amazon.it/dp/B0BQCTF5BW?tag=theoffersclub-21",
   "price_date": "",
   "seen": "2026-11-18T11:52:33.159602+00:00"
- },
- {
-  "key": "amz:B0F22BB4BV",
-  "source": "amazon",
-  "origin": "csv",
-  "asin": "B0F22BB4BV",
-  "niche": "casa",
-  "title": "Breeze Men Dry Protection deodorante squeeze 6x100ml",
-  "url": "https://link.amazon/B06GAAyxt",
-  "image": "https://m.media-amazon.com/images/I/717jA4SIMqL._AC_SX522_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "Confezione da 6 per fare scorta",
-  "brand": "",
-  "manual_price": true,
-  "preview_url": "https://www.amazon.it/dp/B0F22BB4BV?tag=theoffersclub-21",
-  "price_date": "18/11",
-  "seen": "2026-11-18T11:51:45.626202+00:00",
-  "price_expired": true
  }
 ]

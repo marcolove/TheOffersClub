@@ -352,7 +352,8 @@
   "amz:B00IHMX1GS": "2026-12-14T09:55:27.807904+00:00",
   "amz:B0HMQPWS9M": "2026-12-14T09:55:27.807904+00:00",
   "amz:B0DSCJ49Y9": "2026-12-14T10:34:12.505813+00:00",
-  "amz:B000Y8ZGCA": "2026-12-14T10:34:12.505813+00:00"
+  "amz:B000Y8ZGCA": "2026-12-14T10:34:12.505813+00:00",
+  "amz:B0H5WBNPGJ": "2026-12-14T10:52:00.753405+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -7003,6 +7004,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0H5WBNPGJ": {
+   "posted": "2026-12-14T10:52:00.753405+00:00",
+   "origin": "api",
+   "asin": "B0H5WBNPGJ",
+   "price": 37.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41VsxawdcCL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 145,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🧽 <b>FRESKO Frullatore a Immersione 1000W, Velocità Regolabile</b>\n\n💸 <b>37,99 €</b> <s>54,99 €</s>\n📉 <b>-31%</b> · risparmi 17,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0H5WBNPGJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7023,7 +7041,8 @@
   "valigetta attrezzi",
   "tassellatore",
   "carrello porta attrezzi",
-  "lego city"
+  "lego city",
+  "frullatore"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
