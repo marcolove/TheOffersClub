@@ -346,7 +346,9 @@
   "amz:B0FPXFDFV8": "2026-12-14T08:08:34.665141+00:00",
   "amz:B0CCZ1QNKG": "2026-12-14T08:08:34.665141+00:00",
   "amz:B0C2S2J7JP": "2026-12-14T08:22:49.074365+00:00",
-  "amz:B0FGJQVTL7": "2026-12-14T08:33:05.196222+00:00"
+  "amz:B0FGJQVTL7": "2026-12-14T08:33:05.196222+00:00",
+  "amz:B0BFJGHTT3": "2026-12-14T09:31:51.507617+00:00",
+  "amz:B0H94XJ1YY": "2026-12-14T09:31:51.507617+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6746,23 +6748,6 @@
     }
    ]
   },
-  "amz:B0H1VBBDRG": {
-   "posted": "2026-12-13T21:34:09.869824+00:00",
-   "origin": "api",
-   "asin": "B0H1VBBDRG",
-   "price": 21.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/413VmdUVKNL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 64,
-     "kind": "photo",
-     "text": "Scelto per voi\n🎈 <b>Unnivoll Sacco Nanna Invernale 0-6 Mesi</b>\n\n💶 Ora a <b>21,99 €</b>, prima <s>31,99 €</s>\n📉 Risparmi 10,00 € (<b>-31%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H1VBBDRG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DNSTW8XR": {
    "posted": "2026-12-14T07:11:14.871251+00:00",
    "origin": "api",
@@ -6912,6 +6897,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0BFJGHTT3": {
+   "posted": "2026-12-14T09:31:51.507617+00:00",
+   "origin": "api",
+   "asin": "B0BFJGHTT3",
+   "price": 63.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31cpMcvoKkL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 79,
+     "kind": "photo",
+     "text": "👗 <b>EASTPAK Tranverz XXS Valigia Sotto Sedile 28L Morbida Ruote Bagaglio</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Scende a <b>63,00 €</b> (era <s>130,00 €</s>)\n🤑 <b>-52%</b>, risparmi 67,00 €\n\n👉 https://amzn.to/4AqzVyi\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H94XJ1YY": {
+   "posted": "2026-12-14T09:31:51.507617+00:00",
+   "origin": "api",
+   "asin": "B0H94XJ1YY",
+   "price": 62.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51me+5Y+Z6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 255,
+     "kind": "photo",
+     "text": "Questo vola via\n🤑 <b>12000A Booster Avviamento Auto</b>\n\n💸 Ora a <b>62,99 €</b>, prima <s>156,99 €</s>\n📉 Risparmi 94,00 € (<b>-60%</b>)\n\n🔎 https://amzn.to/4fxYamL\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6925,11 +6944,14 @@
  "last_price_refresh": "2026-12-14T07:11:14.871251+00:00",
  "kw_recent": [
   "echo dot",
-  "capsule lavatrice"
+  "capsule lavatrice",
+  "samsonite trolley"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
   "detersivo lavatrice",
-  "seggiolino auto gruppo 2 3"
+  "seggiolino auto gruppo 2 3",
+  "playmobil",
+  "compressore auto"
  ]
 }
