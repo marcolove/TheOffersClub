@@ -468,7 +468,19 @@
   "amz:B0DBF65JYY": "2026-12-14T19:08:55.998400+00:00",
   "amz:B0GJZ6QT54": "2026-12-14T19:08:55.998400+00:00",
   "amz:B0GLPJNHTM": "2026-12-14T19:08:55.998400+00:00",
-  "amz:B07XDWQTDV": "2026-12-14T19:08:55.998400+00:00"
+  "amz:B07XDWQTDV": "2026-12-14T19:08:55.998400+00:00",
+  "amz:B0CHFCJGC3": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0CL2SX8YN": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B005I4QNXG": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0GSQHD71M": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0F8HP8PH9": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0DZ2Y8DVG": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0CHK4V4XQ": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0BVVKNJT1": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0F6YV2C32": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0FYNFP4WH": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0DK28W2K7": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0GFGG423F": "2026-12-14T19:33:06.360429+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8743,6 +8755,210 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CHFCJGC3": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0CHFCJGC3",
+   "price": 37.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31d41nIjX6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 92,
+     "kind": "photo",
+     "text": "💅 <b>Valera, Swiss'X Volumissima, Piastra Frisé</b>\n\n🏷️ <b>A 37,50 €</b> invece di <s>79,90 €</s>\n📉 Risparmi 42,40 € (<b>-53%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0CHFCJGC3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CL2SX8YN": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0CL2SX8YN",
+   "price": 16.73,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31eRc-g1fdL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 95,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💣 <b>adidas Donna Optime Essentials Stash Pocket 7Inch Short Leggings</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 16,73 €</b> invece di <s>35,00 €</s>\n📉 <b>-52%</b> · risparmi 18,27 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CL2SX8YN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B005I4QNXG": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B005I4QNXG",
+   "price": 32.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41c1pOUghQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 93,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🧼 <b>BaByliss Triferro Easy Waves, Beach Waves, Ceramic Titanium</b>\n\n💸 Ora a <b>32,99 €</b>, prima <s>64,90 €</s>\n🤑 <b>-49%</b>, risparmi 31,91 €\n\n👉 <a href=\"https://www.amazon.it/dp/B005I4QNXG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GSQHD71M": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0GSQHD71M",
+   "price": 56.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/411XrswjcoL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 54,
+     "kind": "photo",
+     "text": "🪚 <b>TREKURE Avviatore Batteria Auto</b>\n\n💶 Scende a <b>56,99 €</b> (era <s>99,99 €</s>)\n📉 Risparmi 43,00 € (<b>-43%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0GSQHD71M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F8HP8PH9": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0F8HP8PH9",
+   "price": 94.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/418SjY3mXmL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 82,
+     "kind": "photo",
+     "text": "⌨️ <b>Edifier G2000 Pro Casse Gaming 2.0 RGB, 64W Picco, Bianco</b>\n\n💶 <b>94,99 €</b> anziché <s>159,99 €</s>\n📉 Risparmi 65,00 € (<b>-41%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0F8HP8PH9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DZ2Y8DVG": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0DZ2Y8DVG",
+   "price": 22.97,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41FZlBWv+jL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 160,
+     "kind": "photo",
+     "text": "🔥 <b>Dash Power Detersivo Liquido Lavatrice, 92 Lavaggi (4x23)</b>\n\n💸 <b>A 22,97 €</b> invece di <s>38,25 €</s>\n📉 <b>-40%</b> · risparmi 15,28 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DZ2Y8DVG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CHK4V4XQ": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0CHK4V4XQ",
+   "price": 19.79,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/61im9IZNnJL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 83,
+     "kind": "photo",
+     "text": "🔌 <b>GXTrust Javv Casse PC Gaming 2.0 con Illuminazione LED RGB</b>\n\n💸 <b>19,79 €</b> anziché <s>29,99 €</s>\n🔻 Sconto <b>34%</b> · 10,20 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CHK4V4XQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BVVKNJT1": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0BVVKNJT1",
+   "price": 99.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41c1TbibY9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 55,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n⚙️ <b>Greenworks 24V 10cm Mini Motosega a Batteria per Potatura</b>\n\n💰 <b>99,99 €</b> <s>143,05 €</s>\n📉 <b>-30%</b> · risparmi 43,06 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BVVKNJT1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F6YV2C32": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0F6YV2C32",
+   "price": 159.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41YkQzbynXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 161,
+     "kind": "photo",
+     "text": "🍽️ <b>Ninja Dual Zone MAX, Friggitrice ad Aria da 9,5 L, 6 Funzioni</b>\n\n💸 <b>159,99 €</b> <s>229,99 €</s>\n🤑 <b>-30%</b>, risparmi 70,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F6YV2C32?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FYNFP4WH": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0FYNFP4WH",
+   "price": 18.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31iflthGNFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 96,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n🧥 <b>THE GYM PEOPLE Leggings Spessi Vita Alta Donna Yoga con Tasche</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>18,99 €</b> <s>26,99 €</s>\n🤑 <b>-30%</b>, risparmi 8,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FYNFP4WH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DK28W2K7": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0DK28W2K7",
+   "price": 41.46,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31WqysfWbBL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 281,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🔥 <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Chest Insert Regular</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>41,46 €</b> <s>89,90 €</s>\n📉 Risparmi 48,44 € (<b>-54%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DK28W2K7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GFGG423F": {
+   "posted": "2026-12-14T19:33:06.360429+00:00",
+   "origin": "api",
+   "asin": "B0GFGG423F",
+   "price": 39.14,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Xck2Wf-YL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 282,
+     "kind": "photo",
+     "text": "😱 <b>Tommy Jeans Polo da Uomo Tjm Reg Ess LS DM0DM23630 L/S</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>39,14 €</b> <s>84,90 €</s>\n🤑 <b>-54%</b>, risparmi 45,76 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GFGG423F?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8753,23 +8969,8 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-14T13:32:37.936902+00:00",
+ "last_price_refresh": "2026-12-14T19:33:06.360429+00:00",
  "kw_recent": [
-  "smalto semipermanente",
-  "macinacaffè",
-  "valigetta attrezzi",
-  "fire tv stick",
-  "cuscino allattamento",
-  "compressore auto",
-  "aspiratore nasale elettrico",
-  "bosch professional avvitatore",
-  "samsonite trolley",
-  "spazzolino elettrico",
-  "termostato smart",
-  "multimetro digitale",
-  "capsule lavastoviglie",
-  "seggiolino auto gruppo 2 3",
-  "cric idraulico",
   "padella antiaderente",
   "zaino scuola bambini",
   "stazione saldante",
@@ -8794,10 +8995,24 @@
   "robot aspirapolvere",
   "sterilizzatore biberon",
   "makita trapano",
-  "caricatore usb c gan"
+  "caricatore usb c gan",
+  "vasino",
+  "mascara",
+  "drone",
+  "multicooker",
+  "leggings sportivi donna",
+  "soffiatore foglie",
+  "robot cucina neonato",
+  "piastra capelli",
+  "echo dot",
+  "smacchiatore bucato",
+  "kit batteria caricatore",
+  "specchietto auto neonato",
+  "laptop gaming",
+  "friggitrice ad aria",
+  "avviatore emergenza auto"
  ],
  "hub_kw_recent": [
-  "adidas stan smith",
   "webcam",
   "ugg stivali",
   "bilancia pesapersone smart",
@@ -8836,6 +9051,7 @@
   "sgabello bagno bambini",
   "intimo termico",
   "crema viso antirughe",
-  "tagliaerba a batteria"
+  "tagliaerba a batteria",
+  "tommy hilfiger polo"
  ]
 }
