@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0C2S2J7JP",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0C2S2J7JP",
+  "niche": "tech",
+  "title": "Amazon Echo Spot | Sveglia intelligente con audio di qualità | Nero, con Accesso Anticipato ad Alexa+",
+  "url": "https://www.amazon.it/dp/B0C2S2J7JP?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31358d5XlsL._SL500_.jpg",
+  "price": 44.99,
+  "old_price": 119.99,
+  "discount": 63,
+  "note": "",
+  "brand": "Amazon",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0C2S2J7JP?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "14/12",
+  "seen": "2026-12-14T08:22:49.074365+00:00"
+ },
+ {
   "key": "amz:B0CCZ1QNKG",
   "source": "amazon",
   "origin": "api",

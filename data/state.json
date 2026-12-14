@@ -344,34 +344,11 @@
   "amz:B0GHPCGFQ1": "2026-12-14T07:33:53.277894+00:00",
   "amz:B00DOQF5D4": "2026-12-14T07:55:13.879771+00:00",
   "amz:B0FPXFDFV8": "2026-12-14T08:08:34.665141+00:00",
-  "amz:B0CCZ1QNKG": "2026-12-14T08:08:34.665141+00:00"
+  "amz:B0CCZ1QNKG": "2026-12-14T08:08:34.665141+00:00",
+  "amz:B0C2S2J7JP": "2026-12-14T08:22:49.074365+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B07JW44MJG": {
-   "posted": "2026-12-12T07:07:50.701585+00:00",
-   "origin": "api",
-   "asin": "B07JW44MJG",
-   "price": 36.01,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31NNe97yQXL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 7,
-     "kind": "photo",
-     "text": "Questo vola via\n👜 <b>LEE - Jeans Uomo - Vestibilità Dritta Regular - Extreme Motion</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>36,01 €</b> <s>75,00 €</s>\n📉 <b>-52%</b> · risparmi 38,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07JW44MJG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 16,
-     "kind": "photo",
-     "text": "Questo vola via\n😱 <b>LEE - Jeans Uomo - Vestibilità Dritta Regular - Extreme Motion</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>36,01 €</b> <s>75,00 €</s>\n🔻 Sconto <b>52%</b> · 38,99 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B07JW44MJG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0H2F9WBRZ": {
    "posted": "2026-12-12T07:23:27.809284+00:00",
    "origin": "api",
@@ -2791,30 +2768,6 @@
      "id": 107,
      "kind": "photo",
      "text": "🔥 <b>Amazon Echo Time (novità), sveglia intelligente personalizzabile</b>\n\n💶 Ora a <b>104,99 €</b>, prima <s>214,99 €</s>\n🔻 Sconto <b>51%</b> · 110,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GFXTF9YR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0GF3G8SRS": {
-   "posted": "2026-12-12T18:08:35.470636+00:00",
-   "origin": "api",
-   "asin": "B0GF3G8SRS",
-   "price": 22.87,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/61A9zTxdvgL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 34,
-     "kind": "photo",
-     "text": "Ribasso forte!\n👜 <b>Tommy Hilfiger Men 3P Trunk Print UM0UM03891 Trunk</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 22,87 €</b> invece di <s>44,90 €</s>\n🤑 <b>-49%</b>, risparmi 22,03 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GF3G8SRS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 108,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n💣 <b>Tommy Hilfiger Men 3P Trunk Print UM0UM03891 Trunk</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>22,87 €</b>, prima <s>44,90 €</s>\n📉 Risparmi 22,03 € (<b>-49%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GF3G8SRS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -6948,6 +6901,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0C2S2J7JP": {
+   "posted": "2026-12-14T08:22:49.074365+00:00",
+   "origin": "api",
+   "asin": "B0C2S2J7JP",
+   "price": 44.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31358d5XlsL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 64,
+     "kind": "photo",
+     "text": "Non capita spesso\n🚨 <b>Amazon Echo Spot | Sveglia intelligente con audio di qualità</b>\n\n💸 <b>A 44,99 €</b> invece di <s>119,99 €</s>\n📉 <b>-63%</b> · risparmi 75,00 €\n\n🔎 https://amzn.to/4kewTIz\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6958,5 +6928,8 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-14T07:11:14.871251+00:00"
+ "last_price_refresh": "2026-12-14T07:11:14.871251+00:00",
+ "kw_recent": [
+  "echo dot"
+ ]
 }
