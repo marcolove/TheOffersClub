@@ -341,7 +341,8 @@
   "amz:B0H1VBBDRG": "2026-12-13T21:34:09.869824+00:00",
   "amz:B0DNSTW8XR": "2026-12-14T07:11:14.871251+00:00",
   "amz:B07DP514B7": "2026-12-14T07:33:53.277894+00:00",
-  "amz:B0GHPCGFQ1": "2026-12-14T07:33:53.277894+00:00"
+  "amz:B0GHPCGFQ1": "2026-12-14T07:33:53.277894+00:00",
+  "amz:B00DOQF5D4": "2026-12-14T07:55:13.879771+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2303,30 +2304,6 @@
     }
    ]
   },
-  "amz:B0FDGFSR78": {
-   "posted": "2026-12-12T15:07:51.826734+00:00",
-   "origin": "api",
-   "asin": "B0FDGFSR78",
-   "price": 15.98,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31O+alMOG-L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 29,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🚨 <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Chest Insert Regular</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>15,98 €</b>, prima <s>89,90 €</s>\n🤑 <b>-82%</b>, risparmi 73,92 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FDGFSR78?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 89,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n💣 <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Chest Insert Regular</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 15,98 €</b> invece di <s>89,90 €</s>\n🤑 <b>-82%</b>, risparmi 73,92 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FDGFSR78?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0GV1JBDQC": {
    "posted": "2026-12-12T15:07:51.826734+00:00",
    "origin": "api",
@@ -2535,30 +2512,6 @@
      "id": 97,
      "kind": "photo",
      "text": "🔥 <b>medicube Toner Pads Zero Pore Pad 2.0</b>\n\n💰 Scende a <b>10,34 €</b> (era <s>23,12 €</s>)\n📉 <b>-55%</b> · risparmi 12,78 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B09V7Z4TJG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FGFPG8D9": {
-   "posted": "2026-12-12T16:09:22.158060+00:00",
-   "origin": "api",
-   "asin": "B0FGFPG8D9",
-   "price": 19.39,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41BhVrprFgL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 27,
-     "kind": "photo",
-     "text": "Non capita spesso\n🔥 <b>Barbie Cutie Reveal Bambola e accessori, Serie Coccole Gattino</b>\n\n💰 <b>A 19,39 €</b> invece di <s>34,99 €</s>\n📉 <b>-45%</b> · risparmi 15,60 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FGFPG8D9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 98,
-     "kind": "photo",
-     "text": "🤑 <b>Barbie Cutie Reveal Bambola e accessori, Serie Coccole Gattino</b>\n\n💰 <b>A 19,39 €</b> invece di <s>34,99 €</s>\n📉 <b>-45%</b> · risparmi 15,60 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FGFPG8D9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -6932,6 +6885,23 @@
      "id": 65,
      "kind": "photo",
      "text": "Questo merita\n🚂 <b>Get Trend Spongebob Squarepants Culotte Bambina 3-10 Anni</b>\n\n💶 <b>A 17,39 €</b> invece di <s>24,89 €</s>\n📉 <b>-30%</b> · risparmi 7,50 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GHPCGFQ1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B00DOQF5D4": {
+   "posted": "2026-12-14T07:55:13.879771+00:00",
+   "origin": "api",
+   "asin": "B00DOQF5D4",
+   "price": 69.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31GvkzzqUXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 66,
+     "kind": "photo",
+     "text": "Segnalazione del giorno\n🍼 <b>Foppapedretti Materasso per bambini Climatic, Antiacaro</b>\n\n💸 <b>69,99 €</b> anziché <s>99,00 €</s>\n📉 Risparmi 29,01 € (<b>-29%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B00DOQF5D4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
