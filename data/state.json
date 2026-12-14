@@ -353,7 +353,17 @@
   "amz:B0HMQPWS9M": "2026-12-14T09:55:27.807904+00:00",
   "amz:B0DSCJ49Y9": "2026-12-14T10:34:12.505813+00:00",
   "amz:B000Y8ZGCA": "2026-12-14T10:34:12.505813+00:00",
-  "amz:B0H5WBNPGJ": "2026-12-14T10:52:00.753405+00:00"
+  "amz:B0H5WBNPGJ": "2026-12-14T10:52:00.753405+00:00",
+  "amz:B08BJBZHF5": "2026-12-14T11:08:43.749149+00:00",
+  "amz:B0FFBR4WLR": "2026-12-14T11:08:43.749149+00:00",
+  "amz:B0FFBNS1CN": "2026-12-14T11:08:43.749149+00:00",
+  "amz:B006A2Q81M": "2026-12-14T11:08:43.749149+00:00",
+  "amz:B0DVZM81SF": "2026-12-14T11:08:43.749149+00:00",
+  "amz:B0DVZBQL49": "2026-12-14T11:08:43.749149+00:00",
+  "amz:B0GT9G27JY": "2026-12-14T11:08:43.749149+00:00",
+  "amz:2364803586": "2026-12-14T11:08:43.749149+00:00",
+  "amz:B0FDL87FM9": "2026-12-14T11:08:43.749149+00:00",
+  "amz:B0D9MX2N1V": "2026-12-14T11:08:43.749149+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6007,30 +6017,6 @@
     }
    ]
   },
-  "amz:B09VNR36QR": {
-   "posted": "2026-12-13T19:32:32.675357+00:00",
-   "origin": "api",
-   "asin": "B09VNR36QR",
-   "price": 18.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21C5cwoaBiL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 64,
-     "kind": "photo",
-     "text": "Questo vola via\n⚡ <b>Clinique High Impact Easy Liquid Eyeliner eyeliner liquido</b>\n\n🏷️ <b>18,90 €</b> anziché <s>32,50 €</s>\n🔻 Sconto <b>42%</b> · 13,60 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09VNR36QR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 229,
-     "kind": "photo",
-     "text": "🚨 <b>Clinique High Impact Easy Liquid Eyeliner eyeliner liquido</b>\n\n🏷️ <b>18,90 €</b> anziché <s>32,50 €</s>\n📉 Risparmi 13,60 € (<b>-42%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B09VNR36QR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0FGQDP7BV": {
    "posted": "2026-12-13T19:32:32.675357+00:00",
    "origin": "api",
@@ -7021,6 +7007,176 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B08BJBZHF5": {
+   "posted": "2026-12-14T11:08:43.749149+00:00",
+   "origin": "api",
+   "asin": "B08BJBZHF5",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21s6Cv+ynuL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 146,
+     "kind": "photo",
+     "text": "😱 <b>Ardes ERMETIK COMPACT WHITE Macchina Sottovuoto per Alimenti</b>\n\n💶 <b>39,99 €</b> anziché <s>79,90 €</s>\n📉 Risparmi 39,91 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08BJBZHF5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FFBR4WLR": {
+   "posted": "2026-12-14T11:08:43.749149+00:00",
+   "origin": "api",
+   "asin": "B0FFBR4WLR",
+   "price": 70.63,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41gL2LGJ+wL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 80,
+     "kind": "photo",
+     "text": "😱 <b>Sneakers da Donna Camper Pelotas Soller Lt/Pastel Yellow 39 (EU)</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>70,63 €</b>, prima <s>135,00 €</s>\n📉 Risparmi 64,37 € (<b>-48%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FFBR4WLR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FFBNS1CN": {
+   "posted": "2026-12-14T11:08:43.749149+00:00",
+   "origin": "api",
+   "asin": "B0FFBNS1CN",
+   "price": 70.63,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41hL-glgfiL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 81,
+     "kind": "photo",
+     "text": "😱 <b>Sneakers da Donna Camper Pelotas Soller, Colore: Marrone Medio 39 (EU)</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 70,63 €</b> invece di <s>135,00 €</s>\n📉 <b>-48%</b> · risparmi 64,37 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FFBNS1CN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B006A2Q81M": {
+   "posted": "2026-12-14T11:08:43.749149+00:00",
+   "origin": "api",
+   "asin": "B006A2Q81M",
+   "price": 58.85,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41BDRjuWuvL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 65,
+     "kind": "photo",
+     "text": "🔥 <b>Logitech C920 HD Pro Webcam</b>\n\n💶 <b>58,85 €</b> <s>94,99 €</s>\n📉 Risparmi 36,14 € (<b>-38%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B006A2Q81M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DVZM81SF": {
+   "posted": "2026-12-14T11:08:43.749149+00:00",
+   "origin": "api",
+   "asin": "B0DVZM81SF",
+   "price": 56.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51-TMgSmj5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 75,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n⚡ <b>Moérie shampoo ristrutturante balsamo volumizzante anticaduta</b>\n\n💰 Ora a <b>56,95 €</b>, prima <s>89,95 €</s>\n🔻 Sconto <b>37%</b> · 33,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DVZM81SF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DVZBQL49": {
+   "posted": "2026-12-14T11:08:43.749149+00:00",
+   "origin": "api",
+   "asin": "B0DVZBQL49",
+   "price": 32.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/514yKNLs7OL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 76,
+     "kind": "photo",
+     "text": "🌿 <b>Moerie Ultimate Hair Growth Shampoo</b>\n\n💰 <b>32,95 €</b> <s>49,95 €</s>\n📉 <b>-34%</b> · risparmi 17,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DVZBQL49?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GT9G27JY": {
+   "posted": "2026-12-14T11:08:43.749149+00:00",
+   "origin": "api",
+   "asin": "B0GT9G27JY",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51i+V7LotrL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 69,
+     "kind": "photo",
+     "text": "🎲 <b>Hzitcigm Kit Braccialetti Amicizia Fai da Te</b>\n\n💸 <b>19,99 €</b> anziché <s>29,99 €</s>\n🤑 <b>-33%</b>, risparmi 10,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GT9G27JY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:2364803586": {
+   "posted": "2026-12-14T11:08:43.749149+00:00",
+   "origin": "api",
+   "asin": "2364803586",
+   "price": 13.6,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/61I8M1wg-RL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 70,
+     "kind": "photo",
+     "text": "🧱 <b>Le guide des copines</b>\n\n💶 <b>A 13,60 €</b> invece di <s>19,95 €</s>\n📉 <b>-32%</b> · risparmi 6,35 €\n\n🛒 <a href=\"https://www.amazon.it/dp/2364803586?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDL87FM9": {
+   "posted": "2026-12-14T11:08:43.749149+00:00",
+   "origin": "api",
+   "asin": "B0FDL87FM9",
+   "price": 95.22,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31rvz8jxeIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 257,
+     "kind": "photo",
+     "text": "Non capita spesso\n🎒 <b>Tommy Hilfiger Uomo Giacca da Mezza Stagione Cotton Harrington con</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 95,22 €</b> invece di <s>279,90 €</s>\n🤑 <b>-66%</b>, risparmi 184,68 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FDL87FM9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D9MX2N1V": {
+   "posted": "2026-12-14T11:08:43.749149+00:00",
+   "origin": "api",
+   "asin": "B0D9MX2N1V",
+   "price": 89.19,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31i49hpbztL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 258,
+     "kind": "photo",
+     "text": "👗 <b>Helly Hansen Men's Hp Racing Hooded Jacket 2.0, Ebony, 2XL</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>89,19 €</b>, prima <s>190,00 €</s>\n📉 <b>-53%</b> · risparmi 100,81 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D9MX2N1V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7042,7 +7198,15 @@
   "tassellatore",
   "carrello porta attrezzi",
   "lego city",
-  "frullatore"
+  "frullatore",
+  "macchina sottovuoto",
+  "new balance 574",
+  "shampoo anticaduta",
+  "tablet",
+  "cric idraulico",
+  "lego friends",
+  "bosch professional avvitatore",
+  "idropulitrice"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
@@ -7051,6 +7215,9 @@
   "playmobil",
   "compressore auto",
   "fasciatoio",
-  "asciugacapelli"
+  "asciugacapelli",
+  "mini pc",
+  "piumone",
+  "columbia giacca"
  ]
 }
