@@ -451,7 +451,15 @@
   "amz:B0FDKSY9J6": "2026-12-14T18:35:14.794406+00:00",
   "amz:B0HGMTL47C": "2026-12-14T18:35:14.794406+00:00",
   "amz:B0C8CHJLH1": "2026-12-14T18:35:14.794406+00:00",
-  "amz:B0HJ1QVRD1": "2026-12-14T18:35:14.794406+00:00"
+  "amz:B0HJ1QVRD1": "2026-12-14T18:35:14.794406+00:00",
+  "amz:B0DQWYGX7M": "2026-12-14T18:53:07.938314+00:00",
+  "amz:B0FB4MVDTL": "2026-12-14T18:53:07.938314+00:00",
+  "amz:B09ZY2WKG2": "2026-12-14T18:53:07.938314+00:00",
+  "amz:B01DYN4M8K": "2026-12-14T18:53:07.938314+00:00",
+  "amz:B0FG745LNB": "2026-12-14T18:53:07.938314+00:00",
+  "amz:B0GVRX9FG9": "2026-12-14T18:53:07.938314+00:00",
+  "amz:B0HSTVJF89": "2026-12-14T18:53:07.938314+00:00",
+  "amz:B0F8QSQR7V": "2026-12-14T18:53:07.938314+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8437,6 +8445,142 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DQWYGX7M": {
+   "posted": "2026-12-14T18:53:07.938314+00:00",
+   "origin": "api",
+   "asin": "B0DQWYGX7M",
+   "price": 54.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41zpkbAdD5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 89,
+     "kind": "photo",
+     "text": "Questo vola via\n🔥 <b>Braun Serie 7 Regolabarba Uomo, 7 Accessori, Custodia BT7525 Grigio</b>\n\n💸 <b>A 54,99 €</b> invece di <s>109,99 €</s>\n🤑 <b>-50%</b>, risparmi 55,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DQWYGX7M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FB4MVDTL": {
+   "posted": "2026-12-14T18:53:07.938314+00:00",
+   "origin": "api",
+   "asin": "B0FB4MVDTL",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31vDKc3fSCL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 93,
+     "kind": "photo",
+     "text": "⚡ <b>The North Face Nimble 2 Giacca da uomo Transcendent Grey M</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>59,99 €</b> anziché <s>105,00 €</s>\n🤑 <b>-43%</b>, risparmi 45,01 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FB4MVDTL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09ZY2WKG2": {
+   "posted": "2026-12-14T18:53:07.938314+00:00",
+   "origin": "api",
+   "asin": "B09ZY2WKG2",
+   "price": 11.38,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41aU0k5IRzL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 82,
+     "kind": "photo",
+     "text": "🧩 <b>Chicco Bimbo 0-24 Set di 5 Bavaglie | 100% Cotone NOS</b>\n\n💶 Ora a <b>11,38 €</b>, prima <s>19,99 €</s>\n🔻 Sconto <b>43%</b> · 8,61 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B09ZY2WKG2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B01DYN4M8K": {
+   "posted": "2026-12-14T18:53:07.938314+00:00",
+   "origin": "api",
+   "asin": "B01DYN4M8K",
+   "price": 53.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41mKYV4gmIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 53,
+     "kind": "photo",
+     "text": "Non capita spesso\n🪜 <b>WAGNER Pistola a Spruzzo Wood&amp;Metal Sprayer W 100</b>\n\n💸 <b>53,99 €</b> anziché <s>87,59 €</s>\n🤑 <b>-38%</b>, risparmi 33,60 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B01DYN4M8K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FG745LNB": {
+   "posted": "2026-12-14T18:53:07.938314+00:00",
+   "origin": "api",
+   "asin": "B0FG745LNB",
+   "price": 47.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41fA8ApJAoL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 79,
+     "kind": "photo",
+     "text": "🎧 <b>Anker Nano Caricatore USB C 100W, GaN a 3 Porte e Ultra Compatto</b>\n\n🏷️ <b>47,99 €</b> <s>69,99 €</s>\n📉 Risparmi 22,00 € (<b>-31%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FG745LNB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GVRX9FG9": {
+   "posted": "2026-12-14T18:53:07.938314+00:00",
+   "origin": "api",
+   "asin": "B0GVRX9FG9",
+   "price": 24.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31ZHxICbVqL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 80,
+     "kind": "photo",
+     "text": "Questo merita\n🎮 <b>Baseus Enerfill Caricatore USB C 70W</b>\n\n💸 <b>24,99 €</b> anziché <s>35,99 €</s>\n📉 <b>-31%</b> · risparmi 11,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GVRX9FG9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HSTVJF89": {
+   "posted": "2026-12-14T18:53:07.938314+00:00",
+   "origin": "api",
+   "asin": "B0HSTVJF89",
+   "price": 79.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41wSYenGt9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 278,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n😱 <b>GarageRock Sistemi di Altoparlanti Soundbar per TV</b>\n\n💸 <b>79,99 €</b> anziché <s>299,99 €</s>\n📉 Risparmi 220,00 € (<b>-73%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HSTVJF89?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F8QSQR7V": {
+   "posted": "2026-12-14T18:53:07.938314+00:00",
+   "origin": "api",
+   "asin": "B0F8QSQR7V",
+   "price": 32.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41tcoflbhAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 279,
+     "kind": "photo",
+     "text": "Questo vola via\n📡 <b>Edifier G1000 II Casse per Computer Gaming, RGB Dinamiche, Nero</b>\n\n💸 <b>32,99 €</b> anziché <s>69,99 €</s>\n🤑 <b>-53%</b>, risparmi 37,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F8QSQR7V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8449,15 +8593,6 @@
  },
  "last_price_refresh": "2026-12-14T13:32:37.936902+00:00",
  "kw_recent": [
-  "set cacciaviti",
-  "idropulitrice",
-  "cassetta attrezzi",
-  "adidas superstar",
-  "set chiavi a bussola",
-  "livella laser",
-  "copriprese bambini",
-  "specchietto auto neonato",
-  "salviette umidificate bambini",
   "new balance 574",
   "monopattino bambini",
   "integratore magnesio",
@@ -8488,11 +8623,18 @@
   "padella antiaderente",
   "zaino scuola bambini",
   "stazione saldante",
-  "baby monitor"
+  "baby monitor",
+  "the north face giacca",
+  "bavaglini silicone",
+  "regolabarba",
+  "pistola per verniciare",
+  "webcam",
+  "ammorbidente",
+  "alimentatore pc",
+  "rotoli carta cucina",
+  "caffè in grani"
  ],
  "hub_kw_recent": [
-  "asciugacapelli",
-  "mini pc",
   "piumone",
   "columbia giacca",
   "kerastase",
@@ -8530,6 +8672,8 @@
   "monopattino bambini",
   "spazzolino elettrico",
   "saldatore a stagno",
-  "presa smart"
+  "presa smart",
+  "multicooker",
+  "soundbar"
  ]
 }
