@@ -424,7 +424,12 @@
   "amz:B0DJGCX6Q2": "2026-12-14T14:32:56.248908+00:00",
   "amz:B0CKJRQZNN": "2026-12-14T14:52:32.976492+00:00",
   "amz:B0DN674Z1Z": "2026-12-14T15:34:17.575076+00:00",
-  "amz:B0CS4GWL91": "2026-12-14T15:52:59.857012+00:00"
+  "amz:B0CS4GWL91": "2026-12-14T15:52:59.857012+00:00",
+  "amz:B0HKMQHKXZ": "2026-12-14T16:11:41.559100+00:00",
+  "amz:B0HPFL496K": "2026-12-14T16:11:41.559100+00:00",
+  "amz:B0D79DRWLN": "2026-12-14T16:11:41.559100+00:00",
+  "amz:B0FLQRB13X": "2026-12-14T16:11:41.559100+00:00",
+  "amz:B00BXQTF8S": "2026-12-14T16:11:41.559100+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8082,19 +8087,87 @@
     }
    ]
   },
-  "amz:B0CS4GWL91": {
-   "posted": "2026-12-14T15:52:59.857012+00:00",
+  "amz:B0HKMQHKXZ": {
+   "posted": "2026-12-14T16:11:41.559100+00:00",
    "origin": "api",
-   "asin": "B0CS4GWL91",
-   "price": 59.95,
+   "asin": "B0HKMQHKXZ",
+   "price": 19.99,
    "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31cZlI-M5mL._SL500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/41-4tQ9V9KL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 75,
+     "kind": "photo",
+     "text": "🔌 <b>Cuffie Bluetooth 5.4, Auricolari Bluetooth, 45H</b>\n\n💰 Scende a <b>19,99 €</b> (era <s>129,99 €</s>)\n🔻 Sconto <b>85%</b> · 110,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HKMQHKXZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HPFL496K": {
+   "posted": "2026-12-14T16:11:41.559100+00:00",
+   "origin": "api",
+   "asin": "B0HPFL496K",
+   "price": 64.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Wfm2Rd7rL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 78,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n💣 <b>EVERCROSS K6 Monopattino Bambini 3 in 1 con Sedile e Maniglia di</b>\n\n💸 <b>64,99 €</b> <s>129,99 €</s>\n🔻 Sconto <b>50%</b> · 65,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0HPFL496K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D79DRWLN": {
+   "posted": "2026-12-14T16:11:41.559100+00:00",
+   "origin": "api",
+   "asin": "B0D79DRWLN",
+   "price": 81.92,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31h+ej1lHtL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 88,
+     "kind": "photo",
+     "text": "Questo vola via\n🔥 <b>Camper Runner K21 K201693, Scarpe da Ginnastica Donna</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>81,92 €</b> anziché <s>150,00 €</s>\n🔻 Sconto <b>45%</b> · 68,08 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D79DRWLN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FLQRB13X": {
+   "posted": "2026-12-14T16:11:41.559100+00:00",
+   "origin": "api",
+   "asin": "B0FLQRB13X",
+   "price": 21.89,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41WIViOTJML._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 85,
+     "kind": "photo",
+     "text": "Segnalazione del giorno\n🦷 <b>Vegavero Magnesio Bisglicinato 365 Capsule</b>\n\n💰 <b>A 21,89 €</b> invece di <s>32,99 €</s>\n📉 Risparmi 11,10 € (<b>-34%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FLQRB13X?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B00BXQTF8S": {
+   "posted": "2026-12-14T16:11:41.559100+00:00",
+   "origin": "api",
+   "asin": "B00BXQTF8S",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31g-Edcq1lL._SL500_.jpg",
    "msgs": [
     {
      "chat": "@theoffersclub_hub",
-     "id": 271,
+     "id": 272,
      "kind": "photo",
-     "text": "🚨 <b>Marsupio Stokke Limas, Glacier Green (OCS)</b>\n\n💸 Ora a <b>59,95 €</b>, prima <s>139,00 €</s>\n🤑 <b>-57%</b>, risparmi 79,05 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CS4GWL91?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "text": "🍳 <b>Severin Fornello Elettrico Doppio, 2 Fuochi, 2500 W, da Campeggio</b>\n\n🏷️ Ora a <b>29,99 €</b>, prima <s>69,99 €</s>\n🤑 <b>-57%</b>, risparmi 40,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B00BXQTF8S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -8110,10 +8183,6 @@
  },
  "last_price_refresh": "2026-12-14T13:32:37.936902+00:00",
  "kw_recent": [
-  "tagliacapelli",
-  "smart tv 55 pollici",
-  "pistola per verniciare",
-  "router wifi 6",
   "set pentole antiaderenti",
   "biberon",
   "powerbank",
@@ -8149,7 +8218,11 @@
   "livella laser",
   "copriprese bambini",
   "specchietto auto neonato",
-  "salviette umidificate bambini"
+  "salviette umidificate bambini",
+  "new balance 574",
+  "monopattino bambini",
+  "integratore magnesio",
+  "auricolari true wireless"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
@@ -8185,6 +8258,10 @@
   "profumo donna",
   "aspiratore nasale elettrico",
   "idropulitrice",
-  "marsupio neonato"
+  "marsupio neonato",
+  "sacchetti spazzatura",
+  "cric idraulico",
+  "avvitatore a batteria",
+  "fornetto elettrico"
  ]
 }
