@@ -339,7 +339,9 @@
   "amz:B075V1ZSLY": "2026-12-13T20:51:13.787603+00:00",
   "amz:B0B4JQS1Y9": "2026-12-13T21:34:09.869824+00:00",
   "amz:B0H1VBBDRG": "2026-12-13T21:34:09.869824+00:00",
-  "amz:B0DNSTW8XR": "2026-12-14T07:11:14.871251+00:00"
+  "amz:B0DNSTW8XR": "2026-12-14T07:11:14.871251+00:00",
+  "amz:B07DP514B7": "2026-12-14T07:33:53.277894+00:00",
+  "amz:B0GHPCGFQ1": "2026-12-14T07:33:53.277894+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6889,6 +6891,47 @@
      "id": 40,
      "kind": "photo",
      "text": "🪛 <b>WORKPRO Cassetta Organizzatrice con Maniglia, Doppio Cassetto &amp;</b>\n\n💶 Scende a <b>18,99 €</b> (era <s>26,99 €</s>)\n📉 <b>-30%</b> · risparmi 8,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DNSTW8XR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07DP514B7": {
+   "posted": "2026-12-14T07:33:53.277894+00:00",
+   "origin": "api",
+   "asin": "B07DP514B7",
+   "price": 24.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41wZqVSLiBL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 78,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n⌚ <b>Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Boxer Brief</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 24,80 €</b> invece di <s>44,90 €</s>\n🔻 Sconto <b>45%</b> · 20,10 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07DP514B7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 253,
+     "kind": "photo",
+     "text": "🔥 <b>Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Boxer Brief</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 24,80 €</b> invece di <s>44,90 €</s>\n🤑 <b>-45%</b>, risparmi 20,10 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07DP514B7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GHPCGFQ1": {
+   "posted": "2026-12-14T07:33:53.277894+00:00",
+   "origin": "api",
+   "asin": "B0GHPCGFQ1",
+   "price": 17.39,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41XiyQTfxQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 65,
+     "kind": "photo",
+     "text": "Questo merita\n🚂 <b>Get Trend Spongebob Squarepants Culotte Bambina 3-10 Anni</b>\n\n💶 <b>A 17,39 €</b> invece di <s>24,89 €</s>\n📉 <b>-30%</b> · risparmi 7,50 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GHPCGFQ1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
