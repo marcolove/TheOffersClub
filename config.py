@@ -338,51 +338,55 @@ NICHES = {
     },
     "bimbi": {
         "name": "Bimbi & Giocattoli",
-        "pinned_desc": "Pannolini e salviette, pappa, passeggini, seggiolini auto, baby monitor e giocattoli (LEGO, Playmobil, giochi da tavolo) in sconto, selezionati ogni giorno.",
+        "pinned_desc": "Tutto per neonati e bambini: pannolini, pappa e allattamento, passeggini, seggiolini auto, nanna, salute e sicurezza in casa, più qualche gioco educativo. In sconto, selezionati ogni giorno.",
         "color": "#c8cfe0",
         "logo": "bimbi",
-        "emoji": "🧸",
-        "emojis": ["🧸", "👶", "🍼", "🚼", "🎲", "🧩", "🎈", "🪀", "🚂", "🎨", "🧱", "⭐"],
+        "emoji": "👶",
+        "emojis": ["👶", "🍼", "🚼", "🧸", "🛁", "🧷", "🌙", "🚗", "🧴", "🩺", "⭐", "🧩"],
         "channel": "@theoffersclub_bimbi",
         "slug": "offerte-bimbi-giocattoli",
-        "seo_title": "Offerte bambini, neonati e giocattoli di oggi",
-        "seo_intro": "Pannolini, salviette, passeggini, seggiolini auto, baby monitor, LEGO, Playmobil e giochi da tavolo in sconto, selezionati ogni giorno.",
+        "seo_title": "Offerte neonati e bambini di oggi",
+        "seo_intro": "Pannolini, tiralatte, sterilizzatori, seggioloni, passeggini, seggiolini auto, baby monitor e prodotti per la sicurezza dei bambini in sconto, selezionati ogni giorno.",
         "amazon_search_index": "All",
         "min_price": 8,
         "min_saving": 2,                          # risparmio minimo in euro
-        "top_keywords": ["pannolini pampers", "pannolini huggies", "salviette umidificate bambini",
-                         "mutandine pannolino", "seggiolino auto isofix", "passeggino",
-                         "baby monitor", "lego", "playmobil", "barbie", "hot wheels pista",
-                         "giochi da tavolo"],
+        "top_keywords": ["pannolini pampers", "salviette umidificate bambini", "tiralatte elettrico",
+                         "sterilizzatore biberon", "seggiolone pappa", "seggiolino auto isofix",
+                         "passeggino leggero", "baby monitor", "termometro infrarossi bambini",
+                         "aspiratore nasale elettrico", "marsupio neonato", "cancelletto sicurezza"],
         "exclude_words": ["tettarelle", "adesivi per", "copertura per", "fodera per",
-                          "zanzariera per", "parasole per"],
+                          "zanzariera per", "parasole per", "beccucci", "filtri di ricambio"],
         "keywords": [
             # Pannolini e igiene (10)
-            "pannolini pampers", "pannolini huggies", "pannolini taglia 4", "pannolini taglia 5",
-            "mutandine pannolino", "salviette umidificate bambini", "crema cambio pannolino",
-            "bagnoschiuma bambini", "fasciatoio", "vaschetta bagnetto",
-            # Pappa e allattamento (8)
-            "biberon", "scaldabiberon", "sterilizzatore biberon", "tiralatte elettrico",
-            "cuscino allattamento", "seggiolone pappa", "piatti bambini", "borraccia bambini",
-            # Passeggio e auto (8)
-            "passeggino", "passeggino leggero", "trio passeggino", "seggiolino auto isofix",
+            "pannolini pampers", "pannolini huggies", "pannolini taglia 4", "mutandine pannolino",
+            "salviette umidificate bambini", "crema cambio pannolino", "bagnoschiuma bambini",
+            "fasciatoio", "vaschetta bagnetto", "cambio pannolino portatile",
+            # Salute (6)
+            "termometro infrarossi bambini", "aspiratore nasale elettrico", "umidificatore cameretta",
+            "aerosol bambini", "spazzolino elettrico bambini", "riduttore wc",
+            # Pappa e allattamento (10)
+            "tiralatte elettrico", "biberon anticolica", "scaldabiberon", "sterilizzatore biberon",
+            "cuscino allattamento", "seggiolone pappa", "robot cucina neonato",
+            "piatto ventosa bambini", "bavaglini silicone", "borraccia bambini",
+            # Passeggio e auto (9)
+            "passeggino leggero", "trio passeggino", "seggiolino auto isofix",
             "seggiolino auto gruppo 2 3", "marsupio neonato", "fascia porta bebè",
-            "zaino porta bambino",
-            # Nanna e sicurezza (8)
-            "baby monitor", "baby monitor video", "culla neonato", "lettino da viaggio",
-            "sacco nanna", "lampada notturna bambini", "cancelletto sicurezza",
-            "dispositivo antiabbandono",
-            # Giocattoli (26)
-            "lego", "lego technic", "lego city", "lego friends", "lego duplo", "playmobil",
-            "barbie", "hot wheels pista", "peluche", "giochi da tavolo", "puzzle bambini",
-            "gioco educativo montessori", "bicicletta senza pedali", "monopattino bambini",
-            "triciclo", "cucina giocattolo", "nerf", "macchina telecomandata",
-            "trenino in legno", "palestrina neonato", "box gioco bambini",
-            "costruzioni magnetiche", "tablet bambini", "pista macchinine",
-            "gioco interattivo", "bambola",
+            "borsa fasciatoio zaino", "dispositivo antiabbandono", "specchietto auto neonato",
+            # Nanna (8)
+            "baby monitor", "baby monitor video", "culla neonato", "lettino co-sleeping",
+            "sacco nanna", "lampada notturna bambini", "lettino da viaggio", "materasso lettino",
+            # Sicurezza in casa (4)
+            "cancelletto sicurezza", "paraspigoli", "copriprese bambini", "blocca ante cassetti",
+            # Crescita e scuola (5)
+            "vasino", "zaino scuola bambini", "porta merenda bambini", "orologio gps bambini",
+            "sgabello bagno bambini",
+            # Gioco e sviluppo (8)
+            "palestrina neonato", "gioco educativo montessori", "libri tattili neonato",
+            "lego duplo", "lego", "giochi da tavolo", "bicicletta senza pedali",
+            "monopattino bambini",
         ],
-        "ebay_queries": ["lego", "pannolini pampers", "passeggino", "seggiolino auto",
-                         "playmobil", "baby monitor"],
+        "ebay_queries": ["pannolini pampers", "passeggino", "seggiolino auto", "baby monitor",
+                         "tiralatte", "seggiolone"],
     },
 }
 # Parole nel titolo che fanno aggiungere l'avviso "batteria non inclusa"
