@@ -497,7 +497,14 @@
   "amz:B094GM3M2N": "2026-12-14T20:09:50.392798+00:00",
   "amz:B0C22T82XN": "2026-12-14T20:09:50.392798+00:00",
   "amz:B0D4CXWYFS": "2026-12-14T20:09:50.392798+00:00",
-  "amz:B08B4BYZB7": "2026-12-14T20:09:50.392798+00:00"
+  "amz:B08B4BYZB7": "2026-12-14T20:09:50.392798+00:00",
+  "amz:B01ET4MXGG": "2026-12-14T20:35:34.363141+00:00",
+  "amz:B0GF1WDV3V": "2026-12-14T20:35:34.363141+00:00",
+  "amz:B0013N474I": "2026-12-14T20:35:34.363141+00:00",
+  "amz:B01GU7RU8G": "2026-12-14T20:35:34.363141+00:00",
+  "amz:B0GKNYN9B3": "2026-12-14T20:35:34.363141+00:00",
+  "amz:B0HRKS9PYL": "2026-12-14T20:35:34.363141+00:00",
+  "amz:B0H2S9QLCF": "2026-12-14T20:35:34.363141+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4833,30 +4840,6 @@
      "id": 188,
      "kind": "photo",
      "text": "Offerta top di oggi\n🧥 <b>PUMA Sneakers Anzarun Lite Unisex, White-White, 44 EU</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>30,00 €</b> <s>59,95 €</s>\n📉 Risparmi 29,95 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07S9S9G5T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07S6NRVHW": {
-   "posted": "2026-12-13T12:35:10.838443+00:00",
-   "origin": "api",
-   "asin": "B07S6NRVHW",
-   "price": 30.95,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/2168IQFHHDL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 59,
-     "kind": "photo",
-     "text": "⚡ <b>PUMA Sneakers Anzarun Lite Unisex, Black-Black, 43 EU</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>30,95 €</b> anziché <s>59,95 €</s>\n📉 <b>-48%</b> · risparmi 29,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07S6NRVHW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 189,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n💣 <b>PUMA Sneakers Anzarun Lite Unisex, Black-Black, 43 EU</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>30,95 €</b> anziché <s>59,95 €</s>\n🤑 <b>-48%</b>, risparmi 29,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07S6NRVHW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -9265,6 +9248,125 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B01ET4MXGG": {
+   "posted": "2026-12-14T20:35:34.363141+00:00",
+   "origin": "api",
+   "asin": "B01ET4MXGG",
+   "price": 81.07,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/3177NHVMfQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 100,
+     "kind": "photo",
+     "text": "👕 <b>Helly Hansen Donna Rivestimento isolante W aden, Nero, XL</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>81,07 €</b>, prima <s>180,00 €</s>\n🔻 Sconto <b>55%</b> · 98,93 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B01ET4MXGG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GF1WDV3V": {
+   "posted": "2026-12-14T20:35:34.363141+00:00",
+   "origin": "api",
+   "asin": "B0GF1WDV3V",
+   "price": 99.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/415SHPbt-mL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 166,
+     "kind": "photo",
+     "text": "🏠 <b>Lefant M210P Robot Aspirapolvere Ultra Sottile 7,8cm Anti-Groviglio</b>\n\n💰 <b>99,99 €</b> anziché <s>199,99 €</s>\n🔻 Sconto <b>50%</b> · 100,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GF1WDV3V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0013N474I": {
+   "posted": "2026-12-14T20:35:34.363141+00:00",
+   "origin": "api",
+   "asin": "B0013N474I",
+   "price": 16.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41fQghTVnOL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 86,
+     "kind": "photo",
+     "text": "Non capita spesso\n🔥 <b>Logitech 960 Cuffie Cablate per Computer</b>\n\n💰 <b>16,90 €</b> anziché <s>29,99 €</s>\n🤑 <b>-44%</b>, risparmi 13,09 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0013N474I?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B01GU7RU8G": {
+   "posted": "2026-12-14T20:35:34.363141+00:00",
+   "origin": "api",
+   "asin": "B01GU7RU8G",
+   "price": 13.23,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41IjuvwhDAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 97,
+     "kind": "photo",
+     "text": "🌿 <b>Fortimel Advanced Powder, Sieroproteine, Proteine in Polvere</b>\n\n💶 Ora a <b>13,23 €</b>, prima <s>22,15 €</s>\n📉 <b>-40%</b> · risparmi 8,92 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B01GU7RU8G?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GKNYN9B3": {
+   "posted": "2026-12-14T20:35:34.363141+00:00",
+   "origin": "api",
+   "asin": "B0GKNYN9B3",
+   "price": 13.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51NwZvyDCNL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 87,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🛁 <b>Kikido Materassino Fasciatoio Portatile Neonato 40x60 cm - Natura</b>\n\n💶 Ora a <b>13,99 €</b>, prima <s>19,90 €</s>\n📉 <b>-30%</b> · risparmi 5,91 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GKNYN9B3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HRKS9PYL": {
+   "posted": "2026-12-14T20:35:34.363141+00:00",
+   "origin": "api",
+   "asin": "B0HRKS9PYL",
+   "price": 49.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41zGDxoadOL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 286,
+     "kind": "photo",
+     "text": "Non capita spesso\n😱 <b>Mini Rasoio Elettrico Uomo Portatile</b>\n\n🏷️ Ora a <b>49,99 €</b>, prima <s>129,99 €</s>\n🔻 Sconto <b>62%</b> · 80,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HRKS9PYL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H2S9QLCF": {
+   "posted": "2026-12-14T20:35:34.363141+00:00",
+   "origin": "api",
+   "asin": "B0H2S9QLCF",
+   "price": 229.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41tltJWz3CL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 287,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🚨 <b>Braun Serie 9 Sport Rasoio Elettrico Barba</b>\n\n💰 <b>A 229,00 €</b> invece di <s>599,99 €</s>\n📉 Risparmi 370,99 € (<b>-62%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0H2S9QLCF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -9277,14 +9379,6 @@
  },
  "last_price_refresh": "2026-12-14T19:33:06.360429+00:00",
  "kw_recent": [
-  "robot aspirapolvere",
-  "sterilizzatore biberon",
-  "makita trapano",
-  "caricatore usb c gan",
-  "vasino",
-  "mascara",
-  "drone",
-  "multicooker",
   "leggings sportivi donna",
   "soffiatore foglie",
   "robot cucina neonato",
@@ -9316,12 +9410,17 @@
   "macchina caffè automatica",
   "livella laser",
   "lampada notturna bambini",
-  "compressore"
+  "compressore",
+  "the north face giacca",
+  "microfono usb",
+  "proteine whey",
+  "ryobi one+ kit",
+  "cambio pannolino portatile",
+  "lavapavimenti",
+  "valigetta attrezzi",
+  "pistola per verniciare"
  ],
  "hub_kw_recent": [
-  "michael kors borsa",
-  "livella laser",
-  "proteine whey",
   "borraccia bambini",
   "pistola per verniciare",
   "ryobi one+ kit",
@@ -9358,6 +9457,9 @@
   "console",
   "baby monitor",
   "crema anticellulite",
-  "capsule lavatrice"
+  "capsule lavatrice",
+  "ugg stivali",
+  "rossetto",
+  "regolabarba"
  ]
 }
