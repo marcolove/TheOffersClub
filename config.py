@@ -14,8 +14,10 @@ SITE_INDEXABLE = False
 TELEGRAM_FOLDER_LINK = ""                    # es. "https://t.me/addlist/XXXX" (cartella con tutti i canali)
 WHATSAPP_CHANNEL_LINK = ""                   # es. "https://whatsapp.com/channel/XXXX" (facoltativo)
 # ------------------------------------------------------------------ Messaggio fissato del General
-HUB_DESCRIPTION = ("Qui trovi solo le offerte più forti di ogni categoria, con sconti dal 50% in su. "
-                   "Vuoi tutte le offerte di un tema? Iscriviti al canale che ti interessa.")
+# {hub} e {min} vengono sostituiti da HUB_MIN_DISCOUNT e MIN_DISCOUNT (si aggiornano da soli)
+HUB_DESCRIPTION = ("Qui trovi solo le offerte più forti di ogni categoria, con sconti dal {hub}% in su.\n"
+                   "Nei canali tematici trovi tutte le offerte del tema, con sconti dal {min}% in su: "
+                   "iscriviti a quelli che ti interessano.")
 SHOW_SITE_IN_PINNED = True                   # link al sito nei messaggi fissati (Hub e canali)
 # ------------------------------------------------------------------ Orari (ora italiana)
 # Il bot pubblica solo tra MIN_HOUR e MAX_HOUR compresi (es. 8 e 22 = dalle 8:00 alle 22:59).
@@ -32,11 +34,11 @@ OFFPEAK_POST_CHANCE = 0.4                    # fuori punta: probabilità di pubb
 TOP_KEYWORD_WEIGHT = 3
 # ------------------------------------------------------------------ Quantità e filtri
 # Con un giro ogni 30 minuti (cron-job.org) e 0-1 post per canale a giro:
-# circa 10-15 post al giorno per canale tematico; nel General solo quelli con sconto >= HUB_MIN_DISCOUNT.
+# circa 10-15 post al giorno per canale tematico; il General ha una ricerca sua (sconto >= HUB_MIN_DISCOUNT).
 MIN_POSTS_PER_NICHE_PER_RUN = 0              # post per canale a ogni giro: da...
 MAX_POSTS_PER_NICHE_PER_RUN = 1              # ...a (numero casuale)
 REPOST_AFTER_DAYS = 10                       # non ripubblicare lo stesso prodotto prima di N giorni
-MIN_DISCOUNT = 25                            # sconto minimo % nei canali tematici
+MIN_DISCOUNT = 30                            # sconto minimo % nei canali tematici
 MIN_SAVING_VALUE = 5                         # risparmio minimo in euro (-1 = disattivato); per nicchia: "min_saving"
 HUB_MIN_DISCOUNT = 50                        # sconto minimo % delle offerte del General (ricerca indipendente)
 HUB_POSTS_PER_RUN = 1                        # post massimi del General a giro (fuori punta)
@@ -72,7 +74,7 @@ PRICE_REFRESH_MAX_ASINS = 300                # 10 ASIN per richiesta: 300 = 30 r
 # le ricerche a caso tra tutte, quindi così ogni canale viene cercato con la stessa frequenza.
 # "post_note" (facoltativo) = riga aggiunta ai post del canale quando il prodotto non ha già una nota.
 HUB = {
-    "channel": "@theoffersclub_hub",         # canale General (offerte dal 25% in su)
+    "channel": "@theoffersclub_hub",         # canale General (offerte dal 50% in su)
     "name": "TheOffersClub – Le migliori offerte",
     "short": "TheOffersClub",                # nome breve per i bottoni del sito
     "color": "#c04dff",                      # colori del brand sul sito (viola e azzurro neon)
