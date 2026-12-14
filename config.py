@@ -14,7 +14,7 @@ SITE_INDEXABLE = False
 TELEGRAM_FOLDER_LINK = ""                    # es. "https://t.me/addlist/XXXX" (cartella con tutti i canali)
 WHATSAPP_CHANNEL_LINK = ""                   # es. "https://whatsapp.com/channel/XXXX" (facoltativo)
 # ------------------------------------------------------------------ Messaggio fissato del General
-HUB_DESCRIPTION = ("Qui trovi le offerte migliori di ogni categoria, con sconti dal 25% in su. "
+HUB_DESCRIPTION = ("Qui trovi solo le offerte più forti di ogni categoria, con sconti dal 50% in su. "
                    "Vuoi tutte le offerte di un tema? Iscriviti al canale che ti interessa.")
 SHOW_SITE_IN_PINNED = True                   # link al sito nei messaggi fissati (Hub e canali)
 # ------------------------------------------------------------------ Orari (ora italiana)
@@ -38,7 +38,10 @@ MAX_POSTS_PER_NICHE_PER_RUN = 1              # ...a (numero casuale)
 REPOST_AFTER_DAYS = 10                       # non ripubblicare lo stesso prodotto prima di N giorni
 MIN_DISCOUNT = 25                            # sconto minimo % nei canali tematici
 MIN_SAVING_VALUE = 5                         # risparmio minimo in euro (-1 = disattivato); per nicchia: "min_saving"
-HUB_MIN_DISCOUNT = 35                        # sconto minimo % per uscire anche nel General
+HUB_MIN_DISCOUNT = 50                        # sconto minimo % delle offerte del General (ricerca indipendente)
+HUB_POSTS_PER_RUN = 1                        # post massimi del General a giro (fuori punta)
+HUB_PEAK_POSTS = 2                           # post massimi del General a giro nelle ore di punta
+HUB_SEARCHES_PER_ROUND = 6                   # ricerche massime a giro per il General
 MIN_RATING = 4.0                             # valutazione minima Amazon (offerte automatiche)
 LAMPO_MIN_DISCOUNT = 60                      # non usato (canale Lampo chiuso)
 PRICE_MAX_AGE_HOURS = 24                     # il sito non mostra prezzi più vecchi di N ore (regola Amazon)
