@@ -429,7 +429,8 @@
   "amz:B0HPFL496K": "2026-12-14T16:11:41.559100+00:00",
   "amz:B0D79DRWLN": "2026-12-14T16:11:41.559100+00:00",
   "amz:B0FLQRB13X": "2026-12-14T16:11:41.559100+00:00",
-  "amz:B00BXQTF8S": "2026-12-14T16:11:41.559100+00:00"
+  "amz:B00BXQTF8S": "2026-12-14T16:11:41.559100+00:00",
+  "amz:B0HD6VJ36P": "2026-12-14T16:54:14.471137+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -7390,23 +7391,6 @@
     }
    ]
   },
-  "amz:B0C78KDYHP": {
-   "posted": "2026-12-14T11:53:43.567066+00:00",
-   "origin": "api",
-   "asin": "B0C78KDYHP",
-   "price": 21.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51iVbBQvBXL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 73,
-     "kind": "photo",
-     "text": "Per chi lo cercava\n🎈 <b>Huggies Extra Care, 66 Pannolini Taglia 4 (7-18 Kg), Pacco Scorta</b>\n\n🏷️ Ora a <b>21,99 €</b>, prima <s>31,99 €</s>\n🤑 <b>-31%</b>, risparmi 10,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0C78KDYHP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0FR99NS6S": {
    "posted": "2026-12-14T11:53:43.567066+00:00",
    "origin": "api",
@@ -8171,6 +8155,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0HD6VJ36P": {
+   "posted": "2026-12-14T16:54:14.471137+00:00",
+   "origin": "api",
+   "asin": "B0HD6VJ36P",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41wfOOvkIZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 89,
+     "kind": "photo",
+     "text": "🔥 <b>TENBST Portafoglio Uomo Slim</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 29,99 €</b> invece di <s>59,99 €</s>\n📉 <b>-50%</b> · risparmi 30,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HD6VJ36P?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8183,7 +8184,6 @@
  },
  "last_price_refresh": "2026-12-14T13:32:37.936902+00:00",
  "kw_recent": [
-  "set pentole antiaderenti",
   "biberon",
   "powerbank",
   "the north face giacca",
@@ -8222,7 +8222,8 @@
   "new balance 574",
   "monopattino bambini",
   "integratore magnesio",
-  "auricolari true wireless"
+  "auricolari true wireless",
+  "portafoglio uomo pelle"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
