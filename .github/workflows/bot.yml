@@ -46,6 +46,7 @@ jobs:
           AMAZON_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREDENTIAL_SECRET }}
           AMAZON_API_VERSION: ${{ secrets.AMAZON_API_VERSION }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          BITLY_TOKEN: ${{ secrets.BITLY_TOKEN }}
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           EBAY_CAMPAIGN_ID: ${{ secrets.EBAY_CAMPAIGN_ID }}
