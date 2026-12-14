@@ -423,7 +423,8 @@
   "amz:B0DNSV7JS6": "2026-12-14T13:50:58.187977+00:00",
   "amz:B0DJGCX6Q2": "2026-12-14T14:32:56.248908+00:00",
   "amz:B0CKJRQZNN": "2026-12-14T14:52:32.976492+00:00",
-  "amz:B0DN674Z1Z": "2026-12-14T15:34:17.575076+00:00"
+  "amz:B0DN674Z1Z": "2026-12-14T15:34:17.575076+00:00",
+  "amz:B0CS4GWL91": "2026-12-14T15:52:59.857012+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8080,6 +8081,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CS4GWL91": {
+   "posted": "2026-12-14T15:52:59.857012+00:00",
+   "origin": "api",
+   "asin": "B0CS4GWL91",
+   "price": 59.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31cZlI-M5mL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 271,
+     "kind": "photo",
+     "text": "🚨 <b>Marsupio Stokke Limas, Glacier Green (OCS)</b>\n\n💸 Ora a <b>59,95 €</b>, prima <s>139,00 €</s>\n🤑 <b>-57%</b>, risparmi 79,05 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CS4GWL91?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8092,9 +8110,6 @@
  },
  "last_price_refresh": "2026-12-14T13:32:37.936902+00:00",
  "kw_recent": [
-  "monitor gaming 144hz",
-  "pannolini taglia 4",
-  "makita avvitatore",
   "tagliacapelli",
   "smart tv 55 pollici",
   "pistola per verniciare",
@@ -8131,7 +8146,10 @@
   "cassetta attrezzi",
   "adidas superstar",
   "set chiavi a bussola",
-  "livella laser"
+  "livella laser",
+  "copriprese bambini",
+  "specchietto auto neonato",
+  "salviette umidificate bambini"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
@@ -8165,6 +8183,8 @@
   "pistola per verniciare",
   "ryobi one+ kit",
   "profumo donna",
-  "aspiratore nasale elettrico"
+  "aspiratore nasale elettrico",
+  "idropulitrice",
+  "marsupio neonato"
  ]
 }
