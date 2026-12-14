@@ -342,7 +342,9 @@
   "amz:B0DNSTW8XR": "2026-12-14T07:11:14.871251+00:00",
   "amz:B07DP514B7": "2026-12-14T07:33:53.277894+00:00",
   "amz:B0GHPCGFQ1": "2026-12-14T07:33:53.277894+00:00",
-  "amz:B00DOQF5D4": "2026-12-14T07:55:13.879771+00:00"
+  "amz:B00DOQF5D4": "2026-12-14T07:55:13.879771+00:00",
+  "amz:B0FPXFDFV8": "2026-12-14T08:08:34.665141+00:00",
+  "amz:B0CCZ1QNKG": "2026-12-14T08:08:34.665141+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6902,6 +6904,47 @@
      "id": 66,
      "kind": "photo",
      "text": "Segnalazione del giorno\n🍼 <b>Foppapedretti Materasso per bambini Climatic, Antiacaro</b>\n\n💸 <b>69,99 €</b> anziché <s>99,00 €</s>\n📉 Risparmi 29,01 € (<b>-29%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B00DOQF5D4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FPXFDFV8": {
+   "posted": "2026-12-14T08:08:34.665141+00:00",
+   "origin": "api",
+   "asin": "B0FPXFDFV8",
+   "price": 50.6,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/411bv4++bhL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 67,
+     "kind": "photo",
+     "text": "🔥 <b>LEGO Editions Casco di Charles Leclerc Scuderia Ferrari HP 43014</b>\n\n🏷️ <b>50,60 €</b> anziché <s>89,99 €</s>\n📉 Risparmi 39,39 € (<b>-44%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FPXFDFV8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    },
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 254,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n⚡ <b>LEGO Editions Casco di Charles Leclerc Scuderia Ferrari HP 43014</b>\n\n💸 <b>50,60 €</b> anziché <s>89,99 €</s>\n🤑 <b>-44%</b>, risparmi 39,39 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FPXFDFV8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CCZ1QNKG": {
+   "posted": "2026-12-14T08:08:34.665141+00:00",
+   "origin": "api",
+   "asin": "B0CCZ1QNKG",
+   "price": 14.1,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31GERZzuLjL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 143,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n🍳 <b>Papernet Simplify, 6 Rotoli di Carta Igienica a 2 Veli</b>\n\n🏷️ Scende a <b>14,10 €</b> (era <s>19,00 €</s>)\n📉 Risparmi 4,90 € (<b>-26%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CCZ1QNKG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
