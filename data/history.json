@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0DJGCX6Q2",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0DJGCX6Q2",
+  "niche": "tech",
+  "title": "Amazon Fire TV Stick HD (ultimo modello), TV gratuita e in diretta, telecomando vocale Alexa, alimentazione tramite TV, configurazione semplice, trova serie TV più velocemente con Alexa+",
+  "url": "https://www.amazon.it/dp/B0DJGCX6Q2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
+  "price": 25.99,
+  "old_price": 64.99,
+  "discount": 60,
+  "note": "",
+  "brand": "Amazon",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0DJGCX6Q2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "14/12",
+  "seen": "2026-12-14T14:32:56.248908+00:00"
+ },
+ {
   "key": "amz:B0DNSV7JS6",
   "source": "amazon",
   "origin": "api",
@@ -46,15 +65,16 @@
   "title": "Sony ULT FIELD 5 Speaker Bluetooth portatile wireless | Speaker Bluetooth, 2 modalità bassi, batteria 25 ore, IP67 impermeabile e antipolvere, luce 360° – Nero",
   "url": "https://www.amazon.it/dp/B0DZ76ZRJ4?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31Y4GA9X1tL._SL500_.jpg",
-  "price": 159.0,
-  "old_price": 299.0,
-  "discount": 47,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Sony",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DZ76ZRJ4?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "14/12",
-  "seen": "2026-12-14T13:32:37.936902+00:00"
+  "seen": "2026-12-14T13:32:37.936902+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DT4R8CKY",
@@ -732,15 +752,16 @@
   "title": "Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Liquid Cotton con Chiusura con Bottoni, Beige (Mulberry Haze Heather), S",
   "url": "https://www.amazon.it/dp/B0F4KJDWXG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31fOiNKgx6L._SL500_.jpg",
-  "price": 30.09,
-  "old_price": 89.9,
-  "discount": 67,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Tommy Hilfiger",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0F4KJDWXG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "14/12",
-  "seen": "2026-12-14T11:53:43.567066+00:00"
+  "seen": "2026-12-14T11:53:43.567066+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FFT4R651",
