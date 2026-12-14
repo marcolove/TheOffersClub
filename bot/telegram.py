@@ -406,6 +406,10 @@ def format_hub_pinned(site_url):
     lines = [f"📌 <b>Benvenuto in {e(config.BRAND)}!</b>"]
     desc = getattr(config, "HUB_DESCRIPTION", "")
     if desc:
+        try:
+            desc = desc.format(hub=config.HUB_MIN_DISCOUNT, min=config.MIN_DISCOUNT)
+        except (KeyError, IndexError, ValueError):
+            pass
         lines += ["", e(desc)]
     lines += ["", "Scegli i canali che ti interessano 👇", ""]
     for n in config.NICHES.values():
@@ -427,6 +431,10 @@ def format_niche_pinned(niche, site_url):
     lines = [f"📌 <b>{niche['emoji']} {e(niche['name'])} · {e(config.BRAND)}</b>"]
     desc = niche.get("pinned_desc") or niche.get("seo_intro", "")
     if desc:
+        try:
+            desc = desc.format(hub=config.HUB_MIN_DISCOUNT, min=config.MIN_DISCOUNT)
+        except (KeyError, IndexError, ValueError):
+            pass
         lines += ["", e(desc)]
     lines += ["", f"✅ Solo offerte con almeno il {config.MIN_DISCOUNT}% di sconto, selezionate ogni giorno."]
     lines += ["", "🔔 Attiva le notifiche per non perdere le offerte migliori."]
