@@ -3117,15 +3117,16 @@
   "title": "adidas Uomo Ultimashow 2.0 Shoes, Core Black/Carbon/Core Black, 45 1/3 EU",
   "url": "https://www.amazon.it/dp/B0CYTC4VY8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31XVu6D7ZXL._SL500_.jpg",
-  "price": 36.0,
-  "old_price": 60.0,
-  "discount": 40,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "adidas",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CYTC4VY8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
-  "seen": "2026-12-13T17:07:32.688772+00:00"
+  "seen": "2026-12-13T17:07:32.688772+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0CDCPL4Y2",
