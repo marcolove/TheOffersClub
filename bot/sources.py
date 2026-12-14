@@ -346,6 +346,47 @@ def from_amazon_api(tag, wanted=None, skip_keys=None, accept=None, state=None):
     return offers
 
 
+def from_amazon_hub(tag, wanted=1, skip_keys=None, accept=None, state=None):
+    """Ricerca INDIPENDENTE per il General: parole chiave di tutte le nicchie (top_keywords con
+    più peso), solo prodotti con sconto >= HUB_MIN_DISCOUNT (filtro chiesto ad Amazon).
+    Ogni offerta mantiene la nicchia della parola chiave (serve per prezzo minimo, risparmio
+    e rimando al canale tematico). Si ferma appena trova 'wanted' offerte utili."""
+    api = _api(tag)
+    if not api or wanted <= 0:
+        return []
+    skip_keys = set(skip_keys or ())
+    accept = accept or (lambda o: True)
+    budget = max(1, getattr(config, "HUB_SEARCHES_PER_ROUND", 6))
+    max_page = max(1, getattr(config, "AMAZON_MAX_PAGE", 3))
+    memory = getattr(config, "AMAZON_KEYWORD_MEMORY", 40)
+    recent = list((state or {}).get("hub_kw_recent", []))
+    flt = _filters(getattr(config, "HUB_MIN_DISCOUNT", 50))
+    niches = list(config.NICHES)
+    offers, good_n, used = [], 0, 0
+    while used < budget and good_n < wanted:
+        nid = random.choice(niches)
+        kw = _pick_keyword(nid, avoid=set(recent))
+        if not kw:
+            break
+        page = random.randint(1, max_page)
+        found, idx = _run_search(api, nid, kw, page, flt, tag)
+        used += 1
+        if not found and page > 1 and used < budget:
+            page = 1
+            found, idx = _run_search(api, nid, kw, page, flt, tag)
+            used += 1
+        good = [o for o in found if o["key"] not in skip_keys and accept(o)]
+        print(f"[hub] {nid}/{kw} [{idx}] p{page}: {len(found)} prodotti, {len(good)} utili")
+        offers += good
+        skip_keys.update(o["key"] for o in good)
+        good_n += len(good)
+        recent.append(kw)
+    if state is not None:
+        state["hub_kw_recent"] = recent[-memory:]
+    print(f"[hub] {used} ricerche, {good_n} offerte utili (sconto minimo {flt.get('min_saving_percent')}%)")
+    return offers
+
+
 def amazon_offer_details(asins, tag):
     """Dati aggiornati dei prodotti: {asin: {"price", "old_price", "discount", "title", "image",
     "url"}} oppure {asin: None} se non più disponibile. Gli ASIN non controllati (errore,

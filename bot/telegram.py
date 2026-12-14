@@ -1,8 +1,11 @@
 """Invio e modifica dei messaggi nei canali Telegram tramite Bot API."""
 import html
 import json
+import os
 import random
 import time
+
+from pathlib import Path
 
 import requests
 
@@ -219,7 +222,7 @@ HUB_PROMO_LINES = [
     ("🗂️ Tutte le categorie in un posto solo: {a}", "apri l'Hub"),
 ]
 
-# Riga del link: il testo è sempre "Apri su Amazon" (o eBay) e il link è nascosto dietro.
+# Riga del link: amzn.to visibile (con BITLY_TOKEN) oppure "Apri su Amazon" con link nascosto.
 # Cambia solo l'emoji davanti.
 LINK_EMOJIS = ["👉", "🛒", "🔎", "🛍️"]
 
@@ -243,8 +246,72 @@ def short_title(t, n=70):
     return cut[:cut.rfind(" ")].strip() if " " in cut else cut
 
 
+# ------------------------------------------------------------------ Link corti amzn.to (Bitly)
+# Bitly accorcia i link Amazon in automatico con il dominio ufficiale amzn.to.
+# Il link dell'API resta INTATTO: amzn.to rimanda esattamente a quello.
+# Serve il secret BITLY_TOKEN; senza token (o se Bitly non risponde) si usa "Apri su Amazon".
+BITLY_TOKEN = os.environ.get("BITLY_TOKEN", "").strip()
+SHORT_FILE = Path(__file__).resolve().parent.parent / "data" / "shortlinks.json"
+SHORT_MAX = 3000                       # link ricordati al massimo (i più vecchi vengono tolti)
+_short_cache = None
+_bitly_off = False                     # dopo un errore di quota/token non riprova in questo giro
+
+
+def _load_short():
+    global _short_cache
+    if _short_cache is None:
+        try:
+            _short_cache = json.loads(SHORT_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            _short_cache = {}
+    return _short_cache
+
+
+def _save_short():
+    try:
+        items = list(_short_cache.items())[-SHORT_MAX:]
+        SHORT_FILE.write_text(json.dumps(dict(items), ensure_ascii=False, indent=0), encoding="utf-8")
+    except Exception as e:
+        print(f"  [bitly] salvataggio non riuscito: {e}")
+
+
+def amzn_short(url):
+    """Link amzn.to per un link Amazon (stesso link = stesso amzn.to, nessun link Bitly sprecato).
+    Restituisce "" se non disponibile."""
+    global _bitly_off
+    if not BITLY_TOKEN or _bitly_off or "amazon." not in url:
+        return ""
+    cache = _load_short()
+    if url in cache:
+        return cache[url]
+    try:
+        r = requests.post("https://api-ssl.bitly.com/v4/shorten", timeout=15,
+                          headers={"Authorization": f"Bearer {BITLY_TOKEN}"},
+                          json={"long_url": url})
+        j = r.json()
+    except Exception as e:
+        print(f"  [bitly] {e}")
+        return ""
+    link = j.get("link", "") if r.status_code in (200, 201) else ""
+    if not link:
+        print(f"  [bitly] errore {r.status_code}: {j.get('message') or j.get('description') or j}")
+        if r.status_code in (401, 403, 429):           # token errato o quota mensile finita
+            _bitly_off = True
+        return ""
+    if "amzn.to" not in link:                         # auto-branding non applicato: non usarlo
+        print(f"  [bitly] link non amzn.to ({link}): uso Apri su Amazon")
+        return ""
+    cache[url] = link
+    _save_short()
+    return link
+
+
 def link_line(o):
-    """'👉 Apri su Amazon' cliccabile: nel post non si vede l'indirizzo del link."""
+    """Amazon: link amzn.to visibile (si apre direttamente l'app). Se non disponibile, o per
+    eBay: "Apri su ..." cliccabile con il link completo nascosto."""
+    short = amzn_short(o["url"]) if o.get("source") != "ebay" else ""
+    if short:
+        return f"{_pick(LINK_EMOJIS)} {html.escape(short, quote=False)}"
     store = "eBay" if o.get("source") == "ebay" else "Amazon"
     return f'{_pick(LINK_EMOJIS)} <a href="{html.escape(o["url"], quote=True)}">Apri su {store}</a>'
 
@@ -262,7 +329,7 @@ def hub_promo():
 
 def format_offer(o, niche, for_hub=False):
     """Stesso formato per tutte le fonti (CSV, API Amazon, eBay).
-    for_hub=True: copia inoltrata sull'Hub (o sul canale Lampo)."""
+    for_hub=True: post del General (o del canale Lampo), con rimando al canale tematico."""
     e = lambda x: html.escape(x, quote=False)   # gli apostrofi restano apostrofi
     title = short_title(o["title"])
     d = o.get("discount") or 0
@@ -307,10 +374,10 @@ def format_offer(o, niche, for_hub=False):
 
 
 def expired_text(text, label):
-    """Inserisce la riga di scadenza subito sotto "Apri su ...", prima del resto."""
+    """Inserisce la riga di scadenza subito sotto la riga del link, prima del resto."""
     lines = text.split("\n")
     for i, ln in enumerate(lines):
-        if "Apri su " in ln and "<a href" in ln:
+        if ("Apri su " in ln and "<a href" in ln) or "amzn.to/" in ln:
             return "\n".join(lines[:i + 1] + ["", label] + lines[i + 1:])
     if len(lines) >= 2 and lines[-2] == "":                     # post vecchio formato: prima del footer
         return "\n".join(lines[:-2] + ["", label] + lines[-2:])

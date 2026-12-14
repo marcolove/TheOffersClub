@@ -219,6 +219,47 @@ def check_expired(tg, state, history, tag, now):
         print(f"Offerte segnate come scadute: {done}")
 
 
+def hub_limit(h):
+    """Post del General in questo giro (indipendente dai canali tematici)."""
+    if h in PEAK_HOURS:
+        return getattr(config, "HUB_PEAK_POSTS", 2)
+    if random.random() >= OFFPEAK_POST_CHANCE:
+        return 0
+    return getattr(config, "HUB_POSTS_PER_RUN", 1)
+
+
+def post_hub(tg, state, history, tag, now, h, seen_now):
+    """General: ricerca propria, solo sconti >= HUB_MIN_DISCOUNT, nessun prodotto già uscito
+    (in un canale tematico o nel General) negli ultimi REPOST_AFTER_DAYS giorni."""
+    n = hub_limit(h)
+    if not n:
+        print("[hub] giro di pausa")
+        return
+    hub_min = config.HUB_MIN_DISCOUNT
+    accept = lambda o: ((o.get("discount") or 0) >= hub_min and good_enough(o) and is_real_product(o))
+    found = sources.from_amazon_hub(tag, n, set(state["posted"]) | seen_now, accept, state)
+    found.sort(key=lambda o: o.get("discount") or 0, reverse=True)
+    done = 0
+    for o in found:
+        if done >= n:
+            break
+        if o["key"] in state["posted"] or o["key"] in seen_now:
+            continue
+        niche = config.NICHES[o["niche"]]
+        if niche.get("post_note") and not o.get("note"):
+            o["note"] = niche["post_note"]
+        res, text, mk = send(tg, config.HUB["channel"], o, niche, tag, for_hub=True)
+        if not res:
+            continue
+        track(state, o, res, config.HUB["channel"], text, mk, now, new=True)
+        seen_now.add(o["key"])
+        state["posted"][o["key"]] = now.isoformat()   # non uscirà nei canali tematici per N giorni
+        o["seen"] = now.isoformat()
+        history.insert(0, o)
+        done += 1
+    print(f"[hub] pubblicate: {done}")
+
+
 def main():
     dry = "--dry-run" in sys.argv
     site_only = "--site-only" in sys.argv
@@ -252,7 +293,10 @@ def main():
                 print(f"Ora italiana {h}: giro di pausa (fuori punta), niente post")
                 found = []                               # nessuna ricerca: si risparmiano richieste API
             else:
-                found = sources.collect_all(tag)
+                found = sources.collect_all(
+                    tag, wanted={n: k for n, k in limit.items() if k},
+                    skip_keys=set(state["posted"]),
+                    accept=lambda o: good_enough(o) and is_real_product(o), state=state)
             offers = [o for o in found if good_enough(o) and is_real_product(o)]
             skipped = len([o for o in found if good_enough(o)]) - len(offers)
             if skipped:
@@ -281,13 +325,12 @@ def main():
                 o["seen"] = now.isoformat()
                 history.insert(0, o)
                 d = o.get("discount") or 0
-                if d >= config.HUB_MIN_DISCOUNT:
-                    res, text, mk = send(tg, config.HUB["channel"], o, niche, tag, for_hub=True)
-                    track(state, o, res, config.HUB["channel"], text, mk, now)
+                # il General NON ripubblica più i canali tematici: ha una sua ricerca (sotto)
                 if config.LAMPO.get("enabled") and d >= config.LAMPO_MIN_DISCOUNT:
                     res, text, mk = send(tg, config.LAMPO["channel"], o, niche, tag, for_hub=True)
                     track(state, o, res, config.LAMPO["channel"], text, mk, now)
             print(f"Pubblicate: {count}")
+            post_hub(tg, state, history, tag, now, h, seen_now)
         # 3) messaggi fissati: Hub + un messaggio in ogni canale tematico.
         #    Vengono solo MODIFICATI (mai ripubblicati) quando cambiano nomi, canali o testi.
         state["hub_pin_id"] = tg.upsert_pinned(config.HUB["channel"], format_hub_pinned(site_url),
