@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0DT4R8CKY",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0DT4R8CKY",
+  "niche": "tech",
+  "title": "Lowepro ProTactic TLZ 70 Pro AW III Toploader Camera Bag, Camera Case for DSLR, Mirrorless, Vol.5L Dim: 30.5x14x16cm, for Cameras w/Lens attached, Modular Shoulder Bag, for Photographer/Videographer",
+  "url": "https://www.amazon.it/dp/B0DT4R8CKY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41H8fH2RqkL._SL500_.jpg",
+  "price": 52.0,
+  "old_price": 109.99,
+  "discount": 53,
+  "note": "",
+  "brand": "Lowepro",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0DT4R8CKY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "14/12",
+  "seen": "2026-12-14T13:08:23.865372+00:00"
+ },
+ {
   "key": "amz:B09WRRB1YR",
   "source": "amazon",
   "origin": "api",
