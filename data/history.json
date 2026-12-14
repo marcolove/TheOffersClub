@@ -3150,15 +3150,16 @@
   "title": "medicube Sunscreen No Cast Just Dew PDRN Hydrating UV Sun Serum | Protezione Solare SPF 50 ad Assorbimento Rapido, Idratante & Rinfrescante, PDRN, Pantenolo e Centella, Skincare Coreana",
   "url": "https://www.amazon.it/dp/B0GQ2Q4QYP?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31HFNLG3ejL._SL500_.jpg",
-  "price": 13.9,
-  "old_price": 20.79,
-  "discount": 33,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "medicube",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0GQ2Q4QYP?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
-  "seen": "2026-12-13T12:53:57.675596+00:00"
+  "seen": "2026-12-13T12:53:57.675596+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0CWLSBYZG",
@@ -3169,15 +3170,16 @@
   "title": "Relaxdays Portarotolo da Parete in Cucina, Porta Rotolone di Carta Assorbente per la Casa, 3x31x9 cm, in Bambù, Naturale",
   "url": "https://www.amazon.it/dp/B0CWLSBYZG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31IWBMhNs6L._SL500_.jpg",
-  "price": 16.48,
-  "old_price": 29.99,
-  "discount": 45,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Relaxdays",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CWLSBYZG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
-  "seen": "2026-12-13T12:53:57.675596+00:00"
+  "seen": "2026-12-13T12:53:57.675596+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B08XMRVJSD",
@@ -3188,15 +3190,16 @@
   "title": "Rilastil Sun System Stick Transparente SPF50+ Protezione Solare Viso, 8.5ml",
   "url": "https://www.amazon.it/dp/B08XMRVJSD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/21y9WX+GLFL._SL500_.jpg",
-  "price": 9.39,
-  "old_price": 18.9,
-  "discount": 50,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Rilastil",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B08XMRVJSD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
-  "seen": "2026-12-13T12:53:57.675596+00:00"
+  "seen": "2026-12-13T12:53:57.675596+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HMHT4N68",
