@@ -350,7 +350,9 @@
   "amz:B0BFJGHTT3": "2026-12-14T09:31:51.507617+00:00",
   "amz:B0H94XJ1YY": "2026-12-14T09:31:51.507617+00:00",
   "amz:B00IHMX1GS": "2026-12-14T09:55:27.807904+00:00",
-  "amz:B0HMQPWS9M": "2026-12-14T09:55:27.807904+00:00"
+  "amz:B0HMQPWS9M": "2026-12-14T09:55:27.807904+00:00",
+  "amz:B0DSCJ49Y9": "2026-12-14T10:34:12.505813+00:00",
+  "amz:B000Y8ZGCA": "2026-12-14T10:34:12.505813+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6967,6 +6969,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DSCJ49Y9": {
+   "posted": "2026-12-14T10:34:12.505813+00:00",
+   "origin": "api",
+   "asin": "B0DSCJ49Y9",
+   "price": 16.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51NjSclExDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 68,
+     "kind": "photo",
+     "text": "Questo vola via\n⚡ <b>BITZEE, Harry Potter, Il Tuo Amico Digitale e Interattivo, 20 Maghi</b>\n\n💸 <b>16,80 €</b> <s>39,99 €</s>\n🤑 <b>-58%</b>, risparmi 23,19 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DSCJ49Y9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B000Y8ZGCA": {
+   "posted": "2026-12-14T10:34:12.505813+00:00",
+   "origin": "api",
+   "asin": "B000Y8ZGCA",
+   "price": 80.44,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31OhJKCIheL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 41,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔧 <b>STANLEY 1-92-978 Vasca Porta Utensili con Ruote, 109 L</b>\n\n💰 Ora a <b>80,44 €</b>, prima <s>158,00 €</s>\n🔻 Sconto <b>49%</b> · 77,56 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B000Y8ZGCA?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6985,7 +7021,9 @@
   "compressore",
   "mascara",
   "valigetta attrezzi",
-  "tassellatore"
+  "tassellatore",
+  "carrello porta attrezzi",
+  "lego city"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
