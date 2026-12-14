@@ -430,7 +430,11 @@
   "amz:B0D79DRWLN": "2026-12-14T16:11:41.559100+00:00",
   "amz:B0FLQRB13X": "2026-12-14T16:11:41.559100+00:00",
   "amz:B00BXQTF8S": "2026-12-14T16:11:41.559100+00:00",
-  "amz:B0HD6VJ36P": "2026-12-14T16:54:14.471137+00:00"
+  "amz:B0HD6VJ36P": "2026-12-14T16:54:14.471137+00:00",
+  "amz:B0HTJ9F2XP": "2026-12-14T17:55:44.427099+00:00",
+  "amz:B0H34MJSJR": "2026-12-14T17:55:44.427099+00:00",
+  "amz:B09PHTWN6B": "2026-12-14T17:55:44.427099+00:00",
+  "amz:B0DK3V196X": "2026-12-14T17:55:44.427099+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3624,30 +3628,6 @@
      "id": 147,
      "kind": "photo",
      "text": "🤑 <b>Sony ULT FIELD 1 Speaker Bluetooth portatile wireless</b>\n\n💶 <b>59,99 €</b> anziché <s>139,00 €</s>\n📉 <b>-57%</b> · risparmi 79,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CX1WXP8M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0G4SL2Y8H": {
-   "posted": "2026-12-12T20:34:07.761415+00:00",
-   "origin": "api",
-   "asin": "B0G4SL2Y8H",
-   "price": 68.09,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/3176ZA0vH-L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 43,
-     "kind": "photo",
-     "text": "🔥 <b>GUESS KARNILLA LOGO GFRIEND SATHEL</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 68,09 €</b> invece di <s>145,00 €</s>\n🔻 Sconto <b>53%</b> · 76,91 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0G4SL2Y8H?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 148,
-     "kind": "photo",
-     "text": "😱 <b>GUESS KARNILLA LOGO GFRIEND SATHEL</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>68,09 €</b> (era <s>145,00 €</s>)\n📉 Risparmi 76,91 € (<b>-53%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0G4SL2Y8H?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
@@ -8107,6 +8087,74 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0HTJ9F2XP": {
+   "posted": "2026-12-14T17:55:44.427099+00:00",
+   "origin": "api",
+   "asin": "B0HTJ9F2XP",
+   "price": 799.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51kaITXneeL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 76,
+     "kind": "photo",
+     "text": "💣 <b>MITUNTUN Computer portatile Gaming 15,6\" Laptop, R7 6800H, 24GB RAM</b>\n\n💰 Scende a <b>799,99 €</b> (era <s>2.762,06 €</s>)\n🤑 <b>-71%</b>, risparmi 1.962,07 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HTJ9F2XP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H34MJSJR": {
+   "posted": "2026-12-14T17:55:44.427099+00:00",
+   "origin": "api",
+   "asin": "B0H34MJSJR",
+   "price": 35.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31VUvkjK-iL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 86,
+     "kind": "photo",
+     "text": "🔥 <b>BaByliss Midnight Shine Piastra per Capelli</b>\n\n🏷️ Scende a <b>35,90 €</b> (era <s>69,90 €</s>)\n📉 Risparmi 34,00 € (<b>-49%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0H34MJSJR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09PHTWN6B": {
+   "posted": "2026-12-14T17:55:44.427099+00:00",
+   "origin": "api",
+   "asin": "B09PHTWN6B",
+   "price": 17.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41TsC9UwfpL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 51,
+     "kind": "photo",
+     "text": "Scelto per voi\n🔧 <b>Amazon Basics by SKIL avvitatore elettrico da 3,6V (4V max)</b>\n\n💸 <b>A 17,95 €</b> invece di <s>25,64 €</s>\n📉 Risparmi 7,69 € (<b>-30%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09PHTWN6B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DK3V196X": {
+   "posted": "2026-12-14T17:55:44.427099+00:00",
+   "origin": "api",
+   "asin": "B0DK3V196X",
+   "price": 6.6,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51A8EP8kIpL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 273,
+     "kind": "photo",
+     "text": "🔥 <b>Rimmel London Mascara ScandalEyes Volume on Demand</b>\n\n🏷️ <b>6,60 €</b> anziché <s>16,00 €</s>\n📉 <b>-59%</b> · risparmi 9,40 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DK3V196X?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8119,10 +8167,6 @@
  },
  "last_price_refresh": "2026-12-14T13:32:37.936902+00:00",
  "kw_recent": [
-  "biberon",
-  "powerbank",
-  "the north face giacca",
-  "saldatrice inverter",
   "deodorante donna",
   "trapano avvitatore",
   "aspiratore solidi liquidi",
@@ -8158,10 +8202,13 @@
   "monopattino bambini",
   "integratore magnesio",
   "auricolari true wireless",
-  "portafoglio uomo pelle"
+  "portafoglio uomo pelle",
+  "laptop gaming",
+  "mascara",
+  "makita avvitatore",
+  "piastra capelli"
  ],
  "hub_kw_recent": [
-  "calvin klein boxer",
   "detersivo lavatrice",
   "seggiolino auto gruppo 2 3",
   "playmobil",
@@ -8198,6 +8245,9 @@
   "sacchetti spazzatura",
   "cric idraulico",
   "avvitatore a batteria",
-  "fornetto elettrico"
+  "fornetto elettrico",
+  "ebook reader",
+  "smart tv 55 pollici",
+  "mascara"
  ]
 }
