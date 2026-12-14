@@ -348,7 +348,9 @@
   "amz:B0C2S2J7JP": "2026-12-14T08:22:49.074365+00:00",
   "amz:B0FGJQVTL7": "2026-12-14T08:33:05.196222+00:00",
   "amz:B0BFJGHTT3": "2026-12-14T09:31:51.507617+00:00",
-  "amz:B0H94XJ1YY": "2026-12-14T09:31:51.507617+00:00"
+  "amz:B0H94XJ1YY": "2026-12-14T09:31:51.507617+00:00",
+  "amz:B00IHMX1GS": "2026-12-14T09:55:27.807904+00:00",
+  "amz:B0HMQPWS9M": "2026-12-14T09:55:27.807904+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6931,6 +6933,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B00IHMX1GS": {
+   "posted": "2026-12-14T09:55:27.807904+00:00",
+   "origin": "api",
+   "asin": "B00IHMX1GS",
+   "price": 9.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31ANv7p2OtL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 74,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n⚡ <b>Pupa Mascara Vamp! (Colore Extra Black)</b>\n\n💶 Scende a <b>9,90 €</b> (era <s>19,00 €</s>)\n📉 <b>-48%</b> · risparmi 9,10 €\n\n🛍️ https://amzn.to/4fy9LlE\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HMQPWS9M": {
+   "posted": "2026-12-14T09:55:27.807904+00:00",
+   "origin": "api",
+   "asin": "B0HMQPWS9M",
+   "price": 27.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41qxGMcxvtL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 256,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🚨 <b>HappyGoo Asciugacapelli, 1500 W, motore AC, ad asciugatura rapida</b>\n\n💸 <b>27,99 €</b> anziché <s>99,99 €</s>\n🔻 Sconto <b>72%</b> · 72,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HMQPWS9M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6945,13 +6981,19 @@
  "kw_recent": [
   "echo dot",
   "capsule lavatrice",
-  "samsonite trolley"
+  "samsonite trolley",
+  "compressore",
+  "mascara",
+  "valigetta attrezzi",
+  "tassellatore"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
   "detersivo lavatrice",
   "seggiolino auto gruppo 2 3",
   "playmobil",
-  "compressore auto"
+  "compressore auto",
+  "fasciatoio",
+  "asciugacapelli"
  ]
 }
