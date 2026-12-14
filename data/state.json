@@ -373,7 +373,17 @@
   "amz:B0H6BCX3JN": "2026-12-14T11:36:07.915602+00:00",
   "amz:B0HQJ8DMB8": "2026-12-14T11:36:07.915602+00:00",
   "amz:B0HK7Y86QC": "2026-12-14T11:36:07.915602+00:00",
-  "amz:B0HM79Y7VG": "2026-12-14T11:36:07.915602+00:00"
+  "amz:B0HM79Y7VG": "2026-12-14T11:36:07.915602+00:00",
+  "amz:B01MCRETAR": "2026-12-14T11:53:43.567066+00:00",
+  "amz:B0DH4YCV7J": "2026-12-14T11:53:43.567066+00:00",
+  "amz:B0GLP9ZQ2P": "2026-12-14T11:53:43.567066+00:00",
+  "amz:B0F6T63L9F": "2026-12-14T11:53:43.567066+00:00",
+  "amz:B01MDO45HY": "2026-12-14T11:53:43.567066+00:00",
+  "amz:B0C78KDYHP": "2026-12-14T11:53:43.567066+00:00",
+  "amz:B0FR99NS6S": "2026-12-14T11:53:43.567066+00:00",
+  "amz:B0FFT4R651": "2026-12-14T11:53:43.567066+00:00",
+  "amz:B0F4KJDWXG": "2026-12-14T11:53:43.567066+00:00",
+  "amz:B0FDL662QM": "2026-12-14T11:53:43.567066+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -7357,6 +7367,176 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B01MCRETAR": {
+   "posted": "2026-12-14T11:53:43.567066+00:00",
+   "origin": "api",
+   "asin": "B01MCRETAR",
+   "price": 81.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31BW7LARY9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 83,
+     "kind": "photo",
+     "text": "Non capita spesso\n🔥 <b>EASTPAK TRANS4 S Valigia, 54 x 35 x 23 cm, 44 L - Black Denim (Grigio)</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Scende a <b>81,00 €</b> (era <s>175,00 €</s>)\n🤑 <b>-54%</b>, risparmi 94,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B01MCRETAR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DH4YCV7J": {
+   "posted": "2026-12-14T11:53:43.567066+00:00",
+   "origin": "api",
+   "asin": "B0DH4YCV7J",
+   "price": 8.31,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31KLn7yrFYL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 78,
+     "kind": "photo",
+     "text": "Questo vola via\n🌿 <b>Playboy Play it Sexy Perfume for Women Eau de Toilette 100 ml</b>\n\n💰 <b>A 8,31 €</b> invece di <s>17,90 €</s>\n📉 <b>-54%</b> · risparmi 9,59 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DH4YCV7J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GLP9ZQ2P": {
+   "posted": "2026-12-14T11:53:43.567066+00:00",
+   "origin": "api",
+   "asin": "B0GLP9ZQ2P",
+   "price": 45.12,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/411K2aqD7dL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 68,
+     "kind": "photo",
+     "text": "⚡ <b>BONTEC Supporto TV da Parete per TV 32-75\"</b>\n\n💶 <b>45,12 €</b> anziché <s>89,99 €</s>\n🤑 <b>-50%</b>, risparmi 44,87 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GLP9ZQ2P?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F6T63L9F": {
+   "posted": "2026-12-14T11:53:43.567066+00:00",
+   "origin": "api",
+   "asin": "B0F6T63L9F",
+   "price": 152.94,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/3169ZIVa9+L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 72,
+     "kind": "photo",
+     "text": "🤑 <b>Gigaset Baby 700 Connected Baby Monitor, Touch 5,5\", Cream White</b>\n\n💰 <b>152,94 €</b> <s>281,91 €</s>\n📉 <b>-46%</b> · risparmi 128,97 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F6T63L9F?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B01MDO45HY": {
+   "posted": "2026-12-14T11:53:43.567066+00:00",
+   "origin": "api",
+   "asin": "B01MDO45HY",
+   "price": 12.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41reYt66wdL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 79,
+     "kind": "photo",
+     "text": "🤑 <b>Wahl Travel Shaver, rasoio a lamina compatto ricaricabile da uomo</b>\n\n💸 <b>A 12,99 €</b> invece di <s>23,79 €</s>\n📉 Risparmi 10,80 € (<b>-45%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B01MDO45HY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C78KDYHP": {
+   "posted": "2026-12-14T11:53:43.567066+00:00",
+   "origin": "api",
+   "asin": "B0C78KDYHP",
+   "price": 21.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51iVbBQvBXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 73,
+     "kind": "photo",
+     "text": "Per chi lo cercava\n🎈 <b>Huggies Extra Care, 66 Pannolini Taglia 4 (7-18 Kg), Pacco Scorta</b>\n\n🏷️ Ora a <b>21,99 €</b>, prima <s>31,99 €</s>\n🤑 <b>-31%</b>, risparmi 10,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0C78KDYHP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FR99NS6S": {
+   "posted": "2026-12-14T11:53:43.567066+00:00",
+   "origin": "api",
+   "asin": "B0FR99NS6S",
+   "price": 109.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41E9vOxb9vL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 149,
+     "kind": "photo",
+     "text": "🏠 <b>Klarstein Verosteel Microonde da Incasso con Grill – 20L</b>\n\n💰 Scende a <b>109,99 €</b> (era <s>159,98 €</s>)\n🤑 <b>-31%</b>, risparmi 49,99 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FR99NS6S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FFT4R651": {
+   "posted": "2026-12-14T11:53:43.567066+00:00",
+   "origin": "api",
+   "asin": "B0FFT4R651",
+   "price": 69.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21vRIxvfZ4L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 69,
+     "kind": "photo",
+     "text": "Occhio a questo 👀\n📡 <b>NETGEAR Nighthawk Ripetitore WiFi 6 EAX17, Fino a 100 m², 3 Gbit/s</b>\n\n💶 <b>69,99 €</b> anziché <s>99,99 €</s>\n📉 Risparmi 30,00 € (<b>-30%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FFT4R651?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F4KJDWXG": {
+   "posted": "2026-12-14T11:53:43.567066+00:00",
+   "origin": "api",
+   "asin": "B0F4KJDWXG",
+   "price": 30.09,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31fOiNKgx6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 261,
+     "kind": "photo",
+     "text": "🔥 <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Liquid Cotton con</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 30,09 €</b> invece di <s>89,90 €</s>\n🔻 Sconto <b>67%</b> · 59,81 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F4KJDWXG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDL662QM": {
+   "posted": "2026-12-14T11:53:43.567066+00:00",
+   "origin": "api",
+   "asin": "B0FDL662QM",
+   "price": 33.01,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41qausFaBDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 262,
+     "kind": "photo",
+     "text": "🤑 <b>Tommy Hilfiger Uomo Cl Misto Lino Solido SS RF SHT MW0MW42450, Verde</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>33,01 €</b> (era <s>89,90 €</s>)\n📉 Risparmi 56,89 € (<b>-63%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FDL662QM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7394,7 +7574,19 @@
   "nike air force 1",
   "smartwatch",
   "compressore auto",
-  "trenino in legno"
+  "trenino in legno",
+  "forno microonde",
+  "baby monitor video",
+  "milwaukee avvitatore",
+  "profumo donna",
+  "valigia trolley",
+  "monitor gaming 144hz",
+  "pannolini taglia 4",
+  "makita avvitatore",
+  "tagliacapelli",
+  "smart tv 55 pollici",
+  "pistola per verniciare",
+  "router wifi 6"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
@@ -7408,6 +7600,7 @@
   "piumone",
   "columbia giacca",
   "kerastase",
-  "tablet bambini"
+  "tablet bambini",
+  "tommy hilfiger polo"
  ]
 }
