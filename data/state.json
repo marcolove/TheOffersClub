@@ -383,7 +383,18 @@
   "amz:B0FR99NS6S": "2026-12-14T11:53:43.567066+00:00",
   "amz:B0FFT4R651": "2026-12-14T11:53:43.567066+00:00",
   "amz:B0F4KJDWXG": "2026-12-14T11:53:43.567066+00:00",
-  "amz:B0FDL662QM": "2026-12-14T11:53:43.567066+00:00"
+  "amz:B0FDL662QM": "2026-12-14T11:53:43.567066+00:00",
+  "amz:B0FDL69JVH": "2026-12-14T12:09:18.655184+00:00",
+  "amz:B000NO6FUM": "2026-12-14T12:09:18.655184+00:00",
+  "amz:B07FSN62ZB": "2026-12-14T12:09:18.655184+00:00",
+  "amz:B0BWFRQSFH": "2026-12-14T12:09:18.655184+00:00",
+  "amz:B0DKJ2LZ6S": "2026-12-14T12:09:18.655184+00:00",
+  "amz:B0FL7JM1WF": "2026-12-14T12:09:18.655184+00:00",
+  "amz:B0G7CDRZQW": "2026-12-14T12:09:18.655184+00:00",
+  "amz:B0F18LYLX1": "2026-12-14T12:09:18.655184+00:00",
+  "amz:B0GWDLJPXD": "2026-12-14T12:09:18.655184+00:00",
+  "amz:B07W4DHRYQ": "2026-12-14T12:09:18.655184+00:00",
+  "amz:B0D2KRLKMZ": "2026-12-14T12:09:18.655184+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -7537,6 +7548,193 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0FDL69JVH": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B0FDL69JVH",
+   "price": 96.43,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Xt+jtwezL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 84,
+     "kind": "photo",
+     "text": "💣 <b>Tommy Hilfiger Uomo Giacca da Mezza Stagione Cotton Harrington con</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>96,43 €</b>, prima <s>279,90 €</s>\n🤑 <b>-66%</b>, risparmi 183,47 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FDL69JVH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B000NO6FUM": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B000NO6FUM",
+   "price": 11.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31LB6ebu3gL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 80,
+     "kind": "photo",
+     "text": "⚡ <b>BIOTHERM Deo Pure Cream, Deodorante in Crema 24H</b>\n\n💰 Ora a <b>11,99 €</b>, prima <s>29,00 €</s>\n📉 <b>-59%</b> · risparmi 17,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B000NO6FUM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07FSN62ZB": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B07FSN62ZB",
+   "price": 9.2,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21mqTlJgA2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 81,
+     "kind": "photo",
+     "text": "Ribasso forte!\n😱 <b>Ck One Deodorante Spray 150 ml</b>\n\n💰 <b>9,20 €</b> <s>21,00 €</s>\n📉 Risparmi 11,80 € (<b>-56%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B07FSN62ZB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BWFRQSFH": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B0BWFRQSFH",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41EsNILxy8L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 74,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🚨 <b>Philips Avent Set regalo con tiralatte manuale</b>\n\n💸 Scende a <b>29,99 €</b> (era <s>63,49 €</s>)\n📉 <b>-53%</b> · risparmi 33,50 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BWFRQSFH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DKJ2LZ6S": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B0DKJ2LZ6S",
+   "price": 69.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41dTljhnvCL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 150,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n😱 <b>KASANOVA Batteria pentole 5 pezzi New Petra Dark</b>\n\n💸 Ora a <b>69,90 €</b>, prima <s>129,00 €</s>\n📉 Risparmi 59,10 € (<b>-46%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0DKJ2LZ6S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FL7JM1WF": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B0FL7JM1WF",
+   "price": 65.38,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41nPdzxX-tL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 43,
+     "kind": "photo",
+     "text": "⚡ <b>Cecotec Aspirapolvere Solidi, Liquidi</b>\n\n🏷️ <b>A 65,38 €</b> invece di <s>119,00 €</s>\n📉 Risparmi 53,62 € (<b>-45%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FL7JM1WF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0G7CDRZQW": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B0G7CDRZQW",
+   "price": 61.58,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41uuJeTxV4L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 44,
+     "kind": "photo",
+     "text": "⚡ <b>HZXVOGEN 200A Saldatrice Inverter 230V</b>\n\n💶 Scende a <b>61,58 €</b> (era <s>99,99 €</s>)\n📉 <b>-38%</b> · risparmi 38,41 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0G7CDRZQW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F18LYLX1": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B0F18LYLX1",
+   "price": 37.04,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31lWszo-2bL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 151,
+     "kind": "photo",
+     "text": "Questo vola via\n🤑 <b>Amazon Basics Padelle Antiaderenti in Ceramica, Set di 3 Pezzi</b>\n\n🏷️ <b>37,04 €</b> anziché <s>59,84 €</s>\n📉 <b>-38%</b> · risparmi 22,80 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F18LYLX1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GWDLJPXD": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B0GWDLJPXD",
+   "price": 31.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31dw9x3-bUL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 70,
+     "kind": "photo",
+     "text": "🤑 <b>Anker Zolo Power bank 20000mAh 30W Max, Caricatore Rapido Portatile</b>\n\n💶 <b>31,99 €</b> anziché <s>49,99 €</s>\n🔻 Sconto <b>36%</b> · 18,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GWDLJPXD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07W4DHRYQ": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B07W4DHRYQ",
+   "price": 28.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/213VEVLE9zL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 263,
+     "kind": "photo",
+     "text": "⚡ <b>Logitech Brio 300 Webcam Full HD con Otturatore Privacy</b>\n\n💶 <b>A 28,49 €</b> invece di <s>69,99 €</s>\n🤑 <b>-59%</b>, risparmi 41,50 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07W4DHRYQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D2KRLKMZ": {
+   "posted": "2026-12-14T12:09:18.655184+00:00",
+   "origin": "api",
+   "asin": "B0D2KRLKMZ",
+   "price": 33.87,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31UOgIcPZVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 264,
+     "kind": "photo",
+     "text": "🤑 <b>Puma Puma Club KLASSIKA SD</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 33,87 €</b> invece di <s>74,95 €</s>\n📉 <b>-55%</b> · risparmi 41,08 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D2KRLKMZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7549,12 +7747,6 @@
  },
  "last_price_refresh": "2026-12-14T07:11:14.871251+00:00",
  "kw_recent": [
-  "echo dot",
-  "capsule lavatrice",
-  "samsonite trolley",
-  "compressore",
-  "mascara",
-  "valigetta attrezzi",
   "tassellatore",
   "carrello porta attrezzi",
   "lego city",
@@ -7586,7 +7778,15 @@
   "tagliacapelli",
   "smart tv 55 pollici",
   "pistola per verniciare",
-  "router wifi 6"
+  "router wifi 6",
+  "set pentole antiaderenti",
+  "biberon",
+  "powerbank",
+  "the north face giacca",
+  "saldatrice inverter",
+  "deodorante donna",
+  "trapano avvitatore",
+  "aspiratore solidi liquidi"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
@@ -7601,6 +7801,8 @@
   "columbia giacca",
   "kerastase",
   "tablet bambini",
-  "tommy hilfiger polo"
+  "tommy hilfiger polo",
+  "adidas stan smith",
+  "webcam"
  ]
 }
