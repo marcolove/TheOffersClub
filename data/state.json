@@ -419,7 +419,8 @@
   "amz:B09WRRB1YR": "2026-12-14T12:51:26.162303+00:00",
   "amz:B0DT4R8CKY": "2026-12-14T13:08:23.865372+00:00",
   "amz:B0DZ76ZRJ4": "2026-12-14T13:32:37.936902+00:00",
-  "amz:B001C9XRVC": "2026-12-14T13:32:37.936902+00:00"
+  "amz:B001C9XRVC": "2026-12-14T13:32:37.936902+00:00",
+  "amz:B0DNSV7JS6": "2026-12-14T13:50:58.187977+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8110,6 +8111,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DNSV7JS6": {
+   "posted": "2026-12-14T13:50:58.187977+00:00",
+   "origin": "api",
+   "asin": "B0DNSV7JS6",
+   "price": 17.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41dXVqu7rwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 49,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n🧰 <b>WORKPRO Cassetta Organizzatrice con Maniglia, Doppio Cassetto &amp;</b>\n\n💶 <b>17,99 €</b> anziché <s>25,99 €</s>\n📉 Risparmi 8,00 € (<b>-31%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DNSV7JS6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8122,8 +8140,6 @@
  },
  "last_price_refresh": "2026-12-14T13:32:37.936902+00:00",
  "kw_recent": [
-  "forno microonde",
-  "baby monitor video",
   "milwaukee avvitatore",
   "profumo donna",
   "valigia trolley",
@@ -8161,7 +8177,9 @@
   "alimentatore pc",
   "ssd esterno",
   "cassa bluetooth",
-  "set cacciaviti"
+  "set cacciaviti",
+  "idropulitrice",
+  "cassetta attrezzi"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
