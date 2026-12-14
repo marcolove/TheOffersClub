@@ -422,7 +422,8 @@
   "amz:B001C9XRVC": "2026-12-14T13:32:37.936902+00:00",
   "amz:B0DNSV7JS6": "2026-12-14T13:50:58.187977+00:00",
   "amz:B0DJGCX6Q2": "2026-12-14T14:32:56.248908+00:00",
-  "amz:B0CKJRQZNN": "2026-12-14T14:52:32.976492+00:00"
+  "amz:B0CKJRQZNN": "2026-12-14T14:52:32.976492+00:00",
+  "amz:B0DN674Z1Z": "2026-12-14T15:34:17.575076+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8062,6 +8063,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DN674Z1Z": {
+   "posted": "2026-12-14T15:34:17.575076+00:00",
+   "origin": "api",
+   "asin": "B0DN674Z1Z",
+   "price": 34.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41tarRKsw5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 50,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔥 <b>Treppiede in alluminio per livella laser Huepar da 1.5m</b>\n\n💶 Scende a <b>34,99 €</b> (era <s>59,99 €</s>)\n🤑 <b>-42%</b>, risparmi 25,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DN674Z1Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8074,8 +8092,6 @@
  },
  "last_price_refresh": "2026-12-14T13:32:37.936902+00:00",
  "kw_recent": [
-  "profumo donna",
-  "valigia trolley",
   "monitor gaming 144hz",
   "pannolini taglia 4",
   "makita avvitatore",
@@ -8113,7 +8129,9 @@
   "set cacciaviti",
   "idropulitrice",
   "cassetta attrezzi",
-  "adidas superstar"
+  "adidas superstar",
+  "set chiavi a bussola",
+  "livella laser"
  ],
  "hub_kw_recent": [
   "calvin klein boxer",
@@ -8142,6 +8160,11 @@
   "fire tv stick",
   "michael kors borsa",
   "livella laser",
-  "proteine whey"
+  "proteine whey",
+  "borraccia bambini",
+  "pistola per verniciare",
+  "ryobi one+ kit",
+  "profumo donna",
+  "aspiratore nasale elettrico"
  ]
 }

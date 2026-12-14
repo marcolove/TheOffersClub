@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0DN674Z1Z",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0DN674Z1Z",
+  "niche": "utensili",
+  "title": "Treppiede in alluminio per livella laser Huepar da 1.5m, con livella a bolla, filettatura maschio da 1/4\"-20 e dado adattatore da 5/8\", Borsa per il trasporto inclusa - CT152",
+  "url": "https://www.amazon.it/dp/B0DN674Z1Z?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41tarRKsw5L._SL500_.jpg",
+  "price": 34.99,
+  "old_price": 59.99,
+  "discount": 42,
+  "note": "",
+  "brand": "Huepar",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0DN674Z1Z?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "14/12",
+  "seen": "2026-12-14T15:34:17.575076+00:00"
+ },
+ {
   "key": "amz:B0CKJRQZNN",
   "source": "amazon",
   "origin": "api",
@@ -3059,15 +3078,16 @@
   "title": "Girmi SB04 Sbattitore Elettrico, 150W, Sbattitori Inox per montare panna ed albumi, Funzione Turbo, Ganci Inox per impasti dolci e salati, 5 Velocità, Bianco",
   "url": "https://www.amazon.it/dp/B0DX2DSS25?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31iIq6FTSKL._SL500_.jpg",
-  "price": 14.16,
-  "old_price": 27.9,
-  "discount": 49,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Girmi",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DX2DSS25?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
-  "seen": "2026-12-13T15:32:54.065284+00:00"
+  "seen": "2026-12-13T15:32:54.065284+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0GMHKTTY1",
@@ -3078,15 +3098,16 @@
   "title": "𝟏𝟏𝟎𝟎𝟎𝐀 Booster Avviamento Auto - Avviatore Batteria Auto | per Auto/Moto (Fino a 9.0L e Diesel a 8.5L), Starter Batteria Auto Portatile con LED/LCD, Upgrade Avviatore di Emergenza",
   "url": "https://www.amazon.it/dp/B0GMHKTTY1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/417vzWe3yTL._SL500_.jpg",
-  "price": 45.99,
-  "old_price": 156.99,
-  "discount": 71,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "JDMCAR",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0GMHKTTY1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
-  "seen": "2026-12-13T15:32:54.065284+00:00"
+  "seen": "2026-12-13T15:32:54.065284+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B099NCF89V",
@@ -3097,15 +3118,16 @@
   "title": "Gabel Wonderland Completo Letto Singolo",
   "url": "https://www.amazon.it/dp/B099NCF89V?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/416Ox9EejrS._SL500_.jpg",
-  "price": 26.01,
-  "old_price": 49.41,
-  "discount": 47,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Gabel",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B099NCF89V?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
-  "seen": "2026-12-13T15:12:26.397159+00:00"
+  "seen": "2026-12-13T15:12:26.397159+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FC2TBG5K",
