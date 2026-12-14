@@ -480,7 +480,16 @@
   "amz:B0F6YV2C32": "2026-12-14T19:33:06.360429+00:00",
   "amz:B0FYNFP4WH": "2026-12-14T19:33:06.360429+00:00",
   "amz:B0DK28W2K7": "2026-12-14T19:33:06.360429+00:00",
-  "amz:B0GFGG423F": "2026-12-14T19:33:06.360429+00:00"
+  "amz:B0GFGG423F": "2026-12-14T19:33:06.360429+00:00",
+  "amz:B0DTJ1B1M5": "2026-12-14T19:54:41.657317+00:00",
+  "amz:B07XFW119K": "2026-12-14T19:54:41.657317+00:00",
+  "amz:B0FDGDRX5D": "2026-12-14T19:54:41.657317+00:00",
+  "amz:B075JJ79C5": "2026-12-14T19:54:41.657317+00:00",
+  "amz:B0GNTWN5Y4": "2026-12-14T19:54:41.657317+00:00",
+  "amz:B00M8O50JM": "2026-12-14T19:54:41.657317+00:00",
+  "amz:B0B9C3ZVHR": "2026-12-14T19:54:41.657317+00:00",
+  "amz:B0FL81F2ZP": "2026-12-14T19:54:41.657317+00:00",
+  "amz:B0F7W68TTW": "2026-12-14T19:54:41.657317+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8959,6 +8968,159 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DTJ1B1M5": {
+   "posted": "2026-12-14T19:54:41.657317+00:00",
+   "origin": "api",
+   "asin": "B0DTJ1B1M5",
+   "price": 25.29,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21agPliktYL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 94,
+     "kind": "photo",
+     "text": "😱 <b>Rilastil Multirepair Retinol Tech</b>\n\n🏷️ Ora a <b>25,29 €</b>, prima <s>48,90 €</s>\n📉 Risparmi 23,61 € (<b>-48%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DTJ1B1M5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07XFW119K": {
+   "posted": "2026-12-14T19:54:41.657317+00:00",
+   "origin": "api",
+   "asin": "B07XFW119K",
+   "price": 32.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41gzw9E0WcL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 162,
+     "kind": "photo",
+     "text": "⚡ <b>Gabel Completo Letto, Blu Wonderland, Una Piazza e Mezza</b>\n\n🏷️ <b>32,90 €</b> <s>60,63 €</s>\n📉 <b>-46%</b> · risparmi 27,73 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07XFW119K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDGDRX5D": {
+   "posted": "2026-12-14T19:54:41.657317+00:00",
+   "origin": "api",
+   "asin": "B0FDGDRX5D",
+   "price": 24.36,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Rji-87veL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 97,
+     "kind": "photo",
+     "text": "🕶️ <b>Calvin Klein Uomo Cintura Logo Webbing Plaque 3,8 cm con Fibbia a</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>24,36 €</b> <s>39,90 €</s>\n📉 Risparmi 15,54 € (<b>-39%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDGDRX5D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B075JJ79C5": {
+   "posted": "2026-12-14T19:54:41.657317+00:00",
+   "origin": "api",
+   "asin": "B075JJ79C5",
+   "price": 14.7,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/419+A0wPqYL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 163,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🤑 <b>Utopia Bedding Set Lenzuola Letto 3 Pezzi, 90x190cm, Bianca</b>\n\n💰 <b>A 14,70 €</b> invece di <s>22,99 €</s>\n📉 Risparmi 8,29 € (<b>-36%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B075JJ79C5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GNTWN5Y4": {
+   "posted": "2026-12-14T19:54:41.657317+00:00",
+   "origin": "api",
+   "asin": "B0GNTWN5Y4",
+   "price": 29.15,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21p3WjBnXdL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 98,
+     "kind": "photo",
+     "text": "🤑 <b>Guess H35 - Cintura Uomo con Fibbia Regolabile</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>29,15 €</b> <s>45,00 €</s>\n🤑 <b>-35%</b>, risparmi 15,85 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GNTWN5Y4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B00M8O50JM": {
+   "posted": "2026-12-14T19:54:41.657317+00:00",
+   "origin": "api",
+   "asin": "B00M8O50JM",
+   "price": 10.82,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/516tQA7t9iL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 85,
+     "kind": "photo",
+     "text": "⚡ <b>Huggies Little Swimmers, 20 Pannolini Costumino</b>\n\n💸 <b>10,82 €</b> <s>16,59 €</s>\n🤑 <b>-35%</b>, risparmi 5,77 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B00M8O50JM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0B9C3ZVHR": {
+   "posted": "2026-12-14T19:54:41.657317+00:00",
+   "origin": "api",
+   "asin": "B0B9C3ZVHR",
+   "price": 238.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41dm3ewoj0L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 84,
+     "kind": "photo",
+     "text": "Questo merita\n💻 <b>Samsung 990 PRO NVMe M.2 SSD, 1TB, PCIe 4.0, 7.450 MB/s in lettura</b>\n\n💸 <b>238,99 €</b> <s>359,90 €</s>\n🤑 <b>-34%</b>, risparmi 120,91 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0B9C3ZVHR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FL81F2ZP": {
+   "posted": "2026-12-14T19:54:41.657317+00:00",
+   "origin": "api",
+   "asin": "B0FL81F2ZP",
+   "price": 66.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21SPQXmn3mL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 283,
+     "kind": "photo",
+     "text": "🍽️ <b>Joseph Joseph Space - Padella antiaderente con manico pieghevole</b>\n\n💸 <b>A 66,00 €</b> invece di <s>135,00 €</s>\n📉 Risparmi 69,00 € (<b>-51%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FL81F2ZP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F7W68TTW": {
+   "posted": "2026-12-14T19:54:41.657317+00:00",
+   "origin": "api",
+   "asin": "B0F7W68TTW",
+   "price": 74.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31MSoidRk6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 284,
+     "kind": "photo",
+     "text": "😱 <b>Pulsar Gaming Gears X2H v3 eS Mouse da gaming wireless, Medium</b>\n\n🏷️ <b>A 74,90 €</b> invece di <s>149,90 €</s>\n🔻 Sconto <b>50%</b> · 75,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0F7W68TTW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8971,16 +9133,6 @@
  },
  "last_price_refresh": "2026-12-14T19:33:06.360429+00:00",
  "kw_recent": [
-  "padella antiaderente",
-  "zaino scuola bambini",
-  "stazione saldante",
-  "baby monitor",
-  "the north face giacca",
-  "bavaglini silicone",
-  "regolabarba",
-  "pistola per verniciare",
-  "webcam",
-  "ammorbidente",
   "alimentatore pc",
   "rotoli carta cucina",
   "caffè in grani",
@@ -9010,14 +9162,19 @@
   "specchietto auto neonato",
   "laptop gaming",
   "friggitrice ad aria",
-  "avviatore emergenza auto"
+  "avviatore emergenza auto",
+  "capsule caffè",
+  "seghetto alternativo",
+  "cintura uomo pelle",
+  "ssd nvme 1tb",
+  "pannolini pampers",
+  "maschera capelli",
+  "set lenzuola",
+  "tagliasiepi",
+  "crema viso antirughe",
+  "aspiratore solidi liquidi"
  ],
  "hub_kw_recent": [
-  "webcam",
-  "ugg stivali",
-  "bilancia pesapersone smart",
-  "nike air max",
-  "culla neonato",
   "lego duplo",
   "crema corpo",
   "smartphone",
@@ -9052,6 +9209,11 @@
   "intimo termico",
   "crema viso antirughe",
   "tagliaerba a batteria",
-  "tommy hilfiger polo"
+  "tommy hilfiger polo",
+  "macchina sottovuoto",
+  "mouse wireless",
+  "smart tv 65 pollici",
+  "contenitori ermetici",
+  "set pentole antiaderenti"
  ]
 }
