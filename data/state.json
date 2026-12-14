@@ -459,7 +459,16 @@
   "amz:B0FG745LNB": "2026-12-14T18:53:07.938314+00:00",
   "amz:B0GVRX9FG9": "2026-12-14T18:53:07.938314+00:00",
   "amz:B0HSTVJF89": "2026-12-14T18:53:07.938314+00:00",
-  "amz:B0F8QSQR7V": "2026-12-14T18:53:07.938314+00:00"
+  "amz:B0F8QSQR7V": "2026-12-14T18:53:07.938314+00:00",
+  "amz:B0BVRMM3PH": "2026-12-14T19:08:55.998400+00:00",
+  "amz:B0FL7GXSCV": "2026-12-14T19:08:55.998400+00:00",
+  "amz:B0FK587ZZ6": "2026-12-14T19:08:55.998400+00:00",
+  "amz:B0D7QCTMPZ": "2026-12-14T19:08:55.998400+00:00",
+  "amz:B0BWFLY8HV": "2026-12-14T19:08:55.998400+00:00",
+  "amz:B0DBF65JYY": "2026-12-14T19:08:55.998400+00:00",
+  "amz:B0GJZ6QT54": "2026-12-14T19:08:55.998400+00:00",
+  "amz:B0GLPJNHTM": "2026-12-14T19:08:55.998400+00:00",
+  "amz:B07XDWQTDV": "2026-12-14T19:08:55.998400+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8581,6 +8590,159 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0BVRMM3PH": {
+   "posted": "2026-12-14T19:08:55.998400+00:00",
+   "origin": "api",
+   "asin": "B0BVRMM3PH",
+   "price": 55.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31tFrbt5n3L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 158,
+     "kind": "photo",
+     "text": "Questo vola via\n😱 <b>SEVERIN Forno a Microonde Solo, 700 W, Capacità 17 L</b>\n\n🏷️ Ora a <b>55,99 €</b>, prima <s>109,90 €</s>\n📉 Risparmi 53,91 € (<b>-49%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BVRMM3PH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FL7GXSCV": {
+   "posted": "2026-12-14T19:08:55.998400+00:00",
+   "origin": "api",
+   "asin": "B0FL7GXSCV",
+   "price": 379.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31rPVbO-UtL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 159,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🛋️ <b>eufy by Anker Omini C28 Robot Aspirapolvere HydroJet 5 in 1, Nero</b>\n\n💶 Ora a <b>379,00 €</b>, prima <s>699,00 €</s>\n📉 <b>-46%</b> · risparmi 320,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FL7GXSCV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FK587ZZ6": {
+   "posted": "2026-12-14T19:08:55.998400+00:00",
+   "origin": "api",
+   "asin": "B0FK587ZZ6",
+   "price": 24.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31843k3sBdL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 81,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💣 <b>Belkin BoostCharge Pro Caricatore GaN USBC 3 Porte 70W</b>\n\n🏷️ <b>A 24,99 €</b> invece di <s>44,99 €</s>\n🤑 <b>-44%</b>, risparmi 20,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FK587ZZ6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D7QCTMPZ": {
+   "posted": "2026-12-14T19:08:55.998400+00:00",
+   "origin": "api",
+   "asin": "B0D7QCTMPZ",
+   "price": 26.43,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41bFPQ9hTVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 94,
+     "kind": "photo",
+     "text": "Questo vola via\n⚡ <b>Calvin Klein Boxer Uomo Confezione da 3 Elasticizzati</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>26,43 €</b> (era <s>44,90 €</s>)\n🤑 <b>-41%</b>, risparmi 18,47 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D7QCTMPZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BWFLY8HV": {
+   "posted": "2026-12-14T19:08:55.998400+00:00",
+   "origin": "api",
+   "asin": "B0BWFLY8HV",
+   "price": 24.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Y8QNIMNBL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 83,
+     "kind": "photo",
+     "text": "Questo vola via\n⚡ <b>Philips Avent Set regalo con 1 ciuccio</b>\n\n🏷️ <b>24,99 €</b> anziché <s>41,39 €</s>\n📉 Risparmi 16,40 € (<b>-40%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BWFLY8HV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DBF65JYY": {
+   "posted": "2026-12-14T19:08:55.998400+00:00",
+   "origin": "api",
+   "asin": "B0DBF65JYY",
+   "price": 10.01,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31lAu0KIcZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 90,
+     "kind": "photo",
+     "text": "💋 <b>medicube PDRN Pink Peptide Serum with Salmon DNA</b>\n\n💸 Ora a <b>10,01 €</b>, prima <s>16,60 €</s>\n🤑 <b>-40%</b>, risparmi 6,59 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DBF65JYY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GJZ6QT54": {
+   "posted": "2026-12-14T19:08:55.998400+00:00",
+   "origin": "api",
+   "asin": "B0GJZ6QT54",
+   "price": 8.97,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41uzpYoVcUL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 91,
+     "kind": "photo",
+     "text": "😱 <b>Pantene Pro-V Set Cuffia Seta per Capelli e Olio al Cocco 100 ml</b>\n\n💸 <b>8,97 €</b> <s>14,99 €</s>\n📉 Risparmi 6,02 € (<b>-40%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GJZ6QT54?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GLPJNHTM": {
+   "posted": "2026-12-14T19:08:55.998400+00:00",
+   "origin": "api",
+   "asin": "B0GLPJNHTM",
+   "price": 57.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41QVZnO3zeL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 84,
+     "kind": "photo",
+     "text": "🌙 <b>Comfyer BW02 Scaldabiberon Portatile 500 ml</b>\n\n🏷️ Ora a <b>57,00 €</b>, prima <s>89,99 €</s>\n🤑 <b>-37%</b>, risparmi 32,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GLPJNHTM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07XDWQTDV": {
+   "posted": "2026-12-14T19:08:55.998400+00:00",
+   "origin": "api",
+   "asin": "B07XDWQTDV",
+   "price": 17.1,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Mw3aqLnxL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 280,
+     "kind": "photo",
+     "text": "⚡ <b>Bottega Verde - Crema Viso Antirughe, per Pelli Mature, Aminovita</b>\n\n💸 <b>17,10 €</b> anziché <s>54,00 €</s>\n🤑 <b>-68%</b>, risparmi 36,90 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07XDWQTDV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8593,18 +8755,6 @@
  },
  "last_price_refresh": "2026-12-14T13:32:37.936902+00:00",
  "kw_recent": [
-  "new balance 574",
-  "monopattino bambini",
-  "integratore magnesio",
-  "auricolari true wireless",
-  "portafoglio uomo pelle",
-  "laptop gaming",
-  "mascara",
-  "makita avvitatore",
-  "piastra capelli",
-  "nike air force 1",
-  "memoria ram ddr5",
-  "materasso lettino",
   "smalto semipermanente",
   "macinacaffè",
   "valigetta attrezzi",
@@ -8632,14 +8782,21 @@
   "ammorbidente",
   "alimentatore pc",
   "rotoli carta cucina",
-  "caffè in grani"
+  "caffè in grani",
+  "tagliaerba a batteria",
+  "kerastase",
+  "stampante multifunzione",
+  "forno microonde",
+  "calvin klein boxer",
+  "lettino da viaggio",
+  "avvitatore a impulsi",
+  "smartphone",
+  "robot aspirapolvere",
+  "sterilizzatore biberon",
+  "makita trapano",
+  "caricatore usb c gan"
  ],
  "hub_kw_recent": [
-  "piumone",
-  "columbia giacca",
-  "kerastase",
-  "tablet bambini",
-  "tommy hilfiger polo",
   "adidas stan smith",
   "webcam",
   "ugg stivali",
@@ -8674,6 +8831,11 @@
   "saldatore a stagno",
   "presa smart",
   "multicooker",
-  "soundbar"
+  "soundbar",
+  "scheda video",
+  "sgabello bagno bambini",
+  "intimo termico",
+  "crema viso antirughe",
+  "tagliaerba a batteria"
  ]
 }
