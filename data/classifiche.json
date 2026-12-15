@@ -1347,10 +1347,237 @@
   ]
  },
  "migliori-maschere-capelli-professionali": {
-  "updated": "2026-12-08T10:38:59.564714+00:00"
+  "updated": "2026-12-15T09:08:25.117793+00:00",
+  "tried": "2026-12-15T09:08:25.117793+00:00",
+  "items": [
+   {
+    "asin": "B08PPKQTFB",
+    "title": "Lola Cosmetics - Maschera Ristrutturante Capelli Danneggiati - Riparazione Intensa - Formula Idratante - Adatta a Tutti i Tipi di Capelli - Facilita la Pettinatura - 200 ml",
+    "position": 4,
+    "url": "https://www.amazon.it/dp/B08PPKQTFB?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31sL+ER+NaL._SL500_.jpg",
+    "brand": "Lola",
+    "price": 15.01,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 60544.0,
+    "score": 0.9885
+   },
+   {
+    "asin": "B076JK4X5X",
+    "title": "Wella Luminous Reboost maschera per capelli Donne 150 ml",
+    "position": 7,
+    "url": "https://www.amazon.it/dp/B076JK4X5X?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31XMzvOgwnL._SL500_.jpg",
+    "brand": "Wella Professionals",
+    "price": 16.72,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.7667
+   },
+   {
+    "asin": "B0F3JJ4BV9",
+    "title": "Redist Professional Maschera per capelli all'aglio 475 ml | Maschera per capelli Numero 86 | Trattamento riparatore intenso per capelli secchi e danneggiati | Idratante",
+    "position": 12,
+    "url": "https://www.amazon.it/dp/B0F3JJ4BV9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41rYpphcXDL._SL500_.jpg",
+    "brand": "Redist",
+    "price": 13.89,
+    "old_price": 14.9,
+    "discount": 7,
+    "sales_rank": 57539.0,
+    "score": 0.724
+   },
+   {
+    "asin": "B09NPFBG2N",
+    "title": "L'Oréal Professionnel Kit Shampoo + Maschera Professionale per Capelli Secchi e Danneggiati, Nutrimento Profondo, Formula Ristrutturante, Absolut Repair, 500ml + 250ml",
+    "position": 13,
+    "url": "https://www.amazon.it/dp/B09NPFBG2N?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31Z-QsrbPEL._SL500_.jpg",
+    "brand": "L'Oréal Professionnel",
+    "price": 52.94,
+    "old_price": 66.42,
+    "discount": 20,
+    "sales_rank": 256997.0,
+    "score": 0.6257
+   },
+   {
+    "asin": "B07H3GBSC3",
+    "title": "amika Soulfood Maschera Nutriente Per Capelli, Ripara e idrata, 250ml | Nutre in profondità, Ripara i capelli danneggiati, Migliora morbidezza e lucentezza, Con olio di jojoba e olivello spinoso",
+    "position": 18,
+    "url": "https://www.amazon.it/dp/B07H3GBSC3?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41Z1tiJgnKL._SL500_.jpg",
+    "brand": "Amika",
+    "price": 34.0,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 33454.0,
+    "score": 0.5476
+   },
+   {
+    "asin": "B0976Y5PYK",
+    "title": "Herbal Essences Maschera per capelli con profumo di rosa, 300 ml, dai capelli opachi ai capelli setosi, con essenza di rosa, ingredienti di origine naturale, vegano",
+    "position": 22,
+    "url": "https://www.amazon.it/dp/B0976Y5PYK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41sgh5Mp5KL._SL500_.jpg",
+    "brand": "Herbal Essences",
+    "price": 15.15,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 66053.0,
+    "score": 0.3847
+   },
+   {
+    "asin": "B09B49QCW1",
+    "title": "L'Oréal Professionnel Paris, Shampoo Professionale per Capelli Colorati Metal Detox Serie Expert, 300 ml + Maschera Professionale, Formula Anti-Metallo, 250 ml",
+    "position": 28,
+    "url": "https://www.amazon.it/dp/B09B49QCW1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41BDmQd6CsL._SL500_.jpg",
+    "brand": "L'Oréal Professionnel Paris",
+    "price": 52.32,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 29441.0,
+    "score": 0.2198
+   }
+  ]
  },
  "migliori-monitor-27-pollici": {
-  "updated": "2026-12-08T10:56:26.408454+00:00"
+  "updated": "2026-12-15T09:08:25.117793+00:00",
+  "tried": "2026-12-15T09:08:25.117793+00:00",
+  "items": [
+   {
+    "asin": "B09T99RXPR",
+    "title": "ASUS TUF GAMING VG27VQ3B, Monitor Gaming Curvo da 27” FHD, Nero | 180Hz ELMB SYNC, FreeSync, Tempo di Risposta 1ms, 90% DCI-P3, DisplayWidget Center",
+    "position": 3,
+    "url": "https://www.amazon.it/dp/B09T99RXPR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41wKniGNSvL._SL500_.jpg",
+    "brand": "ASUS",
+    "price": 159.0,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 18907.0,
+    "score": 1.0723
+   },
+   {
+    "asin": "B0FTZSXPLY",
+    "title": "MSI MAG 274CF X24 Monitor da gioco 27\" 1920 x 1080 (FHD), 240 Hz, AMD Adaptive-Sync, HDR Ready, HDMI, porta VGA, montaggio VESA, inclinabile, lunetta sottile su 4 lati, 0,5 ms, nero",
+    "position": 4,
+    "url": "https://www.amazon.it/dp/B0FTZSXPLY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51ilxKFsg9L._SL500_.jpg",
+    "brand": "msi",
+    "price": 159.99,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 23272.0,
+    "score": 1.03
+   },
+   {
+    "asin": "B0F3HP895V",
+    "title": "\"dell Pro Plus P2725de 27\"\" Qhd Ips 100 Hz UsB-C Hub Monitor Schwarz, Silber\"",
+    "position": 6,
+    "url": "https://www.amazon.it/dp/B0F3HP895V?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41wHaVGGfFL._SL500_.jpg",
+    "brand": "Dell",
+    "price": 300.88,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 13974.0,
+    "score": 0.9855
+   },
+   {
+    "asin": "B0886LBL8R",
+    "title": "ASUS Proart Display Pa278Qv Professional Monitor, 27\" Ips, Wqhd 2560 X 1440, Nero Grigio",
+    "position": 10,
+    "url": "https://www.amazon.it/dp/B0886LBL8R?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41xWktsiLzL._SL500_.jpg",
+    "brand": "ASUS",
+    "price": 259.99,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 7576.0,
+    "score": 0.8787
+   },
+   {
+    "asin": "B0FK56N7Q6",
+    "title": "Lenovo L27-4e 27 Zoll Full HD IPS Panel 16:9 100 Hz Monitor",
+    "position": 8,
+    "url": "https://www.amazon.it/dp/B0FK56N7Q6?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/418DY-RcFqL._SL500_.jpg",
+    "brand": "Lenovo",
+    "price": 110.0,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 62114.0,
+    "score": 0.854
+   },
+   {
+    "asin": "B096K7YHPW",
+    "title": "Dell P2722H 27\" Full HD (1920x1080) Monitor, 60Hz, IPS, 5ms, 99% sRGB, DisplayPort, HDMI, VGA, 5x USB, 3 Anni di Garanzia, Nero",
+    "position": 11,
+    "url": "https://www.amazon.it/dp/B096K7YHPW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41RVbcdKrSL._SL500_.jpg",
+    "brand": "Dell",
+    "price": 410.63,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 76651.0,
+    "score": 0.7449
+   },
+   {
+    "asin": "B072XFFQ4K",
+    "title": "BenQ GW2780 monitor piatto per PC 68,6 cm (27\") Full HD LED Nero - Schermi Piatti PC (68,6 cm (27\"), 1920 x 1080 Pixel, Full HD, LCD, 5 ms, Nero)",
+    "position": 9,
+    "url": "https://www.amazon.it/dp/B072XFFQ4K?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41f1y0Lx--L._SL500_.jpg",
+    "brand": "BenQ",
+    "price": 531.16,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.7
+   },
+   {
+    "asin": "B0BS9TDY31",
+    "title": "Acer KB272 Hbi Monitor da ufficio da gioco Full HD da 27\" (1920 x 1080) a frame zero | Tecnologia AMD FreeSync | 100Hz | 1ms (VRB) | Luce blu bassa | Inclinazione | Porte HDMI e VGA",
+    "position": 13,
+    "url": "https://www.amazon.it/dp/B0BS9TDY31?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41YjX1Rk+CL._SL500_.jpg",
+    "brand": "Acer",
+    "price": 412.69,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.5667
+   },
+   {
+    "asin": "B0FM7FS7CR",
+    "title": "ArcticPro Monitor da 27 pollici 120 Hz, FHD 1080p, monitor per computer, IPS, 99% sRGB, tempo di risposta di 1 ms, senza cornice, ultra sottile, montaggio VESA, design luce anti-blu, porte HDMI e",
+    "position": 15,
+    "url": "https://www.amazon.it/dp/B0FM7FS7CR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51lj8qc4U1L._SL500_.jpg",
+    "brand": "ArcticPro",
+    "price": 149.56,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.5
+   },
+   {
+    "asin": "B0D9M2LQGJ",
+    "title": "Kado Configurazione a doppio monitor – Confezione da 2 monitor per computer curvi da 27 pollici, 1920 x 1080, 1500R, 75 Hz, montaggio VESA HDMI, altoparlanti ibridi incorporati per ufficio e gaming",
+    "position": 16,
+    "url": "https://www.amazon.it/dp/B0D9M2LQGJ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/418nlqz9GlL._SL500_.jpg",
+    "brand": "Kado",
+    "price": 327.5,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.4667
+   }
+  ]
  },
  "migliori-orologi-sotto-100-euro": {
   "updated": "2026-12-08T11:08:13.271389+00:00"
