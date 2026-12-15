@@ -435,10 +435,29 @@ def matching_offers(history, art, prices, limit=6):
     return [o for _, o in out[:limit]]
 
 
+def recent(history, prices):
+    """Sul sito solo offerte degli ultimi SITE_MAX_AGE_DAYS giorni e ancora attive:
+    via le terminate o tornate sotto lo sconto minimo (i prodotti del CSV restano)."""
+    days = getattr(config, "SITE_MAX_AGE_DAYS", 3)
+    limit = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()
+    out = []
+    for o in history:
+        if o.get("seen", "") < limit:
+            continue
+        if o.get("origin") != "csv":
+            pr = prices.get(o.get("asin"), o)
+            if not pr or (pr.get("discount") or 0) < config.MIN_DISCOUNT:
+                continue
+        out.append(o)
+    return out
+
+
 # ------------------------------------------------------------------ pagine
 def build(history, site_url, tag=""):
     s = Site(site_url, tag)
-    history = unique(history)
+    n_all = len(unique(history))
+    history = recent(unique(history), s.prices)
+    print(f"[sito] offerte mostrate: {len(history)} (scartate {n_all - len(history)} vecchie o terminate)")
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT)
@@ -561,11 +580,12 @@ def build(history, site_url, tag=""):
             crit = f"prodotti da {stars} in su, " if stars else ""
             note = (f'<p class="muted small">Classifica aggiornata il {upd}: {crit}ordinati per valutazioni '
                     f'dei clienti e vendite su Amazon, nella fascia di prezzo indicata.</p>') if upd else ""
-            plist = f'<section><h2>La classifica</h2>{note}<ol class="rank">{"".join(rows)}</ol></section>'
+            plist = (f'<section class="rank-box"><h2>🏆 I {len(rows)} migliori secondo noi</h2>{note}'
+                     f'<ol class="rank">{"".join(rows)}</ol></section>')
         elif a["kind"] == "classifiche":
-            plist = ('<section class="soon"><h2>La classifica</h2><p>I prodotti della classifica vengono '
-                     'selezionati e aggiornati in automatico. Nel frattempo trovi qui sotto i criteri per '
-                     'scegliere e, quando ci sono, le offerte attive.</p></section>')
+            plist = ('<section class="soon"><h2>🏆 La classifica</h2><p>I prodotti della classifica vengono '
+                     'selezionati e aggiornati in automatico: saranno qui a breve. Nel frattempo trovi qui sopra '
+                     'i criteri per scegliere e, qui sotto, le offerte attive quando ci sono.</p></section>')
         live = matching_offers(history, a, P)
         live_html = (f'<section class="live-box"><h2>🔥 Offerte attive collegate</h2>'
                      "<p class=\"muted\">Compaiono solo quando c'è uno sconto reale.</p>"
@@ -577,8 +597,8 @@ def build(history, site_url, tag=""):
                  f'<h1>{e(a["title"])}</h1><p class="lead">{e(a["desc"])}</p>'
                  f'<p class="upd">Aggiornato il {a["mtime"].astimezone(ROME):%d/%m/%Y}</p></header>')
         body = (f'<article class="post" style="--c:{color}">'
-                + plist + live_html
                 + f'<div class="prose">{md_to_html(a["body"], tag)}</div>'
+                + plist + live_html
                 + "</article>" + s.join(n) + s.art_links(related, "Leggi anche"))
         schema = None
         if items_ld:
