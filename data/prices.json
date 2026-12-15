@@ -4486,5 +4486,95 @@
   "old_price": null,
   "discount": null,
   "at": "2026-12-15T11:52:33.841558+00:00"
+ },
+ "B01MXBWSJL": {
+  "price": 37.99,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B005EXNT2Y": {
+  "price": 288.56,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B07BPYQMXH": {
+  "price": 124.99,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B078KFWYKT": {
+  "price": 86.5,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B09XYVV556": {
+  "price": 156.55,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B07QJ36MNC": {
+  "price": 107.88,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B08DG5DBS4": {
+  "price": 43.84,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B01IFSX1XG": {
+  "price": 96.11,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B08WVGJL7N": {
+  "price": 98.91,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B09N9BTHYD": {
+  "price": 57.99,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B0B1QC4D8Q": {
+  "price": 54.57,
+  "old_price": 72.0,
+  "discount": 24,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B0CWBS3B3P": {
+  "price": 123.16,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B08DH5B5B9": {
+  "price": 130.16,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B07ZHMNYFQ": {
+  "price": 89.35,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
+ },
+ "B08Y685SMT": {
+  "price": 199.18,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T12:08:41.695460+00:00"
  }
 }

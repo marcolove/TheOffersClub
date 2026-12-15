@@ -3269,9 +3269,210 @@
   "tried": "2026-12-15T11:52:33.841558+00:00"
  },
  "migliori-valigette-attrezzi": {
-  "updated": "2026-12-08T15:07:24.122093+00:00"
+  "updated": "2026-12-15T12:08:41.695460+00:00",
+  "tried": "2026-12-15T12:08:41.695460+00:00",
+  "items": [
+   {
+    "asin": "B01MXBWSJL",
+    "title": "HASKYY Set di bussole 1/2 pollice a 12 punte poligonali 8-36 mm - Chiavi a bussola professionali",
+    "position": 8,
+    "url": "https://www.amazon.it/dp/B01MXBWSJL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51BjDvNlCzL._SL500_.jpg",
+    "brand": "HASKYY",
+    "price": 37.99,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 4512.0,
+    "score": 0.9679
+   },
+   {
+    "asin": "B005EXNT2Y",
+    "title": "Knipex 00 20 06 US2 3-piece 7, 10 e 12 pinza chiave set",
+    "position": 2,
+    "url": "https://www.amazon.it/dp/B005EXNT2Y?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41Gh3rFYv-L._SL500_.jpg",
+    "brand": "KNIPEX",
+    "price": 288.56,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.9333
+   },
+   {
+    "asin": "B07BPYQMXH",
+    "title": "GEDORE set di chiavi a bussola 1/4\", 5/16\", 3/8\", 1/2\", 172 pezzi, Nero rosso",
+    "position": 7,
+    "url": "https://www.amazon.it/dp/B07BPYQMXH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41nz8NCMgiL._SL500_.jpg",
+    "brand": "Gedore Red",
+    "price": 124.99,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 76781.0,
+    "score": 0.8781
+   },
+   {
+    "asin": "B078KFWYKT",
+    "title": "Neiko 02440A - Set di chiavi a bussola a percussione da 3/8\", in acciaio CR-V SAE e metriche, 44 pezzi",
+    "position": 6,
+    "url": "https://www.amazon.it/dp/B078KFWYKT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51A9vLYWAYL._SL500_.jpg",
+    "brand": "Neiko",
+    "price": 86.5,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 520249.0,
+    "score": 0.8284
+   },
+   {
+    "asin": "B09XYVV556",
+    "title": "Milwaukee, Set di chiavi a bussola MET & SAE IMP 3/8” 49-66-7009",
+    "position": 6,
+    "url": "https://www.amazon.it/dp/B09XYVV556?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/416vStGNyYL._SL500_.jpg",
+    "brand": "Milwaukee",
+    "price": 156.55,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.8
+   },
+   {
+    "asin": "B07QJ36MNC",
+    "title": "CRAFTSMAN CMMT15887 - Set di chiavi a bussola metriche da 1/2\", 12 pezzi",
+    "position": 10,
+    "url": "https://www.amazon.it/dp/B07QJ36MNC?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41SJu7vV9gL._SL500_.jpg",
+    "brand": "Craftsman",
+    "price": 107.88,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.6667
+   },
+   {
+    "asin": "B08DG5DBS4",
+    "title": "Amartisan - Set di 14 chiavi a bussola a forma di stella con attacco E4 -E24",
+    "position": 12,
+    "url": "https://www.amazon.it/dp/B08DG5DBS4?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51UDxZDc9lL._SL500_.jpg",
+    "brand": "AMARTISAN",
+    "price": 43.84,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.6
+   },
+   {
+    "asin": "B01IFSX1XG",
+    "title": "DEWALT Tough Box - Set di chiavi combinate a cricchetto SAE da 8 pezzi",
+    "position": 13,
+    "url": "https://www.amazon.it/dp/B01IFSX1XG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/4139BJDip0L._SL500_.jpg",
+    "brand": "DEWALT",
+    "price": 96.11,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 556039.0,
+    "score": 0.5922
+   },
+   {
+    "asin": "B08WVGJL7N",
+    "title": "Craftsman CMMT87021 - Set di chiavi a cricchetto metriche a 12 punti, 11 pezzi",
+    "position": 13,
+    "url": "https://www.amazon.it/dp/B08WVGJL7N?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41p0pglUBdL._SL500_.jpg",
+    "brand": "Craftsman",
+    "price": 98.91,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 897126.0,
+    "score": 0.5714
+   },
+   {
+    "asin": "B09N9BTHYD",
+    "title": "DURATECH Set di Chiavi a Cricchetto con Testa Flessibile, 12 Pezzi | Cricchetto a 72 Denti, Acciaio Cr-V, Misure Metriche 8-19 mm",
+    "position": 17,
+    "url": "https://www.amazon.it/dp/B09N9BTHYD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51XUnNxLzeL._SL500_.jpg",
+    "brand": "DURATECH",
+    "price": 57.99,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 67061.0,
+    "score": 0.5507
+   }
+  ]
  },
  "migliori-zaini-per-tutti-i-giorni": {
-  "updated": "2026-12-08T15:24:18.478829+00:00"
+  "updated": "2026-12-15T12:08:41.695460+00:00",
+  "tried": "2026-12-15T12:08:41.695460+00:00",
+  "items": [
+   {
+    "asin": "B0B1QC4D8Q",
+    "title": "ARENA Spiky III Backpack 45 Zaino Sportivo da Piscina, Mare, Palestra e Tempo Libero, Borsa da Viaggio in Tessuto Idrorepellente con Spallacci Imbottiti, Zaino Scuola, 45 Litri",
+    "position": 5,
+    "url": "https://www.amazon.it/dp/B0B1QC4D8Q?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41i06iREiwL._SL500_.jpg",
+    "brand": "ARENA",
+    "price": 54.57,
+    "old_price": 72.0,
+    "discount": 24,
+    "sales_rank": 2899.0,
+    "score": 1.0871
+   },
+   {
+    "asin": "B0CWBS3B3P",
+    "title": "Loungefly Disney Lilo And Stitch Springtime Cosplay Mini Backpack",
+    "position": 1,
+    "url": "https://www.amazon.it/dp/B0CWBS3B3P?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41kOTjTwibL._SL500_.jpg",
+    "brand": "Loungefly",
+    "price": 123.16,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.9667
+   },
+   {
+    "asin": "B08DH5B5B9",
+    "title": "Loungefly Marvel Thor Cosplay Mini Backpack",
+    "position": 2,
+    "url": "https://www.amazon.it/dp/B08DH5B5B9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41DVONhJQeL._SL500_.jpg",
+    "brand": "Loungefly",
+    "price": 130.16,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.9333
+   },
+   {
+    "asin": "B07ZHMNYFQ",
+    "title": "Loungefly Disney Aristocats Marie Denim Mini Backpack",
+    "position": 4,
+    "url": "https://www.amazon.it/dp/B07ZHMNYFQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51yr+1HxqhL._SL500_.jpg",
+    "brand": "Disney",
+    "price": 89.35,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.8667
+   },
+   {
+    "asin": "B08Y685SMT",
+    "title": "Hot Topic My Hero Academia Chibi Character Mini Zaino",
+    "position": 29,
+    "url": "https://www.amazon.it/dp/B08Y685SMT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41W7jB-9dkL._SL500_.jpg",
+    "brand": "Hot Topic",
+    "price": 199.18,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.0333
+   }
+  ]
  }
 }
