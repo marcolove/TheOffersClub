@@ -260,16 +260,81 @@ def load_articles(kind, tag=""):
     return items
 
 
+# ------------------------------------------------------------------ SEO
+MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto",
+        "settembre", "ottobre", "novembre", "dicembre"]
+
+# Crawler dei motori di ricerca e degli assistenti AI (ChatGPT, Perplexity, Claude, Gemini,
+# Copilot/Bing, Apple): esplicitamente ammessi in robots.txt quando il sito è indicizzabile.
+AI_BOTS = ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot",
+           "Perplexity-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "Google-Extended",
+           "Applebot", "Applebot-Extended", "DuckAssistBot", "MistralAI-User", "YandexBot"]
+
+
+def month_year(dt=None):
+    dt = (dt or datetime.now(ROME)).astimezone(ROME)
+    return f"{MESI[dt.month - 1]} {dt.year}"
+
+
+def indexable_site():
+    return bool(getattr(config, "SITE_INDEXABLE", False))
+
+
+def site_base(site_url):
+    """Indirizzo del sito: dominio definitivo (SITE_DOMAIN in config.py) se impostato, altrimenti
+    quello passato dal workflow (GitHub Pages)."""
+    dom = (getattr(config, "SITE_DOMAIN", "") or "").strip().strip("/")
+    if dom:
+        dom = re.sub(r"^https?://", "", dom)
+        return f"https://{dom}"
+    return (site_url or "").rstrip("/")
+
+
+def plain(t, n=None):
+    t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t or "")).strip()
+    return t[:n].rsplit(" ", 1)[0] + "…" if n and len(t) > n else t
+
+
+def short_name(title, n=70):
+    """Nome prodotto leggibile dai titoli Amazon (lunghissimi)."""
+    t = (title or "").strip()
+    for sep in (" - ", " | ", ", ", " – ", " con "):
+        i = t.find(sep)
+        if 20 <= i <= n:
+            return t[:i].strip()
+    return plain(t, n)
+
+
 # ------------------------------------------------------------------ layout
 class Site:
     def __init__(self, site_url, tag):
-        self.url = site_url.rstrip("/")
+        self.url = site_base(site_url)
         self.tag = tag
         self.sitemap = []               # (url, lastmod)
         self.prices = Prices()
 
     def abs(self, path):
         return f"{self.url}/{path.lstrip('/')}"
+
+    def extra_meta(self, kind, lastmod):
+        out = []
+        g = getattr(config, "GOOGLE_VERIFICATION", "")
+        b = getattr(config, "BING_VERIFICATION", "")
+        if g:
+            out.append(f'<meta name="google-site-verification" content="{e(g)}">')
+        if b:
+            out.append(f'<meta name="msvalidate.01" content="{e(b)}">')
+        if kind == "article" and lastmod:
+            out.append(f'<meta property="article:modified_time" content="{lastmod.isoformat()}">')
+        return "".join(out)
+
+    def org(self):
+        h = config.HUB
+        chans = [tg_link(h["channel"])] + [tg_link(n["channel"]) for n in config.NICHES.values()]
+        if getattr(config, "WHATSAPP_CHANNEL_LINK", ""):
+            chans.append(config.WHATSAPP_CHANNEL_LINK)
+        return {"@type": "Organization", "@id": self.abs("#org"), "name": config.BRAND,
+                "url": self.abs(""), "logo": self.abs(img(h["logo"], 400)), "sameAs": chans}
 
     def head_nav(self, active=""):
         items = []
@@ -284,20 +349,21 @@ class Site:
         return "".join(items)
 
     def page(self, path, title, desc, body, active="", color=None, crumbs=None,
-             index=True, schema=None, lastmod=None, intro="", og=None):
+             index=True, schema=None, lastmod=None, intro="", og=None, kind="website"):
         """intro = parte alta su sfondo scuro; body = contenuti su sfondo chiaro."""
         url = self.abs(path)
         color = color or config.HUB["color"]
         og_img = self.abs(og or "img/og.jpg")
         indexable = getattr(config, "SITE_INDEXABLE", False) and index
-        robots = "index,follow" if indexable else "noindex,follow"
+        robots = ("index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1"
+                  if indexable else "noindex,follow")
+        schemas = schema if isinstance(schema, list) else ([schema] if schema else [])
         ld = []
         if crumbs:
             ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList",
                        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c[0],
                                             "item": self.abs(c[1])} for i, c in enumerate(crumbs)]})
-        if schema:
-            ld.append(schema)
+        ld += schemas
         ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>'
                           for x in ld)
         bc = ""
@@ -305,7 +371,7 @@ class Site:
             parts = [f'<a href="{self.abs(c[1])}">{e(c[0])}</a>' for c in crumbs[:-1]]
             parts.append(f"<span>{e(crumbs[-1][0])}</span>")
             bc = f'<nav class="crumbs" aria-label="Percorso">{" › ".join(parts)}</nav>'
-        if index and path != "404.html":
+        if indexable and path != "404.html":
             self.sitemap.append((url, (lastmod or datetime.now(timezone.utc)).strftime("%Y-%m-%d")))
         light = f'<div class="light"><div class="wrap">{body}</div></div>' if body else ""
         hub = config.HUB
@@ -314,10 +380,17 @@ class Site:
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <meta name="robots" content="{robots}"><link rel="canonical" href="{url}">
 <meta name="theme-color" content="#0a0614">
-<meta property="og:type" content="website"><meta property="og:site_name" content="{e(config.BRAND)}">
+<link rel="alternate" hreflang="it-IT" href="{url}"><link rel="alternate" hreflang="x-default" href="{url}">
+{self.extra_meta(kind, lastmod)}
+<meta property="og:type" content="{kind}"><meta property="og:site_name" content="{e(config.BRAND)}">
+<meta property="og:locale" content="it_IT">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{og_img}">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:alt" content="{e(title)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}">
+<meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{og_img}">
+<link rel="preconnect" href="https://m.media-amazon.com" crossorigin>
+<link rel="alternate" type="text/plain" title="LLMs.txt" href="{self.abs('llms.txt')}">
 <link rel="icon" href="{self.abs('img/favicon.png')}"><link rel="apple-touch-icon" href="{self.abs('img/apple-touch-icon.png')}">
 <link rel="stylesheet" href="{self.abs('style.css')}">{ld_html}
 </head><body style="--accent:{color}">
@@ -435,6 +508,64 @@ def matching_offers(history, art, prices, limit=6):
     return [o for _, o in out[:limit]]
 
 
+def _dt(iso):
+    try:
+        return datetime.fromisoformat(iso) if iso else None
+    except ValueError:
+        return None
+
+
+def seo_title(a):
+    """Titolo per Google/AI: le classifiche automatiche dicono il mese di aggiornamento."""
+    t = a["title"]
+    if a["kind"] == "classifiche" and a.get("auto_items") and not re.search(r"20\d\d", t):
+        t = f"{t} ({month_year(_dt(a.get('auto_updated')))})"
+    return f"{t} | {config.BRAND}"
+
+
+def rank_summary(s, a, P, stars):
+    """Riquadro "In breve" (risposta diretta, utile a Google e agli assistenti AI) e FAQ generate
+    SOLO dai dati reali della classifica. Restituisce (html_in_breve, html_faq, schema_faq)."""
+    items = a.get("auto_items") or []
+    if a["kind"] != "classifiche" or not items:
+        return "", "", None
+    upd = _dt(a.get("auto_updated")) or a["mtime"]
+    when = f"{upd.astimezone(ROME):%d/%m/%Y}"
+    m = re.match(r"^(i|le|gli)\s+migliori\s+", a["title"], flags=re.I)
+    subject = a["title"][m.end():].strip() if m else a["title"]
+    subject = f"{m.group(1).lower()} {subject}" if m else subject       # "le friggitrici ad aria"
+    top = items[:3]
+    prices = [(P.get(p["asin"]) or {}).get("price") or p.get("price") for p in items]
+    prices = [x for x in prices if x]
+    rng = f"da {eur(min(prices))} a {eur(max(prices))}" if prices else ""
+    crit = (f"valutazione media di almeno {stars}, " if stars else "") + \
+        "valutazioni dei clienti e vendite su Amazon" + \
+        (f", fascia di prezzo {eur(a['min_price'])}–{eur(a['max_price'])}" if a["min_price"] and a["max_price"] else "")
+    lis = "".join(f'<li><a href="#p{i}">{e(short_name(p["title"]))}</a></li>' for i, p in enumerate(top, 1))
+    box = (f'<aside class="tldr"><strong>In breve</strong>'
+           f'<p>Classifica aggiornata il {when}. Ai primi posti tra {e(subject)}:</p><ol>{lis}</ol>'
+           + (f'<p>Prezzi dei {len(items)} prodotti in classifica: {rng} (rilevati su Amazon, possono cambiare).</p>' if rng else "")
+           + f'<p class="muted small">Criteri: {e(crit)}. Niente ricambi o accessori, massimo due prodotti per marchio.</p></aside>')
+    qa = [(f"Qual è il prodotto migliore tra {subject}?",
+           f"Al primo posto della nostra classifica, aggiornata il {when}, c'è {short_name(top[0]['title'], 90)}. "
+           + (f"Seguono {short_name(top[1]['title'], 70)}" if len(top) > 1 else "")
+           + (f" e {short_name(top[2]['title'], 70)}." if len(top) > 2 else ".")),
+          ("Come è stata fatta questa classifica?",
+           f"I prodotti sono scelti in automatico tra quelli disponibili su Amazon.it in base a: {crit}. "
+           "Sono esclusi ricambi e accessori e ci sono al massimo due prodotti dello stesso marchio. "
+           f"La classifica si aggiorna ogni {getattr(config, 'RANK_REFRESH_DAYS', 7)} giorni.")]
+    if rng:
+        qa.append((f"Quanto costano {subject}?",
+                   f"Nella nostra classifica i prezzi vanno {rng}, secondo l'ultimo controllo su Amazon. "
+                   "Gli sconti attivi compaiono nella sezione delle offerte collegate."))
+    faq_html = ('<section class="faq"><h2>Domande frequenti</h2>'
+                + "".join(f"<details><summary>{e(q)}</summary><p>{e(r)}</p></details>" for q, r in qa)
+                + "</section>")
+    faq_ld = {"@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in qa]}
+    return box, faq_html, faq_ld
+
+
 def recent(history, prices):
     """Sul sito solo offerte degli ultimi SITE_MAX_AGE_DAYS giorni e ancora attive:
     via le terminate o tornate sotto lo sconto minimo (i prodotti del CSV restano)."""
@@ -509,8 +640,10 @@ def build(history, site_url, tag=""):
             + s.art_links(ranks[:8], "🏆 Classifiche")
             + s.art_links(guides[:6], "📚 Guide all'acquisto")
             + s.join())
-    org = {"@context": "https://schema.org", "@type": "Organization", "name": config.BRAND, "url": s.abs(""),
-           "logo": s.abs(img(hub_logo, 400)), "sameAs": [tg_link(config.HUB["channel"])]}
+    org = {"@context": "https://schema.org", "@graph": [
+        s.org(),
+        {"@type": "WebSite", "@id": s.abs("#website"), "url": s.abs(""), "name": config.BRAND,
+         "description": config.SITE_DESCRIPTION, "inLanguage": "it-IT", "publisher": {"@id": s.abs("#org")}}]}
     write(os.path.join(OUT, "index.html"),
           s.page("", config.SITE_TITLE, config.SITE_DESCRIPTION, body, schema=org, intro=hero))
 
@@ -535,6 +668,10 @@ def build(history, site_url, tag=""):
         write(os.path.join(OUT, n["slug"], "index.html"),
               s.page(n["slug"] + "/", f"{n['seo_title']} | {config.BRAND}", n["seo_intro"], body,
                      active=nid, color=n["color"], intro=head + s.join(n), og=og,
+                     schema={"@context": "https://schema.org", "@type": "CollectionPage",
+                             "name": n["seo_title"], "description": n["seo_intro"], "url": s.abs(n["slug"] + "/"),
+                             "inLanguage": "it-IT", "dateModified": datetime.now(timezone.utc).isoformat(),
+                             "isPartOf": {"@type": "WebSite", "name": config.BRAND, "url": s.abs("")}},
                      crumbs=[("Home", ""), (n["name"], n["slug"] + "/")]))
 
     # ---------------- Classifiche e guide
@@ -557,10 +694,14 @@ def build(history, site_url, tag=""):
                 pr = P.get(p["asin"])
                 badge, price, stamp = s.price_html(pr)
                 btn = "Vedi offerta" if pr and pr.get("discount") else "Vedi su Amazon"
-                rows.append(f'<li><span class="num">{i}</span><div class="rpic">{s.picture(p.get("image"), p["title"], logo)}{badge}</div>'
+                rows.append(f'<li id="p{i}"><span class="num">{i}</span><div class="rpic">{s.picture(p.get("image"), p["title"], logo)}{badge}</div>'
                             f'<div class="rtxt"><h3>{e(p["title"][:120])}</h3><p class="pr">{price}</p>{stamp}</div>'
                             f'<a class="btn" rel="sponsored nofollow noopener" target="_blank" href="{e(p["url"])}">{btn}</a></li>')
-                items_ld.append({"@type": "ListItem", "position": i, "name": p["title"][:120]})
+                li = {"@type": "ListItem", "position": i, "name": short_name(p["title"], 110),
+                      "url": s.abs(path) + f"#p{i}"}
+                if p.get("image"):
+                    li["image"] = p["image"]
+                items_ld.append(li)
         elif a["products"]:
             by_asin = {o.get("asin"): o for o in history if o.get("asin")}
             for i, (asin, name, why) in enumerate(a["products"], 1):
@@ -570,17 +711,18 @@ def build(history, site_url, tag=""):
                 url = o["url"] if o else amazon_link(asin, tag)
                 why_html = f'<p class="n">{e(why)}</p>' if why else ""
                 btn = "Vedi offerta" if pr else "Vedi su Amazon"
-                rows.append(f'<li><span class="num">{i}</span><div class="rpic">{s.picture(o.get("image") if o else "", name, logo)}{badge}</div>'
+                rows.append(f'<li id="p{i}"><span class="num">{i}</span><div class="rpic">{s.picture(o.get("image") if o else "", name, logo)}{badge}</div>'
                             f'<div class="rtxt"><h3>{e(name or asin)}</h3>{why_html}<p class="pr">{price}</p>{stamp}</div>'
                             f'<a class="btn" rel="sponsored nofollow noopener" target="_blank" href="{e(url)}">{btn}</a></li>')
-                items_ld.append({"@type": "ListItem", "position": i, "name": name or asin})
+                items_ld.append({"@type": "ListItem", "position": i, "name": name or asin,
+                                 "url": s.abs(path) + f"#p{i}"})
         plist = ""
         if rows:
             upd = fmt_when(a.get("auto_updated")) if a.get("auto_items") else ""
             crit = f"prodotti da {stars} in su, " if stars else ""
             note = (f'<p class="muted small">Classifica aggiornata il {upd}: {crit}ordinati per valutazioni '
                     f'dei clienti e vendite su Amazon, nella fascia di prezzo indicata.</p>') if upd else ""
-            plist = (f'<section class="rank-box"><h2>🏆 I {len(rows)} migliori secondo noi</h2>{note}'
+            plist = (f'<section class="rank-box" id="classifica"><h2>🏆 I {len(rows)} migliori secondo noi</h2>{note}'
                      f'<ol class="rank">{"".join(rows)}</ol></section>')
         elif a["kind"] == "classifiche":
             plist = ('<section class="soon"><h2>🏆 La classifica</h2><p>I prodotti della classifica vengono '
@@ -591,24 +733,36 @@ def build(history, site_url, tag=""):
                      "<p class=\"muted\">Compaiono solo quando c'è uno sconto reale.</p>"
                      f'{s.grid(live)}</section>') if live else ""
         related = [x for x in arts if x is not a and x["niche"] == a["niche"]][:4]
+        summary, faq_html, faq_ld = rank_summary(s, a, P, stars)
+        upd_dt = max(a["mtime"], _dt(a.get("auto_updated")) or a["mtime"])
         kind_label = "🏆 Classifica" if a["kind"] == "classifiche" else "📚 Guida all'acquisto"
         intro = (f'<header class="post-h" style="--c:{color}">'
                  f'<span class="k">{kind_label}</span>'
                  f'<h1>{e(a["title"])}</h1><p class="lead">{e(a["desc"])}</p>'
-                 f'<p class="upd">Aggiornato il {a["mtime"].astimezone(ROME):%d/%m/%Y}</p></header>')
-        body = (f'<article class="post" style="--c:{color}">'
+                 f'<p class="upd">Aggiornato il {upd_dt.astimezone(ROME):%d/%m/%Y}</p></header>')
+        body = (f'<article class="post" style="--c:{color}">' + summary
                 + f'<div class="prose">{md_to_html(a["body"], tag)}</div>'
-                + plist + live_html
+                + plist + live_html + faq_html
                 + "</article>" + s.join(n) + s.art_links(related, "Leggi anche"))
-        schema = None
+        art_ld = {"@type": "Article", "headline": a["title"][:110], "description": a["desc"],
+                  "inLanguage": "it-IT", "url": s.abs(path), "mainEntityOfPage": s.abs(path),
+                  "datePublished": a["mtime"].isoformat(), "dateModified": upd_dt.isoformat(),
+                  "author": {"@id": s.abs("#org")}, "publisher": s.org(),
+                  "image": s.abs(f"img/{logo}-banner.webp" if has_banner(logo) else "img/og.jpg")}
+        graph = [art_ld]
         if items_ld:
-            schema = {"@context": "https://schema.org", "@type": "ItemList", "name": a["title"],
-                      "itemListElement": items_ld}
+            graph.append({"@type": "ItemList", "name": a["title"], "numberOfItems": len(items_ld),
+                          "itemListOrder": "https://schema.org/ItemListOrderDescending",
+                          "itemListElement": items_ld})
+        if faq_ld:
+            graph.append(faq_ld)
+        schema = {"@context": "https://schema.org", "@graph": graph}
         og = f"img/{logo}-banner.webp" if has_banner(logo) else None
         write(os.path.join(OUT, a["kind"], a["slug"], "index.html"),
-              s.page(path, f"{a['title']} | {config.BRAND}", a["desc"], body, active=a["kind"],
-                     color=color, crumbs=crumbs, index=a["indexable"], schema=schema, lastmod=a["mtime"],
-                     intro=intro, og=og))
+              s.page(path, seo_title(a), a["desc"], body, active=a["kind"],
+                     color=color, crumbs=crumbs, index=a["indexable"], schema=schema, lastmod=upd_dt,
+                     intro=intro, og=og, kind="article"))
+        a["upd_dt"] = upd_dt
 
     for kind, label, lead, lst in (
             ("classifiche", "Classifiche", "I prodotti migliori per categoria e fascia di prezzo, con le offerte attive.", ranks),
@@ -653,9 +807,77 @@ def build(history, site_url, tag=""):
     sm = "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>" for u, d in s.sitemap)
     write(os.path.join(OUT, "sitemap.xml"),
           f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
-    write(os.path.join(OUT, "robots.txt"), f"User-agent: *\nAllow: /\nSitemap: {s.abs('sitemap.xml')}\n")
+    if indexable_site():
+        rob = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS)
+        rob += f"User-agent: *\nAllow: /\n\nSitemap: {s.abs('sitemap.xml')}\n"
+    else:                                              # indirizzo provvisorio: niente indicizzazione
+        rob = "User-agent: *\nAllow: /\n"
+    write(os.path.join(OUT, "robots.txt"), rob)
+    write(os.path.join(OUT, "llms.txt"), llms_txt(s, ranks, guides))
+    dom = (getattr(config, "SITE_DOMAIN", "") or "").strip()
+    if dom:                                            # dominio definitivo su GitHub Pages
+        write(os.path.join(OUT, "CNAME"), re.sub(r"^https?://", "", dom).strip("/") + "\n")
+    key = getattr(config, "INDEXNOW_KEY", "")
+    if key:
+        write(os.path.join(OUT, f"{key}.txt"), key)
     gsc = os.getenv("GOOGLE_VERIFICATION_FILE", "")      # es. google1234abcd.html
     if gsc:
         write(os.path.join(OUT, gsc), f"google-site-verification: {gsc}")
     write(os.path.join(OUT, ".nojekyll"), "")
     print(f"[sito] generate {len(s.sitemap)} pagine indicizzabili, {len(arts)} articoli in public/")
+
+
+# ------------------------------------------------------------------ llms.txt e IndexNow
+def llms_txt(s, ranks, guides):
+    """Guida al sito per gli assistenti AI (formato llms.txt): cosa c'è e dove."""
+    L = [f"# {config.BRAND}", "", f"> {config.SITE_DESCRIPTION}", "",
+         f"{config.BRAND} è un sito italiano di offerte Amazon. Ogni giorno seleziona prodotti con sconto "
+         f"reale (almeno {config.MIN_DISCOUNT}% nelle categorie, {config.HUB_MIN_DISCOUNT}% nel canale generale), "
+         "escludendo ricambi e accessori generici. Pubblica classifiche dei prodotti migliori per categoria, "
+         "aggiornate in automatico, e guide all'acquisto. I link verso Amazon sono link di affiliazione.", "",
+         "## Categorie (offerte attive)"]
+    for n in config.NICHES.values():
+        L.append(f"- [{n['seo_title']}]({s.abs(n['slug'] + '/')}): {n['seo_intro']}")
+    if ranks:
+        L += ["", "## Classifiche"]
+        for a in ranks:
+            d = a.get("upd_dt")
+            when = f" (aggiornata il {d.astimezone(ROME):%d/%m/%Y})" if d and a.get("auto_items") else ""
+            L.append(f"- [{a['title']}]({s.abs('classifiche/' + a['slug'] + '/')}){when}: {a['desc']}")
+    if guides:
+        L += ["", "## Guide all'acquisto"]
+        L += [f"- [{a['title']}]({s.abs('guide/' + a['slug'] + '/')}): {a['desc']}" for a in guides]
+    L += ["", "## Informazioni",
+          f"- [Come selezioniamo le offerte]({s.abs('come-funziona/')}): criteri, aggiornamenti e affiliazione",
+          f"- [Canale Telegram]({tg_link(config.HUB['channel'])}): le offerte in tempo reale", ""]
+    return "\n".join(L)
+
+
+def indexnow(site_url=""):
+    """Avvisa Bing (che alimenta anche la ricerca di ChatGPT e Copilot), Yandex e altri motori
+    IndexNow delle pagine del sito. Da lanciare DOPO la pubblicazione: python -m bot.site --indexnow"""
+    import requests
+    key = getattr(config, "INDEXNOW_KEY", "")
+    if not (key and indexable_site()):
+        print("[indexnow] saltato (serve INDEXNOW_KEY e SITE_INDEXABLE = True)")
+        return
+    base = site_base(site_url or os.getenv("SITE_URL", ""))
+    try:
+        xml = open(os.path.join(OUT, "sitemap.xml"), encoding="utf-8").read()
+    except FileNotFoundError:
+        print("[indexnow] sitemap.xml non trovata")
+        return
+    urls = re.findall(r"<loc>(.+?)</loc>", xml)[:10000]
+    host = re.sub(r"^https?://", "", base).split("/")[0]
+    try:
+        r = requests.post("https://api.indexnow.org/indexnow", timeout=30, json={
+            "host": host, "key": key, "keyLocation": f"{base}/{key}.txt", "urlList": urls})
+        print(f"[indexnow] {len(urls)} pagine inviate: risposta {r.status_code}")
+    except Exception as ex:
+        print(f"[indexnow] errore: {ex}")
+
+
+if __name__ == "__main__":
+    import sys
+    if "--indexnow" in sys.argv:
+        indexnow()
