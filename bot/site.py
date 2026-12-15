@@ -740,7 +740,7 @@ def build(history, site_url, tag=""):
                  f'<span class="k">{kind_label}</span>'
                  f'<h1>{e(a["title"])}</h1><p class="lead">{e(a["desc"])}</p>'
                  f'<p class="upd">Aggiornato il {upd_dt.astimezone(ROME):%d/%m/%Y}</p></header>')
-        body = (f'<article class="post" style="--c:{color}">' + summary
+        body = (f'<article class="post" style="--c:{color}">'
                 + f'<div class="prose">{md_to_html(a["body"], tag)}</div>'
                 + plist + live_html + faq_html
                 + "</article>" + s.join(n) + s.art_links(related, "Leggi anche"))
