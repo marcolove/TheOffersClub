@@ -11,6 +11,13 @@ SITE_DESCRIPTION = ("Offerte Amazon selezionate ogni giorno su tecnologia, casa 
 # False finché il sito è sull'indirizzo gratuito di GitHub: Google non lo indicizza.
 # Mettere True SOLO dopo aver collegato il dominio definitivo (es. theoffersclub.it).
 SITE_INDEXABLE = False
+# Dominio definitivo (es. "theoffersclub.it"): crea il file CNAME e usa questo indirizzo in
+# canonical, sitemap e llms.txt. Vuoto = indirizzo di GitHub Pages.
+SITE_DOMAIN = ""
+GOOGLE_VERIFICATION = ""                     # codice meta di Google Search Console (facoltativo)
+BING_VERIFICATION = ""                       # codice meta di Bing Webmaster Tools (facoltativo)
+INDEXNOW_KEY = ""                            # chiave IndexNow (32 caratteri), per avvisare Bing delle pagine nuove
+SITE_MAX_AGE_DAYS = 3                        # il sito mostra solo le offerte degli ultimi N giorni
 TELEGRAM_FOLDER_LINK = ""                    # es. "https://t.me/addlist/XXXX" (cartella con tutti i canali)
 WHATSAPP_CHANNEL_LINK = ""                   # es. "https://whatsapp.com/channel/XXXX" (facoltativo)
 # ------------------------------------------------------------------ Messaggio fissato del General
