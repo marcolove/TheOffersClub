@@ -608,7 +608,8 @@
   "amz:B0GXGQG4SJ": "2026-12-15T16:54:08.889912+00:00",
   "amz:B0100055LI": "2026-12-15T16:54:08.889912+00:00",
   "amz:B0FDGGCPPZ": "2026-12-15T16:54:08.889912+00:00",
-  "amz:B0HGMX5SS8": "2026-12-15T17:11:00.877833+00:00"
+  "amz:B0HGMX5SS8": "2026-12-15T17:11:00.877833+00:00",
+  "amz:B0B722CTNL": "2026-12-15T17:33:34.918319+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -7965,23 +7966,6 @@
     }
    ]
   },
-  "amz:B0BMGG3VB9": {
-   "posted": "2026-12-15T13:57:40.419689+00:00",
-   "origin": "api",
-   "asin": "B0BMGG3VB9",
-   "price": 29.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31bJ07t4vsL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 113,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🚨 <b>Polo Club Polo Manica Corta Uomo Nero Regular Fit Maglietta 100%</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>29,90 €</b> <s>49,90 €</s>\n🔻 Sconto <b>40%</b> · 20,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BMGG3VB9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HLD97WFG": {
    "posted": "2026-12-15T14:09:23.288133+00:00",
    "origin": "api",
@@ -8202,6 +8186,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0B722CTNL": {
+   "posted": "2026-12-15T17:33:34.918319+00:00",
+   "origin": "api",
+   "asin": "B0B722CTNL",
+   "price": 179.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41YrcLH-P6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 115,
+     "kind": "photo",
+     "text": "🧼 <b>Philips Sonicare DiamondClean 9000 spazzolino elettrico</b>\n\n💰 <b>A 179,99 €</b> invece di <s>256,53 €</s>\n📉 Risparmi 76,54 € (<b>-30%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0B722CTNL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8214,7 +8215,6 @@
  },
  "last_price_refresh": "2026-12-15T13:57:40.419689+00:00",
  "kw_recent": [
-  "valigetta attrezzi",
   "macchina caffè automatica",
   "potatore telescopico",
   "robot aspirapolvere",
@@ -8253,7 +8253,8 @@
   "soundbar",
   "bavaglini silicone",
   "giochi da tavolo",
-  "padella antiaderente"
+  "padella antiaderente",
+  "idropulsore dentale"
  ],
  "hub_kw_recent": [
   "contenitori ermetici",
