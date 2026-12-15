@@ -264,7 +264,7 @@ def main():
     dry = "--dry-run" in sys.argv
     site_only = "--site-only" in sys.argv
     tag = os.getenv("AMAZON_TAG", "").strip()
-    site_url = os.getenv("SITE_URL", "").strip()
+    site_url = site.site_base(os.getenv("SITE_URL", "").strip())
     token = os.getenv("TELEGRAM_TOKEN", "").strip()
     if not token and not dry:
         print("ATTENZIONE: TELEGRAM_TOKEN mancante, eseguo in modalità prova")
