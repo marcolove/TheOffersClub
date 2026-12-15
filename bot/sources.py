@@ -140,10 +140,8 @@ INDEX_RULES = {
 }
 
 
-def search_index(niche_id, keyword, wildcard=True):
-    """Categoria Amazon.it per una ricerca (vedi INDEX_RULES).
-    wildcard=False: ignora la regola "*" (usata per le parole extra del General, che possono
-    uscire dalla categoria tipica del canale: es. "barbecue" nella nicchia utensili)."""
+def search_index(niche_id, keyword):
+    """Categoria Amazon.it per una ricerca (vedi INDEX_RULES)."""
     niche = config.NICHES.get(niche_id, {})
     kw = keyword.lower().strip()
     forced = niche.get("keyword_index", {})
@@ -152,7 +150,7 @@ def search_index(niche_id, keyword, wildcard=True):
     default = None
     for start, idx in INDEX_RULES.get(niche_id, []):
         if start == "*":
-            default = idx if wildcard else None
+            default = idx
         elif re.search(r"(?<!\w)" + re.escape(start), kw):
             return idx
     return default or niche.get("amazon_search_index", "All")
@@ -273,9 +271,9 @@ def _pick_keyword(niche_id, avoid=()):
     return random.choices(items, weights=weights, k=1)[0]
 
 
-def _run_search(api, niche_id, kw, page, flt, tag, idx=None):
+def _run_search(api, niche_id, kw, page, flt, tag):
     """Una ricerca: restituisce la lista di offerte (vuota se nessun risultato o errore)."""
-    idx = idx or search_index(niche_id, kw)
+    idx = search_index(niche_id, kw)
     try:
         res = _search(api, keywords=kw, search_index=idx, item_count=10, item_page=page, _filters=flt)
         items = getattr(res, "items", None) or []
@@ -348,28 +346,9 @@ def from_amazon_api(tag, wanted=None, skip_keys=None, accept=None, state=None):
     return offers
 
 
-def _pick_hub_keyword(niche_id, avoid=()):
-    """Parola chiave per il General: parole extra HUB_KEYWORDS della nicchia + parole del canale
-    (le top_keywords pesano di più). Restituisce (parola, categoria Amazon)."""
-    ni = config.NICHES[niche_id]
-    extra = list(getattr(config, "HUB_KEYWORDS", {}).get(niche_id, []))
-    w_top = getattr(config, "TOP_KEYWORD_WEIGHT", 1)
-    top = set(ni.get("top_keywords", []))
-    base = [(kw, w_top if kw in top else 1) for kw in ni["keywords"]]
-    pool_all = [(kw, 1) for kw in extra if kw not in ni["keywords"]] + base
-    pool = [p for p in pool_all if p[0] not in avoid] or pool_all
-    if not pool:
-        return None, None
-    items, weights = zip(*pool)
-    kw = random.choices(items, weights=weights, k=1)[0]
-    is_extra = kw in extra and kw not in ni["keywords"]
-    return kw, search_index(niche_id, kw, wildcard=not is_extra)
-
-
 def from_amazon_hub(tag, wanted=1, skip_keys=None, accept=None, state=None):
-    """Ricerca INDIPENDENTE per il General: nicchia scelta secondo HUB_NICHE_WEIGHTS, parola chiave
-    tra HUB_KEYWORDS + parole del canale, solo prodotti con sconto >= HUB_MIN_DISCOUNT
-    (filtro chiesto ad Amazon).
+    """Ricerca INDIPENDENTE per il General: parole chiave di tutte le nicchie (top_keywords con
+    più peso), solo prodotti con sconto >= HUB_MIN_DISCOUNT (filtro chiesto ad Amazon).
     Ogni offerta mantiene la nicchia della parola chiave (serve per prezzo minimo, risparmio
     e rimando al canale tematico). Si ferma appena trova 'wanted' offerte utili."""
     api = _api(tag)
@@ -385,17 +364,16 @@ def from_amazon_hub(tag, wanted=1, skip_keys=None, accept=None, state=None):
     niches = list(config.NICHES)
     offers, good_n, used = [], 0, 0
     while used < budget and good_n < wanted:
-        w = getattr(config, "HUB_NICHE_WEIGHTS", {})
-        nid = random.choices(niches, weights=[max(0, w.get(n, 1)) for n in niches], k=1)[0]
-        kw, idx = _pick_hub_keyword(nid, avoid=set(recent))
+        nid = random.choice(niches)
+        kw = _pick_keyword(nid, avoid=set(recent))
         if not kw:
             break
         page = random.randint(1, max_page)
-        found, idx = _run_search(api, nid, kw, page, flt, tag, idx)
+        found, idx = _run_search(api, nid, kw, page, flt, tag)
         used += 1
         if not found and page > 1 and used < budget:
             page = 1
-            found, idx = _run_search(api, nid, kw, page, flt, tag, idx)
+            found, idx = _run_search(api, nid, kw, page, flt, tag)
             used += 1
         good = [o for o in found if o["key"] not in skip_keys and accept(o)]
         print(f"[hub] {nid}/{kw} [{idx}] p{page}: {len(found)} prodotti, {len(good)} utili")
@@ -458,34 +436,45 @@ def amazon_current_prices(asins, tag):
     return {a: (d["price"] if d else 0.0) for a, d in amazon_offer_details(asins, tag).items()}
 
 
-def amazon_search_ranked(tag, keywords, niche_id="", pages=2):
+def amazon_search_ranked(tag, keywords, niche_id="", pages=None, search_index_override=None):
     """Prodotti per le classifiche: fino a 10 x pages risultati, nella categoria Amazon.it adatta.
     Stelle minime filtrate da Amazon (minReviewsRating); ordine per valutazioni medie
-    (sortBy AvgCustomerReviews) se accettato, altrimenti quello di Amazon."""
+    (sortBy AvgCustomerReviews). Se Amazon rifiuta l'ordinamento (qualsiasi errore), si riprova
+    SENZA ordinamento; se la categoria non dà risultati, si riprova in "All"."""
     api = _api(tag)
     if not api:
         return []
+    pages = pages or getattr(config, "RANK_PAGES", 3)
     flt = _filters()
-    idx = search_index(niche_id, keywords) if niche_id else "All"
-    out, pos = [], 0
+    idx = search_index_override or (search_index(niche_id, keywords) if niche_id else "All")
+    out, pos, seen = [], 0, set()
+    sort_ok = True
     for page in range(1, pages + 1):
         res = None
-        for extra in ({"sort_by": "AvgCustomerReviews"}, {}):   # se l'ordinamento non è accettato, senza
+        modes = ([{"sort_by": "AvgCustomerReviews"}] if sort_ok else []) + [{}]
+        for extra in modes:
             try:
                 res = _search(api, keywords=keywords, search_index=idx, item_count=10,
                               item_page=page, _filters=flt, **extra)
                 break
-            except TypeError:
-                continue
             except Exception as e:
-                print(f"[amazon-api] classifica '{keywords}' pagina {page}: {e}")
+                if extra:                             # ordinamento non accettato: senza, da qui in poi
+                    print(f"[classifiche] ordinamento non accettato per '{keywords}' ({e}): proseguo senza")
+                    sort_ok = False
+                    continue
+                print(f"[amazon-api] classifica '{keywords}' [{idx}] pagina {page}: {e}")
                 res = None
-                break
+        time.sleep(1.1)
         items = getattr(res, "items", None) or []
         if not items:
+            if page == 1 and idx != "All":            # categoria troppo stretta: riprova in All
+                return amazon_search_ranked(tag, keywords, niche_id, pages, "All")
             break
         for it in items:
             pos += 1
+            if it.asin in seen:
+                continue
+            seen.add(it.asin)
             lst = _listing(it)
             price = _g(lst, "price.money.amount")
             title = _g(it, "item_info.title.display_value")
@@ -504,7 +493,7 @@ def amazon_search_ranked(tag, keywords, niche_id="", pages=2):
                 "discount": int(disc) if disc else None,
                 "sales_rank": _num_or_none(_g(it, "browse_node_info.website_sales_rank.sales_rank")),
             })
-        time.sleep(1.1)
+    print(f"[classifiche] '{keywords}' [{idx}]: {len(out)} prodotti da Amazon")
     return out
 
 
