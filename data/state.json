@@ -516,34 +516,11 @@
   "amz:B0FJ9XG43W": "2026-12-15T07:11:04.763812+00:00",
   "amz:B01KLXFBFE": "2026-12-15T07:11:04.763812+00:00",
   "amz:B0DDC7FJZC": "2026-12-15T07:11:04.763812+00:00",
-  "amz:B0BTHVZVD5": "2026-12-15T07:33:59.419684+00:00"
+  "amz:B0BTHVZVD5": "2026-12-15T07:33:59.419684+00:00",
+  "amz:B0C3CHLNBY": "2026-12-15T07:51:50.239890+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0B2C5G4ML": {
-   "posted": "2026-12-12T07:38:11.317702+00:00",
-   "origin": "api",
-   "asin": "B0B2C5G4ML",
-   "price": 46.2,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31amgl05Q8L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 8,
-     "kind": "photo",
-     "text": "🚨 <b>Levi's 501 Jeans for Women, Jeans, Donna, Hollow Days, 28W / 32L</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>46,20 €</b> (era <s>120,00 €</s>)\n🤑 <b>-62%</b>, risparmi 73,80 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0B2C5G4ML?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 19,
-     "kind": "photo",
-     "text": "🤑 <b>Levi's 501 Jeans for Women, Jeans, Donna, Hollow Days, 28W / 32L</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>46,20 €</b> anziché <s>120,00 €</s>\n📉 <b>-62%</b> · risparmi 73,80 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0B2C5G4ML?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0C468T3TM": {
    "posted": "2026-12-12T08:08:12.258020+00:00",
    "origin": "api",
@@ -8897,6 +8874,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0C3CHLNBY": {
+   "posted": "2026-12-15T07:51:50.239890+00:00",
+   "origin": "api",
+   "asin": "B0C3CHLNBY",
+   "price": 33.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/416CY2Zr7zL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 89,
+     "kind": "photo",
+     "text": "🎲 <b>Tataway seggiolino alzatina auto bimbi ISOFIX Disney Minnie Mouse</b>\n\n💰 <b>A 33,99 €</b> invece di <s>50,00 €</s>\n🤑 <b>-32%</b>, risparmi 16,01 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0C3CHLNBY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8907,10 +8901,8 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-15T01:41:27.817206+00:00",
+ "last_price_refresh": "2026-12-15T07:51:50.239890+00:00",
  "kw_recent": [
-  "set lenzuola",
-  "tagliasiepi",
   "crema viso antirughe",
   "aspiratore solidi liquidi",
   "occhiali da sole ray-ban",
@@ -8948,7 +8940,9 @@
   "borraccia termica",
   "set chiavi a bussola",
   "compressore auto",
-  "ugg stivali"
+  "ugg stivali",
+  "barbie",
+  "seggiolino auto gruppo 2 3"
  ],
  "hub_kw_recent": [
   "profumo donna",
