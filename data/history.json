@@ -3374,15 +3374,16 @@
   "title": "Papernet Simplify, 6 Rotoli di Carta Igienica a 2 Veli | (419739), Rotoli Mini Jumbo in Pura Cellulosa da 170 m Ciascuno, Strappi da 8,6x30,5 cm, Goffratura Micro, Bianca",
   "url": "https://www.amazon.it/dp/B0CCZ1QNKG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31GERZzuLjL._SL500_.jpg",
-  "price": 14.1,
-  "old_price": 19.0,
-  "discount": 26,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Papernet",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CCZ1QNKG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "14/12",
-  "seen": "2026-12-14T08:08:34.665141+00:00"
+  "seen": "2026-12-14T08:08:34.665141+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FPXFDFV8",
@@ -3393,15 +3394,16 @@
   "title": "LEGO Editions Casco di Charles Leclerc Scuderia Ferrari HP 43014 | Giochi per ragazzi e ragazze da 14 anni, modello da esposizione, minifigure da collezione, gadget F1, idea regalo, 886 pezzi",
   "url": "https://www.amazon.it/dp/B0FPXFDFV8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/411bv4++bhL._SL500_.jpg",
-  "price": 50.6,
-  "old_price": 89.99,
-  "discount": 44,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "LEGO",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0FPXFDFV8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "14/12",
-  "seen": "2026-12-14T08:08:34.665141+00:00"
+  "seen": "2026-12-14T08:08:34.665141+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B00DOQF5D4",
