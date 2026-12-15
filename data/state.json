@@ -604,140 +604,13 @@
   "amz:B0DJPS8JXZ": "2026-12-15T14:52:29.084600+00:00",
   "amz:B0DQWC5399": "2026-12-15T15:55:06.553408+00:00",
   "amz:B0CWVZRMCX": "2026-12-15T15:55:06.553408+00:00",
-  "amz:B083FL9KZQ": "2026-12-15T16:08:38.259430+00:00"
+  "amz:B083FL9KZQ": "2026-12-15T16:08:38.259430+00:00",
+  "amz:B0GXGQG4SJ": "2026-12-15T16:54:08.889912+00:00",
+  "amz:B0100055LI": "2026-12-15T16:54:08.889912+00:00",
+  "amz:B0FDGGCPPZ": "2026-12-15T16:54:08.889912+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B08WMTXJVF": {
-   "posted": "2026-12-12T16:34:50.030683+00:00",
-   "origin": "api",
-   "asin": "B08WMTXJVF",
-   "price": 49.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41cGMfVOwyL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 29,
-     "kind": "photo",
-     "text": "🔥 <b>BaByliss Piastra Capelli Straight And Curl Brilliance</b>\n\n💸 Ora a <b>49,90 €</b>, prima <s>99,90 €</s>\n🔻 Sconto <b>50%</b> · 50,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08WMTXJVF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 99,
-     "kind": "photo",
-     "text": "Questo vola via\n🤑 <b>BaByliss Piastra Capelli Straight And Curl Brilliance</b>\n\n💶 <b>49,90 €</b> <s>99,90 €</s>\n📉 <b>-50%</b> · risparmi 50,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08WMTXJVF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0D4QPS116": {
-   "posted": "2026-12-12T16:34:50.030683+00:00",
-   "origin": "api",
-   "asin": "B0D4QPS116",
-   "price": 64.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31HcHDhySOL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 107,
-     "kind": "photo",
-     "text": "🤑 <b>Redchef Set Pentole Induzione con manici rimovibili, 16 pezzi</b>\n\n💶 Ora a <b>64,99 €</b>, prima <s>119,99 €</s>\n📉 Risparmi 55,00 € (<b>-46%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D4QPS116?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 100,
-     "kind": "photo",
-     "text": "Non capita spesso\n🤑 <b>Redchef Set Pentole Induzione con manici rimovibili, 16 pezzi</b>\n\n🏷️ Ora a <b>64,99 €</b>, prima <s>119,99 €</s>\n📉 <b>-46%</b> · risparmi 55,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D4QPS116?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CKZ8BBBN": {
-   "posted": "2026-12-12T16:34:50.030683+00:00",
-   "origin": "api",
-   "asin": "B0CKZ8BBBN",
-   "price": 28.49,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/4184r+9gTEL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 28,
-     "kind": "photo",
-     "text": "🎲 <b>Umatoll Bici Senza Pedali 1 Anno, Giochi Bambini 1-2 Anni</b>\n\n💰 Ora a <b>28,49 €</b>, prima <s>39,99 €</s>\n📉 <b>-29%</b> · risparmi 11,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CKZ8BBBN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B00M9B66BU": {
-   "posted": "2026-12-12T16:50:56.724452+00:00",
-   "origin": "api",
-   "asin": "B00M9B66BU",
-   "price": 7.98,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/311ZBdCNtIL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 30,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🪒 <b>Revlon Professional UniqOne Classic Trattamento Termoprotettore 150ml</b>\n\n💸 Scende a <b>7,98 €</b> (era <s>14,72 €</s>)\n📉 Risparmi 6,74 € (<b>-46%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B00M9B66BU?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 101,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🚨 <b>Revlon Professional UniqOne Classic Trattamento Termoprotettore 150ml</b>\n\n💰 Scende a <b>7,98 €</b> (era <s>14,72 €</s>)\n📉 <b>-46%</b> · risparmi 6,74 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B00M9B66BU?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CZXPQVGZ": {
-   "posted": "2026-12-12T16:50:56.724452+00:00",
-   "origin": "api",
-   "asin": "B0CZXPQVGZ",
-   "price": 88.32,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41-Kf0yU4fL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 22,
-     "kind": "photo",
-     "text": "🚨 <b>Wiltec Attrezzo multifunzione da giardinaggio</b>\n\n💸 Ora a <b>88,32 €</b>, prima <s>151,99 €</s>\n📉 <b>-42%</b> · risparmi 63,67 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CZXPQVGZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 102,
-     "kind": "photo",
-     "text": "🪚 <b>Wiltec Attrezzo multifunzione da giardinaggio</b>\n\n🏷️ <b>88,32 €</b> anziché <s>151,99 €</s>\n📉 <b>-42%</b> · risparmi 63,67 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CZXPQVGZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B01M6V6QNG": {
-   "posted": "2026-12-12T16:50:56.724452+00:00",
-   "origin": "api",
-   "asin": "B01M6V6QNG",
-   "price": 109.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/412OnhKOg6L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 108,
-     "kind": "photo",
-     "text": "🧼 <b>Klarstein Lucia Morena - Robot da Cucina, Impastatrice</b>\n\n💸 Ora a <b>109,99 €</b>, prima <s>158,98 €</s>\n📉 <b>-31%</b> · risparmi 48,99 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B01M6V6QNG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B07FMM2W12": {
    "posted": "2026-12-12T17:10:05.760171+00:00",
    "origin": "api",
@@ -8366,6 +8239,57 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0GXGQG4SJ": {
+   "posted": "2026-12-15T16:54:08.889912+00:00",
+   "origin": "api",
+   "asin": "B0GXGQG4SJ",
+   "price": 11.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31a57gPgaDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 102,
+     "kind": "photo",
+     "text": "⭐ <b>Cranio Creations - Minikin City</b>\n\n💸 Ora a <b>11,30 €</b>, prima <s>21,99 €</s>\n🤑 <b>-49%</b>, risparmi 10,69 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GXGQG4SJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0100055LI": {
+   "posted": "2026-12-15T16:54:08.889912+00:00",
+   "origin": "api",
+   "asin": "B0100055LI",
+   "price": 78.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31yHS9pjALL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 104,
+     "kind": "photo",
+     "text": "🎧 <b>Logitech Z533 Sistema di Altoparlanti Multimediali 2.1 con Subwoofer</b>\n\n💰 Scende a <b>78,90 €</b> (era <s>145,00 €</s>)\n🔻 Sconto <b>46%</b> · 66,10 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0100055LI?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDGGCPPZ": {
+   "posted": "2026-12-15T16:54:08.889912+00:00",
+   "origin": "api",
+   "asin": "B0FDGGCPPZ",
+   "price": 34.05,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31O+alMOG-L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 303,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🚨 <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Chest Insert Regular</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>34,05 €</b>, prima <s>89,90 €</s>\n📉 <b>-62%</b> · risparmi 55,85 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDGGCPPZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8378,9 +8302,6 @@
  },
  "last_price_refresh": "2026-12-15T13:57:40.419689+00:00",
  "kw_recent": [
-  "saldatore a stagno",
-  "sacchetti spazzatura",
-  "marsupio neonato",
   "birkenstock",
   "valigetta attrezzi",
   "macchina caffè automatica",
@@ -8417,11 +8338,12 @@
   "geox uomo",
   "sega circolare",
   "pistola per verniciare",
-  "avviatore emergenza auto"
+  "avviatore emergenza auto",
+  "soundbar",
+  "bavaglini silicone",
+  "giochi da tavolo"
  ],
  "hub_kw_recent": [
-  "mouse wireless",
-  "smart tv 65 pollici",
   "contenitori ermetici",
   "set pentole antiaderenti",
   "bosch professional trapano",
@@ -8459,6 +8381,8 @@
   "levi's 501",
   "aspiratore nasale elettrico",
   "capsule lavastoviglie",
-  "luce pulsata"
+  "luce pulsata",
+  "trapano avvitatore",
+  "tommy hilfiger polo"
  ]
 }
