@@ -523,123 +523,13 @@
   "amz:B0DT1LD5X7": "2026-12-15T08:05:42.525577+00:00",
   "amz:B0HTJJ9LWD": "2026-12-15T08:34:27.425613+00:00",
   "amz:B07FXQ5NZ7": "2026-12-15T08:34:27.425613+00:00",
-  "amz:B0GSZZG7GS": "2026-12-15T09:08:25.117793+00:00"
+  "amz:B0GSZZG7GS": "2026-12-15T09:08:25.117793+00:00",
+  "amz:B08L8CYJFT": "2026-12-15T09:32:06.520183+00:00",
+  "amz:B0FF4W4C56": "2026-12-15T09:32:06.520183+00:00",
+  "amz:B09K4FJQC9": "2026-12-15T09:32:06.520183+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0F4KPQ6H7": {
-   "posted": "2026-12-12T09:10:11.032941+00:00",
-   "origin": "api",
-   "asin": "B0F4KPQ6H7",
-   "price": 24.53,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31sIxxCF4WL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 11,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🧢 <b>Tommy Hilfiger Uomo Cintura Layton 3,5 cm in Pelle Reversibile</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>24,53 €</b> <s>59,90 €</s>\n🤑 <b>-59%</b>, risparmi 35,37 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F4KPQ6H7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 25,
-     "kind": "photo",
-     "text": "🧣 <b>Tommy Hilfiger Uomo Cintura Layton 3,5 cm in Pelle Reversibile</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>24,53 €</b> <s>59,90 €</s>\n📉 Risparmi 35,37 € (<b>-59%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F4KPQ6H7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B00I2QCU7U": {
-   "posted": "2026-12-12T09:10:11.032941+00:00",
-   "origin": "api",
-   "asin": "B00I2QCU7U",
-   "price": 11.41,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31z79LVXO6L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 8,
-     "kind": "photo",
-     "text": "Questo vola via\n🚨 <b>Bio-Oil Olio Classico 125ml, Anti Smagliature e Cicatrici</b>\n\n💰 Ora a <b>11,41 €</b>, prima <s>22,99 €</s>\n📉 Risparmi 11,58 € (<b>-50%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B00I2QCU7U?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 26,
-     "kind": "photo",
-     "text": "⚡ <b>Bio-Oil Olio Classico 125ml, Anti Smagliature e Cicatrici</b>\n\n💶 Scende a <b>11,41 €</b> (era <s>22,99 €</s>)\n🤑 <b>-50%</b>, risparmi 11,58 €\n\n👉 <a href=\"https://www.amazon.it/dp/B00I2QCU7U?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B094QJNYY2": {
-   "posted": "2026-12-12T09:10:11.032941+00:00",
-   "origin": "api",
-   "asin": "B094QJNYY2",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/218lL5WMd3L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 13,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🎮 <b>Anker Nano II Caricatore USB C GaN II 65W, PPS</b>\n\n💸 <b>19,99 €</b> anziché <s>31,99 €</s>\n🔻 Sconto <b>38%</b> · 12,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B094QJNYY2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 27,
-     "kind": "photo",
-     "text": "💣 <b>Anker Nano II Caricatore USB C GaN II 65W, PPS</b>\n\n💸 <b>19,99 €</b> <s>31,99 €</s>\n📉 <b>-38%</b> · risparmi 12,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B094QJNYY2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F8GJFF9M": {
-   "posted": "2026-12-12T09:10:11.032941+00:00",
-   "origin": "api",
-   "asin": "B0F8GJFF9M",
-   "price": 149.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/412rkwkmLTL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 10,
-     "kind": "photo",
-     "text": "🔨 <b>SEESII 6-in-1 Tagliasiepi a Batteria per Potatura</b>\n\n💸 <b>149,99 €</b> <s>199,99 €</s>\n🔻 Sconto <b>25%</b> · 50,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0F8GJFF9M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0G1V2SRD3": {
-   "posted": "2026-12-12T09:24:22.225288+00:00",
-   "origin": "api",
-   "asin": "B0G1V2SRD3",
-   "price": 20.36,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41yByDmtnxL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 11,
-     "kind": "photo",
-     "text": "🤑 <b>Hot Wheels Attacco del Coccodrillo Playset e Macchinina in scala 1:64</b>\n\n💶 <b>A 20,36 €</b> invece di <s>32,99 €</s>\n🔻 Sconto <b>38%</b> · 12,63 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0G1V2SRD3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 28,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🤑 <b>Hot Wheels Attacco del Coccodrillo Playset e Macchinina in scala 1:64</b>\n\n🏷️ <b>20,36 €</b> <s>32,99 €</s>\n🔻 Sconto <b>38%</b> · 12,63 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0G1V2SRD3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0CL9625YG": {
    "posted": "2026-12-12T09:41:58.558132+00:00",
    "origin": "api",
@@ -8852,6 +8742,57 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B08L8CYJFT": {
+   "posted": "2026-12-15T09:32:06.520183+00:00",
+   "origin": "api",
+   "asin": "B08L8CYJFT",
+   "price": 33.71,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31ADgTnVoQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 104,
+     "kind": "photo",
+     "text": "👕 <b>Tommy Hilfiger Pantaloncino da Bagno Uomo SF Medium Drawstring</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>33,71 €</b> anziché <s>59,90 €</s>\n🤑 <b>-44%</b>, risparmi 26,19 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08L8CYJFT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FF4W4C56": {
+   "posted": "2026-12-15T09:32:06.520183+00:00",
+   "origin": "api",
+   "asin": "B0FF4W4C56",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41sEzZlnUxL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 171,
+     "kind": "photo",
+     "text": "🚨 <b>Nanoleaf 4D V2 Striscia LED Screen Mirror per TV 65\"</b>\n\n💶 Ora a <b>59,99 €</b>, prima <s>99,99 €</s>\n🤑 <b>-40%</b>, risparmi 40,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FF4W4C56?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09K4FJQC9": {
+   "posted": "2026-12-15T09:32:06.520183+00:00",
+   "origin": "api",
+   "asin": "B09K4FJQC9",
+   "price": 13.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31DQQmOQbrL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 101,
+     "kind": "photo",
+     "text": "😱 <b>Korff Kit Sopracciglia con Mascara Sopracciglia e Matita Illumite per</b>\n\n💰 Scende a <b>13,90 €</b> (era <s>22,00 €</s>)\n📉 Risparmi 8,10 € (<b>-37%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B09K4FJQC9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8864,9 +8805,6 @@
  },
  "last_price_refresh": "2026-12-15T07:51:50.239890+00:00",
  "kw_recent": [
-  "maschera per saldatura",
-  "cancelletto sicurezza",
-  "macchina caffè automatica",
   "livella laser",
   "lampada notturna bambini",
   "compressore",
@@ -8903,7 +8841,10 @@
   "laptop gaming",
   "levi's jeans uomo",
   "sacchetti spazzatura",
-  "robot da cucina"
+  "robot da cucina",
+  "luci led striscia",
+  "kit trucco",
+  "costume da bagno"
  ],
  "hub_kw_recent": [
   "marsupio neonato",
