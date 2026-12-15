@@ -597,75 +597,14 @@
   "amz:B0HV1323P7": "2026-12-15T13:49:51.653205+00:00",
   "amz:B0BMGG3VB9": "2026-12-15T13:57:40.419689+00:00",
   "amz:B0HLD97WFG": "2026-12-15T14:09:23.288133+00:00",
-  "amz:B0CN6Z9PDF": "2026-12-15T14:31:54.826477+00:00"
+  "amz:B0CN6Z9PDF": "2026-12-15T14:31:54.826477+00:00",
+  "amz:B0HR56FV79": "2026-12-15T14:52:29.084600+00:00",
+  "amz:B09RP4ZR72": "2026-12-15T14:52:29.084600+00:00",
+  "amz:B084N4PS9L": "2026-12-15T14:52:29.084600+00:00",
+  "amz:B0DJPS8JXZ": "2026-12-15T14:52:29.084600+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B00YUIM2J0": {
-   "posted": "2026-12-12T14:51:20.020047+00:00",
-   "origin": "api",
-   "asin": "B00YUIM2J0",
-   "price": 179.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/312--AALpyL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 29,
-     "kind": "photo",
-     "text": "🤑 <b>Logitech G G29 Driving Force volante da corsa per PS5, PS4, PC, Mac</b>\n\n💸 <b>179,00 €</b> anziché <s>349,99 €</s>\n📉 <b>-49%</b> · risparmi 170,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B00YUIM2J0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 87,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n⚡ <b>Logitech G G29 Driving Force volante da corsa per PS5, PS4, PC, Mac</b>\n\n🏷️ Scende a <b>179,00 €</b> (era <s>349,99 €</s>)\n🔻 Sconto <b>49%</b> · 170,99 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B00YUIM2J0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B086W46FKH": {
-   "posted": "2026-12-12T14:51:20.020047+00:00",
-   "origin": "api",
-   "asin": "B086W46FKH",
-   "price": 15.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41OV17HLGVL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 28,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🔥 <b>Reebok Maryna Reggiseno Sportivo Donna</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>15,99 €</b> anziché <s>28,00 €</s>\n📉 Risparmi 12,01 € (<b>-43%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B086W46FKH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 88,
-     "kind": "photo",
-     "text": "😱 <b>Reebok Maryna Reggiseno Sportivo Donna</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>15,99 €</b> anziché <s>28,00 €</s>\n📉 Risparmi 12,01 € (<b>-43%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B086W46FKH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0DHVPZPZK": {
-   "posted": "2026-12-12T14:51:20.020047+00:00",
-   "origin": "api",
-   "asin": "B0DHVPZPZK",
-   "price": 49.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41tiyY5SlLL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 24,
-     "kind": "photo",
-     "text": "🩺 <b>BOB AND BRAD TheraPanel Pistola Massaggio Muscolare 4 Teste</b>\n\n💸 Ora a <b>49,99 €</b>, prima <s>75,99 €</s>\n📉 <b>-34%</b> · risparmi 26,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DHVPZPZK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0GV1JBDQC": {
    "posted": "2026-12-12T15:07:51.826734+00:00",
    "origin": "api",
@@ -8582,6 +8521,74 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0HR56FV79": {
+   "posted": "2026-12-15T14:52:29.084600+00:00",
+   "origin": "api",
+   "asin": "B0HR56FV79",
+   "price": 27.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51mBe+i3ZFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 102,
+     "kind": "photo",
+     "text": "Non capita spesso\n🖱️ <b>Cuffie Bluetooth Sport, 75 Ore Auricolari Bluetooth 5.4</b>\n\n💰 <b>27,99 €</b> <s>89,99 €</s>\n🔻 Sconto <b>69%</b> · 62,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HR56FV79?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09RP4ZR72": {
+   "posted": "2026-12-15T14:52:29.084600+00:00",
+   "origin": "api",
+   "asin": "B09RP4ZR72",
+   "price": 80.43,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41o0pbzdzFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 63,
+     "kind": "photo",
+     "text": "Non capita spesso\n🔧 <b>Wiltec Saldatrice inverter iGBT per saldatura MIG/MMA con filo pieno</b>\n\n💶 Ora a <b>80,43 €</b>, prima <s>145,99 €</s>\n🔻 Sconto <b>45%</b> · 65,56 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B09RP4ZR72?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B084N4PS9L": {
+   "posted": "2026-12-15T14:52:29.084600+00:00",
+   "origin": "api",
+   "asin": "B084N4PS9L",
+   "price": 116.02,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31dDUFz8PkL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 114,
+     "kind": "photo",
+     "text": "👟 <b>Schott NYC 2190MAX, Piumino con cappuccio extra lungo Unisex</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>116,02 €</b> <s>174,99 €</s>\n🔻 Sconto <b>34%</b> · 58,97 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B084N4PS9L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DJPS8JXZ": {
+   "posted": "2026-12-15T14:52:29.084600+00:00",
+   "origin": "api",
+   "asin": "B0DJPS8JXZ",
+   "price": 31.23,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51-Mbr0fm9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 101,
+     "kind": "photo",
+     "text": "Segnalazione del giorno\n🩺 <b>Pampers Progressi Mutandino XL, Taglia 6 (15+ kg)</b>\n\n💶 <b>A 31,23 €</b> invece di <s>44,61 €</s>\n🔻 Sconto <b>30%</b> · 13,38 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DJPS8JXZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8594,12 +8601,6 @@
  },
  "last_price_refresh": "2026-12-15T13:57:40.419689+00:00",
  "kw_recent": [
-  "capsule caffè",
-  "docking station usb c",
-  "borraccia bambini",
-  "zaino eastpak",
-  "detersivo piatti",
-  "chiave a impulsi",
   "crema viso antirughe",
   "tostapane",
   "motosega a batteria",
@@ -8633,7 +8634,13 @@
   "asciugacapelli",
   "ralph lauren polo",
   "cuffie gaming",
-  "deumidificatore"
+  "deumidificatore",
+  "piumino uomo",
+  "saldatrice a filo continuo",
+  "memoria ram ddr5",
+  "aspiratore nasale elettrico",
+  "auricolari true wireless",
+  "mutandine pannolino"
  ],
  "hub_kw_recent": [
   "mouse wireless",
