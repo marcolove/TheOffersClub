@@ -1823,7 +1823,7 @@
   "price": 279.99,
   "old_price": 999.99,
   "discount": 72,
-  "at": "2026-12-15T07:51:50.239890+00:00"
+  "at": "2026-12-15T10:33:04.584961+00:00"
  },
  "B0CYTC4VY8": {
   "price": 36.0,
@@ -4114,5 +4114,101 @@
   "old_price": null,
   "discount": null,
   "at": "2026-12-15T10:11:09.743357+00:00"
+ },
+ "B08LJLMQDV": {
+  "price": 39.89,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B00BEJKXBW": {
+  "price": 149.0,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B004CCJH10": {
+  "price": 63.0,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B09NX77X51": {
+  "price": 32.05,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B07X8587YC": {
+  "price": 37.87,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B08RKP4M7F": {
+  "price": 32.99,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B0DQ2FGS1L": {
+  "price": 46.27,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B0HN4PXNWX": {
+  "price": 139.99,
+  "old_price": 169.0,
+  "discount": 17,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B0HHJF7N5S": {
+  "price": 189.51,
+  "old_price": 349.99,
+  "discount": 46,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B0GY89Y1G5": {
+  "price": 129.99,
+  "old_price": 159.99,
+  "discount": 19,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B07718TKPR": {
+  "price": 360.0,
+  "old_price": null,
+  "discount": null,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B0H2F5YPTN": {
+  "price": 701.16,
+  "old_price": 749.0,
+  "discount": 6,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B0H75BJSL5": {
+  "price": 379.0,
+  "old_price": 549.0,
+  "discount": 31,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B0GYPBD3LZ": {
+  "price": 269.99,
+  "old_price": 299.99,
+  "discount": 10,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B0GZMSHF3M": {
+  "price": 379.98,
+  "old_price": 399.98,
+  "discount": 5,
+  "at": "2026-12-15T10:33:04.584961+00:00"
+ },
+ "B0HJ94496K": {
+  "price": 329.99,
+  "old_price": 399.99,
+  "discount": 18,
+  "at": "2026-12-15T10:33:04.584961+00:00"
  }
 }
