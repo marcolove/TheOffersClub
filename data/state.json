@@ -656,7 +656,15 @@
   "amz:B0DZ2XMBJM": "2026-12-15T19:32:41.656941+00:00",
   "amz:B0F5Q5TJD9": "2026-12-15T19:32:41.656941+00:00",
   "amz:B0D9MWZQL9": "2026-12-15T19:32:41.656941+00:00",
-  "amz:B0CLQYN1M6": "2026-12-15T19:32:41.656941+00:00"
+  "amz:B0CLQYN1M6": "2026-12-15T19:32:41.656941+00:00",
+  "amz:B0HJ1P4LD8": "2026-12-15T19:53:58.928198+00:00",
+  "amz:B0HSK6DX4B": "2026-12-15T19:53:58.928198+00:00",
+  "amz:B0DWKBMSWG": "2026-12-15T19:53:58.928198+00:00",
+  "amz:B0GHN39ZGJ": "2026-12-15T19:53:58.928198+00:00",
+  "amz:B08NPPQ4G4": "2026-12-15T19:53:58.928198+00:00",
+  "amz:B0DFWNCSL6": "2026-12-15T19:53:58.928198+00:00",
+  "amz:B09BCQ8ZS1": "2026-12-15T19:53:58.928198+00:00",
+  "amz:B0FKH61CSY": "2026-12-15T19:53:58.928198+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8384,6 +8392,142 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0HJ1P4LD8": {
+   "posted": "2026-12-15T19:53:58.928198+00:00",
+   "origin": "api",
+   "asin": "B0HJ1P4LD8",
+   "price": 24.98,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51dNxBXC5pL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 112,
+     "kind": "photo",
+     "text": "🖥️ <b>LODIMEKE Smartwatch Uomo Donna, Effettua/Rispondi alle Chiamate</b>\n\n💰 Scende a <b>24,98 €</b> (era <s>99,99 €</s>)\n📉 <b>-75%</b> · risparmi 75,01 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HJ1P4LD8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HSK6DX4B": {
+   "posted": "2026-12-15T19:53:58.928198+00:00",
+   "origin": "api",
+   "asin": "B0HSK6DX4B",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51Y1Y1rSwnL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 113,
+     "kind": "photo",
+     "text": "Questo vola via\n🔥 <b>Blackview Smartwatch Uomo</b>\n\n💶 Scende a <b>39,99 €</b> (era <s>149,99 €</s>)\n🤑 <b>-73%</b>, risparmi 110,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HSK6DX4B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DWKBMSWG": {
+   "posted": "2026-12-15T19:53:58.928198+00:00",
+   "origin": "api",
+   "asin": "B0DWKBMSWG",
+   "price": 199.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41oHxoy7kjL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 191,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🧼 <b>roborock Q10 S5+ Set Robot Aspirapolvere 10.000Pa, Panno Sollevabile</b>\n\n🏷️ <b>199,00 €</b> anziché <s>439,99 €</s>\n🔻 Sconto <b>55%</b> · 240,99 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DWKBMSWG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GHN39ZGJ": {
+   "posted": "2026-12-15T19:53:58.928198+00:00",
+   "origin": "api",
+   "asin": "B0GHN39ZGJ",
+   "price": 299.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31ZdtqbPXnL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 192,
+     "kind": "photo",
+     "text": "🚨 <b>roborock Qrevo S Pro Robot Aspirapolvere Lavapavimenti</b>\n\n💸 Ora a <b>299,99 €</b>, prima <s>589,99 €</s>\n🔻 Sconto <b>49%</b> · 290,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0GHN39ZGJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08NPPQ4G4": {
+   "posted": "2026-12-15T19:53:58.928198+00:00",
+   "origin": "api",
+   "asin": "B08NPPQ4G4",
+   "price": 8.85,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31LS-DZWOoL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 123,
+     "kind": "photo",
+     "text": "Questo vola via\n🚨 <b>Wella Professionals COLOR FRESH MASKS Blue Mask</b>\n\n💰 Ora a <b>8,85 €</b>, prima <s>14,27 €</s>\n🤑 <b>-38%</b>, risparmi 5,42 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08NPPQ4G4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DFWNCSL6": {
+   "posted": "2026-12-15T19:53:58.928198+00:00",
+   "origin": "api",
+   "asin": "B0DFWNCSL6",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31GVASYRUVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 124,
+     "kind": "photo",
+     "text": "⌚ <b>THE GYM PEOPLE Leggings Sportivi Donna Vita Alta Pantaloni Yoga con</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>19,99 €</b>, prima <s>28,99 €</s>\n🤑 <b>-31%</b>, risparmi 9,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DFWNCSL6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09BCQ8ZS1": {
+   "posted": "2026-12-15T19:53:58.928198+00:00",
+   "origin": "api",
+   "asin": "B09BCQ8ZS1",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31O2+RutyfL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 125,
+     "kind": "photo",
+     "text": "Scelto per voi\n🧣 <b>STARBILD Leggins Sportivi da Donna Push Up Sexy</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>19,99 €</b> anziché <s>28,49 €</s>\n🤑 <b>-30%</b>, risparmi 8,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B09BCQ8ZS1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FKH61CSY": {
+   "posted": "2026-12-15T19:53:58.928198+00:00",
+   "origin": "api",
+   "asin": "B0FKH61CSY",
+   "price": 55.97,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31PWte7Y4NL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 109,
+     "kind": "photo",
+     "text": "🍼 <b>Johnny Urban Zaino Fasciatoio Neonato e Borsa Passeggino Nero</b>\n\n🏷️ <b>55,97 €</b> <s>79,95 €</s>\n📉 Risparmi 23,98 € (<b>-30%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FKH61CSY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8396,17 +8540,6 @@
  },
  "last_price_refresh": "2026-12-15T13:57:40.419689+00:00",
  "kw_recent": [
-  "lavapavimenti",
-  "caricabatterie auto",
-  "crema viso antirughe",
-  "cuffie bluetooth",
-  "sgabello bagno bambini",
-  "umidificatore",
-  "calvin klein boxer",
-  "morsa da banco",
-  "fascia porta bebè",
-  "troncatrice",
-  "skechers donna",
   "brillantante lavastoviglie",
   "multimetro digitale",
   "luce pulsata",
@@ -8435,13 +8568,20 @@
   "avviatore emergenza auto",
   "notebook",
   "capsule lavastoviglie",
-  "capsule lavatrice"
+  "capsule lavatrice",
+  "orologio casio",
+  "salviette umidificate bambini",
+  "robot aspirapolvere",
+  "monitor 27 pollici",
+  "milwaukee avvitatore",
+  "tinta capelli",
+  "leggings sportivi donna",
+  "passeggino leggero",
+  "smartwatch",
+  "avvitatore a impulsi",
+  "robot tagliaerba"
  ],
  "hub_kw_recent": [
-  "collagene",
-  "rotoli carta cucina",
-  "new balance 574",
-  "shampoo professionale",
   "passeggino",
   "piumino donna",
   "pannolini huggies",
@@ -8477,6 +8617,10 @@
   "proiettore",
   "morsa da banco",
   "arricciacapelli",
-  "columbia giacca"
+  "columbia giacca",
+  "baby monitor",
+  "fasciatoio",
+  "seggiolone pappa",
+  "smalto semipermanente"
  ]
 }
