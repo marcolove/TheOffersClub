@@ -2901,10 +2901,131 @@
   ]
  },
  "migliori-set-lego": {
-  "updated": "2026-12-08T13:39:58.890561+00:00"
+  "updated": "2026-12-08T13:39:58.890561+00:00",
+  "tried": "2026-12-15T11:11:46.672111+00:00"
  },
  "migliori-smerigliatrici-angolari": {
-  "updated": "2026-12-08T13:52:58.904271+00:00"
+  "updated": "2026-12-15T11:11:46.672111+00:00",
+  "tried": "2026-12-15T11:11:46.672111+00:00",
+  "items": [
+   {
+    "asin": "B07BRS1KXS",
+    "title": "Bosch Professional Smerigliatrice angolare GWS 880 (Motore da 880 Watt, Ø disco: 125 mm)",
+    "position": 3,
+    "url": "https://www.amazon.it/dp/B07BRS1KXS?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31rnPRNK34L._SL500_.jpg",
+    "brand": "Bosch Professional",
+    "price": 69.34,
+    "old_price": 74.07,
+    "discount": 6,
+    "sales_rank": 13810.0,
+    "score": 1.086
+   },
+   {
+    "asin": "B075T59BF2",
+    "title": "DEWALT Smerigliatrice testa piatta 125 mm brushless 18V XR, DCG405FN-XJ | Smerigliatrice testa piatta 18V XR brushless da 125 mm per spazi stretti, con freno e frizione per più sicurezza.",
+    "position": 4,
+    "url": "https://www.amazon.it/dp/B075T59BF2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31htcXor99L._SL500_.jpg",
+    "brand": "DEWALT",
+    "price": 185.16,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 12497.0,
+    "score": 1.057
+   },
+   {
+    "asin": "B075T9ZY4W",
+    "title": "DEWALT Smerigliatrice 125 mm brushless 18V XR, DCG406NT-XJ | Smerigliatrice angolare 18V XR brushless da 125 mm con interruttore a paletta, freno elettronico e frizione.",
+    "position": 5,
+    "url": "https://www.amazon.it/dp/B075T9ZY4W?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41kMVSYjVyL._SL500_.jpg",
+    "brand": "DEWALT",
+    "price": 187.73,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 11605.0,
+    "score": 1.0269
+   },
+   {
+    "asin": "B00ECVVQQK",
+    "title": "PRODIAMANT PKD Mola a Tazza Diamantata Professionale 125 mm x 22,23 mm - 6 segmenti, calcestruzzo, pietra, mattoni, sgrossatura professionale, ideale per smerigliatrice angolare",
+    "position": 2,
+    "url": "https://www.amazon.it/dp/B00ECVVQQK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41cWDd-kj8L._SL500_.jpg",
+    "brand": "PRODIAMANT",
+    "price": 138.0,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 224859.0,
+    "score": 0.9981
+   },
+   {
+    "asin": "B0CPQ59KSF",
+    "title": "Bosch Professional Smerigliatrice angolare GWS 12-125 (Ø disco: 125 mm, potenza 1.200 W, protezione contro il riavvio accidentale, incl. dado SDS, impugnatura supplementare, chiave due perni)",
+    "position": 14,
+    "url": "https://www.amazon.it/dp/B0CPQ59KSF?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/217gdQ22v7L._SL500_.jpg",
+    "brand": "Bosch Professional",
+    "price": 95.32,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 2923.0,
+    "score": 0.7868
+   },
+   {
+    "asin": "B09RX4R3TR",
+    "title": "Milwaukee 2880-20 M18 18V 4-1/2\" / 5\" interruttore a paletta smerigliatrice strumento nudo",
+    "position": 11,
+    "url": "https://www.amazon.it/dp/B09RX4R3TR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/312NwSONxiL._SL500_.jpg",
+    "brand": "Milwaukee",
+    "price": 170.24,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 58006.0,
+    "score": 0.757
+   },
+   {
+    "asin": "B01LW2MQGG",
+    "title": "Makita DGA463Z - Smerigliatrice angolare brushless 115 mm, 18 V Li-Ion LXT - Batterie e caricabatterie non inclusi",
+    "position": 21,
+    "url": "https://www.amazon.it/dp/B01LW2MQGG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41uKajN7L+L._SL500_.jpg",
+    "brand": "Makita",
+    "price": 222.11,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 387189.0,
+    "score": 0.3412
+   },
+   {
+    "asin": "B005R3CZCG",
+    "title": "Makita GA4530R 720 W 240 V Smerigliatrice angolare, 115 mm/S",
+    "position": 26,
+    "url": "https://www.amazon.it/dp/B005R3CZCG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41+TTbaAnQL._SL500_.jpg",
+    "brand": "Makita",
+    "price": 57.8,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 8796.0,
+    "score": 0.3389
+   },
+   {
+    "asin": "B0BCGX3H15",
+    "title": "CRAFTSMAN V20 CMCG451B - Smerigliatrice angolare senza fili, 4-1/2\", solo utensile nudo",
+    "position": 28,
+    "url": "https://www.amazon.it/dp/B0BCGX3H15?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/413hnE6ggEL._SL500_.jpg",
+    "brand": "Craftsman",
+    "price": 207.39,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.0667
+   }
+  ]
  },
  "migliori-sneakers-uomo-donna": {
   "updated": "2026-12-08T14:10:36.673621+00:00"
