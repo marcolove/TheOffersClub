@@ -646,106 +646,20 @@
   "amz:B0DXK4H1G2": "2026-12-15T19:11:26.420881+00:00",
   "amz:B0G8D7TNX7": "2026-12-15T19:11:26.420881+00:00",
   "amz:B0C5HB6ZLM": "2026-12-15T19:11:26.420881+00:00",
-  "amz:B0FHX5NG36": "2026-12-15T19:11:26.420881+00:00"
+  "amz:B0FHX5NG36": "2026-12-15T19:11:26.420881+00:00",
+  "amz:B0HSL42BFL": "2026-12-15T19:32:41.656941+00:00",
+  "amz:B09ZY5MQWH": "2026-12-15T19:32:41.656941+00:00",
+  "amz:B0HJ7PC91Q": "2026-12-15T19:32:41.656941+00:00",
+  "amz:B0771JLH56": "2026-12-15T19:32:41.656941+00:00",
+  "amz:B0923527CZ": "2026-12-15T19:32:41.656941+00:00",
+  "amz:B0HF1KXNPQ": "2026-12-15T19:32:41.656941+00:00",
+  "amz:B0DZ2XMBJM": "2026-12-15T19:32:41.656941+00:00",
+  "amz:B0F5Q5TJD9": "2026-12-15T19:32:41.656941+00:00",
+  "amz:B0D9MWZQL9": "2026-12-15T19:32:41.656941+00:00",
+  "amz:B0CLQYN1M6": "2026-12-15T19:32:41.656941+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0GSH6FCBN": {
-   "posted": "2026-12-12T19:31:34.737423+00:00",
-   "origin": "api",
-   "asin": "B0GSH6FCBN",
-   "price": 29.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31h1p-LTT0L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 35,
-     "kind": "photo",
-     "text": "⚡ <b>Amazon Fire TV Stick 4K (ultimo modello), streaming 4K semplice</b>\n\n💰 <b>29,99 €</b> <s>74,99 €</s>\n🔻 Sconto <b>60%</b> · 45,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GSH6FCBN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 132,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n⚡ <b>Amazon Fire TV Stick 4K (ultimo modello), streaming 4K semplice</b>\n\n🏷️ <b>29,99 €</b> anziché <s>74,99 €</s>\n📉 Risparmi 45,00 € (<b>-60%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0GSH6FCBN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B00N4OB3C8": {
-   "posted": "2026-12-12T19:31:34.737423+00:00",
-   "origin": "api",
-   "asin": "B00N4OB3C8",
-   "price": 10.07,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51PKN7ENZRL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 35,
-     "kind": "photo",
-     "text": "Ribasso forte!\n⚡ <b>Schmidt - Veicoli Puzzle Box, Valigetta di Metallo</b>\n\n💸 Scende a <b>10,07 €</b> (era <s>21,00 €</s>)\n🔻 Sconto <b>52%</b> · 10,93 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B00N4OB3C8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 133,
-     "kind": "photo",
-     "text": "Non capita spesso\n⚡ <b>Schmidt - Veicoli Puzzle Box, Valigetta di Metallo</b>\n\n💰 <b>10,07 €</b> <s>21,00 €</s>\n📉 Risparmi 10,93 € (<b>-52%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B00N4OB3C8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FMHX7S1D": {
-   "posted": "2026-12-12T19:31:34.737423+00:00",
-   "origin": "api",
-   "asin": "B0FMHX7S1D",
-   "price": 24.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/415kChNOG7L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 39,
-     "kind": "photo",
-     "text": "💣 <b>FALARY Set Intimo Termico Uomo Inverno</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>24,99 €</b> <s>49,99 €</s>\n🤑 <b>-50%</b>, risparmi 25,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FMHX7S1D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 134,
-     "kind": "photo",
-     "text": "🤑 <b>FALARY Set Intimo Termico Uomo Inverno</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>24,99 €</b> <s>49,99 €</s>\n📉 <b>-50%</b> · risparmi 25,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FMHX7S1D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CNVXXWJ8": {
-   "posted": "2026-12-12T19:31:34.737423+00:00",
-   "origin": "api",
-   "asin": "B0CNVXXWJ8",
-   "price": 44.56,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21K5juhHJVL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 111,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🧼 <b>Braun FreeStyle 5 – Ferro da Stiro a Vapore con Piastra SuperCeramic</b>\n\n💸 <b>44,56 €</b> anziché <s>74,90 €</s>\n📉 <b>-41%</b> · risparmi 30,34 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CNVXXWJ8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 137,
-     "kind": "photo",
-     "text": "⚡ <b>Braun FreeStyle 5 – Ferro da Stiro a Vapore con Piastra SuperCeramic</b>\n\n💰 <b>A 44,56 €</b> invece di <s>74,90 €</s>\n🔻 Sconto <b>41%</b> · 30,34 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CNVXXWJ8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DB2CT8KG": {
    "posted": "2026-12-12T19:55:37.590389+00:00",
    "origin": "api",
@@ -8300,6 +8214,176 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0HSL42BFL": {
+   "posted": "2026-12-15T19:32:41.656941+00:00",
+   "origin": "api",
+   "asin": "B0HSL42BFL",
+   "price": 429.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51nOepaAeNL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 111,
+     "kind": "photo",
+     "text": "⚡ <b>MITUNTUN Portatil Pc 15,6''CPU M3-6Y30, 16GB RAM, 256GB SSD, Win11</b>\n\n🏷️ Ora a <b>429,99 €</b>, prima <s>1.799,99 €</s>\n🤑 <b>-76%</b>, risparmi 1.370,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HSL42BFL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09ZY5MQWH": {
+   "posted": "2026-12-15T19:32:41.656941+00:00",
+   "origin": "api",
+   "asin": "B09ZY5MQWH",
+   "price": 18.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51jK+EaQ-xL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 122,
+     "kind": "photo",
+     "text": "🌿 <b>Beurer BC 27 Misuratore di pressione da polso con rilevamento</b>\n\n🏷️ <b>18,99 €</b> <s>34,99 €</s>\n📉 <b>-46%</b> · risparmi 16,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B09ZY5MQWH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HJ7PC91Q": {
+   "posted": "2026-12-15T19:32:41.656941+00:00",
+   "origin": "api",
+   "asin": "B0HJ7PC91Q",
+   "price": 16.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51n7EXN1bcL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 108,
+     "kind": "photo",
+     "text": "Ribasso forte!\n⚡ <b>Mzyxxel 20 Pezzi Figure Magnetiche 3+ Anni e Blocchi Magnetici da</b>\n\n💸 <b>16,99 €</b> anziché <s>29,95 €</s>\n📉 <b>-43%</b> · risparmi 12,96 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HJ7PC91Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0771JLH56": {
+   "posted": "2026-12-15T19:32:41.656941+00:00",
+   "origin": "api",
+   "asin": "B0771JLH56",
+   "price": 101.15,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31GcfXkXFeL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 122,
+     "kind": "photo",
+     "text": "🔥 <b>Eastpak Tranverz S Valigia Cabina 42L Piccola Morbida Ruote Bagaglio</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>101,15 €</b>, prima <s>165,00 €</s>\n🤑 <b>-39%</b>, risparmi 63,85 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0771JLH56?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0923527CZ": {
+   "posted": "2026-12-15T19:32:41.656941+00:00",
+   "origin": "api",
+   "asin": "B0923527CZ",
+   "price": 102.65,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/313I8SGuwlL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 123,
+     "kind": "photo",
+     "text": "🔥 <b>Eastpak Tranverz S Valigia Cabina 42L Piccola Morbida Ruote Bagaglio</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>102,65 €</b> <s>165,00 €</s>\n📉 Risparmi 62,35 € (<b>-38%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0923527CZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HF1KXNPQ": {
+   "posted": "2026-12-15T19:32:41.656941+00:00",
+   "origin": "api",
+   "asin": "B0HF1KXNPQ",
+   "price": 39.97,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51BtDSy4UpL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 189,
+     "kind": "photo",
+     "text": "🧼 <b>Dash Pods Detersivo Lavatrice in Capsule, 114 Lav</b>\n\n💰 Ora a <b>39,97 €</b>, prima <s>59,35 €</s>\n📉 Risparmi 19,38 € (<b>-33%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HF1KXNPQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DZ2XMBJM": {
+   "posted": "2026-12-15T19:32:41.656941+00:00",
+   "origin": "api",
+   "asin": "B0DZ2XMBJM",
+   "price": 22.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41imm86NnWL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 190,
+     "kind": "photo",
+     "text": "🛁 <b>Dash Power Detersivo Liquido Lavatrice, 100 Lavaggi (4x25), Classico</b>\n\n🏷️ <b>A 22,99 €</b> invece di <s>33,00 €</s>\n🤑 <b>-30%</b>, risparmi 10,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DZ2XMBJM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F5Q5TJD9": {
+   "posted": "2026-12-15T19:32:41.656941+00:00",
+   "origin": "api",
+   "asin": "B0F5Q5TJD9",
+   "price": 83.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41riHbjqJSL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 67,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🔨 <b>Woowind Avviatore Batteria Auto con Compressore</b>\n\n🏷️ Scende a <b>83,99 €</b> (era <s>119,99 €</s>)\n🤑 <b>-30%</b>, risparmi 36,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F5Q5TJD9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D9MWZQL9": {
+   "posted": "2026-12-15T19:32:41.656941+00:00",
+   "origin": "api",
+   "asin": "B0D9MWZQL9",
+   "price": 89.06,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31i49hpbztL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 310,
+     "kind": "photo",
+     "text": "💣 <b>Helly Hansen Men's Hp Racing Hooded Jacket 2.0, Ebony, XL</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>89,06 €</b>, prima <s>190,00 €</s>\n📉 Risparmi 100,94 € (<b>-53%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0D9MWZQL9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CLQYN1M6": {
+   "posted": "2026-12-15T19:32:41.656941+00:00",
+   "origin": "api",
+   "asin": "B0CLQYN1M6",
+   "price": 28.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Irb1TN+ZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 311,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🧥 <b>Columbia Arcadia II, Giacca da ragazza</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 28,80 €</b> invece di <s>60,00 €</s>\n🔻 Sconto <b>52%</b> · 31,20 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CLQYN1M6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8312,17 +8396,6 @@
  },
  "last_price_refresh": "2026-12-15T13:57:40.419689+00:00",
  "kw_recent": [
-  "compressore auto",
-  "felpa nike",
-  "idropulitrice",
-  "siero viso",
-  "capsule caffè",
-  "smartwatch",
-  "sterilizzatore biberon",
-  "pistola colla a caldo",
-  "montalatte",
-  "lettino co-sleeping",
-  "pistola termica",
   "lavapavimenti",
   "caricabatterie auto",
   "crema viso antirughe",
@@ -8351,10 +8424,20 @@
   "drone",
   "detersivo lavatrice",
   "crema cambio pannolino",
-  "zaino scuola bambini"
+  "zaino scuola bambini",
+  "copriprese bambini",
+  "saldatrice inverter",
+  "ripetitore wifi",
+  "ferro con caldaia",
+  "valigia trolley",
+  "misuratore di pressione",
+  "lego duplo",
+  "avviatore emergenza auto",
+  "notebook",
+  "capsule lavastoviglie",
+  "capsule lavatrice"
  ],
  "hub_kw_recent": [
-  "regolabarba",
   "collagene",
   "rotoli carta cucina",
   "new balance 574",
@@ -8393,6 +8476,7 @@
   "mini pc",
   "proiettore",
   "morsa da banco",
-  "arricciacapelli"
+  "arricciacapelli",
+  "columbia giacca"
  ]
 }
