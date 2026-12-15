@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0F7M271NQ",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0F7M271NQ",
+  "niche": "casa",
+  "title": "Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 150 Caps, Limone | Detersivo in Capsule, Stoviglie Brillanti, Rimuovi Grasso, Efficace nei Cicli Brevi al Primo Lavaggio, Anti-Opaco, Giga Pack",
+  "url": "https://www.amazon.it/dp/B0F7M271NQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/515VkRnNxRL._SL500_.jpg",
+  "price": 28.99,
+  "old_price": 62.4,
+  "discount": 54,
+  "note": "",
+  "brand": "Fairy",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0F7M271NQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "15/12",
+  "seen": "2026-12-15T13:09:36.329898+00:00"
+ },
+ {
   "key": "amz:B098T21L7L",
   "source": "amazon",
   "origin": "api",
@@ -3270,15 +3289,16 @@
   "title": "Lowepro ProTactic TLZ 70 Pro AW III Toploader Camera Bag, Camera Case for DSLR, Mirrorless, Vol.5L Dim: 30.5x14x16cm, for Cameras w/Lens attached, Modular Shoulder Bag, for Photographer/Videographer",
   "url": "https://www.amazon.it/dp/B0DT4R8CKY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41H8fH2RqkL._SL500_.jpg",
-  "price": 52.0,
-  "old_price": 109.99,
-  "discount": 53,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Lowepro",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DT4R8CKY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "14/12",
-  "seen": "2026-12-14T13:08:23.865372+00:00"
+  "seen": "2026-12-14T13:08:23.865372+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B09WRRB1YR",
@@ -8698,26 +8718,6 @@
   "preview_url": "https://www.amazon.it/dp/B00YUIM2J0?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
   "seen": "2026-12-12T14:51:20.020047+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0DMVMZCYZ",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0DMVMZCYZ",
-  "niche": "casa",
-  "title": "Kraftsman Impastatrice Planetaria in Metallo Solido – Planetaria Professionale da 5L con 4 Accessori in Acciaio Inossidabile, 800W Motore DC, Nido di Potenza e Timer, Bassa Rumorosità (Nero)",
-  "url": "https://www.amazon.it/dp/B0DMVMZCYZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/416PyFGogML._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Kraftsman",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0DMVMZCYZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "12/12",
-  "seen": "2026-12-12T14:31:09.198191+00:00",
   "price_expired": true
  },
  {
