@@ -257,3 +257,17 @@ img[src$="-400.webp"]:not([src*="/hub-"]){
   .top .btn{display:none}
   .brand{font-size:1.05rem}
 }
+
+/* ---- SEO: riquadro "In breve" e domande frequenti delle classifiche */
+.tldr{padding:16px 18px;margin:0 0 20px;border-radius:var(--r);background:var(--lcard);border:1px solid var(--lline);
+  border-left:5px solid var(--c)}
+.tldr strong{display:block;font-size:1.05rem;margin-bottom:.3em}
+.tldr ol{margin:.3em 0 .5em 1.3em;padding:0}
+.tldr li{margin:.15em 0;font-weight:700}
+.tldr a{color:var(--ink);text-decoration:underline}
+.tldr p{margin:.35em 0}
+.rank li{scroll-margin-top:90px}
+.faq{margin-top:26px}
+.faq details{padding:12px 16px;margin:8px 0;border-radius:var(--r);background:var(--lcard);border:1px solid var(--lline)}
+.faq summary{cursor:pointer;font-weight:800}
+.faq details p{margin:.6em 0 0}
