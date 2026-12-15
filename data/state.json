@@ -549,154 +549,20 @@
   "amz:B0C4H9HBJF": "2026-12-15T11:35:46.512118+00:00",
   "amz:B0F61J2JKC": "2026-12-15T11:35:46.512118+00:00",
   "amz:B08485YF35": "2026-12-15T11:35:46.512118+00:00",
-  "amz:B0F61RP61W": "2026-12-15T11:35:46.512118+00:00"
+  "amz:B0F61RP61W": "2026-12-15T11:35:46.512118+00:00",
+  "amz:B08LYN6PCG": "2026-12-15T11:52:33.841558+00:00",
+  "amz:B0B4YMZF7J": "2026-12-15T11:52:33.841558+00:00",
+  "amz:B0CCYPDLCQ": "2026-12-15T11:52:33.841558+00:00",
+  "amz:B008DI1R6M": "2026-12-15T11:52:33.841558+00:00",
+  "amz:B0GYJ9B4WS": "2026-12-15T11:52:33.841558+00:00",
+  "amz:B0DCZ85V26": "2026-12-15T11:52:33.841558+00:00",
+  "amz:B0HDP18XKK": "2026-12-15T11:52:33.841558+00:00",
+  "amz:B0HDQD2KRJ": "2026-12-15T11:52:33.841558+00:00",
+  "amz:B0C8Z75X4V": "2026-12-15T11:52:33.841558+00:00",
+  "amz:B0FDGKZNVG": "2026-12-15T11:52:33.841558+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B09H7FQFDF": {
-   "posted": "2026-12-12T11:37:35.664333+00:00",
-   "origin": "api",
-   "asin": "B09H7FQFDF",
-   "price": 18.38,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31FVaI3aeYL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 15,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n💆 <b>Rilastil Hydrotenseur Gel Crema Matt Antirughe Ristrutturante</b>\n\n🏷️ <b>A 18,38 €</b> invece di <s>35,80 €</s>\n🤑 <b>-49%</b>, risparmi 17,42 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09H7FQFDF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 52,
-     "kind": "photo",
-     "text": "⚡ <b>Rilastil Hydrotenseur Gel Crema Matt Antirughe Ristrutturante</b>\n\n💶 <b>18,38 €</b> anziché <s>35,80 €</s>\n🔻 Sconto <b>49%</b> · 17,42 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B09H7FQFDF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B08FJCX7XN": {
-   "posted": "2026-12-12T11:37:35.664333+00:00",
-   "origin": "api",
-   "asin": "B08FJCX7XN",
-   "price": 19.69,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41b-tufHbOL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 16,
-     "kind": "photo",
-     "text": "💆 <b>Remescar Crema Giorno Gravity Anti-Età SPF 20</b>\n\n💶 <b>19,69 €</b> <s>37,99 €</s>\n📉 <b>-48%</b> · risparmi 18,30 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B08FJCX7XN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 53,
-     "kind": "photo",
-     "text": "⚡ <b>Remescar Crema Giorno Gravity Anti-Età SPF 20</b>\n\n💰 <b>19,69 €</b> anziché <s>37,99 €</s>\n🔻 Sconto <b>48%</b> · 18,30 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08FJCX7XN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B006827ZI4": {
-   "posted": "2026-12-12T11:37:35.664333+00:00",
-   "origin": "api",
-   "asin": "B006827ZI4",
-   "price": 13.5,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51GXy3i95VL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 94,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🪴 <b>Duronic KS6000 RD Bilancia da Cucina Digitale Precisa 1g-5kg con</b>\n\n💶 <b>A 13,50 €</b> invece di <s>25,99 €</s>\n🤑 <b>-48%</b>, risparmi 12,49 €\n\n👉 <a href=\"https://www.amazon.it/dp/B006827ZI4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 54,
-     "kind": "photo",
-     "text": "🔥 <b>Duronic KS6000 RD Bilancia da Cucina Digitale Precisa 1g-5kg con</b>\n\n💰 Ora a <b>13,50 €</b>, prima <s>25,99 €</s>\n🔻 Sconto <b>48%</b> · 12,49 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B006827ZI4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B00OV28GHM": {
-   "posted": "2026-12-12T11:37:35.664333+00:00",
-   "origin": "api",
-   "asin": "B00OV28GHM",
-   "price": 28.15,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41GgHRCCEtL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 95,
-     "kind": "photo",
-     "text": "💣 <b>TEMPO DI SALDI Bilancia Elettronica Digitale Professionale Min. 5 Gr</b>\n\n💶 Ora a <b>28,15 €</b>, prima <s>50,90 €</s>\n📉 <b>-45%</b> · risparmi 22,75 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B00OV28GHM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 55,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🧽 <b>TEMPO DI SALDI Bilancia Elettronica Digitale Professionale Min. 5 Gr</b>\n\n🏷️ <b>A 28,15 €</b> invece di <s>50,90 €</s>\n📉 Risparmi 22,75 € (<b>-45%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B00OV28GHM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FVM3CZXR": {
-   "posted": "2026-12-12T11:37:35.664333+00:00",
-   "origin": "api",
-   "asin": "B0FVM3CZXR",
-   "price": 10.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41W0t3aIAfL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 20,
-     "kind": "photo",
-     "text": "📡 <b>Creality Ender PETG Filamento 1,75 mm, 1 kg, Grigio</b>\n\n💰 Ora a <b>10,99 €</b>, prima <s>16,99 €</s>\n📉 Risparmi 6,00 € (<b>-35%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FVM3CZXR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 57,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🤑 <b>Creality Ender PETG Filamento 1,75 mm, 1 kg, Grigio</b>\n\n💰 <b>10,99 €</b> anziché <s>16,99 €</s>\n📉 <b>-35%</b> · risparmi 6,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FVM3CZXR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0G6KRV7V3": {
-   "posted": "2026-12-12T11:37:35.664333+00:00",
-   "origin": "api",
-   "asin": "B0G6KRV7V3",
-   "price": 12.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51sRNnv3g4L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 21,
-     "kind": "photo",
-     "text": "😱 <b>Creality CR ABS Filamento 1,75 mm, Filamento ABS per Stampante 3D</b>\n\n🏷️ <b>12,99 €</b> <s>19,99 €</s>\n📉 Risparmi 7,00 € (<b>-35%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0G6KRV7V3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 58,
-     "kind": "photo",
-     "text": "🚨 <b>Creality CR ABS Filamento 1,75 mm, Filamento ABS per Stampante 3D</b>\n\n🏷️ Scende a <b>12,99 €</b> (era <s>19,99 €</s>)\n🤑 <b>-35%</b>, risparmi 7,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0G6KRV7V3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HSV1PR8C": {
    "posted": "2026-12-12T11:55:19.975926+00:00",
    "origin": "api",
@@ -8588,6 +8454,176 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B08LYN6PCG": {
+   "posted": "2026-12-15T11:52:33.841558+00:00",
+   "origin": "api",
+   "asin": "B08LYN6PCG",
+   "price": 97.59,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31RF5d1aduL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 107,
+     "kind": "photo",
+     "text": "💣 <b>Helly Hansen Uomo Giacca isolante Crew 2.0, Blu Navy, 2XL</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>97,59 €</b> <s>180,00 €</s>\n🔻 Sconto <b>46%</b> · 82,41 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B08LYN6PCG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0B4YMZF7J": {
+   "posted": "2026-12-15T11:52:33.841558+00:00",
+   "origin": "api",
+   "asin": "B0B4YMZF7J",
+   "price": 161.96,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31OXPbtxfrL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 108,
+     "kind": "photo",
+     "text": "⚡ <b>Helly Hansen Hommes Veste Swift Team, Noir, XL</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>161,96 €</b> anziché <s>300,00 €</s>\n🔻 Sconto <b>46%</b> · 138,04 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0B4YMZF7J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CCYPDLCQ": {
+   "posted": "2026-12-15T11:52:33.841558+00:00",
+   "origin": "api",
+   "asin": "B0CCYPDLCQ",
+   "price": 145.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/416il0Ix94L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 107,
+     "kind": "photo",
+     "text": "🤑 <b>ghd gold, Piastra Capelli Professionale per Piega Liscia e Mossa</b>\n\n💰 Ora a <b>145,99 €</b>, prima <s>259,00 €</s>\n📉 <b>-44%</b> · risparmi 113,01 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CCYPDLCQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B008DI1R6M": {
+   "posted": "2026-12-15T11:52:33.841558+00:00",
+   "origin": "api",
+   "asin": "B008DI1R6M",
+   "price": 37.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21tQ6ANw2iL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 58,
+     "kind": "photo",
+     "text": "Non capita spesso\n⚡ <b>STANLEY 1-42-421 Livella a Bolla Fatmax Mlh Magnetica, 40 cm</b>\n\n💸 <b>A 37,30 €</b> invece di <s>65,50 €</s>\n🔻 Sconto <b>43%</b> · 28,20 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B008DI1R6M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GYJ9B4WS": {
+   "posted": "2026-12-15T11:52:33.841558+00:00",
+   "origin": "api",
+   "asin": "B0GYJ9B4WS",
+   "price": 26.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/4172BqtJ6AL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 96,
+     "kind": "photo",
+     "text": "😱 <b>Gonfiabile Vaschetta Bagnetto Neonato, Bordo Superiore Stabile</b>\n\n💰 Scende a <b>26,99 €</b> (era <s>45,99 €</s>)\n📉 <b>-41%</b> · risparmi 19,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GYJ9B4WS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DCZ85V26": {
+   "posted": "2026-12-15T11:52:33.841558+00:00",
+   "origin": "api",
+   "asin": "B0DCZ85V26",
+   "price": 47.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31XR+59zVdL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 59,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🪜 <b>MiLESEEY DP20 Pro Misuratore Laser a Doppio Raggio</b>\n\n💶 <b>47,49 €</b> <s>79,99 €</s>\n📉 <b>-41%</b> · risparmi 32,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DCZ85V26?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HDP18XKK": {
+   "posted": "2026-12-15T11:52:33.841558+00:00",
+   "origin": "api",
+   "asin": "B0HDP18XKK",
+   "price": 73.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31LW-8oeo8L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 95,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n🎮 <b>COMFAST Ripetitore WiFi, 3600M Wi-Fi 7 Dual Band Amplificatore</b>\n\n🏷️ Ora a <b>73,30 €</b>, prima <s>109,99 €</s>\n📉 Risparmi 36,69 € (<b>-33%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HDP18XKK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HDQD2KRJ": {
+   "posted": "2026-12-15T11:52:33.841558+00:00",
+   "origin": "api",
+   "asin": "B0HDQD2KRJ",
+   "price": 199.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31QTMiGj5aL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 96,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n🎧 <b>Mercusys MB521-5G Router 5G con SIM, WiFi 6 Dual-Band AX3000Mbps</b>\n\n💶 <b>199,99 €</b> anziché <s>299,99 €</s>\n📉 Risparmi 100,00 € (<b>-33%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0HDQD2KRJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C8Z75X4V": {
+   "posted": "2026-12-15T11:52:33.841558+00:00",
+   "origin": "api",
+   "asin": "B0C8Z75X4V",
+   "price": 31.62,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/315WXJicc2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 292,
+     "kind": "photo",
+     "text": "👟 <b>Tommy Hilfiger Maglietta Polo Maniche Corte Uomo Regular Fit</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>31,62 €</b> (era <s>89,90 €</s>)\n🤑 <b>-65%</b>, risparmi 58,28 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0C8Z75X4V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDGKZNVG": {
+   "posted": "2026-12-15T11:52:33.841558+00:00",
+   "origin": "api",
+   "asin": "B0FDGKZNVG",
+   "price": 32.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41i1F7yA3rL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 293,
+     "kind": "photo",
+     "text": "Non capita spesso\n🚨 <b>Tommy Hilfiger Camicia da Uomo Flex Popeline Solid RF MW0MW37550 L/S</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 32,49 €</b> invece di <s>79,90 €</s>\n🤑 <b>-59%</b>, risparmi 47,41 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDGKZNVG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8600,14 +8636,6 @@
  },
  "last_price_refresh": "2026-12-15T07:51:50.239890+00:00",
  "kw_recent": [
-  "kit cura barba",
-  "crema cambio pannolino",
-  "playmobil",
-  "laptop gaming",
-  "levi's jeans uomo",
-  "sacchetti spazzatura",
-  "robot da cucina",
-  "luci led striscia",
   "kit trucco",
   "costume da bagno",
   "trapano a percussione",
@@ -8639,12 +8667,17 @@
   "macchina caffè capsule",
   "olio per capelli",
   "tagliaerba a batteria",
-  "multicooker"
+  "multicooker",
+  "detergente pavimenti",
+  "livella laser",
+  "styler multifunzione capelli",
+  "vaschetta bagnetto",
+  "the north face giacca",
+  "mesh wifi",
+  "carta igienica",
+  "capsule caffè"
  ],
  "hub_kw_recent": [
-  "mascara",
-  "piastra capelli",
-  "monopattino bambini",
   "spazzolino elettrico",
   "saldatore a stagno",
   "presa smart",
@@ -8681,6 +8714,9 @@
   "vestito donna",
   "copriprese bambini",
   "davines",
-  "levigatrice orbitale"
+  "levigatrice orbitale",
+  "salviette umidificate bambini",
+  "avviatore emergenza auto",
+  "ralph lauren polo"
  ]
 }

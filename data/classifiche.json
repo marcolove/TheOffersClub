@@ -3168,10 +3168,105 @@
   "tried": "2026-12-15T11:35:46.512118+00:00"
  },
  "migliori-ssd-esterni-portatili": {
-  "updated": "2026-12-08T14:41:46.812853+00:00"
+  "updated": "2026-12-15T11:52:33.841558+00:00",
+  "tried": "2026-12-15T11:52:33.841558+00:00",
+  "items": [
+   {
+    "asin": "B087DFLF9S",
+    "title": "Samsung MU-PC1T0T/WW T7 - SSD Esterno Portatile da 1 TB, USB 3.2 Gen 2, 10 Gbps, Tipo-C, Grigio Titanio",
+    "position": 1,
+    "url": "https://www.amazon.it/dp/B087DFLF9S?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31GEY-L018L._SL500_.jpg",
+    "brand": "Samsung",
+    "price": 205.7,
+    "old_price": 299.9,
+    "discount": 31,
+    "sales_rank": 339.0,
+    "score": 1.3136
+   },
+   {
+    "asin": "B087DDSXD3",
+    "title": "Samsung T7 Portable SSD - 500 GB - USB 3.2 Gen.2 External SSD Titanium Grey (MU-PC500T/WW)",
+    "position": 12,
+    "url": "https://www.amazon.it/dp/B087DDSXD3?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31ifyY6GOsL._SL500_.jpg",
+    "brand": "Samsung",
+    "price": 245.01,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 339.0,
+    "score": 0.947
+   },
+   {
+    "asin": "B078STRHBX",
+    "title": "SanDisk Extreme SSD Portatile, Velocità di Lettura Fino a 550MB/s, 1TB, Unità a stato solido",
+    "position": 10,
+    "url": "https://www.amazon.it/dp/B078STRHBX?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51FeN3gxFxL._SL500_.jpg",
+    "brand": "SANDISK",
+    "price": 239.99,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 62882.0,
+    "score": 0.7868
+   },
+   {
+    "asin": "B0C5SDQVNL",
+    "title": "SanDisk 1 TB Extreme Unità SSD Portatile USB-C USB 3.2 Gen. 2, Unità SSD NVMe esterna, fino a 1050 MB/s Resistenza alla polvere e all'acqua classificata",
+    "position": 22,
+    "url": "https://www.amazon.it/dp/B0C5SDQVNL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41vwlb-TMDL._SL500_.jpg",
+    "brand": "SANDISK",
+    "price": 308.38,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 1794.0,
+    "score": 0.5413
+   },
+   {
+    "asin": "B0CCQB7BN7",
+    "title": "Kingston XS1000 1TB Drive a stato solido (SDD) esterno USB 3.2 Gen 2 SSD Portatile - SXS1000/1000G",
+    "position": 27,
+    "url": "https://www.amazon.it/dp/B0CCQB7BN7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/21GB2OL9GNL._SL500_.jpg",
+    "brand": "Kingston",
+    "price": 165.32,
+    "old_price": 178.95,
+    "discount": 8,
+    "sales_rank": 2531.0,
+    "score": 0.3597
+   },
+   {
+    "asin": "B0CCQG7RS8",
+    "title": "Kingston XS1000 2TB Drive a stato solido (SDD) esterno USB 3.2 Gen 2 SSD Portatile - SXS1000/2000G",
+    "position": 29,
+    "url": "https://www.amazon.it/dp/B0CCQG7RS8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/21GB2OL9GNL._SL500_.jpg",
+    "brand": "Kingston",
+    "price": 304.66,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 2531.0,
+    "score": 0.293
+   },
+   {
+    "asin": "B07ZKB4SLK",
+    "title": "ASUS ROG STRIX Arion Lega di Alluminio M.2 NVMe SSD Esterno Portatile Enclosure Case Adapter, USB 3.2 Gen 2 Tipo-C (10 Gbps), USB-C a C e USB-C a A Cavi PCIe 2280/2260/2242/2230 M Key/B + M Key",
+    "position": 26,
+    "url": "https://www.amazon.it/dp/B07ZKB4SLK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41gSQy7ZGNL._SL500_.jpg",
+    "brand": "ASUS",
+    "price": 75.25,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.1333
+   }
+  ]
  },
  "migliori-trapani-avvitatori-economici": {
-  "updated": "2026-12-08T14:54:18.212410+00:00"
+  "updated": "2026-12-08T14:54:18.212410+00:00",
+  "tried": "2026-12-15T11:52:33.841558+00:00"
  },
  "migliori-valigette-attrezzi": {
   "updated": "2026-12-08T15:07:24.122093+00:00"
