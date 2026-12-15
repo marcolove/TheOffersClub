@@ -589,82 +589,12 @@
   "amz:B0DCZKZDJK": "2026-12-15T12:53:27.955133+00:00",
   "amz:B0B2BSDGQZ": "2026-12-15T12:53:27.955133+00:00",
   "amz:B098T21L7L": "2026-12-15T12:53:27.955133+00:00",
-  "amz:B0F7M271NQ": "2026-12-15T13:09:36.329898+00:00"
+  "amz:B0F7M271NQ": "2026-12-15T13:09:36.329898+00:00",
+  "amz:B09NXFG68R": "2026-12-15T13:35:22.675203+00:00",
+  "amz:B0BHZTHFQ7": "2026-12-15T13:35:22.675203+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0G49WLC2D": {
-   "posted": "2026-12-12T13:32:51.740448+00:00",
-   "origin": "api",
-   "asin": "B0G49WLC2D",
-   "price": 18.78,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/413EqkJpNsL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 22,
-     "kind": "photo",
-     "text": "💣 <b>Cranio Creations - Nome in Codice, Back to Hogwarts</b>\n\n💸 Scende a <b>18,78 €</b> (era <s>32,99 €</s>)\n🤑 <b>-43%</b>, risparmi 14,21 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0G49WLC2D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 79,
-     "kind": "photo",
-     "text": "⚡ <b>Cranio Creations - Nome in Codice, Back to Hogwarts</b>\n\n🏷️ Ora a <b>18,78 €</b>, prima <s>32,99 €</s>\n📉 Risparmi 14,21 € (<b>-43%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0G49WLC2D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B06XCBPFRN": {
-   "posted": "2026-12-12T13:32:51.740448+00:00",
-   "origin": "api",
-   "asin": "B06XCBPFRN",
-   "price": 34.95,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31YD8R4auZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 17,
-     "kind": "photo",
-     "text": "🔩 <b>STANLEY Cassetta portautensili mobile Essential, STST1-80151</b>\n\n💰 Ora a <b>34,95 €</b>, prima <s>59,00 €</s>\n📉 Risparmi 24,05 € (<b>-41%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B06XCBPFRN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 80,
-     "kind": "photo",
-     "text": "🤑 <b>STANLEY Cassetta portautensili mobile Essential, STST1-80151</b>\n\n💶 <b>34,95 €</b> <s>59,00 €</s>\n🔻 Sconto <b>41%</b> · 24,05 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B06XCBPFRN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F2B623TL": {
-   "posted": "2026-12-12T13:32:51.740448+00:00",
-   "origin": "api",
-   "asin": "B0F2B623TL",
-   "price": 7.54,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41yYp6STZqL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 23,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n⚡ <b>NIVEA Q10 Crema Corpo Rassodante + Rigenerante, 400 ml</b>\n\n💰 <b>A 7,54 €</b> invece di <s>11,69 €</s>\n🤑 <b>-36%</b>, risparmi 4,15 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F2B623TL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 81,
-     "kind": "photo",
-     "text": "🚨 <b>NIVEA Q10 Crema Corpo Rassodante + Rigenerante, 400 ml</b>\n\n💰 <b>7,54 €</b> <s>11,69 €</s>\n📉 <b>-36%</b> · risparmi 4,15 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F2B623TL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0H2Q6G2MK": {
    "posted": "2026-12-12T13:51:26.491243+00:00",
    "origin": "api",
@@ -8640,6 +8570,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B09NXFG68R": {
+   "posted": "2026-12-15T13:35:22.675203+00:00",
+   "origin": "api",
+   "asin": "B09NXFG68R",
+   "price": 9.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51HTwTdvY9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 112,
+     "kind": "photo",
+     "text": "⚡ <b>Physicians Formula, Butter Believe It! Cipria per il Viso</b>\n\n💰 Scende a <b>9,30 €</b> (era <s>18,99 €</s>)\n📉 Risparmi 9,69 € (<b>-51%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09NXFG68R?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BHZTHFQ7": {
+   "posted": "2026-12-15T13:35:22.675203+00:00",
+   "origin": "api",
+   "asin": "B0BHZTHFQ7",
+   "price": 89.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/4197JdwcuZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 180,
+     "kind": "photo",
+     "text": "⚡ <b>Handpresso - macchina caffè a batteria E-Presso 21700</b>\n\n🏷️ <b>89,00 €</b> anziché <s>139,00 €</s>\n📉 <b>-36%</b> · risparmi 50,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0BHZTHFQ7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8652,9 +8616,6 @@
  },
  "last_price_refresh": "2026-12-15T07:51:50.239890+00:00",
  "kw_recent": [
-  "multicooker",
-  "detergente pavimenti",
-  "livella laser",
   "styler multifunzione capelli",
   "vaschetta bagnetto",
   "the north face giacca",
@@ -8691,7 +8652,10 @@
   "avvitatore a batteria",
   "tiralatte elettrico",
   "multimetro digitale",
-  "sacco nanna"
+  "sacco nanna",
+  "cipria",
+  "detersivo lavatrice",
+  "macchina caffè capsule"
  ],
  "hub_kw_recent": [
   "macchina sottovuoto",
