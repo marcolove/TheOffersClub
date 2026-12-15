@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0HLD97WFG",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0HLD97WFG",
+  "niche": "tech",
+  "title": "Drsaec Cuffie Bluetooth Auricolari Bluetooth 5.4 con 4 Mic, 56Ore 6D Stereo | Cuffie Wireless in-Ear, ENC Cancellazione Rumore Cuffie Senza Fili, Cuffiette Bluetooth IP7 Impermeabile Touch Control USB-C",
+  "url": "https://www.amazon.it/dp/B0HLD97WFG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41aEnufL3oL._SL500_.jpg",
+  "price": 25.99,
+  "old_price": 89.99,
+  "discount": 71,
+  "note": "",
+  "brand": "Drsaec",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0HLD97WFG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "15/12",
+  "seen": "2026-12-15T14:09:23.288133+00:00"
+ },
+ {
   "key": "amz:B0BMGG3VB9",
   "source": "amazon",
   "origin": "api",
@@ -8694,26 +8713,6 @@
   "preview_url": "https://www.amazon.it/dp/B0FM7XNRCQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
   "seen": "2026-12-12T15:07:51.826734+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B00YUIM2J0",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B00YUIM2J0",
-  "niche": "tech",
-  "title": "Logitech G G29 Driving Force volante da corsa per PS5, PS4, PC, Mac - Nero | Pedali con ritorno di forza dinamico reale, leve al volante in acciaio inox, coprivolante in pelle",
-  "url": "https://www.amazon.it/dp/B00YUIM2J0?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/312--AALpyL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Logitech G",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B00YUIM2J0?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "12/12",
-  "seen": "2026-12-12T14:51:20.020047+00:00",
   "price_expired": true
  },
  {
