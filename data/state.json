@@ -683,34 +683,20 @@
   "amz:B0H94J33D5": "2026-12-15T20:33:09.222183+00:00",
   "amz:B0DCNT9TR7": "2026-12-15T20:33:09.222183+00:00",
   "amz:B0HJH17CBF": "2026-12-15T20:33:09.222183+00:00",
-  "amz:B0HHDYX9FL": "2026-12-15T20:33:09.222183+00:00"
+  "amz:B0HHDYX9FL": "2026-12-15T20:33:09.222183+00:00",
+  "amz:B0BWSRLXXC": "2026-12-15T20:40:44.244815+00:00",
+  "amz:B01B1J95M2": "2026-12-15T20:40:44.244815+00:00",
+  "amz:B0CCPB1JQ8": "2026-12-15T20:40:44.244815+00:00",
+  "amz:B0FLJVNV9D": "2026-12-15T20:40:44.244815+00:00",
+  "amz:B0D8TG31P1": "2026-12-15T20:40:44.244815+00:00",
+  "amz:B003AMAB7M": "2026-12-15T20:40:44.244815+00:00",
+  "amz:3833237058": "2026-12-15T20:40:44.244815+00:00",
+  "amz:B003U33W72": "2026-12-15T20:40:44.244815+00:00",
+  "amz:B0HDD2GT9N": "2026-12-15T20:40:44.244815+00:00",
+  "amz:B07FV8V42F": "2026-12-15T20:40:44.244815+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0BYDDL8TS": {
-   "posted": "2026-12-12T20:34:07.761415+00:00",
-   "origin": "api",
-   "asin": "B0BYDDL8TS",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51KndCDdTZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 39,
-     "kind": "photo",
-     "text": "Non capita spesso\n🤑 <b>Huggies Little Movers, 68 Pannolini, Taglia 5 (11-25 Kg)</b>\n\n🏷️ <b>19,99 €</b> <s>30,85 €</s>\n📉 Risparmi 10,86 € (<b>-35%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0BYDDL8TS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 151,
-     "kind": "photo",
-     "text": "😱 <b>Huggies Little Movers, 68 Pannolini, Taglia 5 (11-25 Kg)</b>\n\n💶 <b>19,99 €</b> <s>30,85 €</s>\n🔻 Sconto <b>35%</b> · 10,86 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BYDDL8TS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DCK9C5RV": {
    "posted": "2026-12-12T20:52:29.473699+00:00",
    "origin": "api",
@@ -8706,6 +8692,176 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0BWSRLXXC": {
+   "posted": "2026-12-15T20:40:44.244815+00:00",
+   "origin": "api",
+   "asin": "B0BWSRLXXC",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/316vs4eoEZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 117,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n😱 <b>HyperX Clutch Gladiate, Controller Cablato USB-C con Licenza Xbox</b>\n\n💰 <b>19,99 €</b> <s>39,99 €</s>\n🤑 <b>-50%</b>, risparmi 20,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0BWSRLXXC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B01B1J95M2": {
+   "posted": "2026-12-15T20:40:44.244815+00:00",
+   "origin": "api",
+   "asin": "B01B1J95M2",
+   "price": 34.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41xaIA+Q4uL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 113,
+     "kind": "photo",
+     "text": "💣 <b>Philips Sonicare For Kids HX6322/04 Spazzolino Elettrico Sonico per</b>\n\n💸 Scende a <b>34,99 €</b> (era <s>69,99 €</s>)\n🤑 <b>-50%</b>, risparmi 35,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B01B1J95M2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CCPB1JQ8": {
+   "posted": "2026-12-15T20:40:44.244815+00:00",
+   "origin": "api",
+   "asin": "B0CCPB1JQ8",
+   "price": 21.89,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/412oDh3aSNL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 196,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🔥 <b>Russell Hobbs Ferro da Stiro Verticale Steam Genie 1500 W, 26740-56</b>\n\n🏷️ <b>21,89 €</b> anziché <s>42,00 €</s>\n🤑 <b>-48%</b>, risparmi 20,11 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CCPB1JQ8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FLJVNV9D": {
+   "posted": "2026-12-15T20:40:44.244815+00:00",
+   "origin": "api",
+   "asin": "B0FLJVNV9D",
+   "price": 21.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41UG9ammLLL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 127,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n😱 <b>ghd Rehab Damaged Hair Repairer Trattamento senza risciacquo attivato</b>\n\n💸 Scende a <b>21,90 €</b> (era <s>39,90 €</s>)\n🔻 Sconto <b>45%</b> · 18,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0FLJVNV9D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D8TG31P1": {
+   "posted": "2026-12-15T20:40:44.244815+00:00",
+   "origin": "api",
+   "asin": "B0D8TG31P1",
+   "price": 15.26,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41jZKVvYqhL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 128,
+     "kind": "photo",
+     "text": "Ribasso forte!\n😱 <b>NYK1 Shampoo e Balsamo Senza Solfati | Kit Iniziale</b>\n\n💰 <b>A 15,26 €</b> invece di <s>26,99 €</s>\n🤑 <b>-43%</b>, risparmi 11,73 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D8TG31P1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B003AMAB7M": {
+   "posted": "2026-12-15T20:40:44.244815+00:00",
+   "origin": "api",
+   "asin": "B003AMAB7M",
+   "price": 27.56,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/418U32+aWrL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 128,
+     "kind": "photo",
+     "text": "💣 <b>Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Intimo</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 27,56 €</b> invece di <s>44,90 €</s>\n🤑 <b>-39%</b>, risparmi 17,34 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B003AMAB7M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:3833237058": {
+   "posted": "2026-12-15T20:40:44.244815+00:00",
+   "origin": "api",
+   "asin": "3833237058",
+   "price": 22.44,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/6137+DbodHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 114,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🚨 <b>LEGO® Geniale Maschinen: Mit 11 Modellen: Enthält alle LEGO®-Steine</b>\n\n💰 <b>22,44 €</b> <s>36,92 €</s>\n📉 <b>-39%</b> · risparmi 14,48 €\n\n🔎 <a href=\"https://www.amazon.it/dp/3833237058?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B003U33W72": {
+   "posted": "2026-12-15T20:40:44.244815+00:00",
+   "origin": "api",
+   "asin": "B003U33W72",
+   "price": 27.18,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41VXWp6qGRL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 129,
+     "kind": "photo",
+     "text": "Ribasso forte!\n👖 <b>Calvin Klein Uomo Pantaloncini Boxer Vita Bassa Confezione da 3</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>27,18 €</b> anziché <s>44,90 €</s>\n🔻 Sconto <b>39%</b> · 17,72 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B003U33W72?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HDD2GT9N": {
+   "posted": "2026-12-15T20:40:44.244815+00:00",
+   "origin": "api",
+   "asin": "B0HDD2GT9N",
+   "price": 27.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41fvHBLoA3L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 118,
+     "kind": "photo",
+     "text": "💻 <b>GXTrust Muta Controller Wireless PC / Android / Switch 2, Nero</b>\n\n💶 <b>27,99 €</b> anziché <s>39,99 €</s>\n🤑 <b>-30%</b>, risparmi 12,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HDD2GT9N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07FV8V42F": {
+   "posted": "2026-12-15T20:40:44.244815+00:00",
+   "origin": "api",
+   "asin": "B07FV8V42F",
+   "price": 6.35,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31i8FM05ZZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 316,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🚨 <b>Wella Professionals EIMI Just Brilliance</b>\n\n🏷️ Ora a <b>6,35 €</b>, prima <s>16,85 €</s>\n📉 <b>-62%</b> · risparmi 10,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07FV8V42F?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8718,18 +8874,6 @@
  },
  "last_price_refresh": "2026-12-15T20:11:54.522254+00:00",
  "kw_recent": [
-  "saldatrice inverter",
-  "ripetitore wifi",
-  "ferro con caldaia",
-  "valigia trolley",
-  "misuratore di pressione",
-  "lego duplo",
-  "avviatore emergenza auto",
-  "notebook",
-  "capsule lavastoviglie",
-  "capsule lavatrice",
-  "orologio casio",
-  "salviette umidificate bambini",
   "robot aspirapolvere",
   "monitor 27 pollici",
   "milwaukee avvitatore",
@@ -8757,14 +8901,21 @@
   "soffiatore foglie",
   "tablet",
   "termometro infrarossi bambini",
-  "seggiolone pappa"
+  "seggiolone pappa",
+  "potatore telescopico",
+  "calvin klein boxer",
+  "controller wireless",
+  "ferro da stiro a vapore",
+  "baby monitor video",
+  "profumo uomo",
+  "troncatrice",
+  "lego",
+  "profumo donna",
+  "idropulitrice",
+  "spazzolino elettrico bambini",
+  "kerastase"
  ],
  "hub_kw_recent": [
-  "davines",
-  "levigatrice orbitale",
-  "salviette umidificate bambini",
-  "avviatore emergenza auto",
-  "ralph lauren polo",
   "valigetta attrezzi",
   "leggings sportivi donna",
   "ryobi one+ kit",
@@ -8799,6 +8950,11 @@
   "padella antiaderente",
   "levi's jeans donna",
   "smartphone",
-  "cuscino memory"
+  "cuscino memory",
+  "shampoo professionale",
+  "crocs",
+  "piastra capelli",
+  "cappello new era",
+  "copriprese bambini"
  ]
 }
