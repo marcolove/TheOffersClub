@@ -95,3 +95,21 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      # IndexNow: avvisa Bing e gli altri motori dopo la pubblicazione (un errore qui non fa fallire il deploy)
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: IndexNow
+        continue-on-error: true
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          sleep 60
+          mkdir -p public
+          curl -fsS https://theoffersclub.it/sitemap.xml -o public/sitemap.xml
+          python -m bot.site --indexnow
