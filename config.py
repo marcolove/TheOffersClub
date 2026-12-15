@@ -10,7 +10,7 @@ SITE_DESCRIPTION = ("Offerte Amazon selezionate ogni giorno su tecnologia, casa 
                     "cura della persona, moda e bambini, con classifiche e guide all'acquisto.")
 # False finché il sito è sull'indirizzo gratuito di GitHub: Google non lo indicizza.
 # Mettere True SOLO dopo aver collegato il dominio definitivo (es. theoffersclub.it).
-SITE_INDEXABLE = False
+SITE_INDEXABLE = True
 # Dominio definitivo (es. "theoffersclub.it"): crea il file CNAME e usa questo indirizzo in
 # canonical, sitemap e llms.txt. Vuoto = indirizzo di GitHub Pages.
 SITE_DOMAIN = "theoffersclub.it"
