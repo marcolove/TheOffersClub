@@ -673,7 +673,17 @@
   "amz:B0C2J6MH9J": "2026-12-15T20:11:54.522254+00:00",
   "amz:B0D9QQ6793": "2026-12-15T20:11:54.522254+00:00",
   "amz:B0DNNZF1W7": "2026-12-15T20:11:54.522254+00:00",
-  "amz:B0C5YH65NT": "2026-12-15T20:11:54.522254+00:00"
+  "amz:B0C5YH65NT": "2026-12-15T20:11:54.522254+00:00",
+  "amz:B082XRRXZH": "2026-12-15T20:33:09.222183+00:00",
+  "amz:B07PJVCWC2": "2026-12-15T20:33:09.222183+00:00",
+  "amz:B0865RPXQP": "2026-12-15T20:33:09.222183+00:00",
+  "amz:B0FP1W3PMQ": "2026-12-15T20:33:09.222183+00:00",
+  "amz:B0DK5FTVPK": "2026-12-15T20:33:09.222183+00:00",
+  "amz:B0DGQ298Q9": "2026-12-15T20:33:09.222183+00:00",
+  "amz:B0H94J33D5": "2026-12-15T20:33:09.222183+00:00",
+  "amz:B0DCNT9TR7": "2026-12-15T20:33:09.222183+00:00",
+  "amz:B0HJH17CBF": "2026-12-15T20:33:09.222183+00:00",
+  "amz:B0HHDYX9FL": "2026-12-15T20:33:09.222183+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5348,23 +5358,6 @@
     }
    ]
   },
-  "amz:B0DTJ1B1M5": {
-   "posted": "2026-12-14T19:54:41.657317+00:00",
-   "origin": "api",
-   "asin": "B0DTJ1B1M5",
-   "price": 25.29,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21agPliktYL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 94,
-     "kind": "photo",
-     "text": "😱 <b>Rilastil Multirepair Retinol Tech</b>\n\n🏷️ Ora a <b>25,29 €</b>, prima <s>48,90 €</s>\n📉 Risparmi 23,61 € (<b>-48%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DTJ1B1M5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B07XFW119K": {
    "posted": "2026-12-14T19:54:41.657317+00:00",
    "origin": "api",
@@ -8543,6 +8536,176 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B082XRRXZH": {
+   "posted": "2026-12-15T20:33:09.222183+00:00",
+   "origin": "api",
+   "asin": "B082XRRXZH",
+   "price": 9.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/314jPChI8xL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 126,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n💄 <b>L'Oréal Paris Siero Revitalift Filler HA + PDRN, Revitalift Filler</b>\n\n💰 <b>9,49 €</b> <s>18,99 €</s>\n📉 Risparmi 9,50 € (<b>-50%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B082XRRXZH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07PJVCWC2": {
+   "posted": "2026-12-15T20:33:09.222183+00:00",
+   "origin": "api",
+   "asin": "B07PJVCWC2",
+   "price": 28.33,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31sttvHQhlL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 194,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🚨 <b>Moulinex DD4521 Easychef - Frullatore ad immersione 2 in 1 con</b>\n\n🏷️ <b>28,33 €</b> <s>51,99 €</s>\n🔻 Sconto <b>46%</b> · 23,66 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B07PJVCWC2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0865RPXQP": {
+   "posted": "2026-12-15T20:33:09.222183+00:00",
+   "origin": "api",
+   "asin": "B0865RPXQP",
+   "price": 11.39,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51ZMDQ1uVyL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 112,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🚨 <b>Winthome Tappetino Seggiolone Bimbi Impermeabile e Antiscivolo-</b>\n\n💰 Ora a <b>11,39 €</b>, prima <s>17,99 €</s>\n📉 Risparmi 6,60 € (<b>-37%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0865RPXQP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FP1W3PMQ": {
+   "posted": "2026-12-15T20:33:09.222183+00:00",
+   "origin": "api",
+   "asin": "B0FP1W3PMQ",
+   "price": 46.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/418gA+AkRNL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 127,
+     "kind": "photo",
+     "text": "🎒 <b>Skechers SKX 92 SPECTIVE - Sneaker da Uomo</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 46,49 €</b> invece di <s>69,95 €</s>\n📉 <b>-34%</b> · risparmi 23,46 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FP1W3PMQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DK5FTVPK": {
+   "posted": "2026-12-15T20:33:09.222183+00:00",
+   "origin": "api",
+   "asin": "B0DK5FTVPK",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41roIawRc1L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 115,
+     "kind": "photo",
+     "text": "📱 <b>Anker Caricatore USB C 140W GaN Rapido Compatto a 4 Porte</b>\n\n💸 <b>59,99 €</b> <s>89,99 €</s>\n🤑 <b>-33%</b>, risparmi 30,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DK5FTVPK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DGQ298Q9": {
+   "posted": "2026-12-15T20:33:09.222183+00:00",
+   "origin": "api",
+   "asin": "B0DGQ298Q9",
+   "price": 79.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/417keWOgaWL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 68,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n🏗️ <b>Soffiatore a Batteria, Bravolu Soffiatore Foglie Elettrico</b>\n\n💸 <b>A 79,99 €</b> invece di <s>119,99 €</s>\n📉 <b>-33%</b> · risparmi 40,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DGQ298Q9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H94J33D5": {
+   "posted": "2026-12-15T20:33:09.222183+00:00",
+   "origin": "api",
+   "asin": "B0H94J33D5",
+   "price": 129.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/416CCspa+8L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 116,
+     "kind": "photo",
+     "text": "Per chi lo cercava\n🔌 <b>DOOGEESmart Note 60 Smartphone, Android 16, 6150mAh Batteria</b>\n\n🏷️ <b>A 129,99 €</b> invece di <s>189,99 €</s>\n🔻 Sconto <b>32%</b> · 60,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H94J33D5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DCNT9TR7": {
+   "posted": "2026-12-15T20:33:09.222183+00:00",
+   "origin": "api",
+   "asin": "B0DCNT9TR7",
+   "price": 48.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/412xqeHITNL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 195,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n🛁 <b>Tritatutto da Cucina Elettrico Facelle Frullatore Tritatutto</b>\n\n💰 <b>48,99 €</b> anziché <s>69,99 €</s>\n📉 <b>-30%</b> · risparmi 21,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DCNT9TR7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HJH17CBF": {
+   "posted": "2026-12-15T20:33:09.222183+00:00",
+   "origin": "api",
+   "asin": "B0HJH17CBF",
+   "price": 33.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31QfZEoaYJL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 314,
+     "kind": "photo",
+     "text": "🔥 <b>DONAMA Cuscino Cervicale Memory Foam Farfalla per Dormire</b>\n\n💸 Ora a <b>33,99 €</b>, prima <s>99,99 €</s>\n📉 <b>-66%</b> · risparmi 66,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HJH17CBF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HHDYX9FL": {
+   "posted": "2026-12-15T20:33:09.222183+00:00",
+   "origin": "api",
+   "asin": "B0HHDYX9FL",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51SeTVlcVBL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 315,
+     "kind": "photo",
+     "text": "🛋️ <b>DONAMA Cuscino Cervicale Memory Foam Ergonomico 2 Altezze</b>\n\n💸 <b>39,99 €</b> anziché <s>99,99 €</s>\n🤑 <b>-60%</b>, risparmi 60,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HHDYX9FL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8555,16 +8718,6 @@
  },
  "last_price_refresh": "2026-12-15T20:11:54.522254+00:00",
  "kw_recent": [
-  "vaschetta bagnetto",
-  "potatore telescopico",
-  "dispositivo antiabbandono",
-  "creatina",
-  "nike air force 1",
-  "drone",
-  "detersivo lavatrice",
-  "crema cambio pannolino",
-  "zaino scuola bambini",
-  "copriprese bambini",
   "saldatrice inverter",
   "ripetitore wifi",
   "ferro con caldaia",
@@ -8594,11 +8747,19 @@
   "tagliaerba a batteria",
   "camicia uomo",
   "livella laser",
-  "set cacciaviti"
+  "set cacciaviti",
+  "seghetto alternativo",
+  "smartphone",
+  "adidas stan smith",
+  "crema viso antirughe",
+  "robot da cucina",
+  "materasso lettino",
+  "soffiatore foglie",
+  "tablet",
+  "termometro infrarossi bambini",
+  "seggiolone pappa"
  ],
  "hub_kw_recent": [
-  "vestito donna",
-  "copriprese bambini",
   "davines",
   "levigatrice orbitale",
   "salviette umidificate bambini",
@@ -8636,6 +8797,8 @@
   "tastiera wireless",
   "set chiavi a bussola",
   "padella antiaderente",
-  "levi's jeans donna"
+  "levi's jeans donna",
+  "smartphone",
+  "cuscino memory"
  ]
 }
