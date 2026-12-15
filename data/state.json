@@ -515,51 +515,11 @@
   "amz:B0HBR8G2KP": "2026-12-14T20:52:48.551171+00:00",
   "amz:B0FJ9XG43W": "2026-12-15T07:11:04.763812+00:00",
   "amz:B01KLXFBFE": "2026-12-15T07:11:04.763812+00:00",
-  "amz:B0DDC7FJZC": "2026-12-15T07:11:04.763812+00:00"
+  "amz:B0DDC7FJZC": "2026-12-15T07:11:04.763812+00:00",
+  "amz:B0BTHVZVD5": "2026-12-15T07:33:59.419684+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0BVBDQMZH": {
-   "posted": "2026-12-12T07:23:27.809284+00:00",
-   "origin": "api",
-   "asin": "B0BVBDQMZH",
-   "price": 119.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51b9W+kJz9L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 9,
-     "kind": "photo",
-     "text": "Da tenere d'occhio\n🪛 <b>LEHMANN Missouri Idropulitrice ad Alta Pressione con Pompa in</b>\n\n💸 <b>119,99 €</b> <s>159,99 €</s>\n📉 <b>-25%</b> · risparmi 40,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BVBDQMZH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HHF8QNC5": {
-   "posted": "2026-12-12T07:38:11.317702+00:00",
-   "origin": "api",
-   "asin": "B0HHF8QNC5",
-   "price": 37.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41CPGZ9LmcL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 10,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🕹️ <b>Smartwatch Donna con 7 Cinturini</b>\n\n💶 <b>A 37,99 €</b> invece di <s>149,99 €</s>\n📉 Risparmi 112,00 € (<b>-75%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0HHF8QNC5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 18,
-     "kind": "photo",
-     "text": "🔥 <b>Smartwatch Donna con 7 Cinturini</b>\n\n💸 <b>37,99 €</b> <s>149,99 €</s>\n🤑 <b>-75%</b>, risparmi 112,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HHF8QNC5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0B2C5G4ML": {
    "posted": "2026-12-12T07:38:11.317702+00:00",
    "origin": "api",
@@ -8920,6 +8880,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0BTHVZVD5": {
+   "posted": "2026-12-15T07:33:59.419684+00:00",
+   "origin": "api",
+   "asin": "B0BTHVZVD5",
+   "price": 23.24,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41mYWEsaY-L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 102,
+     "kind": "photo",
+     "text": "💣 <b>Chicco Bambini e ragazzi Stivali con Zip Laterale Stivaletti Caldi</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 23,24 €</b> invece di <s>39,99 €</s>\n📉 Risparmi 16,75 € (<b>-42%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BTHVZVD5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8932,7 +8909,6 @@
  },
  "last_price_refresh": "2026-12-15T01:41:27.817206+00:00",
  "kw_recent": [
-  "maschera capelli",
   "set lenzuola",
   "tagliasiepi",
   "crema viso antirughe",
@@ -8971,7 +8947,8 @@
   "arricciacapelli",
   "borraccia termica",
   "set chiavi a bussola",
-  "compressore auto"
+  "compressore auto",
+  "ugg stivali"
  ],
  "hub_kw_recent": [
   "profumo donna",
