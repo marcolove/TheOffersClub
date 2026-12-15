@@ -44,6 +44,108 @@ HUB_MIN_DISCOUNT = 50                        # sconto minimo % delle offerte del
 HUB_POSTS_PER_RUN = 1                        # post massimi del General a giro (fuori punta)
 HUB_PEAK_POSTS = 2                           # post massimi del General a giro nelle ore di punta
 HUB_SEARCHES_PER_ROUND = 6                   # ricerche massime a giro per il General
+# Peso delle nicchie nella ricerca del General (più alto = cercata più spesso).
+# 25+25+25+11+11+3 = 100: moda, tech e casa alla pari; persona e utensili dopo; bimbi pochissimo.
+HUB_NICHE_WEIGHTS = {"moda": 25, "tech": 25, "casa": 25, "persona": 11, "utensili": 11, "bimbi": 3}
+# Parole chiave EXTRA del General, in aggiunta a quelle della nicchia: categorie ampie e
+# prodotti/marchi di fascia medio-alta, dove i -50% e oltre sono più frequenti e credibili.
+HUB_KEYWORDS = {
+    "moda": [
+        # orologi e gioielli
+        "orologio uomo", "orologio donna", "orologio cronografo", "orologio automatico",
+        "orologio fossil", "orologio michael kors", "orologio emporio armani", "orologio tissot",
+        "orologio seiko", "orologio citizen", "orologio casio edifice", "bracciale donna argento",
+        "collana donna", "orecchini donna", "gioielli pandora", "gioielli swarovski",
+        # borse, pelletteria, accessori
+        "borsa donna pelle", "borsa a mano donna", "zaino uomo", "zaino porta pc",
+        "portafoglio donna", "portafoglio uomo", "cintura uomo", "cintura donna pelle",
+        "occhiali da sole uomo", "occhiali da sole donna", "valigia bagaglio a mano",
+        "borsone da viaggio", "sciarpa cashmere", "guanti pelle",
+        # abbigliamento
+        "giacca uomo invernale", "piumino leggero", "parka donna", "cappotto uomo",
+        "maglione uomo lana", "cardigan donna", "felpa con cappuccio", "camicia donna",
+        "jeans uomo", "jeans donna", "tuta sportiva", "abbigliamento running",
+        "giacca softshell", "pile uomo",
+        # scarpe
+        "sneakers uomo", "sneakers donna", "stivali donna", "scarpe eleganti uomo",
+        "scarponcini uomo", "scarpe trekking", "pantofole donna", "scarpe tommy hilfiger",
+        "scarpe puma", "scarpe reebok", "scarpe adidas", "scarpe nike",
+    ],
+    "tech": [
+        # audio e video
+        "cuffie wireless", "cuffie over ear", "auricolari noise cancelling", "auricolari sport",
+        "speaker bluetooth portatile", "soundbar con subwoofer", "giradischi", "smart tv 4k",
+        "tv oled", "proiettore 4k", "videocamera sorveglianza", "telecamera blink",
+        "campanello smart", "ring video doorbell",
+        # ricarica e accessori di qualità
+        "caricatore gan", "caricatore belkin", "caricatore anker", "power bank anker",
+        "caricatore wireless magsafe", "caricatore auto usb c", "hub usb c", "stazione di ricarica",
+        # computer e periferiche
+        "notebook ultrabook", "chromebook", "monitor 4k", "monitor curvo", "ssd samsung",
+        "ssd crucial", "hard disk portatile", "chiavetta usb 256gb", "scheda microsd",
+        "mouse logitech", "tastiera logitech", "stampante hp", "stampante laser",
+        "ventole pc rgb", "dissipatore cpu", "router tp-link",
+        # dispositivi e gadget
+        "kindle", "echo show", "fire tv", "tablet samsung", "ipad", "apple watch",
+        "smartwatch garmin", "fitbit", "smartphone samsung", "smartphone xiaomi",
+        "drone con fotocamera", "action camera", "gimbal smartphone", "luce led video",
+        "lampada smart", "controller ps5", "gioco ps5", "gioco nintendo switch",
+    ],
+    "casa": [
+        # pulizia
+        "robot aspirapolvere lavapavimenti", "aspirapolvere roborock", "aspirapolvere dreame",
+        "aspirapolvere dyson", "aspirapolvere hoover", "lavapavimenti senza fili",
+        "scopa elettrica", "aspirabriciole", "pulitore vapore",
+        # cucina
+        "pentola lagostina", "padella tefal", "set pentole acciaio", "casseruola",
+        "pentola a pressione", "set coltelli", "tagliere", "macchina caffè de'longhi",
+        "macchina caffè lavazza", "nespresso", "friggitrice ad aria ninja",
+        "friggitrice ad aria philips", "robot da cucina moulinex", "impastatrice",
+        "forno microonde", "frullatore ad alta potenza", "macchina del pane", "gelatiera",
+        "bistecchiera elettrica", "piastra per waffle", "spremiagrumi elettrico",
+        "bicchieri cristallo", "servizio piatti", "tazze caffè",
+        # comfort e clima
+        "coperta elettrica", "scaldasonno", "termoventilatore", "stufa elettrica",
+        "radiatore a olio", "ventilatore da tavolo", "deumidificatore de'longhi",
+        "purificatore aria xiaomi", "lampada da tavolo", "lampada da terra",
+        "plaid", "trapunta", "asciugamani cotone", "accappatoio",
+        # bucato e scorte
+        "detersivo dash", "fairy platinum", "finish quantum", "dixan", "lenor",
+        "scottex", "regina carta", "swiffer", "vileda",
+    ],
+    "persona": [
+        "regolabarba braun", "rasoio philips", "rasoio braun serie 9", "epilatore braun",
+        "spazzolino oral-b", "spazzolino philips sonicare", "idropulsore waterpik",
+        "asciugacapelli dyson", "piastra ghd", "piastra capelli ceramica",
+        "spazzola lisciante", "arricciacapelli automatico",
+        "mascara maybelline", "rossetto l'oréal", "fondotinta estée lauder",
+        "crema viso clinique", "crema la roche posay", "siero viso vichy",
+        "detergente viso cerave", "skincare coreana", "profumo uomo eau de toilette",
+        "profumo donna eau de parfum", "cofanetto regalo donna", "cofanetto regalo uomo",
+        "gel doccia", "crema mani", "integratore multivitaminico", "vitamina d",
+        "omega 3", "magnesio potassio", "bilancia smart", "massaggiatore cervicale",
+        "termometro digitale", "fascia elastica fitness", "tappetino yoga",
+    ],
+    "utensili": [
+        "trapano bosch", "avvitatore makita", "avvitatore dewalt", "kit utensili a batteria",
+        "smerigliatrice bosch", "set inserti avvitatore", "set punte trapano",
+        "cassetta attrezzi completa", "set chiavi combinate", "set cacciaviti precisione",
+        "pinze", "metro a nastro", "livella laser bosch", "rilevatore",
+        "wd-40", "nastro americano", "colla", "silicone",
+        "torcia led ricaricabile", "lampada da lavoro led", "lampada frontale",
+        "generatore portatile", "stazione di alimentazione portatile", "pannello solare portatile",
+        "prolunga elettrica", "multipresa", "scaletta", "carrello pieghevole",
+        "idropulitrice kärcher", "aspiratore kärcher", "tubo da giardino", "irrigatore",
+        "luci solari giardino", "barbecue", "gazebo",
+    ],
+    "bimbi": [
+        "seggiolone evolutivo", "passeggino chicco", "seggiolino auto chicco",
+        "baby monitor philips avent", "tiralatte medela", "biberon philips avent",
+        "cuffie per bambini", "lego technic", "lego city", "playmobil",
+        "gioco da tavolo famiglia", "monopattino elettrico ragazzi", "zaino scuola invicta",
+        "tablet per bambini", "orologio bambini",
+    ],
+}
 MIN_RATING = 4.0                             # valutazione minima Amazon (offerte automatiche)
 LAMPO_MIN_DISCOUNT = 60                      # non usato (canale Lampo chiuso)
 PRICE_MAX_AGE_HOURS = 24                     # il sito non mostra prezzi più vecchi di N ore (regola Amazon)
@@ -338,55 +440,51 @@ NICHES = {
     },
     "bimbi": {
         "name": "Bimbi & Giocattoli",
-        "pinned_desc": "Tutto per neonati e bambini: pannolini, pappa e allattamento, passeggini, seggiolini auto, nanna, salute e sicurezza in casa, più qualche gioco educativo. In sconto, selezionati ogni giorno.",
+        "pinned_desc": "Pannolini e salviette, pappa, passeggini, seggiolini auto, baby monitor e giocattoli (LEGO, Playmobil, giochi da tavolo) in sconto, selezionati ogni giorno.",
         "color": "#c8cfe0",
         "logo": "bimbi",
-        "emoji": "👶",
-        "emojis": ["👶", "🍼", "🚼", "🧸", "🛁", "🧷", "🌙", "🚗", "🧴", "🩺", "⭐", "🧩"],
+        "emoji": "🧸",
+        "emojis": ["🧸", "👶", "🍼", "🚼", "🎲", "🧩", "🎈", "🪀", "🚂", "🎨", "🧱", "⭐"],
         "channel": "@theoffersclub_bimbi",
         "slug": "offerte-bimbi-giocattoli",
-        "seo_title": "Offerte neonati e bambini di oggi",
-        "seo_intro": "Pannolini, tiralatte, sterilizzatori, seggioloni, passeggini, seggiolini auto, baby monitor e prodotti per la sicurezza dei bambini in sconto, selezionati ogni giorno.",
+        "seo_title": "Offerte bambini, neonati e giocattoli di oggi",
+        "seo_intro": "Pannolini, salviette, passeggini, seggiolini auto, baby monitor, LEGO, Playmobil e giochi da tavolo in sconto, selezionati ogni giorno.",
         "amazon_search_index": "All",
         "min_price": 8,
         "min_saving": 2,                          # risparmio minimo in euro
-        "top_keywords": ["pannolini pampers", "salviette umidificate bambini", "tiralatte elettrico",
-                         "sterilizzatore biberon", "seggiolone pappa", "seggiolino auto isofix",
-                         "passeggino leggero", "baby monitor", "termometro infrarossi bambini",
-                         "aspiratore nasale elettrico", "marsupio neonato", "cancelletto sicurezza"],
+        "top_keywords": ["pannolini pampers", "pannolini huggies", "salviette umidificate bambini",
+                         "mutandine pannolino", "seggiolino auto isofix", "passeggino",
+                         "baby monitor", "lego", "playmobil", "barbie", "hot wheels pista",
+                         "giochi da tavolo"],
         "exclude_words": ["tettarelle", "adesivi per", "copertura per", "fodera per",
-                          "zanzariera per", "parasole per", "beccucci", "filtri di ricambio"],
+                          "zanzariera per", "parasole per"],
         "keywords": [
             # Pannolini e igiene (10)
-            "pannolini pampers", "pannolini huggies", "pannolini taglia 4", "mutandine pannolino",
-            "salviette umidificate bambini", "crema cambio pannolino", "bagnoschiuma bambini",
-            "fasciatoio", "vaschetta bagnetto", "cambio pannolino portatile",
-            # Salute (6)
-            "termometro infrarossi bambini", "aspiratore nasale elettrico", "umidificatore cameretta",
-            "aerosol bambini", "spazzolino elettrico bambini", "riduttore wc",
-            # Pappa e allattamento (10)
-            "tiralatte elettrico", "biberon anticolica", "scaldabiberon", "sterilizzatore biberon",
-            "cuscino allattamento", "seggiolone pappa", "robot cucina neonato",
-            "piatto ventosa bambini", "bavaglini silicone", "borraccia bambini",
-            # Passeggio e auto (9)
-            "passeggino leggero", "trio passeggino", "seggiolino auto isofix",
+            "pannolini pampers", "pannolini huggies", "pannolini taglia 4", "pannolini taglia 5",
+            "mutandine pannolino", "salviette umidificate bambini", "crema cambio pannolino",
+            "bagnoschiuma bambini", "fasciatoio", "vaschetta bagnetto",
+            # Pappa e allattamento (8)
+            "biberon", "scaldabiberon", "sterilizzatore biberon", "tiralatte elettrico",
+            "cuscino allattamento", "seggiolone pappa", "piatti bambini", "borraccia bambini",
+            # Passeggio e auto (8)
+            "passeggino", "passeggino leggero", "trio passeggino", "seggiolino auto isofix",
             "seggiolino auto gruppo 2 3", "marsupio neonato", "fascia porta bebè",
-            "borsa fasciatoio zaino", "dispositivo antiabbandono", "specchietto auto neonato",
-            # Nanna (8)
-            "baby monitor", "baby monitor video", "culla neonato", "lettino co-sleeping",
-            "sacco nanna", "lampada notturna bambini", "lettino da viaggio", "materasso lettino",
-            # Sicurezza in casa (4)
-            "cancelletto sicurezza", "paraspigoli", "copriprese bambini", "blocca ante cassetti",
-            # Crescita e scuola (5)
-            "vasino", "zaino scuola bambini", "porta merenda bambini", "orologio gps bambini",
-            "sgabello bagno bambini",
-            # Gioco e sviluppo (8)
-            "palestrina neonato", "gioco educativo montessori", "libri tattili neonato",
-            "lego duplo", "lego", "giochi da tavolo", "bicicletta senza pedali",
-            "monopattino bambini",
+            "zaino porta bambino",
+            # Nanna e sicurezza (8)
+            "baby monitor", "baby monitor video", "culla neonato", "lettino da viaggio",
+            "sacco nanna", "lampada notturna bambini", "cancelletto sicurezza",
+            "dispositivo antiabbandono",
+            # Giocattoli (26)
+            "lego", "lego technic", "lego city", "lego friends", "lego duplo", "playmobil",
+            "barbie", "hot wheels pista", "peluche", "giochi da tavolo", "puzzle bambini",
+            "gioco educativo montessori", "bicicletta senza pedali", "monopattino bambini",
+            "triciclo", "cucina giocattolo", "nerf", "macchina telecomandata",
+            "trenino in legno", "palestrina neonato", "box gioco bambini",
+            "costruzioni magnetiche", "tablet bambini", "pista macchinine",
+            "gioco interattivo", "bambola",
         ],
-        "ebay_queries": ["pannolini pampers", "passeggino", "seggiolino auto", "baby monitor",
-                         "tiralatte", "seggiolone"],
+        "ebay_queries": ["lego", "pannolini pampers", "passeggino", "seggiolino auto",
+                         "playmobil", "baby monitor"],
     },
 }
 # Parole nel titolo che fanno aggiungere l'avviso "batteria non inclusa"
