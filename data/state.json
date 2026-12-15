@@ -607,58 +607,11 @@
   "amz:B083FL9KZQ": "2026-12-15T16:08:38.259430+00:00",
   "amz:B0GXGQG4SJ": "2026-12-15T16:54:08.889912+00:00",
   "amz:B0100055LI": "2026-12-15T16:54:08.889912+00:00",
-  "amz:B0FDGGCPPZ": "2026-12-15T16:54:08.889912+00:00"
+  "amz:B0FDGGCPPZ": "2026-12-15T16:54:08.889912+00:00",
+  "amz:B0HGMX5SS8": "2026-12-15T17:11:00.877833+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B07FMM2W12": {
-   "posted": "2026-12-12T17:10:05.760171+00:00",
-   "origin": "api",
-   "asin": "B07FMM2W12",
-   "price": 44.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41A6dJOLXXL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 29,
-     "kind": "photo",
-     "text": "🚂 <b>Philips Avent DECT Audio Baby Monitor, audio bidirezionale</b>\n\n💸 <b>44,99 €</b> <s>89,99 €</s>\n🤑 <b>-50%</b>, risparmi 45,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07FMM2W12?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 103,
-     "kind": "photo",
-     "text": "Non capita spesso\n😱 <b>Philips Avent DECT Audio Baby Monitor, audio bidirezionale</b>\n\n💰 <b>44,99 €</b> <s>89,99 €</s>\n🤑 <b>-50%</b>, risparmi 45,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07FMM2W12?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F91652KM": {
-   "posted": "2026-12-12T17:10:05.760171+00:00",
-   "origin": "api",
-   "asin": "B0F91652KM",
-   "price": 119.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51sZucKgFbL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 23,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🪛 <b>Greenworks 24V Trapano Avvitatore a Batteria 45Nm + 220Nm Avvitatore</b>\n\n💸 Scende a <b>119,99 €</b> (era <s>229,99 €</s>)\n🤑 <b>-48%</b>, risparmi 110,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F91652KM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 104,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n💣 <b>Greenworks 24V Trapano Avvitatore a Batteria 45Nm + 220Nm Avvitatore</b>\n\n💸 <b>119,99 €</b> <s>229,99 €</s>\n📉 <b>-48%</b> · risparmi 110,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F91652KM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HBPDSQ47": {
    "posted": "2026-12-12T17:54:17.324514+00:00",
    "origin": "api",
@@ -1584,30 +1537,6 @@
     }
    ]
   },
-  "amz:B01ET4MXR0": {
-   "posted": "2026-12-12T21:32:10.594994+00:00",
-   "origin": "api",
-   "asin": "B01ET4MXR0",
-   "price": 90.2,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31VM9vMyI6L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 47,
-     "kind": "photo",
-     "text": "⚡ <b>Helly Hansen Donna Rivestimento isolante W aden, Nero, L</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>90,20 €</b>, prima <s>180,00 €</s>\n📉 Risparmi 89,80 € (<b>-50%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B01ET4MXR0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 158,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n⚡ <b>Helly Hansen Donna Rivestimento isolante W aden, Nero, L</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>90,20 €</b> anziché <s>180,00 €</s>\n📉 Risparmi 89,80 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B01ET4MXR0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0BXYK15H2": {
    "posted": "2026-12-12T21:32:10.594994+00:00",
    "origin": "api",
@@ -1673,23 +1602,6 @@
     }
    ]
   },
-  "amz:B0BYTBYVMM": {
-   "posted": "2026-12-13T07:10:23.753190+00:00",
-   "origin": "api",
-   "asin": "B0BYTBYVMM",
-   "price": 52.6,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31VkpnzIqEL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 48,
-     "kind": "photo",
-     "text": "Questo merita\n👟 <b>Carrera Occhiali da Sole Ducati CARDUC 017/S Black 99/1/125 Uomo</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>52,60 €</b> <s>70,13 €</s>\n🔻 Sconto <b>25%</b> · 17,53 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BYTBYVMM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0BYP63YCW": {
    "posted": "2026-12-13T07:53:25.368850+00:00",
    "origin": "api",
@@ -1703,23 +1615,6 @@
      "id": 41,
      "kind": "photo",
      "text": "Ve lo segnalo\n🚂 <b>Kinderkraft COMFORT UP I-SIZE 76-150 cm Seggiolino auto 9-36 kg</b>\n\n💶 <b>A 58,99 €</b> invece di <s>79,90 €</s>\n📉 Risparmi 20,91 € (<b>-26%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BYP63YCW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0GRJM8K8R": {
-   "posted": "2026-12-13T08:51:29.740501+00:00",
-   "origin": "api",
-   "asin": "B0GRJM8K8R",
-   "price": 16.59,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41D1R5K-OZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 42,
-     "kind": "photo",
-     "text": "🎈 <b>Huggies Pure, Salviette Neonato, 99% Acqua Pura, Delicate, 576 Pz</b>\n\n💶 Scende a <b>16,59 €</b> (era <s>24,99 €</s>)\n📉 <b>-34%</b> · risparmi 8,40 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GRJM8K8R?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
@@ -8290,6 +8185,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0HGMX5SS8": {
+   "posted": "2026-12-15T17:11:00.877833+00:00",
+   "origin": "api",
+   "asin": "B0HGMX5SS8",
+   "price": 24.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/317zuQhuHaL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 183,
+     "kind": "photo",
+     "text": "🍽️ <b>Lagostina Resistance, Padella Antiaderente e Resistente 28 cm</b>\n\n🏷️ Scende a <b>24,90 €</b> (era <s>36,90 €</s>)\n🔻 Sconto <b>33%</b> · 12,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HGMX5SS8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8302,7 +8214,6 @@
  },
  "last_price_refresh": "2026-12-15T13:57:40.419689+00:00",
  "kw_recent": [
-  "birkenstock",
   "valigetta attrezzi",
   "macchina caffè automatica",
   "potatore telescopico",
@@ -8341,7 +8252,8 @@
   "avviatore emergenza auto",
   "soundbar",
   "bavaglini silicone",
-  "giochi da tavolo"
+  "giochi da tavolo",
+  "padella antiaderente"
  ],
  "hub_kw_recent": [
   "contenitori ermetici",
