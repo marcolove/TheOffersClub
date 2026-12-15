@@ -13,7 +13,7 @@ SITE_DESCRIPTION = ("Offerte Amazon selezionate ogni giorno su tecnologia, casa 
 SITE_INDEXABLE = False
 # Dominio definitivo (es. "theoffersclub.it"): crea il file CNAME e usa questo indirizzo in
 # canonical, sitemap e llms.txt. Vuoto = indirizzo di GitHub Pages.
-SITE_DOMAIN = ""
+SITE_DOMAIN = "theoffersclub.it"
 GOOGLE_VERIFICATION = ""                     # codice meta di Google Search Console (facoltativo)
 BING_VERIFICATION = ""                       # codice meta di Bing Webmaster Tools (facoltativo)
 INDEXNOW_KEY = ""                            # chiave IndexNow (32 caratteri), per avvisare Bing delle pagine nuove
