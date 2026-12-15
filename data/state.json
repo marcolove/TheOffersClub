@@ -520,51 +520,12 @@
   "amz:B0C3CHLNBY": "2026-12-15T07:51:50.239890+00:00",
   "amz:B0GGB8CRW3": "2026-12-15T08:05:42.525577+00:00",
   "amz:B082YPH37Z": "2026-12-15T08:05:42.525577+00:00",
-  "amz:B0DT1LD5X7": "2026-12-15T08:05:42.525577+00:00"
+  "amz:B0DT1LD5X7": "2026-12-15T08:05:42.525577+00:00",
+  "amz:B0HTJJ9LWD": "2026-12-15T08:34:27.425613+00:00",
+  "amz:B07FXQ5NZ7": "2026-12-15T08:34:27.425613+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B01EOX0B6Q": {
-   "posted": "2026-12-12T08:24:07.470631+00:00",
-   "origin": "api",
-   "asin": "B01EOX0B6Q",
-   "price": 64.77,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31FyL7P0xPL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 9,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n⚡ <b>Helly Hansen Dubliner Jacket, Giacca Uomo, L, Nero (Black)</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>64,77 €</b> <s>135,00 €</s>\n📉 <b>-52%</b> · risparmi 70,23 €\n\n🛒 https://www.amazon.it/dp/B01EOX0B6Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 21,
-     "kind": "photo",
-     "text": "Questo vola via\n⌚ <b>Helly Hansen Dubliner Jacket, Giacca Uomo, L, Nero (Black)</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>64,77 €</b> <s>135,00 €</s>\n🔻 Sconto <b>52%</b> · 70,23 € in meno\n\n🛒 https://www.amazon.it/dp/B01EOX0B6Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 12/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FM3PSFMY": {
-   "posted": "2026-12-12T08:24:07.470631+00:00",
-   "origin": "api",
-   "asin": "B0FM3PSFMY",
-   "price": 37.59,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41Z89-2CxeL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 9,
-     "kind": "photo",
-     "text": "🍼 <b>Griglia di protezione per scale allungabile per bambini</b>\n\n💶 <b>A 37,59 €</b> invece di <s>49,99 €</s>\n🔻 Sconto <b>25%</b> · 12,40 € in meno\n\n👉 https://www.amazon.it/dp/B0FM3PSFMY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0H1H3DCRX": {
    "posted": "2026-12-12T08:41:43.250955+00:00",
    "origin": "api",
@@ -8106,23 +8067,6 @@
     }
    ]
   },
-  "amz:B07XDWQTDV": {
-   "posted": "2026-12-14T19:08:55.998400+00:00",
-   "origin": "api",
-   "asin": "B07XDWQTDV",
-   "price": 17.1,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31Mw3aqLnxL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 280,
-     "kind": "photo",
-     "text": "⚡ <b>Bottega Verde - Crema Viso Antirughe, per Pelli Mature, Aminovita</b>\n\n💸 <b>17,10 €</b> anziché <s>54,00 €</s>\n🤑 <b>-68%</b>, risparmi 36,90 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07XDWQTDV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0CHFCJGC3": {
    "posted": "2026-12-14T19:33:06.360429+00:00",
    "origin": "api",
@@ -8921,6 +8865,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0HTJJ9LWD": {
+   "posted": "2026-12-15T08:34:27.425613+00:00",
+   "origin": "api",
+   "asin": "B0HTJJ9LWD",
+   "price": 889.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51lRtByVP5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 89,
+     "kind": "photo",
+     "text": "Non capita spesso\n🔥 <b>HILLSUSU Computer portatile da gaming da 16 pollici</b>\n\n💶 <b>889,99 €</b> <s>2.982,62 €</s>\n🤑 <b>-70%</b>, risparmi 2.092,63 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HTJJ9LWD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07FXQ5NZ7": {
+   "posted": "2026-12-15T08:34:27.425613+00:00",
+   "origin": "api",
+   "asin": "B07FXQ5NZ7",
+   "price": 61.66,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31furXUD-AL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 103,
+     "kind": "photo",
+     "text": "Non capita spesso\n😱 <b>Levi's 502 Taper, Jeans Uomo, Rock Cod, 33W / 32L</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>61,66 €</b>, prima <s>110,00 €</s>\n📉 <b>-44%</b> · risparmi 48,34 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07FXQ5NZ7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8933,8 +8911,6 @@
  },
  "last_price_refresh": "2026-12-15T07:51:50.239890+00:00",
  "kw_recent": [
-  "baby monitor",
-  "cuffie bluetooth",
   "bilancia da cucina",
   "shampoo anticaduta",
   "maschera per saldatura",
@@ -8972,7 +8948,9 @@
   "seggiolino auto gruppo 2 3",
   "kit cura barba",
   "crema cambio pannolino",
-  "playmobil"
+  "playmobil",
+  "laptop gaming",
+  "levi's jeans uomo"
  ],
  "hub_kw_recent": [
   "marsupio neonato",
