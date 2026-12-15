@@ -517,7 +517,10 @@
   "amz:B01KLXFBFE": "2026-12-15T07:11:04.763812+00:00",
   "amz:B0DDC7FJZC": "2026-12-15T07:11:04.763812+00:00",
   "amz:B0BTHVZVD5": "2026-12-15T07:33:59.419684+00:00",
-  "amz:B0C3CHLNBY": "2026-12-15T07:51:50.239890+00:00"
+  "amz:B0C3CHLNBY": "2026-12-15T07:51:50.239890+00:00",
+  "amz:B0GGB8CRW3": "2026-12-15T08:05:42.525577+00:00",
+  "amz:B082YPH37Z": "2026-12-15T08:05:42.525577+00:00",
+  "amz:B0DT1LD5X7": "2026-12-15T08:05:42.525577+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8891,6 +8894,57 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0GGB8CRW3": {
+   "posted": "2026-12-15T08:05:42.525577+00:00",
+   "origin": "api",
+   "asin": "B0GGB8CRW3",
+   "price": 6.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/417+v2juxvL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 100,
+     "kind": "photo",
+     "text": "💅 <b>King C. Gillette Crema Idratante Barba e Viso con Formula Leggera</b>\n\n💸 Ora a <b>6,99 €</b>, prima <s>10,90 €</s>\n📉 Risparmi 3,91 € (<b>-36%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GGB8CRW3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B082YPH37Z": {
+   "posted": "2026-12-15T08:05:42.525577+00:00",
+   "origin": "api",
+   "asin": "B082YPH37Z",
+   "price": 14.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/515BGXGHm9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 90,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n🍼 <b>PLAYMOBIL 1.2.3 Aqua 70268, Ruota acquatica con giostrina, dai 2 Anni</b>\n\n💶 Scende a <b>14,00 €</b> (era <s>19,99 €</s>)\n🤑 <b>-30%</b>, risparmi 5,99 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B082YPH37Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DT1LD5X7": {
+   "posted": "2026-12-15T08:05:42.525577+00:00",
+   "origin": "api",
+   "asin": "B0DT1LD5X7",
+   "price": 154.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31WQhhEu2iL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 289,
+     "kind": "photo",
+     "text": "👟 <b>Tommy Hilfiger Donna Cappotto Piumino Down Slim con Inserto in</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>154,50 €</b> anziché <s>349,90 €</s>\n🔻 Sconto <b>56%</b> · 195,40 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0DT1LD5X7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8903,9 +8957,6 @@
  },
  "last_price_refresh": "2026-12-15T07:51:50.239890+00:00",
  "kw_recent": [
-  "crema viso antirughe",
-  "aspiratore solidi liquidi",
-  "occhiali da sole ray-ban",
   "baby monitor",
   "cuffie bluetooth",
   "bilancia da cucina",
@@ -8942,12 +8993,12 @@
   "compressore auto",
   "ugg stivali",
   "barbie",
-  "seggiolino auto gruppo 2 3"
+  "seggiolino auto gruppo 2 3",
+  "kit cura barba",
+  "crema cambio pannolino",
+  "playmobil"
  ],
  "hub_kw_recent": [
-  "profumo donna",
-  "aspiratore nasale elettrico",
-  "idropulitrice",
   "marsupio neonato",
   "sacchetti spazzatura",
   "cric idraulico",
@@ -8984,6 +9035,9 @@
   "regolabarba",
   "collagene",
   "rotoli carta cucina",
-  "new balance 574"
+  "new balance 574",
+  "shampoo professionale",
+  "passeggino",
+  "piumino donna"
  ]
 }
