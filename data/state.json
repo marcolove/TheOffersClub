@@ -628,7 +628,14 @@
   "amz:B099N79JFB": "2026-12-15T18:35:52.635856+00:00",
   "amz:B0CS4MJT6Z": "2026-12-15T18:35:52.635856+00:00",
   "amz:B0F7M3P45B": "2026-12-15T18:35:52.635856+00:00",
-  "amz:B0FL7ZZTQ9": "2026-12-15T18:35:52.635856+00:00"
+  "amz:B0FL7ZZTQ9": "2026-12-15T18:35:52.635856+00:00",
+  "amz:B079J3D614": "2026-12-15T18:51:51.944238+00:00",
+  "amz:B0D2BJTX1L": "2026-12-15T18:51:51.944238+00:00",
+  "amz:B07TYQGBSL": "2026-12-15T18:51:51.944238+00:00",
+  "amz:B0GSYPTH6X": "2026-12-15T18:51:51.944238+00:00",
+  "amz:B0G4CPCFT9": "2026-12-15T18:51:51.944238+00:00",
+  "amz:B0GYJ21RN4": "2026-12-15T18:51:51.944238+00:00",
+  "amz:B06X3ZWVZ7": "2026-12-15T18:51:51.944238+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8240,6 +8247,125 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B079J3D614": {
+   "posted": "2026-12-15T18:51:51.944238+00:00",
+   "origin": "api",
+   "asin": "B079J3D614",
+   "price": 14.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/414GFE0PVOL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 106,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔥 <b>OKBABY Jelly Sdraietta da Bagno Richiudibile Morbida e Confortevole</b>\n\n💰 <b>14,50 €</b> anziché <s>29,20 €</s>\n🤑 <b>-50%</b>, risparmi 14,70 €\n\n👉 <a href=\"https://www.amazon.it/dp/B079J3D614?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D2BJTX1L": {
+   "posted": "2026-12-15T18:51:51.944238+00:00",
+   "origin": "api",
+   "asin": "B0D2BJTX1L",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31DL0itJvgL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 108,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🤑 <b>HyperX Pulsefire Haste 2 Core, Mouse Gaming Wireless, 2,4 GHz, RGB</b>\n\n💰 <b>29,99 €</b> anziché <s>59,99 €</s>\n📉 Risparmi 30,00 € (<b>-50%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D2BJTX1L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07TYQGBSL": {
+   "posted": "2026-12-15T18:51:51.944238+00:00",
+   "origin": "api",
+   "asin": "B07TYQGBSL",
+   "price": 53.89,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41vEWjMO+pL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 119,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n⚡ <b>Skechers Arch Fit Big Appeal, Scarpe da Ginnastica Donna</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>53,89 €</b>, prima <s>99,95 €</s>\n📉 <b>-46%</b> · risparmi 46,06 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07TYQGBSL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GSYPTH6X": {
+   "posted": "2026-12-15T18:51:51.944238+00:00",
+   "origin": "api",
+   "asin": "B0GSYPTH6X",
+   "price": 69.64,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Qd6o7-cdL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 118,
+     "kind": "photo",
+     "text": "⚡ <b>21J Epilatore Luce Pulsata con Raffreddamento a Ghiaccio 8°C</b>\n\n💰 <b>69,64 €</b> <s>129,99 €</s>\n📉 Risparmi 60,35 € (<b>-46%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0GSYPTH6X?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0G4CPCFT9": {
+   "posted": "2026-12-15T18:51:51.944238+00:00",
+   "origin": "api",
+   "asin": "B0G4CPCFT9",
+   "price": 299.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41OCfWuUy7L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 119,
+     "kind": "photo",
+     "text": "🚨 <b>Braun Silk·Expert Pro 5 Epilatore Luce Pulsata, Custodia</b>\n\n💶 Scende a <b>299,99 €</b> (era <s>549,99 €</s>)\n📉 <b>-45%</b> · risparmi 250,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0G4CPCFT9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GYJ21RN4": {
+   "posted": "2026-12-15T18:51:51.944238+00:00",
+   "origin": "api",
+   "asin": "B0GYJ21RN4",
+   "price": 26.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41unS0Y9VeL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 107,
+     "kind": "photo",
+     "text": "🚼 <b>Gonfiabile Vaschetta Bagnetto Neonato, Bordo Superiore Stabile</b>\n\n🏷️ <b>26,99 €</b> anziché <s>45,99 €</s>\n🤑 <b>-41%</b>, risparmi 19,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GYJ21RN4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B06X3ZWVZ7": {
+   "posted": "2026-12-15T18:51:51.944238+00:00",
+   "origin": "api",
+   "asin": "B06X3ZWVZ7",
+   "price": 137.74,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ss+dUCJbL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 187,
+     "kind": "photo",
+     "text": "Scelto per voi\n🍳 <b>De'Longhi Dedica EC685.W Macchina Caffè Espresso Manuale</b>\n\n🏷️ Scende a <b>137,74 €</b> (era <s>203,99 €</s>)\n🤑 <b>-32%</b>, risparmi 66,25 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B06X3ZWVZ7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8252,17 +8378,6 @@
  },
  "last_price_refresh": "2026-12-15T13:57:40.419689+00:00",
  "kw_recent": [
-  "saldatrice a filo continuo",
-  "memoria ram ddr5",
-  "aspiratore nasale elettrico",
-  "auricolari true wireless",
-  "mutandine pannolino",
-  "rasoio elettrico",
-  "presa smart",
-  "fire tv stick",
-  "geox uomo",
-  "sega circolare",
-  "pistola per verniciare",
   "avviatore emergenza auto",
   "soundbar",
   "bavaglini silicone",
@@ -8291,13 +8406,20 @@
   "calvin klein boxer",
   "morsa da banco",
   "fascia porta bebè",
-  "troncatrice"
+  "troncatrice",
+  "skechers donna",
+  "brillantante lavastoviglie",
+  "multimetro digitale",
+  "luce pulsata",
+  "mouse gaming",
+  "baby monitor",
+  "cialde caffè",
+  "levigatrice orbitale",
+  "seggiolino auto isofix",
+  "parkside kit",
+  "vaschetta bagnetto"
  ],
  "hub_kw_recent": [
-  "baby monitor",
-  "crema anticellulite",
-  "capsule lavatrice",
-  "ugg stivali",
   "rossetto",
   "regolabarba",
   "collagene",
@@ -8333,6 +8455,10 @@
   "lampada notturna bambini",
   "ssd esterno",
   "brillantante lavastoviglie",
-  "set pentole antiaderenti"
+  "set pentole antiaderenti",
+  "la roche posay",
+  "mini pc",
+  "proiettore",
+  "morsa da banco"
  ]
 }
