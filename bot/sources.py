@@ -140,8 +140,10 @@ INDEX_RULES = {
 }
 
 
-def search_index(niche_id, keyword):
-    """Categoria Amazon.it per una ricerca (vedi INDEX_RULES)."""
+def search_index(niche_id, keyword, wildcard=True):
+    """Categoria Amazon.it per una ricerca (vedi INDEX_RULES).
+    wildcard=False: ignora la regola "*" (usata per le parole extra del General, che possono
+    uscire dalla categoria tipica del canale: es. "barbecue" nella nicchia utensili)."""
     niche = config.NICHES.get(niche_id, {})
     kw = keyword.lower().strip()
     forced = niche.get("keyword_index", {})
@@ -150,7 +152,7 @@ def search_index(niche_id, keyword):
     default = None
     for start, idx in INDEX_RULES.get(niche_id, []):
         if start == "*":
-            default = idx
+            default = idx if wildcard else None
         elif re.search(r"(?<!\w)" + re.escape(start), kw):
             return idx
     return default or niche.get("amazon_search_index", "All")
@@ -271,9 +273,9 @@ def _pick_keyword(niche_id, avoid=()):
     return random.choices(items, weights=weights, k=1)[0]
 
 
-def _run_search(api, niche_id, kw, page, flt, tag):
+def _run_search(api, niche_id, kw, page, flt, tag, idx=None):
     """Una ricerca: restituisce la lista di offerte (vuota se nessun risultato o errore)."""
-    idx = search_index(niche_id, kw)
+    idx = idx or search_index(niche_id, kw)
     try:
         res = _search(api, keywords=kw, search_index=idx, item_count=10, item_page=page, _filters=flt)
         items = getattr(res, "items", None) or []
@@ -346,9 +348,28 @@ def from_amazon_api(tag, wanted=None, skip_keys=None, accept=None, state=None):
     return offers
 
 
+def _pick_hub_keyword(niche_id, avoid=()):
+    """Parola chiave per il General: parole extra HUB_KEYWORDS della nicchia + parole del canale
+    (le top_keywords pesano di più). Restituisce (parola, categoria Amazon)."""
+    ni = config.NICHES[niche_id]
+    extra = list(getattr(config, "HUB_KEYWORDS", {}).get(niche_id, []))
+    w_top = getattr(config, "TOP_KEYWORD_WEIGHT", 1)
+    top = set(ni.get("top_keywords", []))
+    base = [(kw, w_top if kw in top else 1) for kw in ni["keywords"]]
+    pool_all = [(kw, 1) for kw in extra if kw not in ni["keywords"]] + base
+    pool = [p for p in pool_all if p[0] not in avoid] or pool_all
+    if not pool:
+        return None, None
+    items, weights = zip(*pool)
+    kw = random.choices(items, weights=weights, k=1)[0]
+    is_extra = kw in extra and kw not in ni["keywords"]
+    return kw, search_index(niche_id, kw, wildcard=not is_extra)
+
+
 def from_amazon_hub(tag, wanted=1, skip_keys=None, accept=None, state=None):
-    """Ricerca INDIPENDENTE per il General: parole chiave di tutte le nicchie (top_keywords con
-    più peso), solo prodotti con sconto >= HUB_MIN_DISCOUNT (filtro chiesto ad Amazon).
+    """Ricerca INDIPENDENTE per il General: nicchia scelta secondo HUB_NICHE_WEIGHTS, parola chiave
+    tra HUB_KEYWORDS + parole del canale, solo prodotti con sconto >= HUB_MIN_DISCOUNT
+    (filtro chiesto ad Amazon).
     Ogni offerta mantiene la nicchia della parola chiave (serve per prezzo minimo, risparmio
     e rimando al canale tematico). Si ferma appena trova 'wanted' offerte utili."""
     api = _api(tag)
@@ -364,16 +385,17 @@ def from_amazon_hub(tag, wanted=1, skip_keys=None, accept=None, state=None):
     niches = list(config.NICHES)
     offers, good_n, used = [], 0, 0
     while used < budget and good_n < wanted:
-        nid = random.choice(niches)
-        kw = _pick_keyword(nid, avoid=set(recent))
+        w = getattr(config, "HUB_NICHE_WEIGHTS", {})
+        nid = random.choices(niches, weights=[max(0, w.get(n, 1)) for n in niches], k=1)[0]
+        kw, idx = _pick_hub_keyword(nid, avoid=set(recent))
         if not kw:
             break
         page = random.randint(1, max_page)
-        found, idx = _run_search(api, nid, kw, page, flt, tag)
+        found, idx = _run_search(api, nid, kw, page, flt, tag, idx)
         used += 1
         if not found and page > 1 and used < budget:
             page = 1
-            found, idx = _run_search(api, nid, kw, page, flt, tag)
+            found, idx = _run_search(api, nid, kw, page, flt, tag, idx)
             used += 1
         good = [o for o in found if o["key"] not in skip_keys and accept(o)]
         print(f"[hub] {nid}/{kw} [{idx}] p{page}: {len(found)} prodotti, {len(good)} utili")
