@@ -591,7 +591,10 @@
   "amz:B098T21L7L": "2026-12-15T12:53:27.955133+00:00",
   "amz:B0F7M271NQ": "2026-12-15T13:09:36.329898+00:00",
   "amz:B09NXFG68R": "2026-12-15T13:35:22.675203+00:00",
-  "amz:B0BHZTHFQ7": "2026-12-15T13:35:22.675203+00:00"
+  "amz:B0BHZTHFQ7": "2026-12-15T13:35:22.675203+00:00",
+  "amz:B0DDCHNPBR": "2026-12-15T13:49:51.653205+00:00",
+  "amz:B084JH49RG": "2026-12-15T13:49:51.653205+00:00",
+  "amz:B0HV1323P7": "2026-12-15T13:49:51.653205+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8604,6 +8607,57 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DDCHNPBR": {
+   "posted": "2026-12-15T13:49:51.653205+00:00",
+   "origin": "api",
+   "asin": "B0DDCHNPBR",
+   "price": 26.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41sSqtAaIQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 113,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💣 <b>BaByliss Smooth Finish 1200</b>\n\n💸 <b>A 26,90 €</b> invece di <s>59,90 €</s>\n🔻 Sconto <b>55%</b> · 33,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DDCHNPBR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B084JH49RG": {
+   "posted": "2026-12-15T13:49:51.653205+00:00",
+   "origin": "api",
+   "asin": "B084JH49RG",
+   "price": 114.09,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ZUIaZYbgL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 181,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n⚡ <b>Wiltec Forno pizza elettrico, con pietra refrattaria in cordierite</b>\n\n💸 Ora a <b>114,09 €</b>, prima <s>205,99 €</s>\n📉 <b>-45%</b> · risparmi 91,90 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B084JH49RG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HV1323P7": {
+   "posted": "2026-12-15T13:49:51.653205+00:00",
+   "origin": "api",
+   "asin": "B0HV1323P7",
+   "price": 66.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/416+Qv5HJ5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 301,
+     "kind": "photo",
+     "text": "Questo vola via\n😱 <b>Haarlosy Epilatore Luce Pulsata IPL con Finestra 5cm² Bianco</b>\n\n💸 <b>66,49 €</b> anziché <s>199,99 €</s>\n🔻 Sconto <b>67%</b> · 133,50 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HV1323P7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8616,8 +8670,6 @@
  },
  "last_price_refresh": "2026-12-15T07:51:50.239890+00:00",
  "kw_recent": [
-  "styler multifunzione capelli",
-  "vaschetta bagnetto",
   "the north face giacca",
   "mesh wifi",
   "carta igienica",
@@ -8655,10 +8707,11 @@
   "sacco nanna",
   "cipria",
   "detersivo lavatrice",
-  "macchina caffè capsule"
+  "macchina caffè capsule",
+  "fornetto elettrico",
+  "asciugacapelli"
  ],
  "hub_kw_recent": [
-  "macchina sottovuoto",
   "mouse wireless",
   "smart tv 65 pollici",
   "contenitori ermetici",
@@ -8697,6 +8750,7 @@
   "adidas superstar",
   "levi's 501",
   "aspiratore nasale elettrico",
-  "capsule lavastoviglie"
+  "capsule lavastoviglie",
+  "luce pulsata"
  ]
 }
