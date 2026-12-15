@@ -596,44 +596,11 @@
   "amz:B084JH49RG": "2026-12-15T13:49:51.653205+00:00",
   "amz:B0HV1323P7": "2026-12-15T13:49:51.653205+00:00",
   "amz:B0BMGG3VB9": "2026-12-15T13:57:40.419689+00:00",
-  "amz:B0HLD97WFG": "2026-12-15T14:09:23.288133+00:00"
+  "amz:B0HLD97WFG": "2026-12-15T14:09:23.288133+00:00",
+  "amz:B0CN6Z9PDF": "2026-12-15T14:31:54.826477+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B077462NSR": {
-   "posted": "2026-12-12T14:12:18.883273+00:00",
-   "origin": "api",
-   "asin": "B077462NSR",
-   "price": 19.81,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41mfdOxZGHL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 102,
-     "kind": "photo",
-     "text": "☕ <b>Amazon Basics - Batterie alcaline Mono D, 1.5 volt</b>\n\n💶 <b>19,81 €</b> <s>26,61 €</s>\n📉 <b>-26%</b> · risparmi 6,80 €\n\n👉 <a href=\"https://www.amazon.it/dp/B077462NSR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 12/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0DMVMZCYZ": {
-   "posted": "2026-12-12T14:31:09.198191+00:00",
-   "origin": "api",
-   "asin": "B0DMVMZCYZ",
-   "price": 199.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/416PyFGogML._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 103,
-     "kind": "photo",
-     "text": "🪴 <b>Kraftsman Impastatrice Planetaria in Metallo Solido</b>\n\n💸 Scende a <b>199,99 €</b> (era <s>299,99 €</s>)\n📉 <b>-33%</b> · risparmi 100,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DMVMZCYZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 12/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B00YUIM2J0": {
    "posted": "2026-12-12T14:51:20.020047+00:00",
    "origin": "api",
@@ -8598,6 +8565,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CN6Z9PDF": {
+   "posted": "2026-12-15T14:31:54.826477+00:00",
+   "origin": "api",
+   "asin": "B0CN6Z9PDF",
+   "price": 219.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41CZFLZliJL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 182,
+     "kind": "photo",
+     "text": "😱 <b>Klarstein DryFy Connect 60L Deumidificatore WiFi, 60L/24h</b>\n\n💸 Scende a <b>219,99 €</b> (era <s>396,99 €</s>)\n🔻 Sconto <b>45%</b> · 177,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CN6Z9PDF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8610,7 +8594,6 @@
  },
  "last_price_refresh": "2026-12-15T13:57:40.419689+00:00",
  "kw_recent": [
-  "carta igienica",
   "capsule caffè",
   "docking station usb c",
   "borraccia bambini",
@@ -8649,7 +8632,8 @@
   "fornetto elettrico",
   "asciugacapelli",
   "ralph lauren polo",
-  "cuffie gaming"
+  "cuffie gaming",
+  "deumidificatore"
  ],
  "hub_kw_recent": [
   "mouse wireless",

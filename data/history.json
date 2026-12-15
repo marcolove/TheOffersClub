@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0CN6Z9PDF",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0CN6Z9PDF",
+  "niche": "casa",
+  "title": "Klarstein DryFy Connect 60L Deumidificatore WiFi, 60L/24h, Serbatoio 8L, Timer 24h, Per Casa 50 mq, Bagno, Camera da Letto, Controllo App, Oscillazione, Auto Spegnimento, Antracite",
+  "url": "https://www.amazon.it/dp/B0CN6Z9PDF?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41CZFLZliJL._SL500_.jpg",
+  "price": 219.99,
+  "old_price": 396.99,
+  "discount": 45,
+  "note": "",
+  "brand": "KLARSTEIN",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0CN6Z9PDF?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "15/12",
+  "seen": "2026-12-15T14:31:54.826477+00:00"
+ },
+ {
   "key": "amz:B0HLD97WFG",
   "source": "amazon",
   "origin": "api",
@@ -8593,26 +8612,6 @@
   "preview_url": "https://www.amazon.it/dp/B0D4QPS116?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "12/12",
   "seen": "2026-12-12T16:34:50.030683+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0D7PXXV97",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0D7PXXV97",
-  "niche": "casa",
-  "title": "Segbeauty Dispenser Sapone Cucina, 4 Pezzi 500ml Dispenser Doccia, Dispenser Shampoo e Bagnoschiuma, Dispenser Shampoo in Plastica, Dispenser Detersivo Piatti con Etichetta (Trasparente)",
-  "url": "https://www.amazon.it/dp/B0D7PXXV97?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/51HdRrLmk3L._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Segbeauty",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0D7PXXV97?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "12/12",
-  "seen": "2026-12-12T16:09:22.158060+00:00",
   "price_expired": true
  },
  {
