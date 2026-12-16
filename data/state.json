@@ -746,51 +746,12 @@
   "amz:B0HGGDHMTQ": "2026-12-16T12:45:40.867769+00:00",
   "amz:B0GV53XV7J": "2026-12-16T12:45:40.867769+00:00",
   "amz:B0DSWTZV8J": "2026-12-16T12:45:40.867769+00:00",
-  "amz:B0DK32PDJP": "2026-12-16T12:45:40.867769+00:00"
+  "amz:B0DK32PDJP": "2026-12-16T12:45:40.867769+00:00",
+  "amz:B08TBZ3DY3": "2026-12-16T13:41:35.702864+00:00",
+  "amz:B0HLCZXLXL": "2026-12-16T13:41:35.702864+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B08H4R221Z": {
-   "posted": "2026-12-13T13:09:22.327075+00:00",
-   "origin": "api",
-   "asin": "B08H4R221Z",
-   "price": 51.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41zr6YCW4eL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 52,
-     "kind": "photo",
-     "text": "🎮 <b>Amplificatore Audio 220W Bluetooth 5.0</b>\n\n💰 Ora a <b>51,99 €</b>, prima <s>99,99 €</s>\n🔻 Sconto <b>48%</b> · 48,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08H4R221Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 192,
-     "kind": "photo",
-     "text": "Non capita spesso\n🤑 <b>Amplificatore Audio 220W Bluetooth 5.0</b>\n\n💰 Ora a <b>51,99 €</b>, prima <s>99,99 €</s>\n📉 <b>-48%</b> · risparmi 48,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08H4R221Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B08P4MX9LY": {
-   "posted": "2026-12-13T13:09:22.327075+00:00",
-   "origin": "api",
-   "asin": "B08P4MX9LY",
-   "price": 19.94,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31ms+EsssPL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 54,
-     "kind": "photo",
-     "text": "💪 <b>Korff Fondotinta Fluido Effetto Lifting</b>\n\n🏷️ <b>A 19,94 €</b> invece di <s>29,35 €</s>\n📉 Risparmi 9,41 € (<b>-32%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B08P4MX9LY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0GWMW2FLR": {
    "posted": "2026-12-13T14:09:00.126949+00:00",
    "origin": "api",
@@ -2616,23 +2577,6 @@
      "id": 66,
      "kind": "photo",
      "text": "Non capita spesso\n⚡ <b>1,96'' Smartwatch Chiamate Uomo Donna, Pressione Sanguigna</b>\n\n💰 <b>24,98 €</b> anziché <s>99,99 €</s>\n🔻 Sconto <b>75%</b> · 75,01 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HJ5GCHNL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HSKY8Z53": {
-   "posted": "2026-12-14T11:36:07.915602+00:00",
-   "origin": "api",
-   "asin": "B0HSKY8Z53",
-   "price": 39.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41p67nRcRmL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 67,
-     "kind": "photo",
-     "text": "🤑 <b>Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate</b>\n\n🏷️ <b>A 39,99 €</b> invece di <s>149,99 €</s>\n📉 <b>-73%</b> · risparmi 110,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HSKY8Z53?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -8059,6 +8003,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B08TBZ3DY3": {
+   "posted": "2026-12-16T13:41:35.702864+00:00",
+   "origin": "api",
+   "asin": "B08TBZ3DY3",
+   "price": 82.6,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21ImWmCuP6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 72,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n⚡ <b>Alpina ATR 20 Li Kit Tagliabordi 1 Batt. 2 Ah + Caric. Larghezza 25</b>\n\n🏷️ Scende a <b>82,60 €</b> (era <s>139,00 €</s>)\n🤑 <b>-41%</b>, risparmi 56,40 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08TBZ3DY3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HLCZXLXL": {
+   "posted": "2026-12-16T13:41:35.702864+00:00",
+   "origin": "api",
+   "asin": "B0HLCZXLXL",
+   "price": 28.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41+qfHmTw4L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 327,
+     "kind": "photo",
+     "text": "⚡ <b>Drsaec Cuffie per Dormire, Mini In Ear Auricolari Bluetooth 5.4</b>\n\n💸 <b>28,49 €</b> anziché <s>89,99 €</s>\n🔻 Sconto <b>68%</b> · 61,50 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HLCZXLXL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8071,8 +8049,6 @@
  },
  "last_price_refresh": "2026-12-16T08:35:06.951160+00:00",
  "kw_recent": [
-  "bavaglini silicone",
-  "new balance 574",
   "smartphone",
   "montalatte",
   "culla neonato",
@@ -8110,10 +8086,11 @@
   "cuffie bluetooth",
   "caricabatterie auto",
   "baby monitor video",
-  "smerigliatrice angolare"
+  "smerigliatrice angolare",
+  "saldatrice inverter",
+  "tagliaerba a batteria"
  ],
  "hub_kw_recent": [
-  "levi's jeans donna",
   "smartphone",
   "cuscino memory",
   "shampoo professionale",
@@ -8152,6 +8129,7 @@
   "powerbank",
   "ferro da stiro a vapore",
   "deodorante uomo",
-  "piumino donna"
+  "piumino donna",
+  "cuffie bluetooth"
  ]
 }
