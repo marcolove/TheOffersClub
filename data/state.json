@@ -751,58 +751,12 @@
   "amz:B0HLCZXLXL": "2026-12-16T13:41:35.702864+00:00",
   "amz:B0FKT1KRVS": "2026-12-16T14:10:27.710042+00:00",
   "amz:B0CFY1NR85": "2026-12-16T14:10:27.710042+00:00",
-  "amz:B0C5QXCP7Z": "2026-12-16T14:41:21.979585+00:00"
+  "amz:B0C5QXCP7Z": "2026-12-16T14:41:21.979585+00:00",
+  "amz:B0D6NBZFPZ": "2026-12-16T15:44:13.478564+00:00",
+  "amz:B0GKNYMVFR": "2026-12-16T15:44:13.478564+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0GMHKTTY1": {
-   "posted": "2026-12-13T15:32:54.065284+00:00",
-   "origin": "api",
-   "asin": "B0GMHKTTY1",
-   "price": 45.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/417vzWe3yTL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 35,
-     "kind": "photo",
-     "text": "😱 <b>𝟏𝟏𝟎𝟎𝟎𝐀 Booster Avviamento Auto</b>\n\n🏷️ <b>45,99 €</b> <s>156,99 €</s>\n🔻 Sconto <b>71%</b> · 111,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0GMHKTTY1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 196,
-     "kind": "photo",
-     "text": "Non capita spesso\n🔥 <b>𝟏𝟏𝟎𝟎𝟎𝐀 Booster Avviamento Auto</b>\n\n💰 <b>45,99 €</b> anziché <s>156,99 €</s>\n📉 <b>-71%</b> · risparmi 111,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GMHKTTY1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0DX2DSS25": {
-   "posted": "2026-12-13T15:32:54.065284+00:00",
-   "origin": "api",
-   "asin": "B0DX2DSS25",
-   "price": 14.16,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31iIq6FTSKL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 125,
-     "kind": "photo",
-     "text": "Questo vola via\n☕ <b>Girmi SB04 Sbattitore Elettrico, 150W</b>\n\n🏷️ <b>14,16 €</b> anziché <s>27,90 €</s>\n📉 Risparmi 13,74 € (<b>-49%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DX2DSS25?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 197,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🛋️ <b>Girmi SB04 Sbattitore Elettrico, 150W</b>\n\n🏷️ <b>14,16 €</b> <s>27,90 €</s>\n📉 Risparmi 13,74 € (<b>-49%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DX2DSS25?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DGGJWXFP": {
    "posted": "2026-12-13T15:52:49.935606+00:00",
    "origin": "api",
@@ -4780,23 +4734,6 @@
     }
    ]
   },
-  "amz:B099QBJYB9": {
-   "posted": "2026-12-15T11:11:46.672111+00:00",
-   "origin": "api",
-   "asin": "B099QBJYB9",
-   "price": 16.88,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41aKw6-8FWL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 291,
-     "kind": "photo",
-     "text": "💣 <b>ONLJANA Wool Vestito Lungo Rosa M</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>16,88 €</b> anziché <s>42,99 €</s>\n📉 Risparmi 26,11 € (<b>-61%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B099QBJYB9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0C9V2L14N": {
    "posted": "2026-12-15T11:35:46.512118+00:00",
    "origin": "api",
@@ -5167,23 +5104,6 @@
      "id": 177,
      "kind": "photo",
      "text": "🔥 <b>Lefant M210 Pro Omni Robot Lavapavimenti con Rullo 20.000Pa Nero</b>\n\n💶 <b>A 219,99 €</b> invece di <s>499,99 €</s>\n📉 Risparmi 280,00 € (<b>-56%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0H4LD74PC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CSDXCJS5": {
-   "posted": "2026-12-15T12:34:10.946436+00:00",
-   "origin": "api",
-   "asin": "B0CSDXCJS5",
-   "price": 69.95,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31yz13mhK3L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 98,
-     "kind": "photo",
-     "text": "🚗 <b>Marsupio Stokke Limas Flex, Alesund Blue (OCS)</b>\n\n🏷️ Scende a <b>69,95 €</b> (era <s>149,00 €</s>)\n🤑 <b>-53%</b>, risparmi 79,05 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CSDXCJS5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
@@ -8026,6 +7946,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0D6NBZFPZ": {
+   "posted": "2026-12-16T15:44:13.478564+00:00",
+   "origin": "api",
+   "asin": "B0D6NBZFPZ",
+   "price": 60.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31d6KZK11FL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 138,
+     "kind": "photo",
+     "text": "🔥 <b>Geox D Jaysen E, Scarpe da Ginnastica Donna, White/Lt Gold, 39 EU</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>60,99 €</b>, prima <s>109,90 €</s>\n🔻 Sconto <b>45%</b> · 48,91 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D6NBZFPZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GKNYMVFR": {
+   "posted": "2026-12-16T15:44:13.478564+00:00",
+   "origin": "api",
+   "asin": "B0GKNYMVFR",
+   "price": 13.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ppWZ9VWkL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 120,
+     "kind": "photo",
+     "text": "👶 <b>Kikido Materassino Fasciatoio Portatile Neonato 40x60 cm - Pinguini</b>\n\n💸 <b>A 13,99 €</b> invece di <s>19,90 €</s>\n📉 <b>-30%</b> · risparmi 5,91 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GKNYMVFR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8038,8 +7992,6 @@
  },
  "last_price_refresh": "2026-12-16T14:41:21.979585+00:00",
  "kw_recent": [
-  "pc desktop",
-  "balsamo capelli",
   "lucidatrice auto",
   "ferro con caldaia",
   "pannolini pampers",
@@ -8077,7 +8029,9 @@
   "videocamera sorveglianza wifi",
   "cric idraulico",
   "idropulitrice",
-  "bosch professional avvitatore"
+  "bosch professional avvitatore",
+  "new balance 574",
+  "cambio pannolino portatile"
  ],
  "hub_kw_recent": [
   "crocs",
