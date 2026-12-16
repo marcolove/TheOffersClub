@@ -755,30 +755,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B099NCF89V": {
-   "posted": "2026-12-13T15:12:26.397159+00:00",
-   "origin": "api",
-   "asin": "B099NCF89V",
-   "price": 26.01,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/416Ox9EejrS._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 124,
-     "kind": "photo",
-     "text": "🔥 <b>Gabel Wonderland Completo Letto Singolo</b>\n\n💸 <b>A 26,01 €</b> invece di <s>49,41 €</s>\n📉 Risparmi 23,40 € (<b>-47%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B099NCF89V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 195,
-     "kind": "photo",
-     "text": "☕ <b>Gabel Wonderland Completo Letto Singolo</b>\n\n🏷️ Scende a <b>26,01 €</b> (era <s>49,41 €</s>)\n📉 Risparmi 23,40 € (<b>-47%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B099NCF89V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0GMHKTTY1": {
    "posted": "2026-12-13T15:32:54.065284+00:00",
    "origin": "api",
@@ -4498,23 +4474,6 @@
     }
    ]
   },
-  "amz:B0HTJJ9LWD": {
-   "posted": "2026-12-15T08:34:27.425613+00:00",
-   "origin": "api",
-   "asin": "B0HTJJ9LWD",
-   "price": 889.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51lRtByVP5L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 89,
-     "kind": "photo",
-     "text": "Non capita spesso\n🔥 <b>HILLSUSU Computer portatile da gaming da 16 pollici</b>\n\n💶 <b>889,99 €</b> <s>2.982,62 €</s>\n🤑 <b>-70%</b>, risparmi 2.092,63 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HTJJ9LWD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B07FXQ5NZ7": {
    "posted": "2026-12-15T08:34:27.425613+00:00",
    "origin": "api",
@@ -8079,9 +8038,6 @@
  },
  "last_price_refresh": "2026-12-16T14:41:21.979585+00:00",
  "kw_recent": [
-  "detersivo lavatrice",
-  "scaldabiberon",
-  "ugg stivali",
   "pc desktop",
   "balsamo capelli",
   "lucidatrice auto",
@@ -8118,7 +8074,10 @@
   "compressore auto",
   "pistola massaggiante",
   "styler multifunzione capelli",
-  "videocamera sorveglianza wifi"
+  "videocamera sorveglianza wifi",
+  "cric idraulico",
+  "idropulitrice",
+  "bosch professional avvitatore"
  ],
  "hub_kw_recent": [
   "crocs",
