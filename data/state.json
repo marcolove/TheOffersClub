@@ -737,68 +737,19 @@
   "amz:B0DWXLCVLK": "2026-12-16T12:09:28.903015+00:00",
   "amz:B01518MOZE": "2026-12-16T12:09:28.903015+00:00",
   "amz:B085LL8BF5": "2026-12-16T12:09:28.903015+00:00",
-  "amz:B0D54KZML6": "2026-12-16T12:09:28.903015+00:00"
+  "amz:B0D54KZML6": "2026-12-16T12:09:28.903015+00:00",
+  "amz:B0GZVQD8WY": "2026-12-16T12:45:40.867769+00:00",
+  "amz:B0HSY5X2HS": "2026-12-16T12:45:40.867769+00:00",
+  "amz:B0FCCB583S": "2026-12-16T12:45:40.867769+00:00",
+  "amz:B0GFBBHB18": "2026-12-16T12:45:40.867769+00:00",
+  "amz:B0DT1KVGQ7": "2026-12-16T12:45:40.867769+00:00",
+  "amz:B0HGGDHMTQ": "2026-12-16T12:45:40.867769+00:00",
+  "amz:B0GV53XV7J": "2026-12-16T12:45:40.867769+00:00",
+  "amz:B0DSWTZV8J": "2026-12-16T12:45:40.867769+00:00",
+  "amz:B0DK32PDJP": "2026-12-16T12:45:40.867769+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B07S9S9G5T": {
-   "posted": "2026-12-13T12:35:10.838443+00:00",
-   "origin": "api",
-   "asin": "B07S9S9G5T",
-   "price": 30.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31d3Q95yDkS._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 58,
-     "kind": "photo",
-     "text": "👗 <b>PUMA Sneakers Anzarun Lite Unisex, White-White, 44 EU</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>30,00 €</b>, prima <s>59,95 €</s>\n📉 Risparmi 29,95 € (<b>-50%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B07S9S9G5T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 188,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🧥 <b>PUMA Sneakers Anzarun Lite Unisex, White-White, 44 EU</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>30,00 €</b> <s>59,95 €</s>\n📉 Risparmi 29,95 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07S9S9G5T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HLDCG575": {
-   "posted": "2026-12-13T12:35:10.838443+00:00",
-   "origin": "api",
-   "asin": "B0HLDCG575",
-   "price": 109.39,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/5189ID5NfEL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 51,
-     "kind": "photo",
-     "text": "Segnalazione del giorno\n🧩 <b>GOODTEL Tablet Android 15 10.1 Pollici 128GB EVA Custodia 360° Verde</b>\n\n🏷️ Ora a <b>109,39 €</b>, prima <s>159,99 €</s>\n🔻 Sconto <b>32%</b> · 50,60 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HLDCG575?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HMHT4N68": {
-   "posted": "2026-12-13T12:35:10.838443+00:00",
-   "origin": "api",
-   "asin": "B0HMHT4N68",
-   "price": 109.39,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51VAzxc8iCL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 52,
-     "kind": "photo",
-     "text": "Scelto per voi\n🎲 <b>fezawio Tablet Android 17, Gemini AI, 64GB, tastiera e mouse, viola</b>\n\n💸 Scende a <b>109,39 €</b> (era <s>159,99 €</s>)\n📉 Risparmi 50,60 € (<b>-32%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HMHT4N68?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B08XMRVJSD": {
    "posted": "2026-12-13T12:53:57.675596+00:00",
    "origin": "api",
@@ -5131,23 +5082,6 @@
     }
    ]
   },
-  "amz:B08485YF35": {
-   "posted": "2026-12-15T11:35:46.512118+00:00",
-   "origin": "api",
-   "asin": "B08485YF35",
-   "price": 34.17,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/418ZBbLoLRL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 174,
-     "kind": "photo",
-     "text": "🧽 <b>Russell Hobbs Cuociriso Elettrico e Vaporiera 2in1 1,2 L, 27080-56</b>\n\n💶 <b>34,17 €</b> <s>49,99 €</s>\n📉 <b>-32%</b> · risparmi 15,82 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B08485YF35?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0F61RP61W": {
    "posted": "2026-12-15T11:35:46.512118+00:00",
    "origin": "api",
@@ -6695,23 +6629,6 @@
     }
    ]
   },
-  "amz:B0923527CZ": {
-   "posted": "2026-12-15T19:32:41.656941+00:00",
-   "origin": "api",
-   "asin": "B0923527CZ",
-   "price": 102.65,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/313I8SGuwlL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 123,
-     "kind": "photo",
-     "text": "🔥 <b>Eastpak Tranverz S Valigia Cabina 42L Piccola Morbida Ruote Bagaglio</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>102,65 €</b> <s>165,00 €</s>\n📉 Risparmi 62,35 € (<b>-38%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0923527CZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HF1KXNPQ": {
    "posted": "2026-12-15T19:32:41.656941+00:00",
    "origin": "api",
@@ -8054,6 +7971,159 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0GZVQD8WY": {
+   "posted": "2026-12-16T12:45:40.867769+00:00",
+   "origin": "api",
+   "asin": "B0GZVQD8WY",
+   "price": 26.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51SoZum5LQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 125,
+     "kind": "photo",
+     "text": "🤑 <b>Cuffie Bluetooth 5.4 Sport</b>\n\n💸 Scende a <b>26,99 €</b> (era <s>109,99 €</s>)\n🤑 <b>-75%</b>, risparmi 83,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GZVQD8WY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HSY5X2HS": {
+   "posted": "2026-12-16T12:45:40.867769+00:00",
+   "origin": "api",
+   "asin": "B0HSY5X2HS",
+   "price": 23.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41q5orOSlRL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 126,
+     "kind": "photo",
+     "text": "🚨 <b>Cuffie Bluetooth, Auricolari Bluetooth 5.4, 6D Hi-Fi Stereo</b>\n\n🏷️ <b>23,99 €</b> anziché <s>89,99 €</s>\n🔻 Sconto <b>73%</b> · 66,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HSY5X2HS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FCCB583S": {
+   "posted": "2026-12-16T12:45:40.867769+00:00",
+   "origin": "api",
+   "asin": "B0FCCB583S",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31nffiSaeSL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 204,
+     "kind": "photo",
+     "text": "Non capita spesso\n🔥 <b>SEVERIN Friggitrice ad Aria Calda Dual Zone, 2600W, 8 Litri (2x 4L)</b>\n\n💰 Scende a <b>59,99 €</b> (era <s>149,90 €</s>)\n📉 Risparmi 89,91 € (<b>-60%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FCCB583S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GFBBHB18": {
+   "posted": "2026-12-16T12:45:40.867769+00:00",
+   "origin": "api",
+   "asin": "B0GFBBHB18",
+   "price": 19.34,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/311VKTLmaEL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 136,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💣 <b>Calvin Klein Men T-Shirts SS Standard Logo 30S CREWNK TEELV04LD230G</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>19,34 €</b> <s>39,90 €</s>\n📉 <b>-52%</b> · risparmi 20,56 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GFBBHB18?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DT1KVGQ7": {
+   "posted": "2026-12-16T12:45:40.867769+00:00",
+   "origin": "api",
+   "asin": "B0DT1KVGQ7",
+   "price": 16.76,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41HpbtZKX1L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 137,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🧣 <b>Calvin Klein Uomo T-Shirt Maniche Corte Badge Jersey Classic Tee in</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>16,76 €</b> anziché <s>34,90 €</s>\n📉 <b>-52%</b> · risparmi 18,14 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DT1KVGQ7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HGGDHMTQ": {
+   "posted": "2026-12-16T12:45:40.867769+00:00",
+   "origin": "api",
+   "asin": "B0HGGDHMTQ",
+   "price": 74.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41kzAn-U0eL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 138,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🩺 <b>BaByliss Air Power Pro Asciugacapelli professionale e leggero</b>\n\n💰 <b>74,90 €</b> anziché <s>149,90 €</s>\n🔻 Sconto <b>50%</b> · 75,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HGGDHMTQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GV53XV7J": {
+   "posted": "2026-12-16T12:45:40.867769+00:00",
+   "origin": "api",
+   "asin": "B0GV53XV7J",
+   "price": 169.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/3123+52BJeL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 205,
+     "kind": "photo",
+     "text": "Ribasso forte!\n😱 <b>Ninja Double Stack XL, Friggitrice ad Aria Verticale, 9,5L</b>\n\n🏷️ Scende a <b>169,99 €</b> (era <s>289,99 €</s>)\n📉 <b>-41%</b> · risparmi 120,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GV53XV7J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DSWTZV8J": {
+   "posted": "2026-12-16T12:45:40.867769+00:00",
+   "origin": "api",
+   "asin": "B0DSWTZV8J",
+   "price": 98.21,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/413-uBJwR1L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 325,
+     "kind": "photo",
+     "text": "😱 <b>Calvin Klein Donna Piumino Essential Midweight con Cappuccio</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>98,21 €</b> <s>229,90 €</s>\n🤑 <b>-57%</b>, risparmi 131,69 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DSWTZV8J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DK32PDJP": {
+   "posted": "2026-12-16T12:45:40.867769+00:00",
+   "origin": "api",
+   "asin": "B0DK32PDJP",
+   "price": 88.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41I6aTI3JvL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 326,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🤑 <b>Tommy Hilfiger Piumino Donna, Cachi (Oliva Vintage), M</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>88,00 €</b> (era <s>199,90 €</s>)\n🤑 <b>-56%</b>, risparmi 111,90 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DK32PDJP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8066,18 +8136,6 @@
  },
  "last_price_refresh": "2026-12-16T08:35:06.951160+00:00",
  "kw_recent": [
-  "multimetro digitale",
-  "robot aspirapolvere",
-  "birkenstock",
-  "cialde caffè",
-  "stufetta elettrica",
-  "siero vitamina c",
-  "piastra capelli",
-  "echo dot",
-  "pulitore a vapore",
-  "maschera viso",
-  "avviatore emergenza auto",
-  "mascara",
   "bavaglini silicone",
   "new balance 574",
   "smartphone",
@@ -8105,14 +8163,21 @@
   "potatore telescopico",
   "condizionatore portatile",
   "aspiratore solidi liquidi",
-  "capsule nespresso compatibili"
+  "capsule nespresso compatibili",
+  "asciugacapelli",
+  "dispositivo antiabbandono",
+  "calvin klein t-shirt",
+  "purificatore d'aria",
+  "mini pc",
+  "makita trapano",
+  "termometro infrarossi bambini",
+  "friggitrice ad aria",
+  "cuffie bluetooth",
+  "caricabatterie auto",
+  "baby monitor video",
+  "smerigliatrice angolare"
  ],
  "hub_kw_recent": [
-  "smalto semipermanente",
-  "webcam",
-  "tastiera wireless",
-  "set chiavi a bussola",
-  "padella antiaderente",
   "levi's jeans donna",
   "smartphone",
   "cuscino memory",
@@ -8147,6 +8212,11 @@
   "sterilizzatore biberon",
   "levi's 501",
   "sedia gaming",
-  "calvin klein boxer"
+  "calvin klein boxer",
+  "pile alcaline",
+  "powerbank",
+  "ferro da stiro a vapore",
+  "deodorante uomo",
+  "piumino donna"
  ]
 }
