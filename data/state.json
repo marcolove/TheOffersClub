@@ -757,34 +757,12 @@
   "amz:B0HRFKZ4SY": "2026-12-16T16:43:01.579430+00:00",
   "amz:B0FPXTZ1YK": "2026-12-16T16:43:01.579430+00:00",
   "amz:B0FF9ZYZ1F": "2026-12-16T16:43:01.579430+00:00",
-  "amz:B0FDGSVPRX": "2026-12-16T16:43:01.579430+00:00"
+  "amz:B0FDGSVPRX": "2026-12-16T16:43:01.579430+00:00",
+  "amz:B092SDF2R2": "2026-12-16T17:12:09.317427+00:00",
+  "amz:B0FB3KGDST": "2026-12-16T17:12:09.317427+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0CYTC4VY8": {
-   "posted": "2026-12-13T17:07:32.688772+00:00",
-   "origin": "api",
-   "asin": "B0CYTC4VY8",
-   "price": 36.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31XVu6D7ZXL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 62,
-     "kind": "photo",
-     "text": "🚨 <b>adidas Uomo Ultimashow 2.0 Shoes, Core Black/Carbon/Core Black</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>36,00 €</b> <s>60,00 €</s>\n🔻 Sconto <b>40%</b> · 24,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CYTC4VY8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 202,
-     "kind": "photo",
-     "text": "⚡ <b>adidas Uomo Ultimashow 2.0 Shoes, Core Black/Carbon/Core Black</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 36,00 €</b> invece di <s>60,00 €</s>\n🔻 Sconto <b>40%</b> · 24,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CYTC4VY8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0FQTKPKYK": {
    "posted": "2026-12-13T17:34:16.372191+00:00",
    "origin": "api",
@@ -7963,6 +7941,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B092SDF2R2": {
+   "posted": "2026-12-16T17:12:09.317427+00:00",
+   "origin": "api",
+   "asin": "B092SDF2R2",
+   "price": 31.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31tPKNYffQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 122,
+     "kind": "photo",
+     "text": "🧴 <b>Chicco Scaldabiberon Portatile da Viaggio e Scalda Pappa con 3</b>\n\n💶 <b>A 31,00 €</b> invece di <s>49,90 €</s>\n📉 Risparmi 18,90 € (<b>-38%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B092SDF2R2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FB3KGDST": {
+   "posted": "2026-12-16T17:12:09.317427+00:00",
+   "origin": "api",
+   "asin": "B0FB3KGDST",
+   "price": 40.39,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41qEcI4ZnHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 75,
+     "kind": "photo",
+     "text": "⚡ <b>Strumento di misurazione laser doppio SainSmart</b>\n\n💰 Ora a <b>40,39 €</b>, prima <s>63,99 €</s>\n📉 <b>-37%</b> · risparmi 23,60 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FB3KGDST?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7975,10 +7987,6 @@
  },
  "last_price_refresh": "2026-12-16T14:41:21.979585+00:00",
  "kw_recent": [
-  "aspirapolvere auto",
-  "marsupio neonato",
-  "maglione donna",
-  "kerastase",
   "einhell power x-change kit",
   "carta igienica",
   "ps5",
@@ -8014,7 +8022,11 @@
   "detersivo lavatrice",
   "avviatore emergenza auto",
   "set coltelli cucina",
-  "aspirapolvere senza fili"
+  "aspirapolvere senza fili",
+  "milwaukee avvitatore",
+  "borraccia bambini",
+  "metro laser",
+  "scaldabiberon"
  ],
  "hub_kw_recent": [
   "piastra capelli",
