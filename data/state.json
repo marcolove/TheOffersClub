@@ -703,7 +703,8 @@
   "amz:B0H9LPLRLS": "2026-12-15T20:54:43.630055+00:00",
   "amz:B0HCHBHJ68": "2026-12-15T20:54:43.630055+00:00",
   "amz:B0G56ZGHT7": "2026-12-15T20:54:43.630055+00:00",
-  "amz:B0CXZDD9BC": "2026-12-16T07:08:59.398153+00:00"
+  "amz:B0CXZDD9BC": "2026-12-16T07:08:59.398153+00:00",
+  "amz:B0GWJYLKPK": "2026-12-16T07:51:35.103712+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6206,23 +6207,6 @@
     }
    ]
   },
-  "amz:B0DJ96VG5M": {
-   "posted": "2026-12-15T12:08:41.695460+00:00",
-   "origin": "api",
-   "asin": "B0DJ96VG5M",
-   "price": 28.4,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41iNs2C7QCL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 294,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🤑 <b>PUMA Scarpe da Running X-Cell Nova FS Unisex, White-Rose Gold</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>28,40 €</b> <s>69,95 €</s>\n📉 Risparmi 41,55 € (<b>-59%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DJ96VG5M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0F4RSNSQL": {
    "posted": "2026-12-15T12:08:41.695460+00:00",
    "origin": "api",
@@ -7256,23 +7240,6 @@
      "id": 108,
      "kind": "photo",
      "text": "Prezzo da non perdere\n🤑 <b>HyperX Pulsefire Haste 2 Core, Mouse Gaming Wireless, 2,4 GHz, RGB</b>\n\n💰 <b>29,99 €</b> anziché <s>59,99 €</s>\n📉 Risparmi 30,00 € (<b>-50%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D2BJTX1L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07TYQGBSL": {
-   "posted": "2026-12-15T18:51:51.944238+00:00",
-   "origin": "api",
-   "asin": "B07TYQGBSL",
-   "price": 53.89,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41vEWjMO+pL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 119,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n⚡ <b>Skechers Arch Fit Big Appeal, Scarpe da Ginnastica Donna</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>53,89 €</b>, prima <s>99,95 €</s>\n📉 <b>-46%</b> · risparmi 46,06 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07TYQGBSL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -8432,6 +8399,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0GWJYLKPK": {
+   "posted": "2026-12-16T07:51:35.103712+00:00",
+   "origin": "api",
+   "asin": "B0GWJYLKPK",
+   "price": 799.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/414x6eX+zlL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 198,
+     "kind": "photo",
+     "text": "😱 <b>MOVA Z70 Ultra Roller Complete Robot Aspirapolvere</b>\n\n💶 <b>799,00 €</b> anziché <s>1.399,00 €</s>\n🔻 Sconto <b>43%</b> · 600,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GWJYLKPK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8444,7 +8428,6 @@
  },
  "last_price_refresh": "2026-12-16T02:19:35.499279+00:00",
  "kw_recent": [
-  "tagliaerba a batteria",
   "camicia uomo",
   "livella laser",
   "set cacciaviti",
@@ -8483,15 +8466,10 @@
   "passeggino leggero",
   "makita avvitatore",
   "set chiavi a bussola",
-  "multimetro digitale"
+  "multimetro digitale",
+  "robot aspirapolvere"
  ],
  "hub_kw_recent": [
-  "nike air force 1",
-  "filtri caraffa",
-  "makita avvitatore",
-  "adidas superstar",
-  "levi's 501",
-  "aspiratore nasale elettrico",
   "capsule lavastoviglie",
   "luce pulsata",
   "trapano avvitatore",
@@ -8525,6 +8503,12 @@
   "gioco educativo montessori",
   "smart tv 55 pollici",
   "misuratore di pressione",
-  "pistola colla a caldo"
+  "pistola colla a caldo",
+  "dewalt trapano",
+  "laptop gaming",
+  "the north face giacca",
+  "reggiseno sportivo",
+  "profumo donna",
+  "set coltelli cucina"
  ]
 }

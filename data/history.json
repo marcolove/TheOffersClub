@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0GWJYLKPK",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0GWJYLKPK",
+  "niche": "casa",
+  "title": "MOVA Z70 Ultra Roller Complete Robot Aspirapolvere, Powered by Dreame | 36.000 Pa e Design Antigroviglio, Spazzola E Rullo Estendibili, Superamento Ostacoli Fino a 9 Cm",
+  "url": "https://www.amazon.it/dp/B0GWJYLKPK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/414x6eX+zlL._SL500_.jpg",
+  "price": 799.0,
+  "old_price": 1399.0,
+  "discount": 43,
+  "note": "",
+  "brand": "MOVA",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0GWJYLKPK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "16/12",
+  "seen": "2026-12-16T07:51:35.103712+00:00"
+ },
+ {
   "key": "amz:B0CXZDD9BC",
   "source": "amazon",
   "origin": "api",
@@ -1380,15 +1399,16 @@
   "title": "Skechers Arch Fit Big Appeal, Scarpe da Ginnastica Donna, Nero Black Mesh Trim, 36 EU",
   "url": "https://www.amazon.it/dp/B07TYQGBSL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41vEWjMO+pL._SL500_.jpg",
-  "price": 53.89,
-  "old_price": 99.95,
-  "discount": 46,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Skechers",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B07TYQGBSL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "15/12",
-  "seen": "2026-12-15T18:51:51.944238+00:00"
+  "seen": "2026-12-15T18:51:51.944238+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0D2BJTX1L",
@@ -2618,15 +2638,16 @@
   "title": "PUMA Scarpe da Running X-Cell Nova FS Unisex, White-Rose Gold, 42.5 EU | Supporto e Comfort a Ogni Passo, Schiuma sotto Il Tallone e Gabbia Sintetica per Un Piede Stabile",
   "url": "https://www.amazon.it/dp/B0DJ96VG5M?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41iNs2C7QCL._SL500_.jpg",
-  "price": 28.4,
-  "old_price": 69.95,
-  "discount": 59,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "PUMA",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DJ96VG5M?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "15/12",
-  "seen": "2026-12-15T12:08:41.695460+00:00"
+  "seen": "2026-12-15T12:08:41.695460+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0BF823556",
@@ -8160,26 +8181,6 @@
   "preview_url": "https://www.amazon.it/dp/B0FQTKPKYK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
   "seen": "2026-12-13T17:34:16.372191+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0CDCPL4Y2",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0CDCPL4Y2",
-  "niche": "casa",
-  "title": "De'Longhi Rivelia Perfetto EXAM440.35.B Macchina da Caffè Automatica, Chicchi Macinati al Momento, Portachicchi Intercambiabile, Montalatte Classico, 8 Ricette, Display Touch a Colori, Nero Onice",
-  "url": "https://www.amazon.it/dp/B0CDCPL4Y2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41zX9t4IzKL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "De'Longhi",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0CDCPL4Y2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "13/12",
-  "seen": "2026-12-13T16:34:54.689211+00:00",
   "price_expired": true
  },
  {
