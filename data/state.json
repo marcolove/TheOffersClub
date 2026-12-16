@@ -702,7 +702,8 @@
   "amz:B0F1F6K1L7": "2026-12-15T20:54:43.630055+00:00",
   "amz:B0H9LPLRLS": "2026-12-15T20:54:43.630055+00:00",
   "amz:B0HCHBHJ68": "2026-12-15T20:54:43.630055+00:00",
-  "amz:B0G56ZGHT7": "2026-12-15T20:54:43.630055+00:00"
+  "amz:B0G56ZGHT7": "2026-12-15T20:54:43.630055+00:00",
+  "amz:B0CXZDD9BC": "2026-12-16T07:08:59.398153+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4563,23 +4564,6 @@
     }
    ]
   },
-  "amz:B0FR9RDLWM": {
-   "posted": "2026-12-14T18:35:14.794406+00:00",
-   "origin": "api",
-   "asin": "B0FR9RDLWM",
-   "price": 9.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41H2XNVutIL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 88,
-     "kind": "photo",
-     "text": "💣 <b>Colgate Max White Purple Serum 40ml</b>\n\n💸 <b>9,99 €</b> <s>19,99 €</s>\n🔻 Sconto <b>50%</b> · 10,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0FR9RDLWM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0CZ71B8R3": {
    "posted": "2026-12-14T18:35:14.794406+00:00",
    "origin": "api",
@@ -6225,23 +6209,6 @@
      "id": 293,
      "kind": "photo",
      "text": "Non capita spesso\n🚨 <b>Tommy Hilfiger Camicia da Uomo Flex Popeline Solid RF MW0MW37550 L/S</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 32,49 €</b> invece di <s>79,90 €</s>\n🤑 <b>-59%</b>, risparmi 47,41 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDGKZNVG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0BH2RYNC9": {
-   "posted": "2026-12-15T12:08:41.695460+00:00",
-   "origin": "api",
-   "asin": "B0BH2RYNC9",
-   "price": 24.64,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31Zxu+DlArL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 108,
-     "kind": "photo",
-     "text": "🚨 <b>Rilastil Progression(+) Crema Antirughe Riempitiva e Rimpolpante</b>\n\n💶 <b>24,64 €</b> anziché <s>47,90 €</s>\n🤑 <b>-49%</b>, risparmi 23,26 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BH2RYNC9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -8354,23 +8321,6 @@
     }
    ]
   },
-  "amz:B003U33W72": {
-   "posted": "2026-12-15T20:40:44.244815+00:00",
-   "origin": "api",
-   "asin": "B003U33W72",
-   "price": 27.18,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41VXWp6qGRL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 129,
-     "kind": "photo",
-     "text": "Ribasso forte!\n👖 <b>Calvin Klein Uomo Pantaloncini Boxer Vita Bassa Confezione da 3</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>27,18 €</b> anziché <s>44,90 €</s>\n🔻 Sconto <b>39%</b> · 17,72 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B003U33W72?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HDD2GT9N": {
    "posted": "2026-12-15T20:40:44.244815+00:00",
    "origin": "api",
@@ -8540,6 +8490,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CXZDD9BC": {
+   "posted": "2026-12-16T07:08:59.398153+00:00",
+   "origin": "api",
+   "asin": "B0CXZDD9BC",
+   "price": 135.85,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41gZq1C3BjL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 116,
+     "kind": "photo",
+     "text": "💣 <b>Stokke Navicella Pieghevole YOYO³ 0+</b>\n\n💶 Ora a <b>135,85 €</b>, prima <s>220,00 €</s>\n📉 <b>-38%</b> · risparmi 84,15 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CXZDD9BC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8552,8 +8519,6 @@
  },
  "last_price_refresh": "2026-12-16T02:19:35.499279+00:00",
  "kw_recent": [
-  "timberland scarponcini",
-  "pannolini taglia 4",
   "detergente viso",
   "stiratore verticale",
   "powerbank",
@@ -8591,7 +8556,9 @@
   "vasino",
   "contenitori ermetici",
   "retinolo",
-  "lego duplo"
+  "lego duplo",
+  "aspiratore nasale elettrico",
+  "passeggino leggero"
  ],
  "hub_kw_recent": [
   "nike air force 1",

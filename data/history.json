@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0CXZDD9BC",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0CXZDD9BC",
+  "niche": "bimbi",
+  "title": "Stokke Navicella Pieghevole YOYO³ 0+ - Trio Passeggino, Blu Air France | 1ª tappa del sistema trio dalla nascita: materasso, capottina e imbracatura a 5 punti. Richiede il telaio YOYO³.",
+  "url": "https://www.amazon.it/dp/B0CXZDD9BC?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41gZq1C3BjL._SL500_.jpg",
+  "price": 135.85,
+  "old_price": 220.0,
+  "discount": 38,
+  "note": "",
+  "brand": "Stokke",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0CXZDD9BC?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "16/12",
+  "seen": "2026-12-16T07:08:59.398153+00:00"
+ },
+ {
   "key": "amz:B0G56ZGHT7",
   "source": "amazon",
   "origin": "api",
@@ -218,15 +237,16 @@
   "title": "Calvin Klein Uomo Pantaloncini Boxer Vita Bassa Confezione da 3 Intimo, Multicolore (Black/White/Grey Heather), L",
   "url": "https://www.amazon.it/dp/B003U33W72?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41VXWp6qGRL._SL500_.jpg",
-  "price": 27.18,
-  "old_price": 44.9,
-  "discount": 39,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Calvin Klein",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B003U33W72?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "15/12",
-  "seen": "2026-12-15T20:40:44.244815+00:00"
+  "seen": "2026-12-15T20:40:44.244815+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:3833237058",
@@ -2713,15 +2733,16 @@
   "title": "Rilastil Progression(+) Crema Antirughe Riempitiva e Rimpolpante, Trattamento Rughe Marcate, Antiaging, Rimpolpante per Pelli Mature con Collagen, Acido Ialuronico, Confezione da 40 ml",
   "url": "https://www.amazon.it/dp/B0BH2RYNC9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31Zxu+DlArL._SL500_.jpg",
-  "price": 24.64,
-  "old_price": 47.9,
-  "discount": 49,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Rilastil",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0BH2RYNC9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "15/12",
-  "seen": "2026-12-15T12:08:41.695460+00:00"
+  "seen": "2026-12-15T12:08:41.695460+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FDGKZNVG",
@@ -8614,26 +8635,6 @@
   "preview_url": "https://www.amazon.it/dp/B0D31P81MM?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
   "seen": "2026-12-13T09:31:19.225472+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0GRJM8K8R",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0GRJM8K8R",
-  "niche": "bimbi",
-  "title": "Huggies Pure, Salviette Neonato, 99% Acqua Pura, Delicate, 576 Pz | Salviette Umidificate, 99% Acqua, Ideali per Cambio Pannolino, Senza Parabeni, Dermatologicamente Testate",
-  "url": "https://www.amazon.it/dp/B0GRJM8K8R?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41D1R5K-OZL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Huggies",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0GRJM8K8R?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "13/12",
-  "seen": "2026-12-13T08:51:29.740501+00:00",
   "price_expired": true
  },
  {
