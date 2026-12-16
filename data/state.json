@@ -773,277 +773,15 @@
   "amz:B0GMQ5QNDJ": "2026-12-16T18:10:08.161081+00:00",
   "amz:B0F448XF49": "2026-12-16T18:10:08.161081+00:00",
   "amz:B0C2RSJHS6": "2026-12-16T18:10:08.161081+00:00",
-  "amz:B0C2RSK776": "2026-12-16T18:10:08.161081+00:00"
+  "amz:B0C2RSK776": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B086QLM9BV": "2026-12-16T18:45:02.175640+00:00",
+  "amz:B07TMHGSPW": "2026-12-16T18:45:02.175640+00:00",
+  "amz:B0FKMRH4K2": "2026-12-16T18:45:02.175640+00:00",
+  "amz:B0H9S2WFHH": "2026-12-16T18:45:02.175640+00:00",
+  "amz:B0GWTZ1KP4": "2026-12-16T18:45:02.175640+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0FLFDNMRW": {
-   "posted": "2026-12-13T18:10:30.182799+00:00",
-   "origin": "api",
-   "asin": "B0FLFDNMRW",
-   "price": 11.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31L7n8TnccL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 58,
-     "kind": "photo",
-     "text": "😱 <b>Eucerin DermoPure Siero Viso Tripla Azione, 40 ml</b>\n\n🏷️ Scende a <b>11,99 €</b> (era <s>24,90 €</s>)\n🤑 <b>-52%</b>, risparmi 12,91 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FLFDNMRW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 205,
-     "kind": "photo",
-     "text": "🔥 <b>Eucerin DermoPure Siero Viso Tripla Azione, 40 ml</b>\n\n🏷️ Scende a <b>11,99 €</b> (era <s>24,90 €</s>)\n📉 <b>-52%</b> · risparmi 12,91 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FLFDNMRW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CPPVMBK2": {
-   "posted": "2026-12-13T18:10:30.182799+00:00",
-   "origin": "api",
-   "asin": "B0CPPVMBK2",
-   "price": 85.7,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/3116KKMB9mL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 63,
-     "kind": "photo",
-     "text": "Ribasso forte!\n⚡ <b>Geox Uomo U Aerantis 4x4 B ABX Ankle Boot, Brown Dk Coffee, 43 EU</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>85,70 €</b>, prima <s>159,90 €</s>\n📉 <b>-46%</b> · risparmi 74,20 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CPPVMBK2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 206,
-     "kind": "photo",
-     "text": "🔥 <b>Geox Uomo U Aerantis 4x4 B ABX Ankle Boot, Brown Dk Coffee, 43 EU</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>85,70 €</b> <s>159,90 €</s>\n📉 Risparmi 74,20 € (<b>-46%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0CPPVMBK2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B00U7COPU2": {
-   "posted": "2026-12-13T18:10:30.182799+00:00",
-   "origin": "api",
-   "asin": "B00U7COPU2",
-   "price": 79.91,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31gnRj4VDAL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 64,
-     "kind": "photo",
-     "text": "Non capita spesso\n💣 <b>Geox U Brayden 2fit ABX D, Stivali Boots Uomo, Blu Navy, 43 EU</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>79,91 €</b> anziché <s>135,00 €</s>\n🤑 <b>-41%</b>, risparmi 55,09 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B00U7COPU2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 207,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🔥 <b>Geox U Brayden 2fit ABX D, Stivali Boots Uomo, Blu Navy, 43 EU</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>79,91 €</b> (era <s>135,00 €</s>)\n🔻 Sconto <b>41%</b> · 55,09 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B00U7COPU2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B00E9WPG3G": {
-   "posted": "2026-12-13T18:10:30.182799+00:00",
-   "origin": "api",
-   "asin": "B00E9WPG3G",
-   "price": 14.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41jQ4MnKBoL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 55,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🔥 <b>RICOO F0244 Supporto TV da parete Staffa TV 40-75 pollici per 40 43</b>\n\n💶 <b>14,99 €</b> <s>23,99 €</s>\n📉 Risparmi 9,00 € (<b>-38%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B00E9WPG3G?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 208,
-     "kind": "photo",
-     "text": "Questo vola via\n🤑 <b>RICOO F0244 Supporto TV da parete Staffa TV 40-75 pollici per 40 43</b>\n\n💰 Ora a <b>14,99 €</b>, prima <s>23,99 €</s>\n🔻 Sconto <b>38%</b> · 9,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B00E9WPG3G?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FJRKK8LH": {
-   "posted": "2026-12-13T18:10:30.182799+00:00",
-   "origin": "api",
-   "asin": "B0FJRKK8LH",
-   "price": 16.62,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/315CpSFQLmL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 59,
-     "kind": "photo",
-     "text": "😱 <b>Siero Viso Vitamina C 10% Antirughe 15 ml Gerovital H3 Derma+</b>\n\n💰 <b>A 16,62 €</b> invece di <s>26,90 €</s>\n📉 Risparmi 10,28 € (<b>-38%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FJRKK8LH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 209,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🧴 <b>Siero Viso Vitamina C 10% Antirughe 15 ml Gerovital H3 Derma+</b>\n\n💶 Ora a <b>16,62 €</b>, prima <s>26,90 €</s>\n🤑 <b>-38%</b>, risparmi 10,28 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FJRKK8LH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B08FF3FMYD": {
-   "posted": "2026-12-13T18:10:30.182799+00:00",
-   "origin": "api",
-   "asin": "B08FF3FMYD",
-   "price": 32.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/313rwVCL8oL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 128,
-     "kind": "photo",
-     "text": "Occhio a questo 👀\n🪴 <b>Taurus – Tostapane orizzontale Neptuno Plus | 900W</b>\n\n💰 <b>32,99 €</b> <s>45,24 €</s>\n📉 Risparmi 12,25 € (<b>-27%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08FF3FMYD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HMGH8HZL": {
-   "posted": "2026-12-13T18:33:03.453515+00:00",
-   "origin": "api",
-   "asin": "B0HMGH8HZL",
-   "price": 17.14,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41Dj-otz7XL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 56,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🕹️ <b>Cuffie Bluetooth Sport, Auricolari Bluetooth 5.4 con 4 HD Mic, 48H</b>\n\n💶 <b>17,14 €</b> anziché <s>99,99 €</s>\n🤑 <b>-83%</b>, risparmi 82,85 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HMGH8HZL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 210,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🤑 <b>Cuffie Bluetooth Sport, Auricolari Bluetooth 5.4 con 4 HD Mic, 48H</b>\n\n💶 Ora a <b>17,14 €</b>, prima <s>99,99 €</s>\n🤑 <b>-83%</b>, risparmi 82,85 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HMGH8HZL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F2GGYSXY": {
-   "posted": "2026-12-13T18:33:03.453515+00:00",
-   "origin": "api",
-   "asin": "B0F2GGYSXY",
-   "price": 40.5,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31SGNCV3grL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 65,
-     "kind": "photo",
-     "text": "🔥 <b>adidas Uomo LIGHTSHIFT 2.0 Shoes, Ftwr White/Matte Silver/Core Black</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>40,50 €</b> (era <s>75,00 €</s>)\n📉 <b>-46%</b> · risparmi 34,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F2GGYSXY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 211,
-     "kind": "photo",
-     "text": "⚡ <b>adidas Uomo LIGHTSHIFT 2.0 Shoes, Ftwr White/Matte Silver/Core Black</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>40,50 €</b>, prima <s>75,00 €</s>\n📉 <b>-46%</b> · risparmi 34,50 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F2GGYSXY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07CRNFR8D": {
-   "posted": "2026-12-13T18:33:03.453515+00:00",
-   "origin": "api",
-   "asin": "B07CRNFR8D",
-   "price": 6.29,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31oTAXOPTSL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 60,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🧼 <b>Neutrogena Hydro Boost Lozione Gel per il Corpo Ultraleggera</b>\n\n🏷️ <b>6,29 €</b> <s>10,99 €</s>\n📉 <b>-43%</b> · risparmi 4,70 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07CRNFR8D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 212,
-     "kind": "photo",
-     "text": "🧼 <b>Neutrogena Hydro Boost Lozione Gel per il Corpo Ultraleggera</b>\n\n💶 <b>6,29 €</b> anziché <s>10,99 €</s>\n🤑 <b>-43%</b>, risparmi 4,70 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07CRNFR8D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FZ9Q5BPQ": {
-   "posted": "2026-12-13T18:33:03.453515+00:00",
-   "origin": "api",
-   "asin": "B0FZ9Q5BPQ",
-   "price": 8.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31kFDSHSH0L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 61,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🤑 <b>Olay Vitamin C Lozione Corpo Illuminante 500 ml</b>\n\n💰 Ora a <b>8,99 €</b>, prima <s>13,99 €</s>\n🔻 Sconto <b>36%</b> · 5,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FZ9Q5BPQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 213,
-     "kind": "photo",
-     "text": "Ribasso forte!\n⚡ <b>Olay Vitamin C Lozione Corpo Illuminante 500 ml</b>\n\n💰 <b>A 8,99 €</b> invece di <s>13,99 €</s>\n📉 Risparmi 5,00 € (<b>-36%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FZ9Q5BPQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0C2J6XRT9": {
-   "posted": "2026-12-13T18:33:03.453515+00:00",
-   "origin": "api",
-   "asin": "B0C2J6XRT9",
-   "price": 26.41,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/5125iBAxJ8L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 56,
-     "kind": "photo",
-     "text": "Da tenere d'occhio\n🚼 <b>Huggies Little Movers Mutandina, 104 Pannolini, Taglia 5 (12-17 Kg)</b>\n\n💸 <b>26,41 €</b> anziché <s>39,73 €</s>\n📉 <b>-34%</b> · risparmi 13,32 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0C2J6XRT9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07GXS35PG": {
-   "posted": "2026-12-13T18:33:03.453515+00:00",
-   "origin": "api",
-   "asin": "B07GXS35PG",
-   "price": 99.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41n33PwVS0L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 129,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n🏠 <b>BISSELL SpotClean ProHeat Lavatappeti 330W 36988</b>\n\n💸 <b>99,99 €</b> anziché <s>149,99 €</s>\n📉 Risparmi 50,00 € (<b>-33%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B07GXS35PG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B07FNHV4MW": {
    "posted": "2026-12-13T18:51:37.779344+00:00",
    "origin": "api",
@@ -3076,23 +2814,6 @@
      "id": 85,
      "kind": "photo",
      "text": "Segnalazione del giorno\n🦷 <b>Vegavero Magnesio Bisglicinato 365 Capsule</b>\n\n💰 <b>A 21,89 €</b> invece di <s>32,99 €</s>\n📉 Risparmi 11,10 € (<b>-34%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FLQRB13X?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B00BXQTF8S": {
-   "posted": "2026-12-14T16:11:41.559100+00:00",
-   "origin": "api",
-   "asin": "B00BXQTF8S",
-   "price": 29.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31g-Edcq1lL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 272,
-     "kind": "photo",
-     "text": "🍳 <b>Severin Fornello Elettrico Doppio, 2 Fuochi, 2500 W, da Campeggio</b>\n\n🏷️ Ora a <b>29,99 €</b>, prima <s>69,99 €</s>\n🤑 <b>-57%</b>, risparmi 40,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B00BXQTF8S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -8145,6 +7866,91 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B086QLM9BV": {
+   "posted": "2026-12-16T18:45:02.175640+00:00",
+   "origin": "api",
+   "asin": "B086QLM9BV",
+   "price": 79.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31hnFuJ9TxL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 130,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🚨 <b>Ring Videocitofono Pro cablato (in precedenza Video Doorbell Pro 2) +</b>\n\n🏷️ Scende a <b>79,99 €</b> (era <s>229,99 €</s>)\n🔻 Sconto <b>65%</b> · 150,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B086QLM9BV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07TMHGSPW": {
+   "posted": "2026-12-16T18:45:02.175640+00:00",
+   "origin": "api",
+   "asin": "B07TMHGSPW",
+   "price": 47.57,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Ji+8NMZrL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 141,
+     "kind": "photo",
+     "text": "🔥 <b>Levi's Barstow Western Standard, Uomo, Indigo Rinse, L</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>47,57 €</b> <s>85,00 €</s>\n📉 Risparmi 37,43 € (<b>-44%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B07TMHGSPW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FKMRH4K2": {
+   "posted": "2026-12-16T18:45:02.175640+00:00",
+   "origin": "api",
+   "asin": "B0FKMRH4K2",
+   "price": 33.29,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ofBLja3IL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 143,
+     "kind": "photo",
+     "text": "💣 <b>Fiale Viso Multivitaminiche Vitamine A, C</b>\n\n💶 Scende a <b>33,29 €</b> (era <s>58,40 €</s>)\n📉 Risparmi 25,11 € (<b>-43%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FKMRH4K2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H9S2WFHH": {
+   "posted": "2026-12-16T18:45:02.175640+00:00",
+   "origin": "api",
+   "asin": "B0H9S2WFHH",
+   "price": 499.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41zuJhHWrvL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 209,
+     "kind": "photo",
+     "text": "Questo vola via\n🍽️ <b>ECOVACS T90S Pro OMNI Robot Aspirapolvere Lavapavimenti 40.000 Pa</b>\n\n💰 Ora a <b>499,00 €</b>, prima <s>799,00 €</s>\n📉 Risparmi 300,00 € (<b>-38%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H9S2WFHH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GWTZ1KP4": {
+   "posted": "2026-12-16T18:45:02.175640+00:00",
+   "origin": "api",
+   "asin": "B0GWTZ1KP4",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41UC8dUkiEL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 125,
+     "kind": "photo",
+     "text": "🚼 <b>TONBUX Monopattino Bambini 3-8 Anni</b>\n\n🏷️ <b>39,99 €</b> <s>59,99 €</s>\n📉 <b>-33%</b> · risparmi 20,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GWTZ1KP4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8157,17 +7963,6 @@
  },
  "last_price_refresh": "2026-12-16T14:41:21.979585+00:00",
  "kw_recent": [
-  "caricabatterie auto",
-  "baby monitor video",
-  "smerigliatrice angolare",
-  "saldatrice inverter",
-  "tagliaerba a batteria",
-  "compressore auto",
-  "pistola massaggiante",
-  "styler multifunzione capelli",
-  "videocamera sorveglianza wifi",
-  "cric idraulico",
-  "idropulitrice",
   "bosch professional avvitatore",
   "new balance 574",
   "cambio pannolino portatile",
@@ -8196,13 +7991,20 @@
   "giochi da tavolo",
   "carta igienica",
   "router wifi 6",
-  "macchina sottovuoto"
+  "macchina sottovuoto",
+  "ralph lauren polo",
+  "monopattino bambini",
+  "videocitofono smart",
+  "troncatrice",
+  "montalatte",
+  "siero vitamina c",
+  "einhell power x-change kit",
+  "robot aspirapolvere",
+  "palette ombretti",
+  "tassellatore",
+  "idropulsore dentale"
  ],
  "hub_kw_recent": [
-  "the north face giacca",
-  "reggiseno sportivo",
-  "profumo donna",
-  "set coltelli cucina",
   "tagliacapelli",
   "monopattino bambini",
   "profumo uomo",
@@ -8238,6 +8040,10 @@
   "termometro infrarossi bambini",
   "tablet",
   "troncatrice",
-  "echo dot"
+  "echo dot",
+  "forno microonde",
+  "termostato smart",
+  "decespugliatore",
+  "detergente pavimenti"
  ]
 }
