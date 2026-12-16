@@ -707,47 +707,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HKSJSZV5": {
-   "posted": "2026-12-13T07:10:23.753190+00:00",
-   "origin": "api",
-   "asin": "B0HKSJSZV5",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41v6xlFKECL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 42,
-     "kind": "photo",
-     "text": "💣 <b>Dekuri Piastra Capelli 2 in 1, Anti-Strappo, Titanio 25mm,Ombra</b>\n\n💸 <b>19,99 €</b> anziché <s>98,99 €</s>\n🔻 Sconto <b>80%</b> · 79,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HKSJSZV5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 161,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🤑 <b>Dekuri Piastra Capelli 2 in 1, Anti-Strappo, Titanio 25mm,Ombra</b>\n\n💸 <b>19,99 €</b> anziché <s>98,99 €</s>\n🔻 Sconto <b>80%</b> · 79,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HKSJSZV5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CCXQ932C": {
-   "posted": "2026-12-13T07:10:23.753190+00:00",
-   "origin": "api",
-   "asin": "B0CCXQ932C",
-   "price": 89.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41fe4yhpS2L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 29,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n🏗️ <b>3 in 1 Saldatrice a Filo Continuo No Gas 130A</b>\n\n🏷️ Ora a <b>89,99 €</b>, prima <s>129,00 €</s>\n📉 Risparmi 39,01 € (<b>-30%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CCXQ932C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0BYP63YCW": {
    "posted": "2026-12-13T07:53:25.368850+00:00",
    "origin": "api",
@@ -3816,23 +3775,6 @@
     }
    ]
   },
-  "amz:B0D2KRLKMZ": {
-   "posted": "2026-12-14T12:09:18.655184+00:00",
-   "origin": "api",
-   "asin": "B0D2KRLKMZ",
-   "price": 33.87,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31UOgIcPZVL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 264,
-     "kind": "photo",
-     "text": "🤑 <b>Puma Puma Club KLASSIKA SD</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 33,87 €</b> invece di <s>74,95 €</s>\n📉 <b>-55%</b> · risparmi 41,08 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D2KRLKMZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0G1VCTYFR": {
    "posted": "2026-12-14T12:32:54.452723+00:00",
    "origin": "api",
@@ -6451,23 +6393,6 @@
     }
    ]
   },
-  "amz:B0FDC2P72B": {
-   "posted": "2026-12-15T12:34:10.946436+00:00",
-   "origin": "api",
-   "asin": "B0FDC2P72B",
-   "price": 24.71,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41GJLKR1SlL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 296,
-     "kind": "photo",
-     "text": "Ribasso forte!\n👟 <b>Skechers Sneakers Academy Court Charm da Donna, Rosso, 38</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>24,71 €</b>, prima <s>69,95 €</s>\n🔻 Sconto <b>65%</b> · 45,24 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0FDC2P72B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DPDWMPD9": {
    "posted": "2026-12-15T12:34:10.946436+00:00",
    "origin": "api",
@@ -8519,9 +8444,6 @@
  },
  "last_price_refresh": "2026-12-16T02:19:35.499279+00:00",
  "kw_recent": [
-  "detergente viso",
-  "stiratore verticale",
-  "powerbank",
   "tagliaerba a batteria",
   "camicia uomo",
   "livella laser",
@@ -8558,7 +8480,10 @@
   "retinolo",
   "lego duplo",
   "aspiratore nasale elettrico",
-  "passeggino leggero"
+  "passeggino leggero",
+  "makita avvitatore",
+  "set chiavi a bussola",
+  "multimetro digitale"
  ],
  "hub_kw_recent": [
   "nike air force 1",
