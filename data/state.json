@@ -761,34 +761,22 @@
   "amz:B092SDF2R2": "2026-12-16T17:12:09.317427+00:00",
   "amz:B0FB3KGDST": "2026-12-16T17:12:09.317427+00:00",
   "amz:B0F9X78DHC": "2026-12-16T17:13:59.603037+00:00",
-  "amz:B0F13B3G6R": "2026-12-16T17:40:49.482438+00:00"
+  "amz:B0F13B3G6R": "2026-12-16T17:40:49.482438+00:00",
+  "amz:B0DNN3NW4Y": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B0F9XC969K": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B084KH1W8G": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B0H7VPZML1": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B0F54FCFRJ": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B00187DV14": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B0HNW56DGL": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B0CQP6PLV4": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B0GMQ5QNDJ": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B0F448XF49": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B0C2RSJHS6": "2026-12-16T18:10:08.161081+00:00",
+  "amz:B0C2RSK776": "2026-12-16T18:10:08.161081+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HFJTPH2Z": {
-   "posted": "2026-12-13T17:55:00.640877+00:00",
-   "origin": "api",
-   "asin": "B0HFJTPH2Z",
-   "price": 29.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/418in2TpoYL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 57,
-     "kind": "photo",
-     "text": "💄 <b>ELEHOT-Store Massaggiatore Wireless 8D</b>\n\n🏷️ Scende a <b>29,99 €</b> (era <s>49,99 €</s>)\n🔻 Sconto <b>40%</b> · 20,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0HFJTPH2Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 204,
-     "kind": "photo",
-     "text": "Questo vola via\n😱 <b>ELEHOT-Store Massaggiatore Wireless 8D</b>\n\n💶 <b>29,99 €</b> anziché <s>49,99 €</s>\n🔻 Sconto <b>40%</b> · 20,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0HFJTPH2Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0FLFDNMRW": {
    "posted": "2026-12-13T18:10:30.182799+00:00",
    "origin": "api",
@@ -7953,6 +7941,210 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DNN3NW4Y": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B0DNN3NW4Y",
+   "price": 15.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21n75ZdQB-L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 139,
+     "kind": "photo",
+     "text": "🚨 <b>Crocs Brooklyn Buckle Sandalo, Gesso/Cuoio, Donna, EU 34-35</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>15,30 €</b> anziché <s>54,99 €</s>\n🔻 Sconto <b>72%</b> · 39,69 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DNN3NW4Y?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F9XC969K": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B0F9XC969K",
+   "price": 26.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31pscYjemLL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 140,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🧢 <b>Crocs Brooklyn Wrap Low Wedge, Nero/Anacardo, Donna, EU 39-40</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>26,00 €</b>, prima <s>54,99 €</s>\n🤑 <b>-53%</b>, risparmi 28,99 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F9XC969K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B084KH1W8G": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B084KH1W8G",
+   "price": 49.16,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41xh8iZZb5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 129,
+     "kind": "photo",
+     "text": "💻 <b>D-Link DWR-933 Hotspot Wi-Fi Cat 6 4G/LTE-Avanzato, 300 Mbps</b>\n\n💸 <b>49,16 €</b> <s>97,20 €</s>\n🔻 Sconto <b>49%</b> · 48,04 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B084KH1W8G?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H7VPZML1": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B0H7VPZML1",
+   "price": 39.7,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51WYSe73i8L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 76,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🤑 <b>Trapano Avvitatore a Batteria Brushless 21 V, 45 Nm</b>\n\n💸 <b>A 39,70 €</b> invece di <s>75,99 €</s>\n📉 <b>-48%</b> · risparmi 36,29 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0H7VPZML1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F54FCFRJ": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B0F54FCFRJ",
+   "price": 8.08,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51reBRpyB6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 123,
+     "kind": "photo",
+     "text": "🤑 <b>Giochi Uniti - Fishing – Gioco da tavolo, 3-5 Giocatori, 8+ Anni</b>\n\n💸 <b>8,08 €</b> <s>14,99 €</s>\n🔻 Sconto <b>46%</b> · 6,91 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0F54FCFRJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B00187DV14": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B00187DV14",
+   "price": 99.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41qf1TWY91L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 207,
+     "kind": "photo",
+     "text": "💣 <b>FoodSaver V2860 Macchina Sottovuoto per Alimenti Secchi/Umidi</b>\n\n💶 <b>99,99 €</b> anziché <s>169,90 €</s>\n🔻 Sconto <b>41%</b> · 69,91 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B00187DV14?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HNW56DGL": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B0HNW56DGL",
+   "price": 86.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41iS7qIy6bL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 208,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🔥 <b>Macchina per sottovuoto, 90 kPa, 100 W, ampia tenuta, tutto in uno</b>\n\n🏷️ Scende a <b>86,99 €</b> (era <s>139,99 €</s>)\n🤑 <b>-38%</b>, risparmi 53,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HNW56DGL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CQP6PLV4": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B0CQP6PLV4",
+   "price": 18.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51504jax+aL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 124,
+     "kind": "photo",
+     "text": "🧸 <b>Mattel Games UNO Flip Extreme, Età 7+, 2-6 Giocatori</b>\n\n💶 Scende a <b>18,30 €</b> (era <s>27,31 €</s>)\n🤑 <b>-33%</b>, risparmi 9,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CQP6PLV4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GMQ5QNDJ": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B0GMQ5QNDJ",
+   "price": 20.32,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Dju5GtesL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 141,
+     "kind": "photo",
+     "text": "🪒 <b>Dove Deodorante Spray Advanced Care Fresh Cotton</b>\n\n💰 <b>A 20,32 €</b> invece di <s>30,40 €</s>\n🔻 Sconto <b>33%</b> · 10,08 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GMQ5QNDJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F448XF49": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B0F448XF49",
+   "price": 13.23,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41LHUFBUNqL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 142,
+     "kind": "photo",
+     "text": "Questo merita\n💅 <b>Dove Deodorante Stick, Classic Care</b>\n\n🏷️ Scende a <b>13,23 €</b> (era <s>19,74 €</s>)\n🤑 <b>-33%</b>, risparmi 6,51 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F448XF49?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C2RSJHS6": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B0C2RSJHS6",
+   "price": 44.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31fjArYSX4L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 329,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🖥️ <b>Amazon Echo Spot | Sveglia intelligente con audio di qualità</b>\n\n💰 <b>44,99 €</b> anziché <s>119,99 €</s>\n📉 Risparmi 75,00 € (<b>-63%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0C2RSJHS6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C2RSK776": {
+   "posted": "2026-12-16T18:10:08.161081+00:00",
+   "origin": "api",
+   "asin": "B0C2RSK776",
+   "price": 44.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31ETYSIPXFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 330,
+     "kind": "photo",
+     "text": "Questo vola via\n🔥 <b>Amazon Echo Spot | Sveglia intelligente con audio di qualità</b>\n\n🏷️ Scende a <b>44,99 €</b> (era <s>119,99 €</s>)\n📉 <b>-63%</b> · risparmi 75,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0C2RSK776?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7965,17 +8157,6 @@
  },
  "last_price_refresh": "2026-12-16T14:41:21.979585+00:00",
  "kw_recent": [
-  "aspiratore solidi liquidi",
-  "capsule nespresso compatibili",
-  "asciugacapelli",
-  "dispositivo antiabbandono",
-  "calvin klein t-shirt",
-  "purificatore d'aria",
-  "mini pc",
-  "makita trapano",
-  "termometro infrarossi bambini",
-  "friggitrice ad aria",
-  "cuffie bluetooth",
   "caricabatterie auto",
   "baby monitor video",
   "smerigliatrice angolare",
@@ -8004,10 +8185,20 @@
   "regolabarba",
   "caffè in grani",
   "deumidificatore",
-  "microfono usb"
+  "microfono usb",
+  "deodorante donna",
+  "presa smart",
+  "dewalt avvitatore",
+  "crocs",
+  "cancelletto sicurezza",
+  "ammorbidente",
+  "xbox series",
+  "giochi da tavolo",
+  "carta igienica",
+  "router wifi 6",
+  "macchina sottovuoto"
  ],
  "hub_kw_recent": [
-  "laptop gaming",
   "the north face giacca",
   "reggiseno sportivo",
   "profumo donna",
@@ -8046,6 +8237,7 @@
   "zaino scuola bambini",
   "termometro infrarossi bambini",
   "tablet",
-  "troncatrice"
+  "troncatrice",
+  "echo dot"
  ]
 }
