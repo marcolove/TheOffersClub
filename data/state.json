@@ -798,102 +798,16 @@
   "amz:B015GYQFQW": "2026-12-16T20:12:02.915238+00:00",
   "amz:B07W6HCFYX": "2026-12-16T20:12:02.915238+00:00",
   "amz:B081CTPP9K": "2026-12-16T20:12:02.915238+00:00",
-  "amz:B0H1N6NHGH": "2026-12-16T20:12:02.915238+00:00"
+  "amz:B0H1N6NHGH": "2026-12-16T20:12:02.915238+00:00",
+  "amz:B071ZFMC9Q": "2026-12-16T20:42:57.169898+00:00",
+  "amz:B0D683BQR2": "2026-12-16T20:42:57.169898+00:00",
+  "amz:B0CHZ5WN26": "2026-12-16T20:42:57.169898+00:00",
+  "amz:B0H2L6B12M": "2026-12-16T20:42:57.169898+00:00",
+  "amz:B0FHVWWLS6": "2026-12-16T20:42:57.169898+00:00",
+  "amz:B0D12L7KG9": "2026-12-16T20:42:57.169898+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0GD11GR3P": {
-   "posted": "2026-12-13T20:35:56.569376+00:00",
-   "origin": "api",
-   "asin": "B0GD11GR3P",
-   "price": 29.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41U-XNn6YHL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 74,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n👠 <b>Berliner Bags Portafoglio Björn Uomo Verticale Slim in Vera Pelle con</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Scende a <b>29,99 €</b> (era <s>49,99 €</s>)\n🔻 Sconto <b>40%</b> · 20,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GD11GR3P?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 242,
-     "kind": "photo",
-     "text": "👜 <b>Berliner Bags Portafoglio Björn Uomo Verticale Slim in Vera Pelle con</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>29,99 €</b> anziché <s>49,99 €</s>\n📉 <b>-40%</b> · risparmi 20,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GD11GR3P?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07KPKG31L": {
-   "posted": "2026-12-13T20:35:56.569376+00:00",
-   "origin": "api",
-   "asin": "B07KPKG31L",
-   "price": 7.25,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31IT-DwppqL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 69,
-     "kind": "photo",
-     "text": "Questo merita\n💅 <b>Gerovital Tratament Expert Shampoo Rigenerante con Cheratina</b>\n\n💰 Scende a <b>7,25 €</b> (era <s>10,90 €</s>)\n📉 <b>-33%</b> · risparmi 3,65 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07KPKG31L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0D7MMF6HW": {
-   "posted": "2026-12-13T20:35:56.569376+00:00",
-   "origin": "api",
-   "asin": "B0D7MMF6HW",
-   "price": 41.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/415907ZeiBL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 139,
-     "kind": "photo",
-     "text": "Questo merita\n☕ <b>Dreamzie - Piumone Matrimoniale 4 Stagioni 220x240cm</b>\n\n🏷️ <b>41,99 €</b> anziché <s>62,99 €</s>\n🤑 <b>-33%</b>, risparmi 21,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0D7MMF6HW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07BYWLBHV": {
-   "posted": "2026-12-13T20:35:56.569376+00:00",
-   "origin": "api",
-   "asin": "B07BYWLBHV",
-   "price": 10.58,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31N0Dus0MmL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 70,
-     "kind": "photo",
-     "text": "Nuovo arrivo nel club\n🩺 <b>RestivOil Activplus Olio Shampoo rinforzante per capelli</b>\n\n💶 <b>10,58 €</b> anziché <s>14,90 €</s>\n📉 <b>-29%</b> · risparmi 4,32 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07BYWLBHV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FR4Q19JL": {
-   "posted": "2026-12-13T20:35:56.569376+00:00",
-   "origin": "api",
-   "asin": "B0FR4Q19JL",
-   "price": 99.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41ld8LeFeLL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 140,
-     "kind": "photo",
-     "text": "🧽 <b>DOLCI SOGNI - Piumone matrimoniale invernale 250x200</b>\n\n💰 Ora a <b>99,90 €</b>, prima <s>134,90 €</s>\n📉 Risparmi 35,00 € (<b>-26%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FR4Q19JL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B083YD2D7B": {
    "posted": "2026-12-13T20:51:13.787603+00:00",
    "origin": "api",
@@ -7637,6 +7551,108 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B071ZFMC9Q": {
+   "posted": "2026-12-16T20:42:57.169898+00:00",
+   "origin": "api",
+   "asin": "B071ZFMC9Q",
+   "price": 19.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21jcKO-vffL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 134,
+     "kind": "photo",
+     "text": "⌨️ <b>Logitech Supporto TV per sistema di videoconferenza MeetUpTV</b>\n\n💰 <b>19,90 €</b> <s>98,72 €</s>\n📉 <b>-80%</b> · risparmi 78,82 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B071ZFMC9Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D683BQR2": {
+   "posted": "2026-12-16T20:42:57.169898+00:00",
+   "origin": "api",
+   "asin": "B0D683BQR2",
+   "price": 7.46,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31JCZRJotVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 149,
+     "kind": "photo",
+     "text": "💆 <b>adidas Vibes Happy Feels Eau de Parfum, per Tutti</b>\n\n💶 <b>7,46 €</b> anziché <s>14,99 €</s>\n📉 Risparmi 7,53 € (<b>-50%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D683BQR2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CHZ5WN26": {
+   "posted": "2026-12-16T20:42:57.169898+00:00",
+   "origin": "api",
+   "asin": "B0CHZ5WN26",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41dpQim4YlL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 150,
+     "kind": "photo",
+     "text": "🤑 <b>Philips OneBlade 360 Face + Body, Autentico regolabarba elettrico</b>\n\n🏷️ <b>39,99 €</b> <s>67,99 €</s>\n🔻 Sconto <b>41%</b> · 28,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CHZ5WN26?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H2L6B12M": {
+   "posted": "2026-12-16T20:42:57.169898+00:00",
+   "origin": "api",
+   "asin": "B0H2L6B12M",
+   "price": 18.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31QqQime3-L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 145,
+     "kind": "photo",
+     "text": "🔥 <b>Ekouaer Pigiama Donna Raso Maniche Lunghe Biancheria da Notte</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>18,99 €</b>, prima <s>29,99 €</s>\n📉 <b>-37%</b> · risparmi 11,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H2L6B12M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FHVWWLS6": {
+   "posted": "2026-12-16T20:42:57.169898+00:00",
+   "origin": "api",
+   "asin": "B0FHVWWLS6",
+   "price": 18.51,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/310k4fdxOkL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 146,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n🧥 <b>Bresdk Pigiama Donna Lungo Cotone Scollo a V Maniche Lunghe</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>18,51 €</b>, prima <s>27,99 €</s>\n📉 Risparmi 9,48 € (<b>-34%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FHVWWLS6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D12L7KG9": {
+   "posted": "2026-12-16T20:42:57.169898+00:00",
+   "origin": "api",
+   "asin": "B0D12L7KG9",
+   "price": 11.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31cBsv9GsVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 135,
+     "kind": "photo",
+     "text": "🕹️ <b>XLTTYWL® Supporto da Parete 2-in-1 per Router &amp; Alimentatore Starlink</b>\n\n💰 Scende a <b>11,90 €</b> (era <s>16,99 €</s>)\n📉 Risparmi 5,09 € (<b>-30%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D12L7KG9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7647,24 +7663,8 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-16T14:41:21.979585+00:00",
+ "last_price_refresh": "2026-12-16T20:42:57.169898+00:00",
  "kw_recent": [
-  "troncatrice",
-  "montalatte",
-  "siero vitamina c",
-  "einhell power x-change kit",
-  "robot aspirapolvere",
-  "palette ombretti",
-  "tassellatore",
-  "idropulsore dentale",
-  "luce pulsata",
-  "vans old skool",
-  "biberon anticolica",
-  "motosega a batteria",
-  "cuscino memory",
-  "notebook",
-  "termometro infrarossi bambini",
-  "sterilizzatore biberon",
   "cric idraulico",
   "proiettore",
   "lego",
@@ -7688,13 +7688,25 @@
   "tablet",
   "bosch professional avvitatore",
   "marsupio neonato",
-  "macchina caffè espresso"
+  "macchina caffè espresso",
+  "orologio gps bambini",
+  "kerastase",
+  "capsule caffè",
+  "pigiama donna",
+  "sega a gattuccio",
+  "supporto tv da parete",
+  "baby monitor",
+  "profumo donna",
+  "friggitrice ad aria",
+  "makita trapano",
+  "sedia gaming",
+  "porta merenda bambini",
+  "rasoio elettrico",
+  "condizionatore portatile",
+  "maschera per saldatura",
+  "mesh wifi"
  ],
  "hub_kw_recent": [
-  "levi's 501",
-  "sedia gaming",
-  "calvin klein boxer",
-  "pile alcaline",
   "powerbank",
   "ferro da stiro a vapore",
   "deodorante uomo",
@@ -7730,6 +7742,10 @@
   "carta igienica",
   "padella antiaderente",
   "cialde caffè",
-  "microfono usb"
+  "microfono usb",
+  "new balance 574",
+  "fire tv stick",
+  "detersivo piatti",
+  "makita trapano"
  ]
 }
