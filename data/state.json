@@ -792,236 +792,16 @@
   "amz:B018LPL71Q": "2026-12-16T19:45:24.806431+00:00",
   "amz:B0GQLKGD1F": "2026-12-16T19:45:24.806431+00:00",
   "amz:B08FL61CKL": "2026-12-16T19:45:24.806431+00:00",
-  "amz:B07VYMCMPS": "2026-12-16T19:45:24.806431+00:00"
+  "amz:B07VYMCMPS": "2026-12-16T19:45:24.806431+00:00",
+  "amz:B0FDL67V41": "2026-12-16T20:12:02.915238+00:00",
+  "amz:B0CS4GQWG4": "2026-12-16T20:12:02.915238+00:00",
+  "amz:B015GYQFQW": "2026-12-16T20:12:02.915238+00:00",
+  "amz:B07W6HCFYX": "2026-12-16T20:12:02.915238+00:00",
+  "amz:B081CTPP9K": "2026-12-16T20:12:02.915238+00:00",
+  "amz:B0H1N6NHGH": "2026-12-16T20:12:02.915238+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B09GJW3MXK": {
-   "posted": "2026-12-13T19:52:43.855243+00:00",
-   "origin": "api",
-   "asin": "B09GJW3MXK",
-   "price": 59.51,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21kKCjuXd1L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 137,
-     "kind": "photo",
-     "text": "😱 <b>SEVERIN Forno a Microonde, 20 Litri, 800W</b>\n\n🏷️ <b>A 59,51 €</b> invece di <s>169,90 €</s>\n🔻 Sconto <b>65%</b> · 110,39 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B09GJW3MXK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 231,
-     "kind": "photo",
-     "text": "☕ <b>SEVERIN Forno a Microonde, 20 Litri, 800W</b>\n\n🏷️ <b>59,51 €</b> anziché <s>169,90 €</s>\n🔻 Sconto <b>65%</b> · 110,39 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09GJW3MXK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B09TG217WQ": {
-   "posted": "2026-12-13T19:52:43.855243+00:00",
-   "origin": "api",
-   "asin": "B09TG217WQ",
-   "price": 9.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41l31pQqVVL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 66,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🔥 <b>Mag Ricarica Integratore Magnesio Vitamina B6 per Stanchezza</b>\n\n💰 Ora a <b>9,90 €</b>, prima <s>19,90 €</s>\n📉 <b>-50%</b> · risparmi 10,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09TG217WQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 232,
-     "kind": "photo",
-     "text": "🔥 <b>Mag Ricarica Integratore Magnesio Vitamina B6 per Stanchezza</b>\n\n🏷️ Scende a <b>9,90 €</b> (era <s>19,90 €</s>)\n📉 <b>-50%</b> · risparmi 10,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B09TG217WQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0DPQV18TH": {
-   "posted": "2026-12-13T19:52:43.855243+00:00",
-   "origin": "api",
-   "asin": "B0DPQV18TH",
-   "price": 110.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41AlWfHXE5L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 60,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n⭐ <b>Mattel Disney Princess Collezione Principesse set 13 bambole alla</b>\n\n💸 Ora a <b>110,99 €</b>, prima <s>194,99 €</s>\n📉 Risparmi 84,00 € (<b>-43%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DPQV18TH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 234,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n⚡ <b>Mattel Disney Princess Collezione Principesse set 13 bambole alla</b>\n\n💰 Scende a <b>110,99 €</b> (era <s>194,99 €</s>)\n🤑 <b>-43%</b>, risparmi 84,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DPQV18TH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F4M62QDY": {
-   "posted": "2026-12-13T19:52:43.855243+00:00",
-   "origin": "api",
-   "asin": "B0F4M62QDY",
-   "price": 67.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/316cVBAaBaL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 70,
-     "kind": "photo",
-     "text": "Ribasso forte!\n💣 <b>New Balance 574 Scarpe da Ginnastica</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>67,99 €</b> (era <s>120,00 €</s>)\n🔻 Sconto <b>43%</b> · 52,01 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F4M62QDY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 235,
-     "kind": "photo",
-     "text": "Questo vola via\n🚨 <b>New Balance 574 Scarpe da Ginnastica</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>67,99 €</b> anziché <s>120,00 €</s>\n📉 <b>-43%</b> · risparmi 52,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F4M62QDY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07JZ7ZVD3": {
-   "posted": "2026-12-13T19:52:43.855243+00:00",
-   "origin": "api",
-   "asin": "B07JZ7ZVD3",
-   "price": 59.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41FkOe2w7RL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 138,
-     "kind": "photo",
-     "text": "☕ <b>Cecotec Microondas de 20 Litros ProClean 3140 Mirror. 700 W con 6</b>\n\n💶 <b>A 59,90 €</b> invece di <s>89,90 €</s>\n🔻 Sconto <b>33%</b> · 30,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B07JZ7ZVD3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F1C881C3": {
-   "posted": "2026-12-13T20:11:49.131667+00:00",
-   "origin": "api",
-   "asin": "B0F1C881C3",
-   "price": 65.23,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31V4nsV8vwL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 67,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🚨 <b>BOSS Bottled Beyond Eau de Parfum da Uomo</b>\n\n💶 <b>65,23 €</b> anziché <s>158,00 €</s>\n📉 Risparmi 92,77 € (<b>-59%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F1C881C3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 237,
-     "kind": "photo",
-     "text": "🔥 <b>BOSS Bottled Beyond Eau de Parfum da Uomo</b>\n\n💰 Ora a <b>65,23 €</b>, prima <s>158,00 €</s>\n🔻 Sconto <b>59%</b> · 92,77 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F1C881C3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B001T6OPZ0": {
-   "posted": "2026-12-13T20:11:49.131667+00:00",
-   "origin": "api",
-   "asin": "B001T6OPZ0",
-   "price": 71.19,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/413UnouUSzL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 72,
-     "kind": "photo",
-     "text": "🤑 <b>Fossil Orologio Coachman da uomo, movimento cronografo al quarzo</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 71,19 €</b> invece di <s>169,00 €</s>\n🤑 <b>-58%</b>, risparmi 97,81 €\n\n👉 <a href=\"https://www.amazon.it/dp/B001T6OPZ0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 238,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n⚡ <b>Fossil Orologio Coachman da uomo, movimento cronografo al quarzo</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>71,19 €</b>, prima <s>169,00 €</s>\n🤑 <b>-58%</b>, risparmi 97,81 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B001T6OPZ0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B001SQLI9C": {
-   "posted": "2026-12-13T20:11:49.131667+00:00",
-   "origin": "api",
-   "asin": "B001SQLI9C",
-   "price": 78.39,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41LVYqd85FL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 73,
-     "kind": "photo",
-     "text": "😱 <b>Fossil Orologio Coachman da uomo, movimento cronografo al quarzo</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>78,39 €</b> (era <s>169,00 €</s>)\n🔻 Sconto <b>54%</b> · 90,61 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B001SQLI9C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 239,
-     "kind": "photo",
-     "text": "🕶️ <b>Fossil Orologio Coachman da uomo, movimento cronografo al quarzo</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>78,39 €</b>, prima <s>169,00 €</s>\n📉 <b>-54%</b> · risparmi 90,61 €\n\n👉 <a href=\"https://www.amazon.it/dp/B001SQLI9C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B000C213ZM": {
-   "posted": "2026-12-13T20:11:49.131667+00:00",
-   "origin": "api",
-   "asin": "B000C213ZM",
-   "price": 24.35,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31XdF+gdkuL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 68,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n😱 <b>Guy Laroche Drakkar Noir Eau de Toilette, profumo uomo intenso</b>\n\n💰 <b>24,35 €</b> <s>49,00 €</s>\n🔻 Sconto <b>50%</b> · 24,65 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B000C213ZM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 240,
-     "kind": "photo",
-     "text": "🔥 <b>Guy Laroche Drakkar Noir Eau de Toilette, profumo uomo intenso</b>\n\n💰 <b>24,35 €</b> <s>49,00 €</s>\n🤑 <b>-50%</b>, risparmi 24,65 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B000C213ZM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CDTYM1NB": {
-   "posted": "2026-12-13T20:11:49.131667+00:00",
-   "origin": "api",
-   "asin": "B0CDTYM1NB",
-   "price": 159.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41s0Jl2DpXL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 61,
-     "kind": "photo",
-     "text": "🚂 <b>Babysense HD Video Baby Monitor con Telecamera per Luce Notturna e</b>\n\n💸 <b>A 159,99 €</b> invece di <s>234,99 €</s>\n📉 <b>-32%</b> · risparmi 75,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CDTYM1NB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0GD11GR3P": {
    "posted": "2026-12-13T20:35:56.569376+00:00",
    "origin": "api",
@@ -7755,6 +7535,108 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0FDL67V41": {
+   "posted": "2026-12-16T20:12:02.915238+00:00",
+   "origin": "api",
+   "asin": "B0FDL67V41",
+   "price": 25.4,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Xag0v5rML._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 144,
+     "kind": "photo",
+     "text": "🤑 <b>Tommy Hilfiger Uomo Camicia Flex Poplin Bold Stripe in Cotone</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 25,40 €</b> invece di <s>89,90 €</s>\n🤑 <b>-72%</b>, risparmi 64,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDL67V41?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CS4GQWG4": {
+   "posted": "2026-12-16T20:12:02.915238+00:00",
+   "origin": "api",
+   "asin": "B0CS4GQWG4",
+   "price": 69.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31x+0BmNedL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 127,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💣 <b>Marsupio Stokke Limas Flex, Terracotta (OCS)</b>\n\n💶 Ora a <b>69,95 €</b>, prima <s>149,00 €</s>\n🤑 <b>-53%</b>, risparmi 79,05 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CS4GQWG4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B015GYQFQW": {
+   "posted": "2026-12-16T20:12:02.915238+00:00",
+   "origin": "api",
+   "asin": "B015GYQFQW",
+   "price": 10.47,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21amaVUwkiL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 147,
+     "kind": "photo",
+     "text": "🤑 <b>L'Oréal Paris Fondotinta Liquido, Incarnato Uniforme e Illuminato</b>\n\n💸 <b>10,47 €</b> anziché <s>19,95 €</s>\n🤑 <b>-48%</b>, risparmi 9,48 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B015GYQFQW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07W6HCFYX": {
+   "posted": "2026-12-16T20:12:02.915238+00:00",
+   "origin": "api",
+   "asin": "B07W6HCFYX",
+   "price": 13.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21tDUCpjqdL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 133,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🤑 <b>Logitech M240 Silenzioso Bluetooth Mouse, Wireless, Compatto</b>\n\n💶 <b>13,99 €</b> <s>22,99 €</s>\n🤑 <b>-39%</b>, risparmi 9,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07W6HCFYX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B081CTPP9K": {
+   "posted": "2026-12-16T20:12:02.915238+00:00",
+   "origin": "api",
+   "asin": "B081CTPP9K",
+   "price": 18.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21-XgW+r6FL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 148,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n😱 <b>MÁDARA Organic Skincare | The Concealer #15 VANILLA</b>\n\n💶 <b>A 18,00 €</b> invece di <s>27,95 €</s>\n📉 Risparmi 9,95 € (<b>-36%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B081CTPP9K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H1N6NHGH": {
+   "posted": "2026-12-16T20:12:02.915238+00:00",
+   "origin": "api",
+   "asin": "B0H1N6NHGH",
+   "price": 6.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21hVtrjNthL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 333,
+     "kind": "photo",
+     "text": "💣 <b>Flormar Extreme Tattoo Stick Eyeliner e Ombretto Gel 001 Onyx</b>\n\n💰 <b>6,99 €</b> <s>14,99 €</s>\n📉 <b>-53%</b> · risparmi 8,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H1N6NHGH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7767,19 +7649,6 @@
  },
  "last_price_refresh": "2026-12-16T14:41:21.979585+00:00",
  "kw_recent": [
-  "presa smart",
-  "dewalt avvitatore",
-  "crocs",
-  "cancelletto sicurezza",
-  "ammorbidente",
-  "xbox series",
-  "giochi da tavolo",
-  "carta igienica",
-  "router wifi 6",
-  "macchina sottovuoto",
-  "ralph lauren polo",
-  "monopattino bambini",
-  "videocitofono smart",
   "troncatrice",
   "montalatte",
   "siero vitamina c",
@@ -7806,14 +7675,22 @@
   "caricatore usb c gan",
   "seggiolino auto isofix",
   "bosch professional trapano",
-  "sacco nanna"
+  "sacco nanna",
+  "camicia uomo",
+  "saldatore a stagno",
+  "correttore",
+  "lettino co-sleeping",
+  "cialde caffè",
+  "lampadina smart",
+  "chiave a impulsi",
+  "aspiratore nasale elettrico",
+  "detergente pavimenti",
+  "tablet",
+  "bosch professional avvitatore",
+  "marsupio neonato",
+  "macchina caffè espresso"
  ],
  "hub_kw_recent": [
-  "blocca ante cassetti",
-  "specchietto auto neonato",
-  "felpa nike",
-  "new balance 574",
-  "sterilizzatore biberon",
   "levi's 501",
   "sedia gaming",
   "calvin klein boxer",
@@ -7848,6 +7725,11 @@
   "gioco educativo montessori",
   "kerastase",
   "shampoo professionale",
-  "frullatore a immersione"
+  "frullatore a immersione",
+  "eyeliner",
+  "carta igienica",
+  "padella antiaderente",
+  "cialde caffè",
+  "microfono usb"
  ]
 }
