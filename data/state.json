@@ -708,68 +708,12 @@
   "amz:B0CDLT9J6L": "2026-12-16T08:11:35.673625+00:00",
   "amz:B0CMS4SSN8": "2026-12-16T08:11:35.673625+00:00",
   "amz:B0FTMMW63K": "2026-12-16T08:35:06.951160+00:00",
-  "amz:B0HRK2F5VN": "2026-12-16T09:11:20.200915+00:00"
+  "amz:B0HRK2F5VN": "2026-12-16T09:11:20.200915+00:00",
+  "amz:B0CCYNPK3L": "2026-12-16T10:09:31.490778+00:00",
+  "amz:B0H2S7T2K7": "2026-12-16T10:09:31.490778+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B08953B1BX": {
-   "posted": "2026-12-13T09:52:06.484011+00:00",
-   "origin": "api",
-   "asin": "B08953B1BX",
-   "price": 59.07,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/310iNfpmsqL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 49,
-     "kind": "photo",
-     "text": "👜 <b>Geox D Rawelle A, Stivaletti Donna, Nero (C9999/Black), 37 EU</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 59,07 €</b> invece di <s>109,90 €</s>\n🤑 <b>-46%</b>, risparmi 50,83 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08953B1BX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 165,
-     "kind": "photo",
-     "text": "💣 <b>Geox D Rawelle A, Stivaletti Donna, Nero (C9999/Black), 37 EU</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 59,07 €</b> invece di <s>109,90 €</s>\n📉 <b>-46%</b> · risparmi 50,83 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08953B1BX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07XMD25RT": {
-   "posted": "2026-12-13T09:52:06.484011+00:00",
-   "origin": "api",
-   "asin": "B07XMD25RT",
-   "price": 10.77,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/311nRAA3K2L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 118,
-     "kind": "photo",
-     "text": "🪴 <b>Amazon Basics Macinacaffè elettrico, nero</b>\n\n💸 <b>10,77 €</b> anziché <s>15,38 €</s>\n🔻 Sconto <b>30%</b> · 4,61 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B07XMD25RT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0GF9MQC57": {
-   "posted": "2026-12-13T09:52:06.484011+00:00",
-   "origin": "api",
-   "asin": "B0GF9MQC57",
-   "price": 97.45,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/316NkqvUxQL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 45,
-     "kind": "photo",
-     "text": "Per chi lo cercava\n⌨️ <b>Majority Bowfell Axis Atmos 200W Soundbar per TV con Subwoofer Senza</b>\n\n🏷️ Scende a <b>97,45 €</b> (era <s>139,95 €</s>)\n📉 <b>-30%</b> · risparmi 42,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GF9MQC57?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HMJ2RBRH": {
    "posted": "2026-12-13T10:32:53.853923+00:00",
    "origin": "api",
@@ -3378,23 +3322,6 @@
     }
    ]
   },
-  "amz:B0HM79Y7VG": {
-   "posted": "2026-12-14T11:36:07.915602+00:00",
-   "origin": "api",
-   "asin": "B0HM79Y7VG",
-   "price": 109.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51wN0KQQ7ZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 260,
-     "kind": "photo",
-     "text": "🚨 <b>ZIOVO Tablet Bambini 10 Pollici Android 17, WiFi 6 Tablet</b>\n\n💰 <b>109,99 €</b> anziché <s>299,99 €</s>\n🔻 Sconto <b>63%</b> · 190,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HM79Y7VG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B01MCRETAR": {
    "posted": "2026-12-14T11:53:43.567066+00:00",
    "origin": "api",
@@ -4653,23 +4580,6 @@
     }
    ]
   },
-  "amz:B005I4QNXG": {
-   "posted": "2026-12-14T19:33:06.360429+00:00",
-   "origin": "api",
-   "asin": "B005I4QNXG",
-   "price": 32.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41c1pOUghQL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 93,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🧼 <b>BaByliss Triferro Easy Waves, Beach Waves, Ceramic Titanium</b>\n\n💸 Ora a <b>32,99 €</b>, prima <s>64,90 €</s>\n🤑 <b>-49%</b>, risparmi 31,91 €\n\n👉 <a href=\"https://www.amazon.it/dp/B005I4QNXG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0F8HP8PH9": {
    "posted": "2026-12-14T19:33:06.360429+00:00",
    "origin": "api",
@@ -4751,23 +4661,6 @@
      "id": 96,
      "kind": "photo",
      "text": "Ve lo segnalo\n🧥 <b>THE GYM PEOPLE Leggings Spessi Vita Alta Donna Yoga con Tasche</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>18,99 €</b> <s>26,99 €</s>\n🤑 <b>-30%</b>, risparmi 8,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FYNFP4WH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0DK28W2K7": {
-   "posted": "2026-12-14T19:33:06.360429+00:00",
-   "origin": "api",
-   "asin": "B0DK28W2K7",
-   "price": 41.46,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31WqysfWbBL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 281,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🔥 <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Chest Insert Regular</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>41,46 €</b> <s>89,90 €</s>\n📉 Risparmi 48,44 € (<b>-54%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DK28W2K7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -6319,23 +6212,6 @@
     }
    ]
   },
-  "amz:B098T21L7L": {
-   "posted": "2026-12-15T12:53:27.955133+00:00",
-   "origin": "api",
-   "asin": "B098T21L7L",
-   "price": 44.3,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31X09AOBsLL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 299,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🚨 <b>Levi's 501 Crop, Jeans Donna, Salsa Stonewash, 30W / 30L</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>44,30 €</b>, prima <s>110,00 €</s>\n🤑 <b>-60%</b>, risparmi 65,70 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B098T21L7L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0F7M271NQ": {
    "posted": "2026-12-15T13:09:36.329898+00:00",
    "origin": "api",
@@ -7696,23 +7572,6 @@
     }
    ]
   },
-  "amz:B0DNNZF1W7": {
-   "posted": "2026-12-15T20:11:54.522254+00:00",
-   "origin": "api",
-   "asin": "B0DNNZF1W7",
-   "price": 42.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31z8LrJ6tQL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 312,
-     "kind": "photo",
-     "text": "Non capita spesso\n⚡ <b>Levi's Ribcage Bells - Sits Well Together, Sits Well Together</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>42,99 €</b> <s>130,00 €</s>\n🤑 <b>-67%</b>, risparmi 87,01 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DNNZF1W7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0C5YH65NT": {
    "posted": "2026-12-15T20:11:54.522254+00:00",
    "origin": "api",
@@ -8273,6 +8132,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CCYNPK3L": {
+   "posted": "2026-12-16T10:09:31.490778+00:00",
+   "origin": "api",
+   "asin": "B0CCYNPK3L",
+   "price": 179.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41sSQYiD8bL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 132,
+     "kind": "photo",
+     "text": "🔥 <b>ghd platinum+, Piastra per Capelli Intelligente 26 mm, Nero</b>\n\n💶 <b>179,99 €</b> <s>309,00 €</s>\n🤑 <b>-42%</b>, risparmi 129,01 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CCYNPK3L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H2S7T2K7": {
+   "posted": "2026-12-16T10:09:31.490778+00:00",
+   "origin": "api",
+   "asin": "B0H2S7T2K7",
+   "price": 199.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41bT8JZfJRL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 319,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🚨 <b>Braun Serie 9 Sport Rasoio Elettrico Barba, Custodia, 9100si Nero</b>\n\n🏷️ <b>199,99 €</b> <s>539,99 €</s>\n🤑 <b>-63%</b>, risparmi 340,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0H2S7T2K7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8285,7 +8178,6 @@
  },
  "last_price_refresh": "2026-12-16T08:35:06.951160+00:00",
  "kw_recent": [
-  "smartphone",
   "adidas stan smith",
   "crema viso antirughe",
   "robot da cucina",
@@ -8324,11 +8216,10 @@
   "birkenstock",
   "cialde caffè",
   "stufetta elettrica",
-  "siero vitamina c"
+  "siero vitamina c",
+  "piastra capelli"
  ],
  "hub_kw_recent": [
-  "trapano avvitatore",
-  "tommy hilfiger polo",
   "lampada notturna bambini",
   "ssd esterno",
   "brillantante lavastoviglie",
@@ -8366,6 +8257,8 @@
   "profumo donna",
   "set coltelli cucina",
   "tagliacapelli",
-  "monopattino bambini"
+  "monopattino bambini",
+  "profumo uomo",
+  "rasoio elettrico"
  ]
 }
