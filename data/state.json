@@ -750,7 +750,8 @@
   "amz:B08TBZ3DY3": "2026-12-16T13:41:35.702864+00:00",
   "amz:B0HLCZXLXL": "2026-12-16T13:41:35.702864+00:00",
   "amz:B0FKT1KRVS": "2026-12-16T14:10:27.710042+00:00",
-  "amz:B0CFY1NR85": "2026-12-16T14:10:27.710042+00:00"
+  "amz:B0CFY1NR85": "2026-12-16T14:10:27.710042+00:00",
+  "amz:B0C5QXCP7Z": "2026-12-16T14:41:21.979585+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -8049,6 +8050,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0C5QXCP7Z": {
+   "posted": "2026-12-16T14:41:21.979585+00:00",
+   "origin": "api",
+   "asin": "B0C5QXCP7Z",
+   "price": 34.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/11mype3qwaL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 127,
+     "kind": "photo",
+     "text": "🚨 <b>Ring videocamera esterna a batteria (Stick Up Cam)</b>\n\n🏷️ Ora a <b>34,99 €</b>, prima <s>79,99 €</s>\n🤑 <b>-56%</b>, risparmi 45,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0C5QXCP7Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8059,9 +8077,8 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-16T08:35:06.951160+00:00",
+ "last_price_refresh": "2026-12-16T14:41:21.979585+00:00",
  "kw_recent": [
-  "samsonite trolley",
   "detersivo lavatrice",
   "scaldabiberon",
   "ugg stivali",
@@ -8100,7 +8117,8 @@
   "tagliaerba a batteria",
   "compressore auto",
   "pistola massaggiante",
-  "styler multifunzione capelli"
+  "styler multifunzione capelli",
+  "videocamera sorveglianza wifi"
  ],
  "hub_kw_recent": [
   "crocs",
