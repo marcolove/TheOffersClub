@@ -2848,15 +2848,16 @@
   "title": "Geox U Gladwin B, Scarpe Uomo, Nero, 42 EU",
   "url": "https://www.amazon.it/dp/B083FL9KZQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31v4V6IG7aL._SL500_.jpg",
-  "price": 43.7,
-  "old_price": 99.9,
-  "discount": 56,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Geox",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B083FL9KZQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "15/12",
-  "seen": "2026-12-15T16:08:38.259430+00:00"
+  "seen": "2026-12-15T16:08:38.259430+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0CWVZRMCX",
@@ -2867,15 +2868,16 @@
   "title": "Ti presentiamo Fire TV Soundbar di Amazon, altoparlante 2.0 con DTS Virtual:X, Dolby Audio e Bluetooth",
   "url": "https://www.amazon.it/dp/B0CWVZRMCX?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31EI6ydBRKL._SL500_.jpg",
-  "price": 76.99,
-  "old_price": 139.99,
-  "discount": 45,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Amazon",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CWVZRMCX?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "15/12",
-  "seen": "2026-12-15T15:55:06.553408+00:00"
+  "seen": "2026-12-15T15:55:06.553408+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DQWC5399",
@@ -2886,15 +2888,16 @@
   "title": "Braun Rasoio Elettrico Barba e Capelli Serie 7, Accessori AIO7565 Blu | Rifinitore All-in-One 13in1, Lama Problade, Rasoio Elettrico Corpo Uomo, Peli Naso, Impermeabile Ricaricabile",
   "url": "https://www.amazon.it/dp/B0DQWC5399?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41EJQxAeYaL._SL500_.jpg",
-  "price": 59.99,
-  "old_price": 109.99,
-  "discount": 45,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Braun",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DQWC5399?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "15/12",
-  "seen": "2026-12-15T15:55:06.553408+00:00"
+  "seen": "2026-12-15T15:55:06.553408+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DJPS8JXZ",
