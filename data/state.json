@@ -704,27 +704,12 @@
   "amz:B0HCHBHJ68": "2026-12-15T20:54:43.630055+00:00",
   "amz:B0G56ZGHT7": "2026-12-15T20:54:43.630055+00:00",
   "amz:B0CXZDD9BC": "2026-12-16T07:08:59.398153+00:00",
-  "amz:B0GWJYLKPK": "2026-12-16T07:51:35.103712+00:00"
+  "amz:B0GWJYLKPK": "2026-12-16T07:51:35.103712+00:00",
+  "amz:B0CDLT9J6L": "2026-12-16T08:11:35.673625+00:00",
+  "amz:B0CMS4SSN8": "2026-12-16T08:11:35.673625+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0BYP63YCW": {
-   "posted": "2026-12-13T07:53:25.368850+00:00",
-   "origin": "api",
-   "asin": "B0BYP63YCW",
-   "price": 58.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41VLbdT-dBL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 41,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n🚂 <b>Kinderkraft COMFORT UP I-SIZE 76-150 cm Seggiolino auto 9-36 kg</b>\n\n💶 <b>A 58,99 €</b> invece di <s>79,90 €</s>\n📉 Risparmi 20,91 € (<b>-26%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BYP63YCW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0D3XDNXSZ": {
    "posted": "2026-12-13T08:51:29.740501+00:00",
    "origin": "api",
@@ -8416,6 +8401,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CDLT9J6L": {
+   "posted": "2026-12-16T08:11:35.673625+00:00",
+   "origin": "api",
+   "asin": "B0CDLT9J6L",
+   "price": 71.7,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31uhRq6mDaL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 131,
+     "kind": "photo",
+     "text": "🔥 <b>Birkenstock MAYARI Leather Oiled</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>71,70 €</b>, prima <s>125,00 €</s>\n📉 Risparmi 53,30 € (<b>-43%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CDLT9J6L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CMS4SSN8": {
+   "posted": "2026-12-16T08:11:35.673625+00:00",
+   "origin": "api",
+   "asin": "B0CMS4SSN8",
+   "price": 24.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41dRwMDnCLL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 199,
+     "kind": "photo",
+     "text": "Questo vola via\n🤑 <b>Taurus Tropicano Up&amp;Down Termoventilatore 2000W</b>\n\n💸 <b>24,99 €</b> anziché <s>39,99 €</s>\n🤑 <b>-38%</b>, risparmi 15,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CMS4SSN8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -8428,9 +8447,6 @@
  },
  "last_price_refresh": "2026-12-16T02:19:35.499279+00:00",
  "kw_recent": [
-  "camicia uomo",
-  "livella laser",
-  "set cacciaviti",
   "seghetto alternativo",
   "smartphone",
   "adidas stan smith",
@@ -8467,7 +8483,10 @@
   "makita avvitatore",
   "set chiavi a bussola",
   "multimetro digitale",
-  "robot aspirapolvere"
+  "robot aspirapolvere",
+  "birkenstock",
+  "cialde caffè",
+  "stufetta elettrica"
  ],
  "hub_kw_recent": [
   "capsule lavastoviglie",
