@@ -712,54 +712,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B08G1RSDZJ": {
-   "posted": "2026-12-13T09:12:21.728280+00:00",
-   "origin": "api",
-   "asin": "B08G1RSDZJ",
-   "price": 24.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31WtpjFYGzL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 117,
-     "kind": "photo",
-     "text": "🤑 <b>Moulinex DJ5201 Moulinette Essential, 4 Lame Affilate, Trita</b>\n\n💶 <b>24,90 €</b> anziché <s>44,99 €</s>\n📉 Risparmi 20,09 € (<b>-45%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B08G1RSDZJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 162,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n💣 <b>Moulinex DJ5201 Moulinette Essential, 4 Lame Affilate, Trita</b>\n\n💸 <b>24,90 €</b> anziché <s>44,99 €</s>\n📉 Risparmi 20,09 € (<b>-45%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08G1RSDZJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 13/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0H762BFXJ": {
-   "posted": "2026-12-13T09:31:19.225472+00:00",
-   "origin": "api",
-   "asin": "B0H762BFXJ",
-   "price": 439.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41-h9s3mRVL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 44,
-     "kind": "photo",
-     "text": "🎧 <b>Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100</b>\n\n💰 Scende a <b>439,00 €</b> (era <s>799,00 €</s>)\n🔻 Sconto <b>45%</b> · 360,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0H762BFXJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 13/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 163,
-     "kind": "photo",
-     "text": "Ribasso forte!\n💣 <b>Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100</b>\n\n💶 <b>A 439,00 €</b> invece di <s>799,00 €</s>\n📉 Risparmi 360,00 € (<b>-45%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H762BFXJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 13/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B08953B1BX": {
    "posted": "2026-12-13T09:52:06.484011+00:00",
    "origin": "api",
@@ -5666,23 +5618,6 @@
      "id": 92,
      "kind": "photo",
      "text": "📡 <b>SwitchBot Termostato Radiatore</b>\n\n💶 Scende a <b>27,99 €</b> (era <s>39,99 €</s>)\n🔻 Sconto <b>30%</b> · 12,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0H99D4R2X?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FDGRKW4S": {
-   "posted": "2026-12-15T11:11:46.672111+00:00",
-   "origin": "api",
-   "asin": "B0FDGRKW4S",
-   "price": 17.06,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31J+v9+BdoL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 290,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🔥 <b>Calvin Klein Donna Abito Attillato Woven Label Square Midi</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 17,06 €</b> invece di <s>79,90 €</s>\n🔻 Sconto <b>79%</b> · 62,84 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FDGRKW4S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
