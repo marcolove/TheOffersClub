@@ -759,7 +759,8 @@
   "amz:B0FF9ZYZ1F": "2026-12-16T16:43:01.579430+00:00",
   "amz:B0FDGSVPRX": "2026-12-16T16:43:01.579430+00:00",
   "amz:B092SDF2R2": "2026-12-16T17:12:09.317427+00:00",
-  "amz:B0FB3KGDST": "2026-12-16T17:12:09.317427+00:00"
+  "amz:B0FB3KGDST": "2026-12-16T17:12:09.317427+00:00",
+  "amz:B0F9X78DHC": "2026-12-16T17:13:59.603037+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -7975,6 +7976,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0F9X78DHC": {
+   "posted": "2026-12-16T17:13:59.603037+00:00",
+   "origin": "api",
+   "asin": "B0F9X78DHC",
+   "price": 44.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41da1jXkcFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 140,
+     "kind": "photo",
+     "text": "💅 <b>Braun Serie 3 Rasoio Elettrico Barba Uomo 310s Nero e Blu Notte</b>\n\n💶 <b>44,99 €</b> <s>84,99 €</s>\n📉 Risparmi 40,00 € (<b>-47%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F9X78DHC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7987,10 +8005,6 @@
  },
  "last_price_refresh": "2026-12-16T14:41:21.979585+00:00",
  "kw_recent": [
-  "einhell power x-change kit",
-  "carta igienica",
-  "ps5",
-  "potatore telescopico",
   "condizionatore portatile",
   "aspiratore solidi liquidi",
   "capsule nespresso compatibili",
@@ -8026,13 +8040,13 @@
   "milwaukee avvitatore",
   "borraccia bambini",
   "metro laser",
-  "scaldabiberon"
+  "scaldabiberon",
+  "capsule caffè",
+  "regolabarba",
+  "caffè in grani",
+  "deumidificatore"
  ],
  "hub_kw_recent": [
-  "piastra capelli",
-  "cappello new era",
-  "copriprese bambini",
-  "gioco educativo montessori",
   "smart tv 55 pollici",
   "misuratore di pressione",
   "pistola colla a caldo",
@@ -8068,6 +8082,10 @@
   "regolabarba",
   "smart tv 65 pollici",
   "set pennelli trucco",
-  "calvin klein t-shirt"
+  "calvin klein t-shirt",
+  "set chiavi a bussola",
+  "salviette umidificate bambini",
+  "bollitore elettrico",
+  "macchina caffè espresso"
  ]
 }
