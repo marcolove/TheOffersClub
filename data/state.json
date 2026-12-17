@@ -840,7 +840,8 @@
   "amz:B0F5Q7DBM7": "2026-12-17T13:03:09.075413+00:00",
   "amz:B09NTNTVRJ": "2026-12-17T13:11:53.764742+00:00",
   "amz:B0CJ9LCPQH": "2026-12-17T13:43:50.143525+00:00",
-  "amz:B0BVG7R8K3": "2026-12-17T14:44:51.512535+00:00"
+  "amz:B0BVG7R8K3": "2026-12-17T14:44:51.512535+00:00",
+  "amz:B0CJ2LXM6N": "2026-12-17T15:12:03.907132+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6861,6 +6862,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CJ2LXM6N": {
+   "posted": "2026-12-17T15:12:03.907132+00:00",
+   "origin": "api",
+   "asin": "B0CJ2LXM6N",
+   "price": 18.35,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31IoNrK0MML._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 160,
+     "kind": "photo",
+     "text": "🚨 <b>Wella Professionals NUTRICURLS Shampoo per Capelli Ricci (1L)</b>\n\n💸 Scende a <b>18,35 €</b> (era <s>29,84 €</s>)\n🔻 Sconto <b>39%</b> · 11,49 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0CJ2LXM6N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6873,7 +6891,6 @@
  },
  "last_price_refresh": "2026-12-17T13:11:53.764742+00:00",
  "kw_recent": [
-  "tastiera wireless",
   "lego",
   "bilancia da cucina",
   "maschera capelli",
@@ -6912,7 +6929,8 @@
   "tastiera meccanica",
   "powerbank",
   "pigiama uomo",
-  "robot da cucina"
+  "robot da cucina",
+  "shampoo"
  ],
  "hub_kw_recent": [
   "tommy hilfiger polo",
