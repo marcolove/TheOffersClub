@@ -844,27 +844,11 @@
   "amz:B0CJ2LXM6N": "2026-12-17T15:12:03.907132+00:00",
   "amz:B0D9YN1QY9": "2026-12-17T15:45:19.496792+00:00",
   "amz:B0FX3FYZF6": "2026-12-17T15:45:19.496792+00:00",
-  "amz:B0FJRD5CCX": "2026-12-17T16:09:53.377496+00:00"
+  "amz:B0FJRD5CCX": "2026-12-17T16:09:53.377496+00:00",
+  "amz:B079YB7DP6": "2026-12-17T17:10:56.327924+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HD6VJ36P": {
-   "posted": "2026-12-14T16:54:14.471137+00:00",
-   "origin": "api",
-   "asin": "B0HD6VJ36P",
-   "price": 29.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41wfOOvkIZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 89,
-     "kind": "photo",
-     "text": "🔥 <b>TENBST Portafoglio Uomo Slim</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 29,99 €</b> invece di <s>59,99 €</s>\n📉 <b>-50%</b> · risparmi 30,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HD6VJ36P?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0H34MJSJR": {
    "posted": "2026-12-14T17:55:44.427099+00:00",
    "origin": "api",
@@ -6848,6 +6832,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B079YB7DP6": {
+   "posted": "2026-12-17T17:10:56.327924+00:00",
+   "origin": "api",
+   "asin": "B079YB7DP6",
+   "price": 27.6,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31qMoEfHfOL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 131,
+     "kind": "photo",
+     "text": "🌙 <b>Foppapedretti Buggy Coprigambe, Nero</b>\n\n🏷️ <b>27,60 €</b> <s>39,90 €</s>\n📉 <b>-31%</b> · risparmi 12,30 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B079YB7DP6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6860,12 +6861,6 @@
  },
  "last_price_refresh": "2026-12-17T13:11:53.764742+00:00",
  "kw_recent": [
-  "bilancia da cucina",
-  "maschera capelli",
-  "bosch professional avvitatore",
-  "copriprese bambini",
-  "cialde caffè",
-  "lucidatrice auto",
   "smartphone",
   "milwaukee avvitatore",
   "ammorbidente",
@@ -6899,7 +6894,13 @@
   "pigiama uomo",
   "robot da cucina",
   "shampoo",
-  "lampada notturna bambini"
+  "lampada notturna bambini",
+  "salviette umidificate bambini",
+  "ferro con caldaia",
+  "aspiratore nasale elettrico",
+  "tostapane",
+  "passeggino leggero",
+  "detergente pavimenti"
  ],
  "hub_kw_recent": [
   "gioco educativo montessori",
