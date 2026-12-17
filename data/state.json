@@ -839,27 +839,11 @@
   "amz:B0FX4MR7BK": "2026-12-17T12:43:04.666977+00:00",
   "amz:B0F5Q7DBM7": "2026-12-17T13:03:09.075413+00:00",
   "amz:B09NTNTVRJ": "2026-12-17T13:11:53.764742+00:00",
-  "amz:B0CJ9LCPQH": "2026-12-17T13:43:50.143525+00:00"
+  "amz:B0CJ9LCPQH": "2026-12-17T13:43:50.143525+00:00",
+  "amz:B0BVG7R8K3": "2026-12-17T14:44:51.512535+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DJGCX6Q2": {
-   "posted": "2026-12-14T14:32:56.248908+00:00",
-   "origin": "api",
-   "asin": "B0DJGCX6Q2",
-   "price": 25.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 270,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🚨 <b>Amazon Fire TV Stick HD (ultimo modello), TV gratuita e in diretta</b>\n\n🏷️ <b>25,99 €</b> <s>64,99 €</s>\n📉 Risparmi 39,00 € (<b>-60%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DJGCX6Q2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DN674Z1Z": {
    "posted": "2026-12-14T15:34:17.575076+00:00",
    "origin": "api",
@@ -6860,6 +6844,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0BVG7R8K3": {
+   "posted": "2026-12-17T14:44:51.512535+00:00",
+   "origin": "api",
+   "asin": "B0BVG7R8K3",
+   "price": 25.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31UOkeRnJCL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 217,
+     "kind": "photo",
+     "text": "Ribasso forte!\n⚡ <b>Tritatutto universale</b>\n\n💸 Scende a <b>25,99 €</b> (era <s>54,99 €</s>)\n📉 <b>-53%</b> · risparmi 29,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BVG7R8K3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6872,7 +6873,6 @@
  },
  "last_price_refresh": "2026-12-17T13:11:53.764742+00:00",
  "kw_recent": [
-  "caricabatterie auto",
   "tastiera wireless",
   "lego",
   "bilancia da cucina",
@@ -6911,7 +6911,8 @@
   "saldatrice inverter",
   "tastiera meccanica",
   "powerbank",
-  "pigiama uomo"
+  "pigiama uomo",
+  "robot da cucina"
  ],
  "hub_kw_recent": [
   "tommy hilfiger polo",
