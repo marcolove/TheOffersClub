@@ -843,7 +843,8 @@
   "amz:B0BVG7R8K3": "2026-12-17T14:44:51.512535+00:00",
   "amz:B0CJ2LXM6N": "2026-12-17T15:12:03.907132+00:00",
   "amz:B0D9YN1QY9": "2026-12-17T15:45:19.496792+00:00",
-  "amz:B0FX3FYZF6": "2026-12-17T15:45:19.496792+00:00"
+  "amz:B0FX3FYZF6": "2026-12-17T15:45:19.496792+00:00",
+  "amz:B0FJRD5CCX": "2026-12-17T16:09:53.377496+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6881,6 +6882,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0FJRD5CCX": {
+   "posted": "2026-12-17T16:09:53.377496+00:00",
+   "origin": "api",
+   "asin": "B0FJRD5CCX",
+   "price": 12.98,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31osqz1DzsL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 339,
+     "kind": "photo",
+     "text": "💪 <b>Bottega Verde - Karitè d’Africa, Crema Viso Nutriente Protettiva</b>\n\n💰 <b>A 12,98 €</b> invece di <s>28,00 €</s>\n🔻 Sconto <b>54%</b> · 15,02 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FJRD5CCX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6935,7 +6953,6 @@
   "lampada notturna bambini"
  ],
  "hub_kw_recent": [
-  "shampoo anticaduta",
   "gioco educativo montessori",
   "kerastase",
   "shampoo professionale",
@@ -6974,6 +6991,7 @@
   "misuratore di pressione",
   "valigetta attrezzi",
   "lampada uv unghie",
-  "caricatore usb c gan"
+  "caricatore usb c gan",
+  "crema viso antirughe"
  ]
 }
