@@ -841,27 +841,12 @@
   "amz:B09NTNTVRJ": "2026-12-17T13:11:53.764742+00:00",
   "amz:B0CJ9LCPQH": "2026-12-17T13:43:50.143525+00:00",
   "amz:B0BVG7R8K3": "2026-12-17T14:44:51.512535+00:00",
-  "amz:B0CJ2LXM6N": "2026-12-17T15:12:03.907132+00:00"
+  "amz:B0CJ2LXM6N": "2026-12-17T15:12:03.907132+00:00",
+  "amz:B0D9YN1QY9": "2026-12-17T15:45:19.496792+00:00",
+  "amz:B0FX3FYZF6": "2026-12-17T15:45:19.496792+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DN674Z1Z": {
-   "posted": "2026-12-14T15:34:17.575076+00:00",
-   "origin": "api",
-   "asin": "B0DN674Z1Z",
-   "price": 34.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41tarRKsw5L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 50,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🔥 <b>Treppiede in alluminio per livella laser Huepar da 1.5m</b>\n\n💶 Scende a <b>34,99 €</b> (era <s>59,99 €</s>)\n🤑 <b>-42%</b>, risparmi 25,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DN674Z1Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HPFL496K": {
    "posted": "2026-12-14T16:11:41.559100+00:00",
    "origin": "api",
@@ -4415,23 +4400,6 @@
     }
    ]
   },
-  "amz:B0H94J33D5": {
-   "posted": "2026-12-15T20:33:09.222183+00:00",
-   "origin": "api",
-   "asin": "B0H94J33D5",
-   "price": 129.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/416CCspa+8L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 116,
-     "kind": "photo",
-     "text": "Per chi lo cercava\n🔌 <b>DOOGEESmart Note 60 Smartphone, Android 16, 6150mAh Batteria</b>\n\n🏷️ <b>A 129,99 €</b> invece di <s>189,99 €</s>\n🔻 Sconto <b>32%</b> · 60,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H94J33D5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DCNT9TR7": {
    "posted": "2026-12-15T20:33:09.222183+00:00",
    "origin": "api",
@@ -6879,6 +6847,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0D9YN1QY9": {
+   "posted": "2026-12-17T15:45:19.496792+00:00",
+   "origin": "api",
+   "asin": "B0D9YN1QY9",
+   "price": 20.59,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41FFkcvIFRL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 130,
+     "kind": "photo",
+     "text": "Scelto per voi\n🌙 <b>Paladone Nightmare Before Christmas</b>\n\n🏷️ Scende a <b>20,59 €</b> (era <s>29,90 €</s>)\n📉 Risparmi 9,31 € (<b>-31%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D9YN1QY9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FX3FYZF6": {
+   "posted": "2026-12-17T15:45:19.496792+00:00",
+   "origin": "api",
+   "asin": "B0FX3FYZF6",
+   "price": 11.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/211CmqQwmEL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 338,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🖥️ <b>Spigen Essential GaN 35W 2 Porte Caricabatterie da Muro USB-C</b>\n\n💸 Ora a <b>11,50 €</b>, prima <s>22,99 €</s>\n📉 <b>-50%</b> · risparmi 11,49 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FX3FYZF6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6891,7 +6893,6 @@
  },
  "last_price_refresh": "2026-12-17T13:11:53.764742+00:00",
  "kw_recent": [
-  "lego",
   "bilancia da cucina",
   "maschera capelli",
   "bosch professional avvitatore",
@@ -6930,10 +6931,10 @@
   "powerbank",
   "pigiama uomo",
   "robot da cucina",
-  "shampoo"
+  "shampoo",
+  "lampada notturna bambini"
  ],
  "hub_kw_recent": [
-  "tommy hilfiger polo",
   "shampoo anticaduta",
   "gioco educativo montessori",
   "kerastase",
@@ -6972,6 +6973,7 @@
   "stampante 3d",
   "misuratore di pressione",
   "valigetta attrezzi",
-  "lampada uv unghie"
+  "lampada uv unghie",
+  "caricatore usb c gan"
  ]
 }
