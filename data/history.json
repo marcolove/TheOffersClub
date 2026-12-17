@@ -1703,15 +1703,16 @@
   "title": "Avviatore Emergenza per Auto con Compressore 150PSI 9000A 21800mAh, YaberAuto Booster Avviamento Auto/Moto (Tutti Gas/10.0L Diesel), 12V Starter Batteria con Ricarica Rapida 18W,Uscita DC 160W,Torcia",
   "url": "https://www.amazon.it/dp/B0CFY1NR85?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41hBZMNq51L._SL500_.jpg",
-  "price": 65.78,
-  "old_price": 109.99,
-  "discount": 40,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "YaberAuto",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CFY1NR85?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "16/12",
-  "seen": "2026-12-16T14:10:27.710042+00:00"
+  "seen": "2026-12-16T14:10:27.710042+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FKT1KRVS",
@@ -1722,15 +1723,16 @@
   "title": "Cecotec Spazzola per Capelli Air DryBold Elite con Piastra Riscaldante. 1200W, 3 Modalità: asciuga, modella e liscia, Tecnologia Ionica, Rivestimento in Ceramica, Funzione Aria Fredda, Punta Fredda",
   "url": "https://www.amazon.it/dp/B0FKT1KRVS?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41cDEthWiwL._SL500_.jpg",
-  "price": 27.99,
-  "old_price": 53.9,
-  "discount": 48,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Cecotec",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0FKT1KRVS?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "16/12",
-  "seen": "2026-12-16T14:10:27.710042+00:00"
+  "seen": "2026-12-16T14:10:27.710042+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HLCZXLXL",
