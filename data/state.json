@@ -837,27 +837,11 @@
   "amz:B097NC5MX2": "2026-12-17T12:43:04.666977+00:00",
   "amz:B0979LZRCW": "2026-12-17T12:43:04.666977+00:00",
   "amz:B0FX4MR7BK": "2026-12-17T12:43:04.666977+00:00",
-  "amz:B0F5Q7DBM7": "2026-12-17T13:03:09.075413+00:00"
+  "amz:B0F5Q7DBM7": "2026-12-17T13:03:09.075413+00:00",
+  "amz:B09NTNTVRJ": "2026-12-17T13:11:53.764742+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DT4R8CKY": {
-   "posted": "2026-12-14T13:08:23.865372+00:00",
-   "origin": "api",
-   "asin": "B0DT4R8CKY",
-   "price": 52.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41H8fH2RqkL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 269,
-     "kind": "photo",
-     "text": "Non capita spesso\n💣 <b>Lowepro ProTactic TLZ 70 Pro AW III Toploader Camera Bag</b>\n\n🏷️ <b>52,00 €</b> anziché <s>109,99 €</s>\n🤑 <b>-53%</b>, risparmi 57,99 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DT4R8CKY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B001C9XRVC": {
    "posted": "2026-12-14T13:32:37.936902+00:00",
    "origin": "api",
@@ -6875,6 +6859,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B09NTNTVRJ": {
+   "posted": "2026-12-17T13:11:53.764742+00:00",
+   "origin": "api",
+   "asin": "B09NTNTVRJ",
+   "price": 21.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31rbinrW6pL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 142,
+     "kind": "photo",
+     "text": "🔥 <b>Belkin BoostCharge Power Bank 20000mAh con Porte USB-C e USB-A</b>\n\n💰 <b>21,99 €</b> <s>39,99 €</s>\n📉 Risparmi 18,00 € (<b>-45%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09NTNTVRJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6885,9 +6886,8 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-17T07:11:18.043507+00:00",
+ "last_price_refresh": "2026-12-17T13:11:53.764742+00:00",
  "kw_recent": [
-  "profumo uomo",
   "cappello new era",
   "caricabatterie auto",
   "tastiera wireless",
@@ -6926,7 +6926,8 @@
   "brillantante lavastoviglie",
   "palette ombretti",
   "saldatrice inverter",
-  "tastiera meccanica"
+  "tastiera meccanica",
+  "powerbank"
  ],
  "hub_kw_recent": [
   "tommy hilfiger polo",
