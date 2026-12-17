@@ -809,27 +809,11 @@
   "amz:B0CP5GHKHH": "2026-12-17T07:11:18.043507+00:00",
   "amz:B0814Y71RD": "2026-12-17T07:44:58.105201+00:00",
   "amz:B0CKBTJ5QX": "2026-12-17T08:09:16.887084+00:00",
-  "amz:B0F4X54K57": "2026-12-17T08:09:16.887084+00:00"
+  "amz:B0F4X54K57": "2026-12-17T08:09:16.887084+00:00",
+  "amz:B0DYPFXNYJ": "2026-12-17T08:42:25.062124+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0C2S2J7JP": {
-   "posted": "2026-12-14T08:22:49.074365+00:00",
-   "origin": "api",
-   "asin": "B0C2S2J7JP",
-   "price": 44.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31358d5XlsL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 64,
-     "kind": "photo",
-     "text": "Non capita spesso\n🚨 <b>Amazon Echo Spot | Sveglia intelligente con audio di qualità</b>\n\n💸 <b>A 44,99 €</b> invece di <s>119,99 €</s>\n📉 <b>-63%</b> · risparmi 75,00 €\n\n🔎 https://amzn.to/4kewTIz\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0H94XJ1YY": {
    "posted": "2026-12-14T09:31:51.507617+00:00",
    "origin": "api",
@@ -7272,6 +7256,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DYPFXNYJ": {
+   "posted": "2026-12-17T08:42:25.062124+00:00",
+   "origin": "api",
+   "asin": "B0DYPFXNYJ",
+   "price": 24.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51XRB5QgQJL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 214,
+     "kind": "photo",
+     "text": "🍽️ <b>Lenor Profumatore Bucato Lavatrice Perle Profumate</b>\n\n💰 <b>24,99 €</b> <s>35,49 €</s>\n🤑 <b>-30%</b>, risparmi 10,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DYPFXNYJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7284,11 +7285,6 @@
  },
  "last_price_refresh": "2026-12-17T07:11:18.043507+00:00",
  "kw_recent": [
-  "seggiolino auto isofix",
-  "bosch professional trapano",
-  "sacco nanna",
-  "camicia uomo",
-  "saldatore a stagno",
   "correttore",
   "lettino co-sleeping",
   "cialde caffè",
@@ -7323,7 +7319,12 @@
   "sgrassatore",
   "forno microonde",
   "umidificatore",
-  "rossetto"
+  "rossetto",
+  "planetaria",
+  "morsa da banco",
+  "capsule lavatrice",
+  "trapano avvitatore",
+  "multiutensile oscillante"
  ],
  "hub_kw_recent": [
   "piumino donna",
