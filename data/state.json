@@ -811,7 +811,8 @@
   "amz:B0CKBTJ5QX": "2026-12-17T08:09:16.887084+00:00",
   "amz:B0F4X54K57": "2026-12-17T08:09:16.887084+00:00",
   "amz:B0DYPFXNYJ": "2026-12-17T08:42:25.062124+00:00",
-  "amz:B07YJDFPX3": "2026-12-17T09:09:57.514390+00:00"
+  "amz:B07YJDFPX3": "2026-12-17T09:09:57.514390+00:00",
+  "amz:B0FV8VT8RW": "2026-12-17T10:42:41.742984+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5949,23 +5950,6 @@
     }
    ]
   },
-  "amz:B09YY4KLGT": {
-   "posted": "2026-12-16T11:42:13.354687+00:00",
-   "origin": "api",
-   "asin": "B09YY4KLGT",
-   "price": 24.06,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31khkFmTjjL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 323,
-     "kind": "photo",
-     "text": "😱 <b>PUMA Sneakers Smash 30 Unisex, Parisian Night-White-Silver, 40 EU</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>24,06 €</b> anziché <s>59,95 €</s>\n🤑 <b>-60%</b>, risparmi 35,89 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B09YY4KLGT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DWXLCVLK": {
    "posted": "2026-12-16T12:09:28.903015+00:00",
    "origin": "api",
@@ -7240,6 +7224,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0FV8VT8RW": {
+   "posted": "2026-12-17T10:42:41.742984+00:00",
+   "origin": "api",
+   "asin": "B0FV8VT8RW",
+   "price": 77.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/4170UHsXGnL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 128,
+     "kind": "photo",
+     "text": "⭐ <b>KIDUKU® Seggiolone Pappa Neonato 3 in 1 con Riduttore &amp; Bavaglino</b>\n\n💶 <b>77,90 €</b> anziché <s>114,79 €</s>\n🔻 Sconto <b>32%</b> · 36,89 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FV8VT8RW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7252,10 +7253,6 @@
  },
  "last_price_refresh": "2026-12-17T07:11:18.043507+00:00",
  "kw_recent": [
-  "lampadina smart",
-  "chiave a impulsi",
-  "aspiratore nasale elettrico",
-  "detergente pavimenti",
   "tablet",
   "bosch professional avvitatore",
   "marsupio neonato",
@@ -7291,13 +7288,13 @@
   "multiutensile oscillante",
   "smerigliatrice angolare",
   "avviatore emergenza auto",
-  "trapano a percussione"
+  "trapano a percussione",
+  "compressore auto",
+  "seggiolone pappa",
+  "dewalt avvitatore",
+  "aspirapolvere auto"
  ],
  "hub_kw_recent": [
-  "smart tv 65 pollici",
-  "set pennelli trucco",
-  "calvin klein t-shirt",
-  "set chiavi a bussola",
   "salviette umidificate bambini",
   "bollitore elettrico",
   "macchina caffè espresso",
@@ -7333,6 +7330,10 @@
   "materasso memory",
   "sgrassatore",
   "pannolini pampers",
-  "maglione donna"
+  "maglione donna",
+  "memoria ram ddr5",
+  "correttore",
+  "caffè in grani",
+  "baby monitor"
  ]
 }
