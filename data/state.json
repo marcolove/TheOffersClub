@@ -810,7 +810,8 @@
   "amz:B0814Y71RD": "2026-12-17T07:44:58.105201+00:00",
   "amz:B0CKBTJ5QX": "2026-12-17T08:09:16.887084+00:00",
   "amz:B0F4X54K57": "2026-12-17T08:09:16.887084+00:00",
-  "amz:B0DYPFXNYJ": "2026-12-17T08:42:25.062124+00:00"
+  "amz:B0DYPFXNYJ": "2026-12-17T08:42:25.062124+00:00",
+  "amz:B07YJDFPX3": "2026-12-17T09:09:57.514390+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -7273,6 +7274,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B07YJDFPX3": {
+   "posted": "2026-12-17T09:09:57.514390+00:00",
+   "origin": "api",
+   "asin": "B07YJDFPX3",
+   "price": 16.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Z4CVmnkBL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 335,
+     "kind": "photo",
+     "text": "🚨 <b>iClosam Maglione di Natale Donna Scollo a V con Chiusura a Bottoni</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>16,99 €</b> (era <s>35,99 €</s>)\n📉 <b>-53%</b> · risparmi 19,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07YJDFPX3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7285,9 +7303,6 @@
  },
  "last_price_refresh": "2026-12-17T07:11:18.043507+00:00",
  "kw_recent": [
-  "correttore",
-  "lettino co-sleeping",
-  "cialde caffè",
   "lampadina smart",
   "chiave a impulsi",
   "aspiratore nasale elettrico",
@@ -7324,12 +7339,12 @@
   "morsa da banco",
   "capsule lavatrice",
   "trapano avvitatore",
-  "multiutensile oscillante"
+  "multiutensile oscillante",
+  "smerigliatrice angolare",
+  "avviatore emergenza auto",
+  "trapano a percussione"
  ],
  "hub_kw_recent": [
-  "piumino donna",
-  "cuffie bluetooth",
-  "regolabarba",
   "smart tv 65 pollici",
   "set pennelli trucco",
   "calvin klein t-shirt",
@@ -7366,6 +7381,9 @@
   "makita trapano",
   "piastra capelli",
   "umidificatore cameretta",
-  "materasso memory"
+  "materasso memory",
+  "sgrassatore",
+  "pannolini pampers",
+  "maglione donna"
  ]
 }
