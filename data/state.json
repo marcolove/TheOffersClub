@@ -806,51 +806,11 @@
   "amz:B0FHVWWLS6": "2026-12-16T20:42:57.169898+00:00",
   "amz:B0D12L7KG9": "2026-12-16T20:42:57.169898+00:00",
   "amz:B0G7X5KZGL": "2026-12-17T07:11:18.043507+00:00",
-  "amz:B0CP5GHKHH": "2026-12-17T07:11:18.043507+00:00"
+  "amz:B0CP5GHKHH": "2026-12-17T07:11:18.043507+00:00",
+  "amz:B0814Y71RD": "2026-12-17T07:44:58.105201+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B07DP514B7": {
-   "posted": "2026-12-14T07:33:53.277894+00:00",
-   "origin": "api",
-   "asin": "B07DP514B7",
-   "price": 24.8,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41wZqVSLiBL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 78,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n⌚ <b>Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Boxer Brief</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 24,80 €</b> invece di <s>44,90 €</s>\n🔻 Sconto <b>45%</b> · 20,10 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07DP514B7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 14/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    },
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 253,
-     "kind": "photo",
-     "text": "🔥 <b>Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Boxer Brief</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 24,80 €</b> invece di <s>44,90 €</s>\n🤑 <b>-45%</b>, risparmi 20,10 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07DP514B7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0GHPCGFQ1": {
-   "posted": "2026-12-14T07:33:53.277894+00:00",
-   "origin": "api",
-   "asin": "B0GHPCGFQ1",
-   "price": 17.39,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41XiyQTfxQL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 65,
-     "kind": "photo",
-     "text": "Questo merita\n🚂 <b>Get Trend Spongebob Squarepants Culotte Bambina 3-10 Anni</b>\n\n💶 <b>A 17,39 €</b> invece di <s>24,89 €</s>\n📉 <b>-30%</b> · risparmi 7,50 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GHPCGFQ1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B00DOQF5D4": {
    "posted": "2026-12-14T07:55:13.879771+00:00",
    "origin": "api",
@@ -5832,23 +5792,6 @@
     }
    ]
   },
-  "amz:B0F396FZXG": {
-   "posted": "2026-12-16T10:41:26.356768+00:00",
-   "origin": "api",
-   "asin": "B0F396FZXG",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41EtLdlGshL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 120,
-     "kind": "photo",
-     "text": "Scelto per voi\n📱 <b>JLab Pop Party Cassa Bluetooth Ultra-Portatile</b>\n\n💸 <b>19,99 €</b> <s>29,99 €</s>\n📉 Risparmi 10,00 € (<b>-33%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F396FZXG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0D26HVR8J": {
    "posted": "2026-12-16T11:07:50.297680+00:00",
    "origin": "api",
@@ -6406,23 +6349,6 @@
      "id": 73,
      "kind": "photo",
      "text": "⚡ <b>Avviatore Emergenza per Auto con Compressore 150PSI 9000A 21800mAh</b>\n\n💸 Scende a <b>65,78 €</b> (era <s>109,99 €</s>)\n📉 Risparmi 44,21 € (<b>-40%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CFY1NR85?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0C5QXCP7Z": {
-   "posted": "2026-12-16T14:41:21.979585+00:00",
-   "origin": "api",
-   "asin": "B0C5QXCP7Z",
-   "price": 34.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/11mype3qwaL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 127,
-     "kind": "photo",
-     "text": "🚨 <b>Ring videocamera esterna a batteria (Stick Up Cam)</b>\n\n🏷️ Ora a <b>34,99 €</b>, prima <s>79,99 €</s>\n🤑 <b>-56%</b>, risparmi 45,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0C5QXCP7Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
@@ -7327,6 +7253,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0814Y71RD": {
+   "posted": "2026-12-17T07:44:58.105201+00:00",
+   "origin": "api",
+   "asin": "B0814Y71RD",
+   "price": 16.31,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31msCH1u5ML._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 147,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n⌚ <b>Champion Felpa con Cappuccio e Zip Intera con Grafica KK001</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>16,31 €</b> <s>34,99 €</s>\n📉 Risparmi 18,68 € (<b>-53%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0814Y71RD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7339,10 +7282,6 @@
  },
  "last_price_refresh": "2026-12-17T07:11:18.043507+00:00",
  "kw_recent": [
-  "sacchetti spazzatura",
-  "detergente viso",
-  "costume da bagno",
-  "stazione saldante",
   "caricatore usb c gan",
   "seggiolino auto isofix",
   "bosch professional trapano",
@@ -7378,7 +7317,11 @@
   "mesh wifi",
   "avvitatore a batteria",
   "robot aspirapolvere",
-  "saldatrice a filo continuo"
+  "saldatrice a filo continuo",
+  "felpa champion",
+  "sgrassatore",
+  "forno microonde",
+  "umidificatore"
  ],
  "hub_kw_recent": [
   "powerbank",
