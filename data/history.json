@@ -1937,15 +1937,16 @@
   "title": "Braun Serie 9 Sport Rasoio Elettrico Barba, Custodia, 9100si Nero | Regolabarba Uomo Impermeabile, Ricaricabile, Testina 4+1 e Rifinitore, Custodia, SensoAdapt per Qualsiasi Densità di Barba",
   "url": "https://www.amazon.it/dp/B0H2S7T2K7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41bT8JZfJRL._SL500_.jpg",
-  "price": 199.99,
-  "old_price": 539.99,
-  "discount": 63,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Braun",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0H2S7T2K7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "16/12",
-  "seen": "2026-12-16T10:09:31.490778+00:00"
+  "seen": "2026-12-16T10:09:31.490778+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0CCYNPK3L",
@@ -1956,15 +1957,16 @@
   "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm, Nero | Styler Intelligente con Predictive Technology, 75% di luminosità in più, Protezione del Colore, Per Tutti i Tipi di Capelli",
   "url": "https://www.amazon.it/dp/B0CCYNPK3L?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41sSQYiD8bL._SL500_.jpg",
-  "price": 179.99,
-  "old_price": 309.0,
-  "discount": 42,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "ghd",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CCYNPK3L?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "16/12",
-  "seen": "2026-12-16T10:09:31.490778+00:00"
+  "seen": "2026-12-16T10:09:31.490778+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HRK2F5VN",

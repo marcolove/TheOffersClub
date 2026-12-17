@@ -815,23 +815,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B00IHMX1GS": {
-   "posted": "2026-12-14T09:55:27.807904+00:00",
-   "origin": "api",
-   "asin": "B00IHMX1GS",
-   "price": 9.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31ANv7p2OtL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 74,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n⚡ <b>Pupa Mascara Vamp! (Colore Extra Black)</b>\n\n💶 Scende a <b>9,90 €</b> (era <s>19,00 €</s>)\n📉 <b>-48%</b> · risparmi 9,10 €\n\n🛍️ https://amzn.to/4fy9LlE\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 14/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0H5WBNPGJ": {
    "posted": "2026-12-14T10:52:00.753405+00:00",
    "origin": "api",
