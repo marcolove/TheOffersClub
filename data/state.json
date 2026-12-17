@@ -804,27 +804,12 @@
   "amz:B0CHZ5WN26": "2026-12-16T20:42:57.169898+00:00",
   "amz:B0H2L6B12M": "2026-12-16T20:42:57.169898+00:00",
   "amz:B0FHVWWLS6": "2026-12-16T20:42:57.169898+00:00",
-  "amz:B0D12L7KG9": "2026-12-16T20:42:57.169898+00:00"
+  "amz:B0D12L7KG9": "2026-12-16T20:42:57.169898+00:00",
+  "amz:B0G7X5KZGL": "2026-12-17T07:11:18.043507+00:00",
+  "amz:B0CP5GHKHH": "2026-12-17T07:11:18.043507+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DNSTW8XR": {
-   "posted": "2026-12-14T07:11:14.871251+00:00",
-   "origin": "api",
-   "asin": "B0DNSTW8XR",
-   "price": 18.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41mF0P4wDhL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 40,
-     "kind": "photo",
-     "text": "🪛 <b>WORKPRO Cassetta Organizzatrice con Maniglia, Doppio Cassetto &amp;</b>\n\n💶 Scende a <b>18,99 €</b> (era <s>26,99 €</s>)\n📉 <b>-30%</b> · risparmi 8,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DNSTW8XR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 14/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B07DP514B7": {
    "posted": "2026-12-14T07:33:53.277894+00:00",
    "origin": "api",
@@ -5847,23 +5832,6 @@
     }
    ]
   },
-  "amz:B0G58R516F": {
-   "posted": "2026-12-16T10:41:26.356768+00:00",
-   "origin": "api",
-   "asin": "B0G58R516F",
-   "price": 85.49,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51VoZS+BbRL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 133,
-     "kind": "photo",
-     "text": "🧴 <b>XSSNVV Maschera LED Viso con Luce Rossa e Infrarossi 850nm NVV10</b>\n\n💶 Ora a <b>85,49 €</b>, prima <s>129,99 €</s>\n📉 <b>-34%</b> · risparmi 44,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0G58R516F?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0F396FZXG": {
    "posted": "2026-12-16T10:41:26.356768+00:00",
    "origin": "api",
@@ -6098,23 +6066,6 @@
      "id": 202,
      "kind": "photo",
      "text": "Sconto pazzesco!\n⚡ <b>Braun Carestyle1 PRO IS1512BL</b>\n\n🏷️ <b>94,99 €</b> anziché <s>170,88 €</s>\n🔻 Sconto <b>44%</b> · 75,89 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0CJ3FK1DP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B00D3I2RNO": {
-   "posted": "2026-12-16T11:42:13.354687+00:00",
-   "origin": "api",
-   "asin": "B00D3I2RNO",
-   "price": 9.8,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21HjREE8beL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 136,
-     "kind": "photo",
-     "text": "Non capita spesso\n🚨 <b>Bionike Shine On - Trattamento Colorante Capelli N.6 Biondo Scuro</b>\n\n💸 <b>A 9,80 €</b> invece di <s>16,90 €</s>\n🔻 Sconto <b>42%</b> · 7,10 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B00D3I2RNO?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -7342,6 +7293,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0G7X5KZGL": {
+   "posted": "2026-12-17T07:11:18.043507+00:00",
+   "origin": "api",
+   "asin": "B0G7X5KZGL",
+   "price": 126.33,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/517GqtMy7cL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 213,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔥 <b>Lefant M330 Plus Robot Aspirapolvere Lavapavimenti Grigio Morbido</b>\n\n💸 Ora a <b>126,33 €</b>, prima <s>419,98 €</s>\n📉 <b>-70%</b> · risparmi 293,65 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0G7X5KZGL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CP5GHKHH": {
+   "posted": "2026-12-17T07:11:18.043507+00:00",
+   "origin": "api",
+   "asin": "B0CP5GHKHH",
+   "price": 119.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41L0VzKk3CL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 78,
+     "kind": "photo",
+     "text": "🪛 <b>3 in 1 Saldatrice a Filo Continuo No Gas 130A, Saldatrice MIG/MMA</b>\n\n💸 Scende a <b>119,00 €</b> (era <s>169,00 €</s>)\n📉 <b>-30%</b> · risparmi 50,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CP5GHKHH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -7352,11 +7337,8 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-16T20:42:57.169898+00:00",
+ "last_price_refresh": "2026-12-17T07:11:18.043507+00:00",
  "kw_recent": [
-  "cric idraulico",
-  "proiettore",
-  "lego",
   "sacchetti spazzatura",
   "detergente viso",
   "costume da bagno",
@@ -7393,7 +7375,10 @@
   "rasoio elettrico",
   "condizionatore portatile",
   "maschera per saldatura",
-  "mesh wifi"
+  "mesh wifi",
+  "avvitatore a batteria",
+  "robot aspirapolvere",
+  "saldatrice a filo continuo"
  ],
  "hub_kw_recent": [
   "powerbank",
