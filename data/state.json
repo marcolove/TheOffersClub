@@ -974,7 +974,16 @@
   "amz:B0GTRY1CBF": "2026-12-18T16:10:24.783542+00:00",
   "amz:B0D7N16F5W": "2026-12-18T17:11:58.965807+00:00",
   "amz:B0GK7M7FN2": "2026-12-18T17:41:23.508246+00:00",
-  "amz:B0C1T2DBQ6": "2026-12-18T17:41:23.508246+00:00"
+  "amz:B0C1T2DBQ6": "2026-12-18T17:41:23.508246+00:00",
+  "amz:B07W8W4M5B": "2026-12-18T18:08:33.626850+00:00",
+  "amz:B0CL17GBK2": "2026-12-18T18:08:33.626850+00:00",
+  "amz:B0CW3KL247": "2026-12-18T18:08:33.626850+00:00",
+  "amz:B0CFMZ6PQG": "2026-12-18T18:08:33.626850+00:00",
+  "amz:B0F62NHMNK": "2026-12-18T18:08:33.626850+00:00",
+  "amz:B0FDL4NCT4": "2026-12-18T18:08:33.626850+00:00",
+  "amz:B0CTH7L29Z": "2026-12-18T18:08:33.626850+00:00",
+  "amz:B0F95PFKY4": "2026-12-18T18:08:33.626850+00:00",
+  "amz:B0H9LLK27D": "2026-12-18T18:08:33.626850+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -1297,23 +1306,6 @@
      "id": 307,
      "kind": "photo",
      "text": "Questo vola via\n🪴 <b>Joseph Joseph Space - Padella antiaderente con manico pieghevole</b>\n\n💶 Ora a <b>73,00 €</b>, prima <s>145,00 €</s>\n🤑 <b>-50%</b>, risparmi 72,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FL7ZZTQ9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B079J3D614": {
-   "posted": "2026-12-15T18:51:51.944238+00:00",
-   "origin": "api",
-   "asin": "B079J3D614",
-   "price": 14.5,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/414GFE0PVOL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 106,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🔥 <b>OKBABY Jelly Sdraietta da Bagno Richiudibile Morbida e Confortevole</b>\n\n💰 <b>14,50 €</b> anziché <s>29,20 €</s>\n🤑 <b>-50%</b>, risparmi 14,70 €\n\n👉 <a href=\"https://www.amazon.it/dp/B079J3D614?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -4344,23 +4336,6 @@
     }
    ]
   },
-  "amz:B077RXM292": {
-   "posted": "2026-12-17T18:12:14.747023+00:00",
-   "origin": "api",
-   "asin": "B077RXM292",
-   "price": 17.44,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41HuGCmxXlL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 161,
-     "kind": "photo",
-     "text": "🔥 <b>RENPHO Bilancia Pesapersone Digitale</b>\n\n🏷️ Ora a <b>17,44 €</b>, prima <s>34,99 €</s>\n📉 <b>-50%</b> · risparmi 17,55 €\n\n👉 <a href=\"https://www.amazon.it/dp/B077RXM292?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0C1Z137KK": {
    "posted": "2026-12-17T18:12:14.747023+00:00",
    "origin": "api",
@@ -6434,6 +6409,159 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B07W8W4M5B": {
+   "posted": "2026-12-18T18:08:33.626850+00:00",
+   "origin": "api",
+   "asin": "B07W8W4M5B",
+   "price": 35.58,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31VzU+AqDVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 177,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n⚡ <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Core Tommy Tipped</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>35,58 €</b> (era <s>79,90 €</s>)\n📉 Risparmi 44,32 € (<b>-55%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B07W8W4M5B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CL17GBK2": {
+   "posted": "2026-12-18T18:08:33.626850+00:00",
+   "origin": "api",
+   "asin": "B0CL17GBK2",
+   "price": 8.85,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41p4A8ubR2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 185,
+     "kind": "photo",
+     "text": "Non capita spesso\n🔥 <b>Revlon Illuminance Tinted Serum</b>\n\n💶 <b>8,85 €</b> <s>16,99 €</s>\n🔻 Sconto <b>48%</b> · 8,14 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0CL17GBK2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CW3KL247": {
+   "posted": "2026-12-18T18:08:33.626850+00:00",
+   "origin": "api",
+   "asin": "B0CW3KL247",
+   "price": 34.93,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41c2LdhC43L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 238,
+     "kind": "photo",
+     "text": "🚨 <b>Lagostina Iceforce, Set Coltelli da Bistecca 11 cm, 6 Pezzi</b>\n\n💸 <b>A 34,93 €</b> invece di <s>59,99 €</s>\n🔻 Sconto <b>42%</b> · 25,06 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CW3KL247?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CFMZ6PQG": {
+   "posted": "2026-12-18T18:08:33.626850+00:00",
+   "origin": "api",
+   "asin": "B0CFMZ6PQG",
+   "price": 35.64,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21NYvjLMcgL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 186,
+     "kind": "photo",
+     "text": "🚨 <b>Lancôme - Fondotinta Teint Idôle Ultra Wear 325C</b>\n\n💰 <b>A 35,64 €</b> invece di <s>55,00 €</s>\n🤑 <b>-35%</b>, risparmi 19,36 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CFMZ6PQG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F62NHMNK": {
+   "posted": "2026-12-18T18:08:33.626850+00:00",
+   "origin": "api",
+   "asin": "B0F62NHMNK",
+   "price": 16.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51TlPc3Xs0L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 163,
+     "kind": "photo",
+     "text": "⌨️ <b>Power Bank 27.000mAh 22.5W PD3.0 QC4.0 Ricarica Rapida Batteria</b>\n\n💶 Ora a <b>16,99 €</b>, prima <s>25,00 €</s>\n📉 <b>-32%</b> · risparmi 8,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F62NHMNK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDL4NCT4": {
+   "posted": "2026-12-18T18:08:33.626850+00:00",
+   "origin": "api",
+   "asin": "B0FDL4NCT4",
+   "price": 62.51,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31GwgfZS8IL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 178,
+     "kind": "photo",
+     "text": "⌚ <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Liquid Cotton con</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>62,51 €</b> (era <s>89,90 €</s>)\n🔻 Sconto <b>30%</b> · 27,39 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0FDL4NCT4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CTH7L29Z": {
+   "posted": "2026-12-18T18:08:33.626850+00:00",
+   "origin": "api",
+   "asin": "B0CTH7L29Z",
+   "price": 27.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31nCgejQlQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 164,
+     "kind": "photo",
+     "text": "🔌 <b>JUOVI Power Bank 20000mAh 45W Caricatore Portatile PD USB C QC USB A</b>\n\n💰 <b>27,99 €</b> <s>39,99 €</s>\n📉 <b>-30%</b> · risparmi 12,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CTH7L29Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F95PFKY4": {
+   "posted": "2026-12-18T18:08:33.626850+00:00",
+   "origin": "api",
+   "asin": "B0F95PFKY4",
+   "price": 86.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21H1ZgNkCgL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 359,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🚨 <b>Videocamera esterna 2K+ Blink (ultimo modello) — videocamera di</b>\n\n💸 <b>A 86,99 €</b> invece di <s>249,99 €</s>\n📉 <b>-65%</b> · risparmi 163,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F95PFKY4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H9LLK27D": {
+   "posted": "2026-12-18T18:08:33.626850+00:00",
+   "origin": "api",
+   "asin": "B0H9LLK27D",
+   "price": 89.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/414db5Z+RgL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 360,
+     "kind": "photo",
+     "text": "🚨 <b>NUASI Telecamera Wi-Fi Esterno Senza Fili 5GHz &amp; 2.4GHz</b>\n\n💸 Ora a <b>89,99 €</b>, prima <s>199,99 €</s>\n🔻 Sconto <b>55%</b> · 110,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H9LLK27D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6446,17 +6574,6 @@
  },
  "last_price_refresh": "2026-12-18T13:41:12.905831+00:00",
  "kw_recent": [
-  "aspirapolvere senza fili",
-  "metro laser",
-  "ugg stivali",
-  "termometro infrarossi bambini",
-  "kit cura barba",
-  "ripetitore wifi",
-  "capsule lavatrice",
-  "multimetro digitale",
-  "vasino",
-  "presa smart",
-  "materasso memory",
   "pistola colla a caldo",
   "baby monitor",
   "alimentatore pc",
@@ -6485,13 +6602,20 @@
   "borsa fasciatoio zaino",
   "michael kors borsa",
   "guess borsa",
-  "padella antiaderente"
+  "padella antiaderente",
+  "bosch professional trapano",
+  "fondotinta",
+  "chromecast",
+  "set coltelli cucina",
+  "ralph lauren polo",
+  "aspiratore nasale elettrico",
+  "stazione saldante",
+  "powerbank",
+  "lampada notturna bambini",
+  "metabo avvitatore",
+  "passeggino leggero"
  ],
  "hub_kw_recent": [
-  "rasoio elettrico",
-  "alimentatore pc",
-  "birkenstock",
-  "bicicletta senza pedali",
   "seghetto alternativo",
   "aerosol bambini",
   "borsa a tracolla donna",
@@ -6527,6 +6651,10 @@
   "caricatore usb c gan",
   "sterilizzatore biberon",
   "salviette umidificate bambini",
-  "kit trucco"
+  "kit trucco",
+  "spazzolino elettrico bambini",
+  "capsule lavatrice",
+  "fotocamera mirrorless",
+  "videocamera sorveglianza wifi"
  ]
 }
