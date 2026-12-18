@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B000VZC9PI",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B000VZC9PI",
+  "niche": "utensili",
+  "title": "Ingersoll Rand 3107G Air Die Grinder Edge Series - 1/4\", resistente, impugnatura dritta, ergonomica, costruzione cuscinetto a sfera, strumento leggero, nero",
+  "url": "https://www.amazon.it/dp/B000VZC9PI?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31PqMobcTrL._SL500_.jpg",
+  "price": 45.31,
+  "old_price": 67.04,
+  "discount": 32,
+  "note": "",
+  "brand": "Ingersoll-Rand",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B000VZC9PI?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "18/12",
+  "seen": "2026-12-18T07:44:51.832884+00:00"
+ },
+ {
   "key": "amz:B0FDL41LM5",
   "source": "amazon",
   "origin": "api",
@@ -1719,15 +1738,16 @@
   "title": "3 in 1 Saldatrice a Filo Continuo No Gas 130A, Saldatrice MIG/MMA | Kit pronto all'uso con casco autoscurante, filo animato No Gas 1,0 mm, display LED digitale e inverter IGBT",
   "url": "https://www.amazon.it/dp/B0CP5GHKHH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41L0VzKk3CL._SL500_.jpg",
-  "price": 119.0,
-  "old_price": 169.0,
-  "discount": 30,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "VECTOR WELDING",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CP5GHKHH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "17/12",
-  "seen": "2026-12-17T07:11:18.043507+00:00"
+  "seen": "2026-12-17T07:11:18.043507+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0G7X5KZGL",
@@ -1738,15 +1758,16 @@
   "title": "Lefant M330 Plus Robot Aspirapolvere Lavapavimenti Grigio Morbido | Aspirazione 5000Pa, Peli Animali, Mop Magnetico, Rilevamento Tappeti, 3 Mappe, Aspirapolvere Robot per Casa",
   "url": "https://www.amazon.it/dp/B0G7X5KZGL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/517GqtMy7cL._SL500_.jpg",
-  "price": 126.33,
-  "old_price": 419.98,
-  "discount": 70,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Lefant",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0G7X5KZGL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "17/12",
-  "seen": "2026-12-17T07:11:18.043507+00:00"
+  "seen": "2026-12-17T07:11:18.043507+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0D12L7KG9",

@@ -896,78 +896,11 @@
   "amz:B0H86W2KX8": "2026-12-17T20:45:02.369105+00:00",
   "amz:B08HLDR8KX": "2026-12-17T20:45:02.369105+00:00",
   "amz:B0D5DJFDBQ": "2026-12-18T07:10:36.937691+00:00",
-  "amz:B0FDL41LM5": "2026-12-18T07:10:36.937691+00:00"
+  "amz:B0FDL41LM5": "2026-12-18T07:10:36.937691+00:00",
+  "amz:B000VZC9PI": "2026-12-18T07:44:51.832884+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0FJ9XG43W": {
-   "posted": "2026-12-15T07:11:04.763812+00:00",
-   "origin": "api",
-   "asin": "B0FJ9XG43W",
-   "price": 11.45,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41shs8uLPuL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 169,
-     "kind": "photo",
-     "text": "🔥 <b>Bialetti Tazza da Viaggio Termica Stranger Things</b>\n\n🏷️ Ora a <b>11,45 €</b>, prima <s>24,90 €</s>\n🤑 <b>-54%</b>, risparmi 13,45 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FJ9XG43W?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B01KLXFBFE": {
-   "posted": "2026-12-15T07:11:04.763812+00:00",
-   "origin": "api",
-   "asin": "B01KLXFBFE",
-   "price": 47.74,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/517bTyEBVkL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 99,
-     "kind": "photo",
-     "text": "💆 <b>Remington Piastra Capelli PROluxe, OPTIheat, S9100</b>\n\n🏷️ Ora a <b>47,74 €</b>, prima <s>99,00 €</s>\n📉 <b>-52%</b> · risparmi 51,26 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B01KLXFBFE?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0DDC7FJZC": {
-   "posted": "2026-12-15T07:11:04.763812+00:00",
-   "origin": "api",
-   "asin": "B0DDC7FJZC",
-   "price": 36.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51vOwdk01XL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 56,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n⚙️ <b>Sehawei Compressore Aria Portatile Auto per Auto,Bici,Moto,Pallone</b>\n\n💸 Ora a <b>36,99 €</b>, prima <s>59,99 €</s>\n📉 <b>-38%</b> · risparmi 23,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DDC7FJZC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0BTHVZVD5": {
-   "posted": "2026-12-15T07:33:59.419684+00:00",
-   "origin": "api",
-   "asin": "B0BTHVZVD5",
-   "price": 23.24,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41mYWEsaY-L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 102,
-     "kind": "photo",
-     "text": "💣 <b>Chicco Bambini e ragazzi Stivali con Zip Laterale Stivaletti Caldi</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 23,24 €</b> invece di <s>39,99 €</s>\n📉 Risparmi 16,75 € (<b>-42%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BTHVZVD5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0C3CHLNBY": {
    "posted": "2026-12-15T07:51:50.239890+00:00",
    "origin": "api",
@@ -6628,6 +6561,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B000VZC9PI": {
+   "posted": "2026-12-18T07:44:51.832884+00:00",
+   "origin": "api",
+   "asin": "B000VZC9PI",
+   "price": 45.31,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31PqMobcTrL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 82,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🔩 <b>Ingersoll Rand 3107G Air Die Grinder Edge Series</b>\n\n💸 Ora a <b>45,31 €</b>, prima <s>67,04 €</s>\n📉 Risparmi 21,73 € (<b>-32%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B000VZC9PI?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6640,7 +6590,6 @@
  },
  "last_price_refresh": "2026-12-18T07:10:36.937691+00:00",
  "kw_recent": [
-  "multicooker",
   "caricabatterie auto",
   "proteine whey",
   "cuscino allattamento",
@@ -6679,12 +6628,10 @@
   "aspiratore nasale elettrico",
   "pile alcaline",
   "capsule lavastoviglie",
-  "pulitore a vapore"
+  "pulitore a vapore",
+  "smerigliatrice angolare"
  ],
  "hub_kw_recent": [
-  "idropulitrice",
-  "profumo uomo",
-  "macchina caffè automatica",
   "zaino scuola bambini",
   "biberon anticolica",
   "aspiratore nasale elettrico",
@@ -6721,6 +6668,9 @@
   "filtri caraffa",
   "sterilizzatore biberon",
   "mesh wifi",
-  "the north face giacca"
+  "the north face giacca",
+  "pistola colla a caldo",
+  "milwaukee avvitatore",
+  "makita avvitatore"
  ]
 }
