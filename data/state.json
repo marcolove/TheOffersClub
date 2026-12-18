@@ -900,27 +900,14 @@
   "amz:B000VZC9PI": "2026-12-18T07:44:51.832884+00:00",
   "amz:B0DQWLT6HY": "2026-12-18T08:08:34.249079+00:00",
   "amz:B0CHS6CFH9": "2026-12-18T08:08:34.249079+00:00",
-  "amz:B01MU2LWLV": "2026-12-18T08:08:34.249079+00:00"
+  "amz:B01MU2LWLV": "2026-12-18T08:08:34.249079+00:00",
+  "amz:B0GK1SSJ4J": "2026-12-18T08:44:40.358796+00:00",
+  "amz:B08BLQZBJ7": "2026-12-18T08:44:40.358796+00:00",
+  "amz:B0GD75FQ94": "2026-12-18T08:44:40.358796+00:00",
+  "amz:B0HPSNYMLW": "2026-12-18T08:44:40.358796+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B07FXQ5NZ7": {
-   "posted": "2026-12-15T08:34:27.425613+00:00",
-   "origin": "api",
-   "asin": "B07FXQ5NZ7",
-   "price": 61.66,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31furXUD-AL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 103,
-     "kind": "photo",
-     "text": "Non capita spesso\n😱 <b>Levi's 502 Taper, Jeans Uomo, Rock Cod, 33W / 32L</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>61,66 €</b>, prima <s>110,00 €</s>\n📉 <b>-44%</b> · risparmi 48,34 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07FXQ5NZ7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0GSZZG7GS": {
    "posted": "2026-12-15T09:08:25.117793+00:00",
    "origin": "api",
@@ -3981,23 +3968,6 @@
     }
    ]
   },
-  "amz:B0DT1KVGQ7": {
-   "posted": "2026-12-16T12:45:40.867769+00:00",
-   "origin": "api",
-   "asin": "B0DT1KVGQ7",
-   "price": 16.76,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41HpbtZKX1L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 137,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🧣 <b>Calvin Klein Uomo T-Shirt Maniche Corte Badge Jersey Classic Tee in</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>16,76 €</b> anziché <s>34,90 €</s>\n📉 <b>-52%</b> · risparmi 18,14 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DT1KVGQ7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HGGDHMTQ": {
    "posted": "2026-12-16T12:45:40.867769+00:00",
    "origin": "api",
@@ -6564,6 +6534,74 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0GK1SSJ4J": {
+   "posted": "2026-12-18T08:44:40.358796+00:00",
+   "origin": "api",
+   "asin": "B0GK1SSJ4J",
+   "price": 179.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41y4cIIIdVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 172,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🪒 <b>Philips Serie 9900 - Epilatore elettrico corpo All-in-One con</b>\n\n💶 Ora a <b>179,99 €</b>, prima <s>379,99 €</s>\n🤑 <b>-53%</b>, risparmi 200,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GK1SSJ4J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08BLQZBJ7": {
+   "posted": "2026-12-18T08:44:40.358796+00:00",
+   "origin": "api",
+   "asin": "B08BLQZBJ7",
+   "price": 19.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/4157ICVC0TL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 163,
+     "kind": "photo",
+     "text": "🔥 <b>DANISH ENDURANCE Cappello Lana Merino, Berretto Beanie, Grigio</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 19,95 €</b> invece di <s>38,95 €</s>\n🔻 Sconto <b>49%</b> · 19,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08BLQZBJ7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GD75FQ94": {
+   "posted": "2026-12-18T08:44:40.358796+00:00",
+   "origin": "api",
+   "asin": "B0GD75FQ94",
+   "price": 24.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/413mfqApAgL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 226,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n⚡ <b>LEHMANN Stiratore Verticale, 1600W, 25 g/min di Vapore</b>\n\n🏷️ <b>A 24,99 €</b> invece di <s>39,99 €</s>\n🤑 <b>-38%</b>, risparmi 15,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GD75FQ94?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HPSNYMLW": {
+   "posted": "2026-12-18T08:44:40.358796+00:00",
+   "origin": "api",
+   "asin": "B0HPSNYMLW",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41UCnswCTvL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 350,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💣 <b>Rasoio Elettrico Donna 2‑in‑1 per Parti Intime</b>\n\n💶 Scende a <b>39,99 €</b> (era <s>129,99 €</s>)\n🔻 Sconto <b>69%</b> · 90,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HPSNYMLW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6576,11 +6614,6 @@
  },
  "last_price_refresh": "2026-12-18T07:10:36.937691+00:00",
  "kw_recent": [
-  "calvin klein t-shirt",
-  "detersivo lavatrice",
-  "aspirapolvere auto",
-  "passeggino leggero",
-  "macchina caffè automatica",
   "bosch professional avvitatore",
   "fasciatoio",
   "columbia giacca",
@@ -6615,10 +6648,14 @@
   "smerigliatrice angolare",
   "forno microonde",
   "tagliacapelli",
-  "pistola termica"
+  "pistola termica",
+  "epilatore",
+  "macchina sottovuoto",
+  "cappello new era",
+  "fornetto elettrico",
+  "stiratore verticale"
  ],
  "hub_kw_recent": [
-  "zaino scuola bambini",
   "biberon anticolica",
   "aspiratore nasale elettrico",
   "spazzolino elettrico",
@@ -6657,6 +6694,7 @@
   "the north face giacca",
   "pistola colla a caldo",
   "milwaukee avvitatore",
-  "makita avvitatore"
+  "makita avvitatore",
+  "rasoio elettrico"
  ]
 }
