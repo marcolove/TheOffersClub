@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0BQCTF5BW": "2026-12-08T16:57:20.973550+00:00",
   "amz:B0F22BB4BV": "2026-12-08T18:10:20.687272+00:00",
   "amz:B09GVHN99N": "2026-12-08T18:26:04.069616+00:00",
   "amz:B07JW44MJG": "2026-12-12T07:07:50.701585+00:00",
@@ -972,78 +971,11 @@
   "amz:B0DB8NBXQB": "2026-12-18T15:10:39.345677+00:00",
   "amz:B0F24GKG9N": "2026-12-18T15:10:39.345677+00:00",
   "amz:B092SD95HJ": "2026-12-18T15:42:26.955567+00:00",
-  "amz:B0GTRY1CBF": "2026-12-18T16:10:24.783542+00:00"
+  "amz:B0GTRY1CBF": "2026-12-18T16:10:24.783542+00:00",
+  "amz:B0D7N16F5W": "2026-12-18T17:11:58.965807+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0GXGQG4SJ": {
-   "posted": "2026-12-15T16:54:08.889912+00:00",
-   "origin": "api",
-   "asin": "B0GXGQG4SJ",
-   "price": 11.3,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31a57gPgaDL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 102,
-     "kind": "photo",
-     "text": "⭐ <b>Cranio Creations - Minikin City</b>\n\n💸 Ora a <b>11,30 €</b>, prima <s>21,99 €</s>\n🤑 <b>-49%</b>, risparmi 10,69 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GXGQG4SJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0100055LI": {
-   "posted": "2026-12-15T16:54:08.889912+00:00",
-   "origin": "api",
-   "asin": "B0100055LI",
-   "price": 78.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31yHS9pjALL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 104,
-     "kind": "photo",
-     "text": "🎧 <b>Logitech Z533 Sistema di Altoparlanti Multimediali 2.1 con Subwoofer</b>\n\n💰 Scende a <b>78,90 €</b> (era <s>145,00 €</s>)\n🔻 Sconto <b>46%</b> · 66,10 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0100055LI?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FDGGCPPZ": {
-   "posted": "2026-12-15T16:54:08.889912+00:00",
-   "origin": "api",
-   "asin": "B0FDGGCPPZ",
-   "price": 34.05,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31O+alMOG-L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 303,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🚨 <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Chest Insert Regular</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>34,05 €</b>, prima <s>89,90 €</s>\n📉 <b>-62%</b> · risparmi 55,85 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDGGCPPZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HGMX5SS8": {
-   "posted": "2026-12-15T17:11:00.877833+00:00",
-   "origin": "api",
-   "asin": "B0HGMX5SS8",
-   "price": 24.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/317zuQhuHaL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 183,
-     "kind": "photo",
-     "text": "🍽️ <b>Lagostina Resistance, Padella Antiaderente e Resistente 28 cm</b>\n\n🏷️ Scende a <b>24,90 €</b> (era <s>36,90 €</s>)\n🔻 Sconto <b>33%</b> · 12,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HGMX5SS8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0B722CTNL": {
    "posted": "2026-12-15T17:33:34.918319+00:00",
    "origin": "api",
@@ -2727,23 +2659,6 @@
     }
    ]
   },
-  "amz:B0DWXLCVLK": {
-   "posted": "2026-12-16T12:09:28.903015+00:00",
-   "origin": "api",
-   "asin": "B0DWXLCVLK",
-   "price": 92.2,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/61ePNdNiYQL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 124,
-     "kind": "photo",
-     "text": "⚡ <b>Elden Ring Nightreign Collector's Ed. PS5</b>\n\n💸 <b>92,20 €</b> anziché <s>199,99 €</s>\n📉 <b>-54%</b> · risparmi 107,79 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DWXLCVLK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B01518MOZE": {
    "posted": "2026-12-16T12:09:28.903015+00:00",
    "origin": "api",
@@ -3692,23 +3607,6 @@
      "id": 134,
      "kind": "photo",
      "text": "⌨️ <b>Logitech Supporto TV per sistema di videoconferenza MeetUpTV</b>\n\n💰 <b>19,90 €</b> <s>98,72 €</s>\n📉 <b>-80%</b> · risparmi 78,82 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B071ZFMC9Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0D683BQR2": {
-   "posted": "2026-12-16T20:42:57.169898+00:00",
-   "origin": "api",
-   "asin": "B0D683BQR2",
-   "price": 7.46,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31JCZRJotVL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 149,
-     "kind": "photo",
-     "text": "💆 <b>adidas Vibes Happy Feels Eau de Parfum, per Tutti</b>\n\n💶 <b>7,46 €</b> anziché <s>14,99 €</s>\n📉 Risparmi 7,53 € (<b>-50%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D683BQR2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -4814,23 +4712,6 @@
      "id": 146,
      "kind": "photo",
      "text": "🚨 <b>Logitech G G321 LIGHTSPEED, cuffia con microfono gaming wireless</b>\n\n💰 <b>36,99 €</b> <s>69,99 €</s>\n📉 Risparmi 33,00 € (<b>-47%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FL7NNGRG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0771NNH66": {
-   "posted": "2026-12-17T19:09:16.959311+00:00",
-   "origin": "api",
-   "asin": "B0771NNH66",
-   "price": 92.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21pCHjSvqTL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 158,
-     "kind": "photo",
-     "text": "Ribasso forte!\n⚡ <b>Eastpak Tranverz L Valigia 121L Grande Morbida con Ruote Bagaglio da</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>92,00 €</b> anziché <s>163,15 €</s>\n📉 Risparmi 71,15 € (<b>-44%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0771NNH66?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -6517,6 +6398,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0D7N16F5W": {
+   "posted": "2026-12-18T17:11:58.965807+00:00",
+   "origin": "api",
+   "asin": "B0D7N16F5W",
+   "price": 171.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41oFt4HKg7L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 175,
+     "kind": "photo",
+     "text": "🔥 <b>Michael Kors LG SHOULDER Borsa a spalla</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>171,99 €</b> anziché <s>275,00 €</s>\n🔻 Sconto <b>37%</b> · 103,01 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D7N16F5W?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6529,7 +6427,6 @@
  },
  "last_price_refresh": "2026-12-18T13:41:12.905831+00:00",
  "kw_recent": [
-  "tastiera meccanica",
   "kerastase",
   "chiave a impulsi",
   "aspirapolvere senza fili",
@@ -6568,7 +6465,8 @@
   "sterilizzatore biberon",
   "pistola per verniciare",
   "chiave dinamometrica",
-  "borsa fasciatoio zaino"
+  "borsa fasciatoio zaino",
+  "michael kors borsa"
  ],
  "hub_kw_recent": [
   "rasoio elettrico",
