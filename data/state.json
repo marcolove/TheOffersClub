@@ -966,78 +966,15 @@
   "amz:B07VV65NY6": "2026-12-18T13:41:12.905831+00:00",
   "amz:B0F5QM3HSK": "2026-12-18T13:41:12.905831+00:00",
   "amz:B0HRKZ126V": "2026-12-18T14:08:17.954867+00:00",
-  "amz:B08P9TJ96L": "2026-12-18T14:42:48.510357+00:00"
+  "amz:B08P9TJ96L": "2026-12-18T14:42:48.510357+00:00",
+  "amz:B0H94LV5WL": "2026-12-18T15:10:39.345677+00:00",
+  "amz:B09V92J8TF": "2026-12-18T15:10:39.345677+00:00",
+  "amz:B0CNCGL7Q7": "2026-12-18T15:10:39.345677+00:00",
+  "amz:B0DB8NBXQB": "2026-12-18T15:10:39.345677+00:00",
+  "amz:B0F24GKG9N": "2026-12-18T15:10:39.345677+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HR56FV79": {
-   "posted": "2026-12-15T14:52:29.084600+00:00",
-   "origin": "api",
-   "asin": "B0HR56FV79",
-   "price": 27.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51mBe+i3ZFL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 102,
-     "kind": "photo",
-     "text": "Non capita spesso\n🖱️ <b>Cuffie Bluetooth Sport, 75 Ore Auricolari Bluetooth 5.4</b>\n\n💰 <b>27,99 €</b> <s>89,99 €</s>\n🔻 Sconto <b>69%</b> · 62,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HR56FV79?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B09RP4ZR72": {
-   "posted": "2026-12-15T14:52:29.084600+00:00",
-   "origin": "api",
-   "asin": "B09RP4ZR72",
-   "price": 80.43,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41o0pbzdzFL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 63,
-     "kind": "photo",
-     "text": "Non capita spesso\n🔧 <b>Wiltec Saldatrice inverter iGBT per saldatura MIG/MMA con filo pieno</b>\n\n💶 Ora a <b>80,43 €</b>, prima <s>145,99 €</s>\n🔻 Sconto <b>45%</b> · 65,56 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B09RP4ZR72?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B084N4PS9L": {
-   "posted": "2026-12-15T14:52:29.084600+00:00",
-   "origin": "api",
-   "asin": "B084N4PS9L",
-   "price": 116.02,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31dDUFz8PkL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 114,
-     "kind": "photo",
-     "text": "👟 <b>Schott NYC 2190MAX, Piumino con cappuccio extra lungo Unisex</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>116,02 €</b> <s>174,99 €</s>\n🔻 Sconto <b>34%</b> · 58,97 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B084N4PS9L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0DJPS8JXZ": {
-   "posted": "2026-12-15T14:52:29.084600+00:00",
-   "origin": "api",
-   "asin": "B0DJPS8JXZ",
-   "price": 31.23,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51-Mbr0fm9L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 101,
-     "kind": "photo",
-     "text": "Segnalazione del giorno\n🩺 <b>Pampers Progressi Mutandino XL, Taglia 6 (15+ kg)</b>\n\n💶 <b>A 31,23 €</b> invece di <s>44,61 €</s>\n🔻 Sconto <b>30%</b> · 13,38 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DJPS8JXZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DQWC5399": {
    "posted": "2026-12-15T15:55:06.553408+00:00",
    "origin": "api",
@@ -6545,6 +6482,91 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0H94LV5WL": {
+   "posted": "2026-12-18T15:10:39.345677+00:00",
+   "origin": "api",
+   "asin": "B0H94LV5WL",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41VbsyAecAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 184,
+     "kind": "photo",
+     "text": "✨ <b>Asciugacapelli Professionale Ionico con Diffusore e Beccuccio</b>\n\n💶 <b>59,99 €</b> <s>159,99 €</s>\n📉 <b>-63%</b> · risparmi 100,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0H94LV5WL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09V92J8TF": {
+   "posted": "2026-12-18T15:10:39.345677+00:00",
+   "origin": "api",
+   "asin": "B09V92J8TF",
+   "price": 74.85,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31tvbLtg-cL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 174,
+     "kind": "photo",
+     "text": "Ribasso forte!\n😱 <b>Camper Drift K201161, Scarpe da Ginnastica Donna, Multicolore 027</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 74,85 €</b> invece di <s>135,00 €</s>\n🤑 <b>-45%</b>, risparmi 60,15 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09V92J8TF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CNCGL7Q7": {
+   "posted": "2026-12-18T15:10:39.345677+00:00",
+   "origin": "api",
+   "asin": "B0CNCGL7Q7",
+   "price": 12.34,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41LQaIImgKL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 162,
+     "kind": "photo",
+     "text": "🤑 <b>eSUN Filamento PLA 1,75 mm</b>\n\n💸 Ora a <b>12,34 €</b>, prima <s>21,99 €</s>\n📉 <b>-44%</b> · risparmi 9,65 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CNCGL7Q7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DB8NBXQB": {
+   "posted": "2026-12-18T15:10:39.345677+00:00",
+   "origin": "api",
+   "asin": "B0DB8NBXQB",
+   "price": 44.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31f063xhoyL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 236,
+     "kind": "photo",
+     "text": "🔥 <b>Conair GS59XE Stiratore verticale Turbo, steamer verticale</b>\n\n💰 <b>44,99 €</b> <s>69,90 €</s>\n🔻 Sconto <b>36%</b> · 24,91 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DB8NBXQB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F24GKG9N": {
+   "posted": "2026-12-18T15:10:39.345677+00:00",
+   "origin": "api",
+   "asin": "B0F24GKG9N",
+   "price": 9.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41x9ZfmhyeL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 358,
+     "kind": "photo",
+     "text": "😱 <b>ORGBRO X8 Carta per Trasferimento Tatuaggi, Carta Temporanei 4 Strati</b>\n\n💰 Ora a <b>9,49 €</b>, prima <s>25,99 €</s>\n📉 <b>-63%</b> · risparmi 16,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F24GKG9N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6557,12 +6579,6 @@
  },
  "last_price_refresh": "2026-12-18T13:41:12.905831+00:00",
  "kw_recent": [
-  "smartphone",
-  "sedia gaming",
-  "crema solare viso spf 50",
-  "felpa nike",
-  "seggiolone pappa",
-  "compressore portatile",
   "sacchetti spazzatura",
   "chromecast",
   "olio per capelli",
@@ -6596,12 +6612,15 @@
   "rasoio elettrico",
   "robot cucina neonato",
   "vaschetta bagnetto",
-  "trio passeggino"
+  "trio passeggino",
+  "asciugacapelli",
+  "stampante 3d",
+  "brillantante lavastoviglie",
+  "new balance 574",
+  "macchina caffè espresso",
+  "stiratore verticale"
  ],
  "hub_kw_recent": [
-  "pistola colla a caldo",
-  "milwaukee avvitatore",
-  "makita avvitatore",
   "rasoio elettrico",
   "alimentatore pc",
   "birkenstock",
@@ -6638,6 +6657,9 @@
   "pile alcaline",
   "profumo donna",
   "smerigliatrice angolare",
-  "caricatore usb c gan"
+  "caricatore usb c gan",
+  "sterilizzatore biberon",
+  "salviette umidificate bambini",
+  "kit trucco"
  ]
 }
