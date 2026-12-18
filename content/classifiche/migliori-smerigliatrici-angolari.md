@@ -1,6 +1,6 @@
 ---
 titolo: Le migliori smerigliatrici angolari
-descrizione: Smerigliatrici angolari a filo e a batteria: diametro del disco, potenza, sicurezza e le offerte attive di oggi.
+descrizione: Smerigliatrici angolari (flessibili) a filo e a batteria: diametro, potenza, sicurezza e vibrazioni. Come scegliere e offerte attive di oggi.
 canale: utensili
 auto: si
 amazon: smerigliatrice angolare 125
@@ -11,24 +11,52 @@ escludi: dischi, disco, spazzola, cuffia, solo corpo, senza batteria
 ---
 # Le migliori smerigliatrici angolari
 
-La smerigliatrice angolare, chiamata anche flessibile, taglia e leviga metallo, piastrelle e pietra. È uno degli utensili più utili in officina e nel fai da te, ma anche uno dei più pericolosi: la scelta giusta include la sicurezza.
+La smerigliatrice angolare, che molti chiamano flessibile, taglia e leviga metallo, piastrelle e pietra, e con i dischi giusti sgrossa, pulisce e lucida. È uno degli utensili più utili dell'officina di casa e allo stesso tempo uno dei più rischiosi se usato male. La scelta migliore parte quindi da un criterio che con altri utensili conta meno: la sicurezza.
 
-## Cosa guardare prima di comprare
+## A filo o a batteria
 
-- **Diametro del disco**: 115 o 125 mm è la misura più versatile per l'uso domestico; i dischi da 230 mm servono per tagli profondi e lavori pesanti.
-- **Potenza**: per la misura da 125 mm, tra 800 e 1.200 W è adeguata alla maggior parte dei lavori.
-- **A filo o a batteria**: quella a filo non ha limiti di autonomia; quella a batteria è comoda dove non c'è corrente, ma serve una batteria capiente.
-- **Sicurezza**: avviamento progressivo, protezione contro il riavvio accidentale e frizione antiblocco riducono i rischi.
-- **Regolazione della velocità**: utile per levigare e lucidare.
-- **Impugnatura e vibrazioni**: un'impugnatura laterale antivibrazione stanca meno.
-- **Cuffia di protezione regolabile senza attrezzi**.
+- **A filo**: potenza costante e nessun limite di autonomia. Ideale per lavori lunghi o impegnativi.
+- **A batteria**: comoda dove non c'è corrente e libera da cavi, ma l'autonomia dipende dalla batteria e il prezzo può salire in fretta. Se scegli questa strada, controlla che sia inclusa la batteria e che sia compatibile con altri utensili dello stesso marchio.
 
-## Errori comuni
+## Il diametro del disco
 
-- Usarla senza cuffia di protezione, occhiali e guanti.
-- Montare dischi non adatti al materiale o alla velocità dell'utensile.
-- Comprare la versione "solo corpo" senza avere già batterie compatibili.
+Il 115 e il 125 mm sono le misure più comuni e versatili per il bricolage: leggere, maneggevoli e adatte alla maggior parte dei lavori. I dischi da 230 mm servono per tagli profondi e lavori da cantiere, ma pesano molto e richiedono esperienza.
 
-## Come funziona questa classifica
+## Quanta potenza serve
 
-I prodotti vengono scelti e aggiornati in automatico tra le smerigliatrici disponibili su Amazon, in base alla valutazione media, al numero di recensioni, alle vendite e alla fascia di prezzo. Dischi e accessori sono esclusi. Le offerte attive compaiono solo quando c'è uno sconto reale.
+Per un 125 mm una potenza tra 800 e 1.200 W è adeguata alla maggior parte dei lavori. Più potenza non vuol dire per forza più qualità: conta anche la frizione, la regolarità del motore e la gestione del carico.
+
+## Le funzioni di sicurezza da cercare
+
+1. **Avviamento progressivo**: evita lo strappo alla partenza.
+2. **Protezione contro il riavvio accidentale**: se manca corrente, non riparte da sola.
+3. **Frizione antiblocco**: riduce il rischio quando il disco si inceppa.
+4. **Cuffia regolabile senza attrezzi**: permette di orientare la protezione in base al lavoro.
+
+Sono funzioni che nei modelli economici a volte mancano. Se usi l'utensile di rado, sono proprio quelle che puoi trascurare meno.
+
+## Comfort e controllo
+
+Un'impugnatura laterale antivibrazione stanca meno, mentre la regolazione della velocità è utile per levigare e lucidare, dove una velocità troppo alta rovina il materiale. Anche il peso conta: dopo mezz'ora di lavoro, qualche etto in meno si fa sentire.
+
+## Usala bene
+
+Indossa sempre occhiali, guanti e protezioni per l'udito, tieni la cuffia al suo posto e usa dischi adatti al materiale e alla velocità massima dell'utensile. Un disco sbagliato o consumato è la causa più frequente degli incidenti.
+
+## Domande frequenti
+
+### Smerigliatrice e flessibile sono la stessa cosa?
+Sì, sono due nomi dello stesso utensile.
+
+### Meglio da 115 o da 125 mm?
+Per l'uso domestico sono equivalenti. Il 125 mm offre più profondità di taglio, il 115 è più maneggevole.
+
+### Serve la protezione anche per lavori brevi?
+Sempre: occhiali e guanti non si tolgono nemmeno per un taglio veloce.
+
+### Posso tagliare le piastrelle?
+Sì, con il disco diamantato adatto. Ricorda che dischi e accessori si comprano a parte.
+
+## Come abbiamo scelto
+
+Per la classifica cerchiamo su Amazon.it smerigliatrici angolari complete, senza dischi, spazzole, cuffie o versioni solo corpo senza batteria. Per altri lavori di casa vedi anche le [livelle laser](/classifiche/migliori-livelle-laser/). Il metodo generale è in [come selezioniamo le offerte](/come-funziona/).
