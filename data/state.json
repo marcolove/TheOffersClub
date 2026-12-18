@@ -951,7 +951,14 @@
   "amz:B0BZVYMQ5J": "2026-12-18T12:43:07.402613+00:00",
   "amz:B0CQ2MBCWZ": "2026-12-18T12:43:07.402613+00:00",
   "amz:B0FV8W6KNB": "2026-12-18T12:43:07.402613+00:00",
-  "amz:B0GHR9NGT7": "2026-12-18T12:43:07.402613+00:00"
+  "amz:B0GHR9NGT7": "2026-12-18T12:43:07.402613+00:00",
+  "amz:B0F3JCTTY3": "2026-12-18T12:46:12.596555+00:00",
+  "amz:B0BBGJFX7B": "2026-12-18T12:46:12.596555+00:00",
+  "amz:B0BN3DXT5F": "2026-12-18T12:46:12.596555+00:00",
+  "amz:B0H4STRJ2P": "2026-12-18T12:46:12.596555+00:00",
+  "amz:B0GVYRT14L": "2026-12-18T12:46:12.596555+00:00",
+  "amz:B0GBKXHZTR": "2026-12-18T12:46:12.596555+00:00",
+  "amz:B0F449GH3M": "2026-12-18T12:46:12.596555+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6598,6 +6605,125 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0F3JCTTY3": {
+   "posted": "2026-12-18T12:46:12.596555+00:00",
+   "origin": "api",
+   "asin": "B0F3JCTTY3",
+   "price": 299.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41JFhZGVO7L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 233,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🧽 <b>Tineco PURE ONE S70 Aspirapolvere Senza Fili 3DSense</b>\n\n💰 Ora a <b>299,99 €</b>, prima <s>499,00 €</s>\n📉 Risparmi 199,01 € (<b>-40%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F3JCTTY3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BBGJFX7B": {
+   "posted": "2026-12-18T12:46:12.596555+00:00",
+   "origin": "api",
+   "asin": "B0BBGJFX7B",
+   "price": 24.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/2116Xt1UipL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 89,
+     "kind": "photo",
+     "text": "Non capita spesso\n💣 <b>HOTO Pistola Colla a Caldo Senza Fili Mini,10 Stick di Colla</b>\n\n💸 Ora a <b>24,99 €</b>, prima <s>39,99 €</s>\n📉 <b>-38%</b> · risparmi 15,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BBGJFX7B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BN3DXT5F": {
+   "posted": "2026-12-18T12:46:12.596555+00:00",
+   "origin": "api",
+   "asin": "B0BN3DXT5F",
+   "price": 18.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31AYW+TNU9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 90,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🔧 <b>Greenworks Pistola Colla a Caldo Senza Fili 24V Riscaldamento Rapido</b>\n\n💰 Scende a <b>18,99 €</b> (era <s>29,99 €</s>)\n🔻 Sconto <b>37%</b> · 11,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0BN3DXT5F?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H4STRJ2P": {
+   "posted": "2026-12-18T12:46:12.596555+00:00",
+   "origin": "api",
+   "asin": "B0H4STRJ2P",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31vhbSZ82TL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 173,
+     "kind": "photo",
+     "text": "⚡ <b>Stivali Barefoot da Neve Invernali Uomo Donna, Nero, 42 EU</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>39,99 €</b> anziché <s>61,99 €</s>\n🔻 Sconto <b>35%</b> · 22,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H4STRJ2P?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GVYRT14L": {
+   "posted": "2026-12-18T12:46:12.596555+00:00",
+   "origin": "api",
+   "asin": "B0GVYRT14L",
+   "price": 17.09,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51gTr0GT9GL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 180,
+     "kind": "photo",
+     "text": "Occhio a questo 👀\n💅 <b>THEMANCODE Kit Barba Uomo al Sandalo, Set Cura Barba 6 Pezzi</b>\n\n🏷️ Ora a <b>17,09 €</b>, prima <s>24,99 €</s>\n🤑 <b>-32%</b>, risparmi 7,90 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GVYRT14L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GBKXHZTR": {
+   "posted": "2026-12-18T12:46:12.596555+00:00",
+   "origin": "api",
+   "asin": "B0GBKXHZTR",
+   "price": 68.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51wPOnnOD7L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 234,
+     "kind": "photo",
+     "text": "Segnalazione del giorno\n🍽️ <b>Novilla Materasso Singolo in Gel Memory Foam 80x190, Altezza 20 cm</b>\n\n💸 Scende a <b>68,99 €</b> (era <s>99,99 €</s>)\n📉 <b>-31%</b> · risparmi 31,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GBKXHZTR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F449GH3M": {
+   "posted": "2026-12-18T12:46:12.596555+00:00",
+   "origin": "api",
+   "asin": "B0F449GH3M",
+   "price": 18.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41b2sJRRwML._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 160,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🎧 <b>Alimentatore 65W 19,5V 3,33A per laptop HP</b>\n\n💶 <b>18,99 €</b> <s>26,99 €</s>\n🤑 <b>-30%</b>, risparmi 8,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F449GH3M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6610,20 +6736,6 @@
  },
  "last_price_refresh": "2026-12-18T07:10:36.937691+00:00",
  "kw_recent": [
-  "mouse wireless",
-  "gioco educativo montessori",
-  "ferro con caldaia",
-  "trapano avvitatore",
-  "cuscino memory",
-  "pannolini taglia 4",
-  "styler multifunzione capelli",
-  "router wifi 6",
-  "occhiali da sole ray-ban",
-  "kit batteria caricatore",
-  "marsupio neonato",
-  "pigiama uomo",
-  "aspirapolvere auto",
-  "paraspigoli",
   "maschera per saldatura",
   "tagliaerba a batteria",
   "camicia uomo",
@@ -6649,14 +6761,23 @@
   "robot aspirapolvere",
   "tastiera meccanica",
   "kerastase",
-  "chiave a impulsi"
+  "chiave a impulsi",
+  "aspirapolvere senza fili",
+  "metro laser",
+  "ugg stivali",
+  "termometro infrarossi bambini",
+  "kit cura barba",
+  "ripetitore wifi",
+  "capsule lavatrice",
+  "multimetro digitale",
+  "vasino",
+  "presa smart",
+  "materasso memory",
+  "pistola colla a caldo",
+  "baby monitor",
+  "alimentatore pc"
  ],
  "hub_kw_recent": [
-  "retinolo",
-  "dr martens stivali",
-  "sega a gattuccio",
-  "smacchiatore bucato",
-  "columbia giacca",
   "adidas stan smith",
   "chiave dinamometrica",
   "mouse gaming",
@@ -6691,6 +6812,11 @@
   "deodorante uomo",
   "macchina caffè espresso",
   "cancelletto sicurezza",
-  "trapano avvitatore"
+  "trapano avvitatore",
+  "termostato smart",
+  "router wifi 6",
+  "capsule caffè",
+  "pannolini taglia 4",
+  "memoria ram ddr5"
  ]
 }
