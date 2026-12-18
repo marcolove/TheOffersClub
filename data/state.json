@@ -907,27 +907,13 @@
   "amz:B0HPSNYMLW": "2026-12-18T08:44:40.358796+00:00",
   "amz:B0DV5RJ6ZV": "2026-12-18T09:12:24.061966+00:00",
   "amz:B0713M7PSP": "2026-12-18T09:42:03.644571+00:00",
-  "amz:B0FF3Z742L": "2026-12-18T09:42:03.644571+00:00"
+  "amz:B0FF3Z742L": "2026-12-18T09:42:03.644571+00:00",
+  "amz:B0FZT57VC1": "2026-12-18T10:08:05.522454+00:00",
+  "amz:B0CWHK1GR5": "2026-12-18T10:08:05.522454+00:00",
+  "amz:B0DBLV5HHM": "2026-12-18T10:08:05.522454+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0CKBY29QY": {
-   "posted": "2026-12-15T09:52:31.981545+00:00",
-   "origin": "api",
-   "asin": "B0CKBY29QY",
-   "price": 54.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31FIsUURDiL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 91,
-     "kind": "photo",
-     "text": "Nuovo arrivo nel club\n🚼 <b>Foppapedretti Seggiolino Auto Clever I-Size</b>\n\n💸 <b>54,99 €</b> anziché <s>79,90 €</s>\n🤑 <b>-31%</b>, risparmi 24,91 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CKBY29QY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DP7FRSF7": {
    "posted": "2026-12-15T10:11:09.743357+00:00",
    "origin": "api",
@@ -3886,23 +3872,6 @@
     }
    ]
   },
-  "amz:B0GFBBHB18": {
-   "posted": "2026-12-16T12:45:40.867769+00:00",
-   "origin": "api",
-   "asin": "B0GFBBHB18",
-   "price": 19.34,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/311VKTLmaEL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 136,
-     "kind": "photo",
-     "text": "Ribasso forte!\n💣 <b>Calvin Klein Men T-Shirts SS Standard Logo 30S CREWNK TEELV04LD230G</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>19,34 €</b> <s>39,90 €</s>\n📉 <b>-52%</b> · risparmi 20,56 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GFBBHB18?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HGGDHMTQ": {
    "posted": "2026-12-16T12:45:40.867769+00:00",
    "origin": "api",
@@ -6571,6 +6540,57 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0FZT57VC1": {
+   "posted": "2026-12-18T10:08:05.522454+00:00",
+   "origin": "api",
+   "asin": "B0FZT57VC1",
+   "price": 104.29,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41cOJGug95L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 151,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🖱️ <b>ORICO Docking station per hard disk M.2 NVMe</b>\n\n💶 Ora a <b>104,29 €</b>, prima <s>159,59 €</s>\n📉 Risparmi 55,30 € (<b>-35%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FZT57VC1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CWHK1GR5": {
+   "posted": "2026-12-18T10:08:05.522454+00:00",
+   "origin": "api",
+   "asin": "B0CWHK1GR5",
+   "price": 81.19,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/411iEjTCdVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 227,
+     "kind": "photo",
+     "text": "⚡ <b>GOURMETmaxx Friggitrice ad aria calda 12 L Airfryer</b>\n\n💸 <b>81,19 €</b> anziché <s>124,99 €</s>\n📉 <b>-35%</b> · risparmi 43,80 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CWHK1GR5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DBLV5HHM": {
+   "posted": "2026-12-18T10:08:05.522454+00:00",
+   "origin": "api",
+   "asin": "B0DBLV5HHM",
+   "price": 40.04,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21bEy2HZibL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 351,
+     "kind": "photo",
+     "text": "Ribasso forte!\n👜 <b>Fly London P144939007 DIGO939FLY Sandal, 38</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>40,04 €</b> <s>130,00 €</s>\n📉 <b>-69%</b> · risparmi 89,96 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DBLV5HHM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6583,8 +6603,6 @@
  },
  "last_price_refresh": "2026-12-18T07:10:36.937691+00:00",
  "kw_recent": [
-  "scheda video",
-  "capsule caffè",
   "la roche posay",
   "milwaukee avvitatore",
   "baby monitor video",
@@ -6622,11 +6640,11 @@
   "salviette umidificate bambini",
   "samsonite trolley",
   "bicicletta senza pedali",
-  "cintura uomo pelle"
+  "cintura uomo pelle",
+  "hard disk esterno",
+  "friggitrice ad aria"
  ],
  "hub_kw_recent": [
-  "biberon anticolica",
-  "aspiratore nasale elettrico",
   "spazzolino elettrico",
   "smartphone",
   "crema corpo",
@@ -6664,6 +6682,8 @@
   "pistola colla a caldo",
   "milwaukee avvitatore",
   "makita avvitatore",
-  "rasoio elettrico"
+  "rasoio elettrico",
+  "alimentatore pc",
+  "birkenstock"
  ]
 }
