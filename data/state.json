@@ -971,7 +971,8 @@
   "amz:B09V92J8TF": "2026-12-18T15:10:39.345677+00:00",
   "amz:B0CNCGL7Q7": "2026-12-18T15:10:39.345677+00:00",
   "amz:B0DB8NBXQB": "2026-12-18T15:10:39.345677+00:00",
-  "amz:B0F24GKG9N": "2026-12-18T15:10:39.345677+00:00"
+  "amz:B0F24GKG9N": "2026-12-18T15:10:39.345677+00:00",
+  "amz:B092SD95HJ": "2026-12-18T15:42:26.955567+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -1719,23 +1720,6 @@
      "id": 122,
      "kind": "photo",
      "text": "🌿 <b>Beurer BC 27 Misuratore di pressione da polso con rilevamento</b>\n\n🏷️ <b>18,99 €</b> <s>34,99 €</s>\n📉 <b>-46%</b> · risparmi 16,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B09ZY5MQWH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HJ7PC91Q": {
-   "posted": "2026-12-15T19:32:41.656941+00:00",
-   "origin": "api",
-   "asin": "B0HJ7PC91Q",
-   "price": 16.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51n7EXN1bcL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 108,
-     "kind": "photo",
-     "text": "Ribasso forte!\n⚡ <b>Mzyxxel 20 Pezzi Figure Magnetiche 3+ Anni e Blocchi Magnetici da</b>\n\n💸 <b>16,99 €</b> anziché <s>29,95 €</s>\n📉 <b>-43%</b> · risparmi 12,96 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HJ7PC91Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -6567,6 +6551,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B092SD95HJ": {
+   "posted": "2026-12-18T15:42:26.955567+00:00",
+   "origin": "api",
+   "asin": "B092SD95HJ",
+   "price": 41.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Fvuy7K3CL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 144,
+     "kind": "photo",
+     "text": "😱 <b>Chicco Scalda Pappa e Scaldabiberon per Neonato 2in1</b>\n\n🏷️ <b>A 41,50 €</b> invece di <s>64,90 €</s>\n🔻 Sconto <b>36%</b> · 23,40 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B092SD95HJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6579,10 +6580,6 @@
  },
  "last_price_refresh": "2026-12-18T13:41:12.905831+00:00",
  "kw_recent": [
-  "sacchetti spazzatura",
-  "chromecast",
-  "olio per capelli",
-  "makita avvitatore",
   "robot aspirapolvere",
   "tastiera meccanica",
   "kerastase",
@@ -6618,7 +6615,11 @@
   "brillantante lavastoviglie",
   "new balance 574",
   "macchina caffè espresso",
-  "stiratore verticale"
+  "stiratore verticale",
+  "set chiavi a bussola",
+  "sterilizzatore biberon",
+  "pistola per verniciare",
+  "chiave dinamometrica"
  ],
  "hub_kw_recent": [
   "rasoio elettrico",
