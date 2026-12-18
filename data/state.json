@@ -972,27 +972,12 @@
   "amz:B0F24GKG9N": "2026-12-18T15:10:39.345677+00:00",
   "amz:B092SD95HJ": "2026-12-18T15:42:26.955567+00:00",
   "amz:B0GTRY1CBF": "2026-12-18T16:10:24.783542+00:00",
-  "amz:B0D7N16F5W": "2026-12-18T17:11:58.965807+00:00"
+  "amz:B0D7N16F5W": "2026-12-18T17:11:58.965807+00:00",
+  "amz:B0GK7M7FN2": "2026-12-18T17:41:23.508246+00:00",
+  "amz:B0C1T2DBQ6": "2026-12-18T17:41:23.508246+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0B722CTNL": {
-   "posted": "2026-12-15T17:33:34.918319+00:00",
-   "origin": "api",
-   "asin": "B0B722CTNL",
-   "price": 179.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41YrcLH-P6L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 115,
-     "kind": "photo",
-     "text": "🧼 <b>Philips Sonicare DiamondClean 9000 spazzolino elettrico</b>\n\n💰 <b>A 179,99 €</b> invece di <s>256,53 €</s>\n📉 Risparmi 76,54 € (<b>-30%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0B722CTNL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HRFLW4TW": {
    "posted": "2026-12-15T18:12:18.366873+00:00",
    "origin": "api",
@@ -6415,6 +6400,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0GK7M7FN2": {
+   "posted": "2026-12-18T17:41:23.508246+00:00",
+   "origin": "api",
+   "asin": "B0GK7M7FN2",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21bNgjE72RL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 237,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🔥 <b>Lagostina Optispace, Set di Padelle Antiaderenti Ø 24 e 28 cm</b>\n\n💸 <b>39,99 €</b> anziché <s>69,90 €</s>\n📉 Risparmi 29,91 € (<b>-43%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GK7M7FN2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C1T2DBQ6": {
+   "posted": "2026-12-18T17:41:23.508246+00:00",
+   "origin": "api",
+   "asin": "B0C1T2DBQ6",
+   "price": 79.92,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41+ibvf8GYL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 176,
+     "kind": "photo",
+     "text": "Questo vola via\n⚡ <b>Tommy Hilfiger Donna Borsa a Tracolla Emblem Flap Crossover Piccola</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>79,92 €</b> anziché <s>129,90 €</s>\n📉 Risparmi 49,98 € (<b>-38%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0C1T2DBQ6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6427,8 +6446,6 @@
  },
  "last_price_refresh": "2026-12-18T13:41:12.905831+00:00",
  "kw_recent": [
-  "kerastase",
-  "chiave a impulsi",
   "aspirapolvere senza fili",
   "metro laser",
   "ugg stivali",
@@ -6466,7 +6483,9 @@
   "pistola per verniciare",
   "chiave dinamometrica",
   "borsa fasciatoio zaino",
-  "michael kors borsa"
+  "michael kors borsa",
+  "guess borsa",
+  "padella antiaderente"
  ],
  "hub_kw_recent": [
   "rasoio elettrico",
