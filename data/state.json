@@ -904,27 +904,11 @@
   "amz:B0GK1SSJ4J": "2026-12-18T08:44:40.358796+00:00",
   "amz:B08BLQZBJ7": "2026-12-18T08:44:40.358796+00:00",
   "amz:B0GD75FQ94": "2026-12-18T08:44:40.358796+00:00",
-  "amz:B0HPSNYMLW": "2026-12-18T08:44:40.358796+00:00"
+  "amz:B0HPSNYMLW": "2026-12-18T08:44:40.358796+00:00",
+  "amz:B0DV5RJ6ZV": "2026-12-18T09:12:24.061966+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0GSZZG7GS": {
-   "posted": "2026-12-15T09:08:25.117793+00:00",
-   "origin": "api",
-   "asin": "B0GSZZG7GS",
-   "price": 79.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41FQorC2JlL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 170,
-     "kind": "photo",
-     "text": "Occhio a questo 👀\n🍳 <b>Klarstein Verosteel Robot da cucina con frullatore 1200 W</b>\n\n💰 <b>A 79,99 €</b> invece di <s>117,29 €</s>\n📉 <b>-32%</b> · risparmi 37,30 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GSZZG7GS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B08L8CYJFT": {
    "posted": "2026-12-15T09:32:06.520183+00:00",
    "origin": "api",
@@ -6602,6 +6586,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DV5RJ6ZV": {
+   "posted": "2026-12-18T09:12:24.061966+00:00",
+   "origin": "api",
+   "asin": "B0DV5RJ6ZV",
+   "price": 17.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31OIXPMWfTL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 84,
+     "kind": "photo",
+     "text": "Per chi lo cercava\n🔧 <b>Güde 58550 Batteria, Nero, Rosso</b>\n\n🏷️ <b>17,80 €</b> <s>25,42 €</s>\n🤑 <b>-30%</b>, risparmi 7,62 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DV5RJ6ZV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6614,7 +6615,6 @@
  },
  "last_price_refresh": "2026-12-18T07:10:36.937691+00:00",
  "kw_recent": [
-  "bosch professional avvitatore",
   "fasciatoio",
   "columbia giacca",
   "set cacciaviti",
@@ -6653,7 +6653,8 @@
   "macchina sottovuoto",
   "cappello new era",
   "fornetto elettrico",
-  "stiratore verticale"
+  "stiratore verticale",
+  "tagliaerba a batteria"
  ],
  "hub_kw_recent": [
   "biberon anticolica",
