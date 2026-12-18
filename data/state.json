@@ -910,44 +910,11 @@
   "amz:B0FF3Z742L": "2026-12-18T09:42:03.644571+00:00",
   "amz:B0FZT57VC1": "2026-12-18T10:08:05.522454+00:00",
   "amz:B0CWHK1GR5": "2026-12-18T10:08:05.522454+00:00",
-  "amz:B0DBLV5HHM": "2026-12-18T10:08:05.522454+00:00"
+  "amz:B0DBLV5HHM": "2026-12-18T10:08:05.522454+00:00",
+  "amz:B0BL27BC6G": "2026-12-18T10:43:45.961217+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DP7FRSF7": {
-   "posted": "2026-12-15T10:11:09.743357+00:00",
-   "origin": "api",
-   "asin": "B0DP7FRSF7",
-   "price": 9.45,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31v41+k-kaL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 102,
-     "kind": "photo",
-     "text": "😱 <b>Perlier, Profumo Iris Blu Eau de Toilette 100 ml</b>\n\n💰 <b>9,45 €</b> <s>14,90 €</s>\n📉 <b>-37%</b> · risparmi 5,45 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DP7FRSF7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HH424KLF": {
-   "posted": "2026-12-15T10:33:04.584961+00:00",
-   "origin": "api",
-   "asin": "B0HH424KLF",
-   "price": 59.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41h1QfHpw6L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 92,
-     "kind": "photo",
-     "text": "Questo vola via\n🔥 <b>Haokoo Tiralatte Elettrico Indossabile Senza Mani, Facile da usare</b>\n\n💰 <b>59,99 €</b> <s>107,67 €</s>\n📉 Risparmi 47,68 € (<b>-44%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HH424KLF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HR4MMW14": {
    "posted": "2026-12-15T10:55:01.280786+00:00",
    "origin": "api",
@@ -3668,23 +3635,6 @@
     }
    ]
   },
-  "amz:B0D6BWJPGJ": {
-   "posted": "2026-12-16T11:42:13.354687+00:00",
-   "origin": "api",
-   "asin": "B0D6BWJPGJ",
-   "price": 83.5,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/313QOjKb1WL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 134,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🕶️ <b>Timberland Carnaby Cool Basic Warm Pull On WR</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 83,50 €</b> invece di <s>175,00 €</s>\n📉 Risparmi 91,50 € (<b>-52%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D6BWJPGJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B00OX5N76W": {
    "posted": "2026-12-16T11:42:13.354687+00:00",
    "origin": "api",
@@ -3800,23 +3750,6 @@
      "id": 119,
      "kind": "photo",
      "text": "🩺 <b>BABYBJÖRN Marsupio Mini, 3D Jersey, Grigio Carbone</b>\n\n💶 <b>A 84,27 €</b> invece di <s>119,90 €</s>\n🤑 <b>-30%</b>, risparmi 35,63 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B085LL8BF5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0D54KZML6": {
-   "posted": "2026-12-16T12:09:28.903015+00:00",
-   "origin": "api",
-   "asin": "B0D54KZML6",
-   "price": 26.66,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/314OlwpyRwL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 324,
-     "kind": "photo",
-     "text": "🧣 <b>Levi's 501 Original Shorts, Pantaloncini di Jeans Uomo</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>26,66 €</b> <s>65,00 €</s>\n🤑 <b>-59%</b>, risparmi 38,34 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D54KZML6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -5334,23 +5267,6 @@
     }
    ]
   },
-  "amz:B0979LZRCW": {
-   "posted": "2026-12-17T12:43:04.666977+00:00",
-   "origin": "api",
-   "asin": "B0979LZRCW",
-   "price": 7.48,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41E8LVJLwIL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 159,
-     "kind": "photo",
-     "text": "⚡ <b>Max Factor Masterpiece Nude Palette, 8 Ombretti dal Colore Intenso</b>\n\n💰 Scende a <b>7,48 €</b> (era <s>11,80 €</s>)\n🔻 Sconto <b>37%</b> · 4,32 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0979LZRCW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0FX4MR7BK": {
    "posted": "2026-12-17T12:43:04.666977+00:00",
    "origin": "api",
@@ -6591,6 +6507,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0BL27BC6G": {
+   "posted": "2026-12-18T10:43:45.961217+00:00",
+   "origin": "api",
+   "asin": "B0BL27BC6G",
+   "price": 28.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ysW6EAT1L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 152,
+     "kind": "photo",
+     "text": "Non capita spesso\n📱 <b>RUIMEN Smartwatch Uomo Donna Chiamate Bluetooth Orologio Contapassi</b>\n\n💰 <b>A 28,49 €</b> invece di <s>99,99 €</s>\n🤑 <b>-72%</b>, risparmi 71,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BL27BC6G?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6603,9 +6536,6 @@
  },
  "last_price_refresh": "2026-12-18T07:10:36.937691+00:00",
  "kw_recent": [
-  "la roche posay",
-  "milwaukee avvitatore",
-  "baby monitor video",
   "controller wireless",
   "frullatore",
   "trapano a percussione",
@@ -6642,7 +6572,10 @@
   "bicicletta senza pedali",
   "cintura uomo pelle",
   "hard disk esterno",
-  "friggitrice ad aria"
+  "friggitrice ad aria",
+  "drone",
+  "presa smart",
+  "smartband"
  ],
  "hub_kw_recent": [
   "spazzolino elettrico",
