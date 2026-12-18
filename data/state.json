@@ -929,129 +929,16 @@
   "amz:B0HCV1WBGT": "2026-12-18T11:12:16.338882+00:00",
   "amz:B07W5JKP66": "2026-12-18T11:12:16.338882+00:00",
   "amz:B0FRLZRQ7Z": "2026-12-18T11:12:16.338882+00:00",
-  "amz:B0CB6T49TF": "2026-12-18T11:12:16.338882+00:00"
+  "amz:B0CB6T49TF": "2026-12-18T11:12:16.338882+00:00",
+  "amz:B0B179GK5Z": "2026-12-18T11:42:23.092858+00:00",
+  "amz:B0BVKG8877": "2026-12-18T11:42:23.092858+00:00",
+  "amz:B0B75LJ9DB": "2026-12-18T11:42:23.092858+00:00",
+  "amz:B0D9YGG9QY": "2026-12-18T11:42:23.092858+00:00",
+  "amz:B0821JMVXP": "2026-12-18T11:42:23.092858+00:00",
+  "amz:B0FCFRKLLM": "2026-12-18T11:42:23.092858+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0C9V2L14N": {
-   "posted": "2026-12-15T11:35:46.512118+00:00",
-   "origin": "api",
-   "asin": "B0C9V2L14N",
-   "price": 45.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31+sMjUoakL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 106,
-     "kind": "photo",
-     "text": "🤑 <b>Vans Sneakers Knu Skool per Uomo e Donna VN0009QCNWD1</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>45,99 €</b> (era <s>95,00 €</s>)\n🤑 <b>-52%</b>, risparmi 49,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0C9V2L14N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0H4THSBLX": {
-   "posted": "2026-12-15T11:35:46.512118+00:00",
-   "origin": "api",
-   "asin": "B0H4THSBLX",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41SOOv0LoML._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 57,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n😱 <b>Forbici da Giardino/Tagliasiepi con Batteria da 12V 2000mAh</b>\n\n💰 <b>19,99 €</b> anziché <s>35,99 €</s>\n🤑 <b>-44%</b>, risparmi 16,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H4THSBLX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HHM5S68H": {
-   "posted": "2026-12-15T11:35:46.512118+00:00",
-   "origin": "api",
-   "asin": "B0HHM5S68H",
-   "price": 54.14,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31Al6-RZjYL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 95,
-     "kind": "photo",
-     "text": "😱 <b>Comfyer BW01 Scaldalatte Portatile Neonato</b>\n\n💸 <b>54,14 €</b> <s>89,99 €</s>\n🔻 Sconto <b>40%</b> · 35,85 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HHM5S68H?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B01518QFPE": {
-   "posted": "2026-12-15T11:35:46.512118+00:00",
-   "origin": "api",
-   "asin": "B01518QFPE",
-   "price": 7.21,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31WbkqoV-jL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 105,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🔥 <b>Gerovital Tratament Expert Lozione Capelli Rigenerante con Petroleum</b>\n\n🏷️ <b>7,21 €</b> anziché <s>12,02 €</s>\n📉 Risparmi 4,81 € (<b>-40%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B01518QFPE?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0C4H9HBJF": {
-   "posted": "2026-12-15T11:35:46.512118+00:00",
-   "origin": "api",
-   "asin": "B0C4H9HBJF",
-   "price": 16.07,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31v4Ad+vrJL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 106,
-     "kind": "photo",
-     "text": "💪 <b>Diego dalla Palma SUN OIL olio spray protettivo illuminante 90ml</b>\n\n🏷️ <b>16,07 €</b> <s>24,50 €</s>\n🤑 <b>-34%</b>, risparmi 8,43 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0C4H9HBJF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F61J2JKC": {
-   "posted": "2026-12-15T11:35:46.512118+00:00",
-   "origin": "api",
-   "asin": "B0F61J2JKC",
-   "price": 16.14,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41jHt0iqsGL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 93,
-     "kind": "photo",
-     "text": "🔌 <b>Lepro B3 AI Lampadina Smart E27, 1521LM RGB&amp;Luce Bianca Regolabile</b>\n\n💶 <b>16,14 €</b> anziché <s>23,99 €</s>\n🤑 <b>-33%</b>, risparmi 7,85 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F61J2JKC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F61RP61W": {
-   "posted": "2026-12-15T11:35:46.512118+00:00",
-   "origin": "api",
-   "asin": "B0F61RP61W",
-   "price": 36.29,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41HDOfJa55L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 94,
-     "kind": "photo",
-     "text": "Occhio a questo 👀\n🖱️ <b>Lepro B3 AI Lampadina Smart E27, 1521LM RGB&amp;Luce Bianca Regolabile</b>\n\n💶 <b>36,29 €</b> anziché <s>51,99 €</s>\n📉 <b>-30%</b> · risparmi 15,70 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F61RP61W?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 15/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B08LYN6PCG": {
    "posted": "2026-12-15T11:52:33.841558+00:00",
    "origin": "api",
@@ -6661,6 +6548,108 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0B179GK5Z": {
+   "posted": "2026-12-18T11:42:23.092858+00:00",
+   "origin": "api",
+   "asin": "B0B179GK5Z",
+   "price": 56.18,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31d9z0T5Q4L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 168,
+     "kind": "photo",
+     "text": "🤑 <b>Emporio Armani Men's Endurance Pyjama with Cuffs Set Red S</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 56,18 €</b> invece di <s>115,00 €</s>\n📉 Risparmi 58,82 € (<b>-51%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0B179GK5Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BVKG8877": {
+   "posted": "2026-12-18T11:42:23.092858+00:00",
+   "origin": "api",
+   "asin": "B0BVKG8877",
+   "price": 69.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31NR-4vmAjL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 169,
+     "kind": "photo",
+     "text": "Questo vola via\n🔥 <b>Occhiali da Sole Carrera CARRERA 302/S Black White/Grey Shaded</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 69,00 €</b> invece di <s>139,00 €</s>\n📉 Risparmi 70,00 € (<b>-50%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BVKG8877?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0B75LJ9DB": {
+   "posted": "2026-12-18T11:42:23.092858+00:00",
+   "origin": "api",
+   "asin": "B0B75LJ9DB",
+   "price": 35.32,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31NogwB4AiL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 87,
+     "kind": "photo",
+     "text": "⚡ <b>BETA 7043 - Maschera LCD ad Oscuramento Automatico per Saldatura</b>\n\n💰 <b>35,32 €</b> anziché <s>62,38 €</s>\n📉 Risparmi 27,06 € (<b>-43%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0B75LJ9DB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D9YGG9QY": {
+   "posted": "2026-12-18T11:42:23.092858+00:00",
+   "origin": "api",
+   "asin": "B0D9YGG9QY",
+   "price": 84.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41f-P1kJNaL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 176,
+     "kind": "photo",
+     "text": "🚨 <b>BaByliss Air Wand, Asciugacapelli, Piastra Lisciante e Styler</b>\n\n💰 <b>84,90 €</b> anziché <s>149,90 €</s>\n🔻 Sconto <b>43%</b> · 65,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D9YGG9QY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0821JMVXP": {
+   "posted": "2026-12-18T11:42:23.092858+00:00",
+   "origin": "api",
+   "asin": "B0821JMVXP",
+   "price": 39.11,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41vsJ8k1-wL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 230,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n🧺 <b>PIKOLIN Cuscino Letto Memory Foam 70x40 cm, Rigidità Media</b>\n\n💸 Ora a <b>39,11 €</b>, prima <s>58,29 €</s>\n🤑 <b>-33%</b>, risparmi 19,18 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0821JMVXP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FCFRKLLM": {
+   "posted": "2026-12-18T11:42:23.092858+00:00",
+   "origin": "api",
+   "asin": "B0FCFRKLLM",
+   "price": 23.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31eqSIsFB1L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 156,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n🖱️ <b>Tenda Ripetitore WiFi AC1200, Amplificatore WiFi Extender Dual Band</b>\n\n💸 <b>23,99 €</b> anziché <s>34,07 €</s>\n📉 <b>-30%</b> · risparmi 10,08 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FCFRKLLM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6673,17 +6662,6 @@
  },
  "last_price_refresh": "2026-12-18T07:10:36.937691+00:00",
  "kw_recent": [
-  "forno microonde",
-  "tagliacapelli",
-  "pistola termica",
-  "epilatore",
-  "macchina sottovuoto",
-  "cappello new era",
-  "fornetto elettrico",
-  "stiratore verticale",
-  "tagliaerba a batteria",
-  "salviette umidificate bambini",
-  "samsonite trolley",
   "bicicletta senza pedali",
   "cintura uomo pelle",
   "hard disk esterno",
@@ -6712,13 +6690,20 @@
   "mouse wireless",
   "gioco educativo montessori",
   "ferro con caldaia",
-  "trapano avvitatore"
+  "trapano avvitatore",
+  "cuscino memory",
+  "pannolini taglia 4",
+  "styler multifunzione capelli",
+  "router wifi 6",
+  "occhiali da sole ray-ban",
+  "kit batteria caricatore",
+  "marsupio neonato",
+  "pigiama uomo",
+  "aspirapolvere auto",
+  "paraspigoli",
+  "maschera per saldatura"
  ],
  "hub_kw_recent": [
-  "caricatore usb c gan",
-  "crema viso antirughe",
-  "calvin klein boxer",
-  "crocs",
   "smartwatch",
   "avvitatore a batteria",
   "ugg stivali",
@@ -6754,6 +6739,10 @@
   "controller wireless",
   "webcam",
   "balsamo capelli",
-  "olaplex"
+  "olaplex",
+  "cassetta attrezzi",
+  "aspirapolvere auto",
+  "aspiratore nasale elettrico",
+  "metro laser"
  ]
 }
