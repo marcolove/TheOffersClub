@@ -961,61 +961,13 @@
   "amz:B0F449GH3M": "2026-12-18T12:46:12.596555+00:00",
   "amz:B00BN7XH2C": "2026-12-18T13:09:30.913468+00:00",
   "amz:B0GK2WKWQN": "2026-12-18T13:09:30.913468+00:00",
-  "amz:B0FT3Y2NK1": "2026-12-18T13:09:30.913468+00:00"
+  "amz:B0FT3Y2NK1": "2026-12-18T13:09:30.913468+00:00",
+  "amz:B09PQDZ9GQ": "2026-12-18T13:41:12.905831+00:00",
+  "amz:B07VV65NY6": "2026-12-18T13:41:12.905831+00:00",
+  "amz:B0F5QM3HSK": "2026-12-18T13:41:12.905831+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0F7M271NQ": {
-   "posted": "2026-12-15T13:09:36.329898+00:00",
-   "origin": "api",
-   "asin": "B0F7M271NQ",
-   "price": 28.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/515VkRnNxRL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 300,
-     "kind": "photo",
-     "text": "🧺 <b>Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 150 Caps</b>\n\n💰 Ora a <b>28,99 €</b>, prima <s>62,40 €</s>\n📉 Risparmi 33,41 € (<b>-54%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0F7M271NQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B09NXFG68R": {
-   "posted": "2026-12-15T13:35:22.675203+00:00",
-   "origin": "api",
-   "asin": "B09NXFG68R",
-   "price": 9.3,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51HTwTdvY9L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 112,
-     "kind": "photo",
-     "text": "⚡ <b>Physicians Formula, Butter Believe It! Cipria per il Viso</b>\n\n💰 Scende a <b>9,30 €</b> (era <s>18,99 €</s>)\n📉 Risparmi 9,69 € (<b>-51%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09NXFG68R?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 15/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0BHZTHFQ7": {
-   "posted": "2026-12-15T13:35:22.675203+00:00",
-   "origin": "api",
-   "asin": "B0BHZTHFQ7",
-   "price": 89.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/4197JdwcuZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 180,
-     "kind": "photo",
-     "text": "⚡ <b>Handpresso - macchina caffè a batteria E-Presso 21700</b>\n\n🏷️ <b>89,00 €</b> anziché <s>139,00 €</s>\n📉 <b>-36%</b> · risparmi 50,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0BHZTHFQ7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 15/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DDCHNPBR": {
    "posted": "2026-12-15T13:49:51.653205+00:00",
    "origin": "api",
@@ -6608,6 +6560,57 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B09PQDZ9GQ": {
+   "posted": "2026-12-18T13:41:12.905831+00:00",
+   "origin": "api",
+   "asin": "B09PQDZ9GQ",
+   "price": 8.75,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31h8rzWaQ3L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 182,
+     "kind": "photo",
+     "text": "🔥 <b>MIZON Good Bye Blemish Detergente a basso pH</b>\n\n🏷️ <b>8,75 €</b> anziché <s>16,99 €</s>\n🔻 Sconto <b>48%</b> · 8,24 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B09PQDZ9GQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07VV65NY6": {
+   "posted": "2026-12-18T13:41:12.905831+00:00",
+   "origin": "api",
+   "asin": "B07VV65NY6",
+   "price": 36.77,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51EsYNB1UtL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 161,
+     "kind": "photo",
+     "text": "🔌 <b>RICOO S7264 Supporto TV da parete Staffa TV 40-75 pollici per 40 43</b>\n\n💸 <b>36,77 €</b> anziché <s>55,99 €</s>\n🔻 Sconto <b>34%</b> · 19,22 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B07VV65NY6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F5QM3HSK": {
+   "posted": "2026-12-18T13:41:12.905831+00:00",
+   "origin": "api",
+   "asin": "B0F5QM3HSK",
+   "price": 20.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/5138OppmkmL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 357,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🔥 <b>2026 Cuffie Bluetooth Sport</b>\n\n🏷️ <b>20,99 €</b> anziché <s>89,99 €</s>\n🤑 <b>-77%</b>, risparmi 69,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F5QM3HSK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6618,10 +6621,8 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-18T07:10:36.937691+00:00",
+ "last_price_refresh": "2026-12-18T13:41:12.905831+00:00",
  "kw_recent": [
-  "macchina caffè automatica",
-  "fotocamera mirrorless",
   "sega a gattuccio",
   "fascia porta bebè",
   "sgrassatore",
@@ -6659,10 +6660,11 @@
   "crema corpo",
   "parkside kit",
   "compressore auto",
-  "saldatrice a filo continuo"
+  "saldatrice a filo continuo",
+  "detergente viso",
+  "supporto tv da parete"
  ],
  "hub_kw_recent": [
-  "mouse gaming",
   "avviatore emergenza auto",
   "filtri caraffa",
   "sterilizzatore biberon",
@@ -6701,6 +6703,7 @@
   "pannolini taglia 4",
   "memoria ram ddr5",
   "integratore magnesio",
-  "nike air max"
+  "nike air max",
+  "cuffie noise cancelling"
  ]
 }
