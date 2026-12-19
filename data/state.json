@@ -1017,78 +1017,12 @@
   "amz:B0CQXQNJNX": "2026-12-18T20:42:07.181580+00:00",
   "amz:B0GYF7Q8SM": "2026-12-18T21:58:34.104286+00:00",
   "amz:B009V6SXT4": "2026-12-19T08:44:14.438048+00:00",
-  "amz:B0834ZP1F8": "2026-12-19T08:44:14.438048+00:00"
+  "amz:B0834ZP1F8": "2026-12-19T08:44:14.438048+00:00",
+  "amz:B08Y6RCQY2": "2026-12-19T10:45:15.835097+00:00",
+  "amz:B08WX5NLKS": "2026-12-19T10:45:15.835097+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HRK2F5VN": {
-   "posted": "2026-12-16T09:11:20.200915+00:00",
-   "origin": "api",
-   "asin": "B0HRK2F5VN",
-   "price": 69.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41KWiQ-c1fL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 318,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🚨 <b>EVERCROSS K6 Monopattino Bambini 3 in 1 con Sedile e Maniglia di</b>\n\n🏷️ <b>69,99 €</b> anziché <s>139,99 €</s>\n📉 <b>-50%</b> · risparmi 70,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HRK2F5VN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_bimbi\">Bimbi &amp; Giocattoli</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CCYNPK3L": {
-   "posted": "2026-12-16T10:09:31.490778+00:00",
-   "origin": "api",
-   "asin": "B0CCYNPK3L",
-   "price": 179.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41sSQYiD8bL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 132,
-     "kind": "photo",
-     "text": "🔥 <b>ghd platinum+, Piastra per Capelli Intelligente 26 mm, Nero</b>\n\n💶 <b>179,99 €</b> <s>309,00 €</s>\n🤑 <b>-42%</b>, risparmi 129,01 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CCYNPK3L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0H2S7T2K7": {
-   "posted": "2026-12-16T10:09:31.490778+00:00",
-   "origin": "api",
-   "asin": "B0H2S7T2K7",
-   "price": 199.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41bT8JZfJRL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 319,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🚨 <b>Braun Serie 9 Sport Rasoio Elettrico Barba, Custodia, 9100si Nero</b>\n\n🏷️ <b>199,99 €</b> <s>539,99 €</s>\n🤑 <b>-63%</b>, risparmi 340,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0H2S7T2K7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B08KRJHNN5": {
-   "posted": "2026-12-16T10:41:26.356768+00:00",
-   "origin": "api",
-   "asin": "B08KRJHNN5",
-   "price": 34.93,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31tBIluXiEL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 200,
-     "kind": "photo",
-     "text": "Ribasso forte!\n😱 <b>Ariete Sani-Jet 4126 400 W 0.77 Litri</b>\n\n💰 <b>34,93 €</b> <s>99,99 €</s>\n🔻 Sconto <b>65%</b> · 65,06 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B08KRJHNN5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0151NW9EA": {
    "posted": "2026-12-16T11:07:50.297680+00:00",
    "origin": "api",
@@ -1187,23 +1121,6 @@
      "id": 133,
      "kind": "photo",
      "text": "🎒 <b>Skechers Sneaker Hotshot da Donna, Marrone Naturale, 36</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>49,00 €</b> anziché <s>69,95 €</s>\n📉 <b>-30%</b> · risparmi 20,95 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDC52FK9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B09QZKCH1C": {
-   "posted": "2026-12-16T11:07:50.297680+00:00",
-   "origin": "api",
-   "asin": "B09QZKCH1C",
-   "price": 16.34,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/311nnYLqO6L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 320,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n😱 <b>Urban Classics TB014-Blank Hoody 2-Pack, Felpa con Cappuccio Uomo</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>16,34 €</b> <s>39,90 €</s>\n🔻 Sconto <b>59%</b> · 23,56 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B09QZKCH1C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -5729,6 +5646,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B08Y6RCQY2": {
+   "posted": "2026-12-19T10:45:15.835097+00:00",
+   "origin": "api",
+   "asin": "B08Y6RCQY2",
+   "price": 18.69,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51pELQp8EdL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 173,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n⌨️ <b>Horse Club Adventures - Nintendo Switch</b>\n\n💸 <b>A 18,69 €</b> invece di <s>34,99 €</s>\n🤑 <b>-47%</b>, risparmi 16,30 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08Y6RCQY2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08WX5NLKS": {
+   "posted": "2026-12-19T10:45:15.835097+00:00",
+   "origin": "api",
+   "asin": "B08WX5NLKS",
+   "price": 18.79,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41HcJLXD6YL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 245,
+     "kind": "photo",
+     "text": "😱 <b>Contigo West Loop AUTOSEAL tazza termica, acciaio inox</b>\n\n💸 Ora a <b>18,79 €</b>, prima <s>34,95 €</s>\n🤑 <b>-46%</b>, risparmi 16,16 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08WX5NLKS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5741,11 +5692,6 @@
  },
  "last_price_refresh": "2026-12-19T06:42:12.647926+00:00",
  "kw_recent": [
-  "sega a gattuccio",
-  "olio per capelli",
-  "copriprese bambini",
-  "aspirapolvere senza fili",
-  "scarpe running donna",
   "caricatore usb c gan",
   "potatore telescopico",
   "vaschetta bagnetto",
@@ -5780,12 +5726,14 @@
   "aerosol bambini",
   "compressore portatile",
   "tablet",
-  "profumo donna"
+  "profumo donna",
+  "presa smart",
+  "capsule lavastoviglie",
+  "nintendo switch",
+  "macinacaffè",
+  "borraccia termica"
  ],
  "hub_kw_recent": [
-  "router wifi 6",
-  "capsule caffè",
-  "pannolini taglia 4",
   "memoria ram ddr5",
   "integratore magnesio",
   "nike air max",
@@ -5822,6 +5770,9 @@
   "bilancia da cucina",
   "cuscino memory",
   "controller wireless",
-  "valigia trolley"
+  "valigia trolley",
+  "compressore auto",
+  "avviatore emergenza auto",
+  "smart tv 55 pollici"
  ]
 }
