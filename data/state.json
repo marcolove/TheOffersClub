@@ -1029,7 +1029,13 @@
   "amz:B092J7CGXT": "2026-12-19T11:42:22.184044+00:00",
   "amz:B0F18K542C": "2026-12-19T11:42:22.184044+00:00",
   "amz:B0DTV613KH": "2026-12-19T11:42:22.184044+00:00",
-  "amz:B07ZGDHSLX": "2026-12-19T11:42:22.184044+00:00"
+  "amz:B07ZGDHSLX": "2026-12-19T11:42:22.184044+00:00",
+  "amz:B08CCMJ2JF": "2026-12-19T12:05:06.032583+00:00",
+  "amz:B0D2DPJ1PQ": "2026-12-19T12:05:06.032583+00:00",
+  "amz:B0D17PZSL4": "2026-12-19T12:05:06.032583+00:00",
+  "amz:B0D6WHDSSH": "2026-12-19T12:05:06.032583+00:00",
+  "amz:B0050AJY20": "2026-12-19T12:05:06.032583+00:00",
+  "amz:B0BXYNKNQC": "2026-12-19T12:05:06.032583+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5656,6 +5662,108 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B08CCMJ2JF": {
+   "posted": "2026-12-19T12:05:06.032583+00:00",
+   "origin": "api",
+   "asin": "B08CCMJ2JF",
+   "price": 30.76,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31DR9kDD1qL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 190,
+     "kind": "photo",
+     "text": "🧣 <b>Odlo Active Warm Maglia Termica a Maniche Lunghe con Mezza Zip da</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>30,76 €</b> anziché <s>64,95 €</s>\n🤑 <b>-53%</b>, risparmi 34,19 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08CCMJ2JF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D2DPJ1PQ": {
+   "posted": "2026-12-19T12:05:06.032583+00:00",
+   "origin": "api",
+   "asin": "B0D2DPJ1PQ",
+   "price": 39.19,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/312skNfGsZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 191,
+     "kind": "photo",
+     "text": "Ribasso forte!\n⚡ <b>Merino.tech Maglia Termica Lana Merino Uomo Maniche Lunghe + Calzini</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>39,19 €</b>, prima <s>65,99 €</s>\n🤑 <b>-41%</b>, risparmi 26,80 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D2DPJ1PQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D17PZSL4": {
+   "posted": "2026-12-19T12:05:06.032583+00:00",
+   "origin": "api",
+   "asin": "B0D17PZSL4",
+   "price": 48.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41mkc19j01L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 175,
+     "kind": "photo",
+     "text": "Questo vola via\n🔥 <b>Baseus Docking Station USB-C 3 Monitor</b>\n\n💸 Ora a <b>48,00 €</b>, prima <s>79,99 €</s>\n🤑 <b>-40%</b>, risparmi 31,99 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D17PZSL4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D6WHDSSH": {
+   "posted": "2026-12-19T12:05:06.032583+00:00",
+   "origin": "api",
+   "asin": "B0D6WHDSSH",
+   "price": 24.55,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31CXaOFpRiL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 196,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n💣 <b>Nioxin Sistema 1 Scalp + Hair Shampoo</b>\n\n💸 Ora a <b>24,55 €</b>, prima <s>39,95 €</s>\n🤑 <b>-39%</b>, risparmi 15,40 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D6WHDSSH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0050AJY20": {
+   "posted": "2026-12-19T12:05:06.032583+00:00",
+   "origin": "api",
+   "asin": "B0050AJY20",
+   "price": 14.28,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31tGdEFOuNL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 247,
+     "kind": "photo",
+     "text": "⚡ <b>Villeroy And Boch Royal Tazza da tè Filigranata con Manico Curvo</b>\n\n💸 <b>14,28 €</b> anziché <s>22,90 €</s>\n🤑 <b>-38%</b>, risparmi 8,62 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0050AJY20?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BXYNKNQC": {
+   "posted": "2026-12-19T12:05:06.032583+00:00",
+   "origin": "api",
+   "asin": "B0BXYNKNQC",
+   "price": 106.04,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41biOC0G4EL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 176,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🎮 <b>Razer Nommo V2 X - Altoparlanti da Gaming per PC 2.0 Full Range (Due</b>\n\n💰 Scende a <b>106,04 €</b> (era <s>150,86 €</s>)\n🔻 Sconto <b>30%</b> · 44,82 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0BXYNKNQC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5668,18 +5776,6 @@
  },
  "last_price_refresh": "2026-12-19T06:42:12.647926+00:00",
  "kw_recent": [
-  "misuratore di pressione",
-  "ps5",
-  "stufetta elettrica",
-  "kit batteria caricatore",
-  "lettino co-sleeping",
-  "tommy hilfiger polo",
-  "mascara",
-  "trapano avvitatore",
-  "fascia porta bebè",
-  "shampoo professionale",
-  "felpa champion",
-  "caffè in grani",
   "dispositivo antiabbandono",
   "levigatrice orbitale",
   "lampadina smart",
@@ -5707,13 +5803,21 @@
   "skechers donna",
   "compressore",
   "crema cambio pannolino",
-  "saldatrice a filo continuo"
+  "saldatrice a filo continuo",
+  "cialde caffè",
+  "shampoo anticaduta",
+  "docking station usb c",
+  "trapano a percussione",
+  "intimo termico",
+  "pannolini pampers",
+  "brillantante lavastoviglie",
+  "soundbar",
+  "dewalt trapano",
+  "biberon anticolica",
+  "avviatore emergenza auto",
+  "borsa fasciatoio zaino"
  ],
  "hub_kw_recent": [
-  "einhell power x-change kit",
-  "pile alcaline",
-  "profumo donna",
-  "smerigliatrice angolare",
   "caricatore usb c gan",
   "sterilizzatore biberon",
   "salviette umidificate bambini",
@@ -5749,6 +5853,10 @@
   "correttore",
   "the north face giacca",
   "supporto tv da parete",
-  "ralph lauren polo"
+  "ralph lauren polo",
+  "rasoio elettrico",
+  "crema viso antirughe",
+  "stufetta elettrica",
+  "cialde caffè"
  ]
 }
