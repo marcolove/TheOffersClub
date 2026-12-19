@@ -1078,7 +1078,17 @@
   "amz:B0GGQDBSG8": "2026-12-19T19:08:35.963686+00:00",
   "amz:B0B4168JV6": "2026-12-19T19:08:35.963686+00:00",
   "amz:B0CXZDMKYN": "2026-12-19T19:08:35.963686+00:00",
-  "amz:B012DAKEBY": "2026-12-19T19:08:35.963686+00:00"
+  "amz:B012DAKEBY": "2026-12-19T19:08:35.963686+00:00",
+  "amz:B0FDH1HV4V": "2026-12-19T19:44:30.782432+00:00",
+  "amz:B0GX2DFQ1X": "2026-12-19T19:44:30.782432+00:00",
+  "amz:B00181ESUS": "2026-12-19T19:44:30.782432+00:00",
+  "amz:B0FDH2FQNP": "2026-12-19T19:44:30.782432+00:00",
+  "amz:B0FVWY7C62": "2026-12-19T19:44:30.782432+00:00",
+  "amz:B0D6G4GRKL": "2026-12-19T19:44:30.782432+00:00",
+  "amz:B07FQDKR28": "2026-12-19T19:44:30.782432+00:00",
+  "amz:B015N5LCKS": "2026-12-19T19:44:30.782432+00:00",
+  "amz:B0HTSTZHKL": "2026-12-19T19:44:30.782432+00:00",
+  "amz:B0HVHG3GFK": "2026-12-19T19:44:30.782432+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5773,6 +5783,176 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0FDH1HV4V": {
+   "posted": "2026-12-19T19:44:30.782432+00:00",
+   "origin": "api",
+   "asin": "B0FDH1HV4V",
+   "price": 16.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31yxSPR25mL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 198,
+     "kind": "photo",
+     "text": "👖 <b>Tommy Hilfiger Uomo Pantaloncino da Bagno Medium Drawstring con Tasca</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>16,30 €</b> (era <s>69,90 €</s>)\n🔻 Sconto <b>77%</b> · 53,60 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDH1HV4V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GX2DFQ1X": {
+   "posted": "2026-12-19T19:44:30.782432+00:00",
+   "origin": "api",
+   "asin": "B0GX2DFQ1X",
+   "price": 10.7,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41STZBdKE5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 204,
+     "kind": "photo",
+     "text": "🔥 <b>Borotalco, Kit 4 Deodoranti Roll-On e Deo-Salviette, 4 x 50 ml</b>\n\n💰 Ora a <b>10,70 €</b>, prima <s>19,99 €</s>\n📉 Risparmi 9,29 € (<b>-46%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GX2DFQ1X?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B00181ESUS": {
+   "posted": "2026-12-19T19:44:30.782432+00:00",
+   "origin": "api",
+   "asin": "B00181ESUS",
+   "price": 15.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31P0a0S6ACL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 205,
+     "kind": "photo",
+     "text": "🤑 <b>Clinique Antiperspirant-Deodorant Roll-On per tutti i tipi di pelle</b>\n\n💰 Scende a <b>15,90 €</b> (era <s>29,50 €</s>)\n🤑 <b>-46%</b>, risparmi 13,60 €\n\n👉 <a href=\"https://www.amazon.it/dp/B00181ESUS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDH2FQNP": {
+   "posted": "2026-12-19T19:44:30.782432+00:00",
+   "origin": "api",
+   "asin": "B0FDH2FQNP",
+   "price": 26.93,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31R8UyS9QUL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 199,
+     "kind": "photo",
+     "text": "😱 <b>Tommy Hilfiger Uomo Costume Slip Brief con Coulisse</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>26,93 €</b> (era <s>49,90 €</s>)\n🤑 <b>-46%</b>, risparmi 22,97 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FDH2FQNP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FVWY7C62": {
+   "posted": "2026-12-19T19:44:30.782432+00:00",
+   "origin": "api",
+   "asin": "B0FVWY7C62",
+   "price": 79.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Nv-FPBWoL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 95,
+     "kind": "photo",
+     "text": "💣 <b>SEESII Tagliasiepi a Batteria 20V, 56cm Lama Doppia</b>\n\n💰 <b>79,99 €</b> anziché <s>139,99 €</s>\n🤑 <b>-43%</b>, risparmi 60,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FVWY7C62?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D6G4GRKL": {
+   "posted": "2026-12-19T19:44:30.782432+00:00",
+   "origin": "api",
+   "asin": "B0D6G4GRKL",
+   "price": 14.15,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51eCu37x1fL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 186,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🔥 <b>Creality Hyper PETG Filamento 1,75 mm, 1 kg, Rosso</b>\n\n🏷️ <b>14,15 €</b> <s>23,99 €</s>\n📉 <b>-41%</b> · risparmi 9,84 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D6G4GRKL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07FQDKR28": {
+   "posted": "2026-12-19T19:44:30.782432+00:00",
+   "origin": "api",
+   "asin": "B07FQDKR28",
+   "price": 15.89,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41fXk6n69WL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 187,
+     "kind": "photo",
+     "text": "🎮 <b>eSUN Filamento PLA+ 1.75mm, Filamento 3D PLA Plus 1kg Nero</b>\n\n💶 Scende a <b>15,89 €</b> (era <s>24,99 €</s>)\n📉 Risparmi 9,10 € (<b>-36%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B07FQDKR28?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B015N5LCKS": {
+   "posted": "2026-12-19T19:44:30.782432+00:00",
+   "origin": "api",
+   "asin": "B015N5LCKS",
+   "price": 117.97,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41v1CLNvBsL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 153,
+     "kind": "photo",
+     "text": "🧴 <b>PROMETHEUS BICYCLES HAWK Bici 14 pollici bambino, rosa, con cestino</b>\n\n🏷️ <b>117,97 €</b> <s>179,00 €</s>\n📉 <b>-34%</b> · risparmi 61,03 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B015N5LCKS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HTSTZHKL": {
+   "posted": "2026-12-19T19:44:30.782432+00:00",
+   "origin": "api",
+   "asin": "B0HTSTZHKL",
+   "price": 23.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41iRd34zY2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 375,
+     "kind": "photo",
+     "text": "🤑 <b>Cuffie Bluetooth 5.4, 2026 Nuovo Auricolari Bluetooth 6D Stereo</b>\n\n💶 <b>23,99 €</b> anziché <s>89,99 €</s>\n📉 <b>-73%</b> · risparmi 66,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HTSTZHKL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HVHG3GFK": {
+   "posted": "2026-12-19T19:44:30.782432+00:00",
+   "origin": "api",
+   "asin": "B0HVHG3GFK",
+   "price": 23.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41x0lCfmckL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 376,
+     "kind": "photo",
+     "text": "🔥 <b>2026 Cuffie Bluetooth 5.4</b>\n\n💰 Scende a <b>23,99 €</b> (era <s>89,99 €</s>)\n📉 <b>-73%</b> · risparmi 66,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HVHG3GFK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5785,19 +5965,6 @@
  },
  "last_price_refresh": "2026-12-19T19:08:35.963686+00:00",
  "kw_recent": [
-  "luci led striscia",
-  "bilancia pesapersone smart",
-  "tablet",
-  "sega circolare",
-  "passeggino leggero",
-  "bosch professional avvitatore",
-  "avvitatore a batteria",
-  "orologio fossil",
-  "olaplex",
-  "presa smart",
-  "lettino da viaggio",
-  "macinacaffè",
-  "cric idraulico",
   "tommy hilfiger polo",
   "fire tv stick",
   "baby monitor",
@@ -5824,11 +5991,22 @@
   "new balance 574",
   "trio passeggino",
   "tagliaerba a batteria",
-  "pantaloni tuta adidas"
+  "pantaloni tuta adidas",
+  "stampante 3d",
+  "trapano a percussione",
+  "bicicletta senza pedali",
+  "ugg stivali",
+  "spazzolino elettrico",
+  "detergente pavimenti",
+  "makita avvitatore",
+  "costume da bagno",
+  "misuratore di pressione",
+  "pile alcaline",
+  "tagliasiepi",
+  "deodorante donna",
+  "multicooker"
  ],
  "hub_kw_recent": [
-  "correttore",
-  "the north face giacca",
   "supporto tv da parete",
   "ralph lauren polo",
   "rasoio elettrico",
@@ -5866,6 +6044,8 @@
   "vans old skool",
   "valigetta attrezzi",
   "pigiama donna",
-  "tassellatore"
+  "tassellatore",
+  "stazione saldante",
+  "cuffie bluetooth"
  ]
 }
