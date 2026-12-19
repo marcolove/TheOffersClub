@@ -1104,78 +1104,17 @@
   "amz:B08F6ZQYG9": "2026-12-19T20:16:03.701411+00:00",
   "amz:B0G1MK47WG": "2026-12-19T20:16:03.701411+00:00",
   "amz:B0C2KDYX4Q": "2026-12-19T20:16:03.701411+00:00",
-  "amz:B0F3J363BH": "2026-12-19T20:16:03.701411+00:00"
+  "amz:B0F3J363BH": "2026-12-19T20:16:03.701411+00:00",
+  "amz:B0HKM1ZLQ3": "2026-12-19T20:44:00.285815+00:00",
+  "amz:B0H95KQ65J": "2026-12-19T20:44:00.285815+00:00",
+  "amz:B0010MG8NU": "2026-12-19T20:44:00.285815+00:00",
+  "amz:B001BEAWZM": "2026-12-19T20:44:00.285815+00:00",
+  "amz:B0FPXT9M6Y": "2026-12-19T20:44:00.285815+00:00",
+  "amz:B0C3WR8P3M": "2026-12-19T20:44:00.285815+00:00",
+  "amz:B01MA1M6VP": "2026-12-19T20:44:00.285815+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B071ZFMC9Q": {
-   "posted": "2026-12-16T20:42:57.169898+00:00",
-   "origin": "api",
-   "asin": "B071ZFMC9Q",
-   "price": 19.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21jcKO-vffL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 134,
-     "kind": "photo",
-     "text": "⌨️ <b>Logitech Supporto TV per sistema di videoconferenza MeetUpTV</b>\n\n💰 <b>19,90 €</b> <s>98,72 €</s>\n📉 <b>-80%</b> · risparmi 78,82 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B071ZFMC9Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CHZ5WN26": {
-   "posted": "2026-12-16T20:42:57.169898+00:00",
-   "origin": "api",
-   "asin": "B0CHZ5WN26",
-   "price": 39.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41dpQim4YlL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 150,
-     "kind": "photo",
-     "text": "🤑 <b>Philips OneBlade 360 Face + Body, Autentico regolabarba elettrico</b>\n\n🏷️ <b>39,99 €</b> <s>67,99 €</s>\n🔻 Sconto <b>41%</b> · 28,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CHZ5WN26?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FHVWWLS6": {
-   "posted": "2026-12-16T20:42:57.169898+00:00",
-   "origin": "api",
-   "asin": "B0FHVWWLS6",
-   "price": 18.51,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/310k4fdxOkL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 146,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n🧥 <b>Bresdk Pigiama Donna Lungo Cotone Scollo a V Maniche Lunghe</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>18,51 €</b>, prima <s>27,99 €</s>\n📉 Risparmi 9,48 € (<b>-34%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FHVWWLS6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0D12L7KG9": {
-   "posted": "2026-12-16T20:42:57.169898+00:00",
-   "origin": "api",
-   "asin": "B0D12L7KG9",
-   "price": 11.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31cBsv9GsVL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 135,
-     "kind": "photo",
-     "text": "🕹️ <b>XLTTYWL® Supporto da Parete 2-in-1 per Router &amp; Alimentatore Starlink</b>\n\n💰 Scende a <b>11,90 €</b> (era <s>16,99 €</s>)\n📉 Risparmi 5,09 € (<b>-30%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D12L7KG9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0G7X5KZGL": {
    "posted": "2026-12-17T07:11:18.043507+00:00",
    "origin": "api",
@@ -6054,6 +5993,125 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0HKM1ZLQ3": {
+   "posted": "2026-12-19T20:44:00.285815+00:00",
+   "origin": "api",
+   "asin": "B0HKM1ZLQ3",
+   "price": 26.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41f9MPCYUsL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 191,
+     "kind": "photo",
+     "text": "🕹️ <b>2026 Smartwatch Uomo Donna</b>\n\n💰 <b>A 26,99 €</b> invece di <s>99,99 €</s>\n🔻 Sconto <b>73%</b> · 73,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HKM1ZLQ3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H95KQ65J": {
+   "posted": "2026-12-19T20:44:00.285815+00:00",
+   "origin": "api",
+   "asin": "B0H95KQ65J",
+   "price": 99.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41rPguXfKsL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 258,
+     "kind": "photo",
+     "text": "💣 <b>Princess Scopa Elettrica Senza Fili, Autonomia 50 Minuti</b>\n\n💶 Scende a <b>99,99 €</b> (era <s>199,99 €</s>)\n📉 <b>-50%</b> · risparmi 100,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0H95KQ65J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0010MG8NU": {
+   "posted": "2026-12-19T20:44:00.285815+00:00",
+   "origin": "api",
+   "asin": "B0010MG8NU",
+   "price": 14.63,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Fs3hlCbaL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 211,
+     "kind": "photo",
+     "text": "⚡ <b>Elizabeth Arden - 5th Avenue, Eau de Parfum Spray, Profumo Femminile</b>\n\n💶 <b>14,63 €</b> anziché <s>26,80 €</s>\n📉 Risparmi 12,17 € (<b>-45%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0010MG8NU?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B001BEAWZM": {
+   "posted": "2026-12-19T20:44:00.285815+00:00",
+   "origin": "api",
+   "asin": "B001BEAWZM",
+   "price": 28.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/418U32+aWrL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 205,
+     "kind": "photo",
+     "text": "⚡ <b>Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Intimo</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>28,00 €</b> anziché <s>44,90 €</s>\n📉 Risparmi 16,90 € (<b>-38%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B001BEAWZM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FPXT9M6Y": {
+   "posted": "2026-12-19T20:44:00.285815+00:00",
+   "origin": "api",
+   "asin": "B0FPXT9M6Y",
+   "price": 10.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51P7sP8szDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 158,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🤑 <b>Desire Deluxe Micro Blocchi Magnetici</b>\n\n🏷️ <b>A 10,99 €</b> invece di <s>16,99 €</s>\n📉 <b>-35%</b> · risparmi 6,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FPXT9M6Y?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C3WR8P3M": {
+   "posted": "2026-12-19T20:44:00.285815+00:00",
+   "origin": "api",
+   "asin": "B0C3WR8P3M",
+   "price": 107.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/319abdEDqIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 383,
+     "kind": "photo",
+     "text": "⚡ <b>Eastpak TRANS4 L Valigia, 75 x 41 x 28 cm, 80 L - Ultra Marine (Blu)</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 107,50 €</b> invece di <s>215,00 €</s>\n📉 Risparmi 107,50 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0C3WR8P3M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B01MA1M6VP": {
+   "posted": "2026-12-19T20:44:00.285815+00:00",
+   "origin": "api",
+   "asin": "B01MA1M6VP",
+   "price": 97.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Gv-0clX0L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 384,
+     "kind": "photo",
+     "text": "🕶️ <b>EASTPAK TRANS4 M Valigia, 70 x 39 x 28 cm, 68 L - Black (Nero)</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>97,50 €</b> (era <s>195,00 €</s>)\n📉 <b>-50%</b> · risparmi 97,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B01MA1M6VP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6066,17 +6124,6 @@
  },
  "last_price_refresh": "2026-12-19T19:08:35.963686+00:00",
  "kw_recent": [
-  "new balance 574",
-  "trio passeggino",
-  "tagliaerba a batteria",
-  "pantaloni tuta adidas",
-  "stampante 3d",
-  "trapano a percussione",
-  "bicicletta senza pedali",
-  "ugg stivali",
-  "spazzolino elettrico",
-  "detergente pavimenti",
-  "makita avvitatore",
   "costume da bagno",
   "misuratore di pressione",
   "pile alcaline",
@@ -6105,10 +6152,20 @@
   "stufetta elettrica",
   "troncatrice",
   "mutandine pannolino",
-  "livella laser"
+  "livella laser",
+  "avviatore emergenza auto",
+  "profumo donna",
+  "aspirapolvere senza fili",
+  "calvin klein boxer",
+  "tablet",
+  "sacco nanna",
+  "metabo avvitatore",
+  "smartwatch",
+  "spazzolino elettrico bambini",
+  "chiave a impulsi",
+  "lego duplo"
  ],
  "hub_kw_recent": [
-  "crema viso antirughe",
   "stufetta elettrica",
   "cialde caffè",
   "notebook",
@@ -6147,6 +6204,7 @@
   "cuffie bluetooth",
   "spazzola asciugacapelli",
   "seggiolino auto isofix",
-  "auricolari true wireless"
+  "auricolari true wireless",
+  "zaino eastpak"
  ]
 }
