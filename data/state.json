@@ -1057,57 +1057,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B092SDF2R2": {
-   "posted": "2026-12-16T17:12:09.317427+00:00",
-   "origin": "api",
-   "asin": "B092SDF2R2",
-   "price": 31.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31tPKNYffQL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 122,
-     "kind": "photo",
-     "text": "🧴 <b>Chicco Scaldabiberon Portatile da Viaggio e Scalda Pappa con 3</b>\n\n💶 <b>A 31,00 €</b> invece di <s>49,90 €</s>\n📉 Risparmi 18,90 € (<b>-38%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B092SDF2R2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F9X78DHC": {
-   "posted": "2026-12-16T17:13:59.603037+00:00",
-   "origin": "api",
-   "asin": "B0F9X78DHC",
-   "price": 44.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41da1jXkcFL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 140,
-     "kind": "photo",
-     "text": "💅 <b>Braun Serie 3 Rasoio Elettrico Barba Uomo 310s Nero e Blu Notte</b>\n\n💶 <b>44,99 €</b> <s>84,99 €</s>\n📉 Risparmi 40,00 € (<b>-47%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F9X78DHC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F13B3G6R": {
-   "posted": "2026-12-16T17:40:49.482438+00:00",
-   "origin": "api",
-   "asin": "B0F13B3G6R",
-   "price": 122.39,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41Ev7tl+G9L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 128,
-     "kind": "photo",
-     "text": "Occhio a questo 👀\n🎮 <b>Donner Amplificatore, Amplificatore Hifi a 6 canali con potenza</b>\n\n🏷️ <b>122,39 €</b> anziché <s>179,99 €</s>\n📉 <b>-32%</b> · risparmi 57,60 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F13B3G6R?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DNN3NW4Y": {
    "posted": "2026-12-16T18:10:08.161081+00:00",
    "origin": "api",
