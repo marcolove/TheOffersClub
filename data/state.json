@@ -1045,7 +1045,8 @@
   "amz:B0HSPCG6KT": "2026-12-19T12:44:21.968994+00:00",
   "amz:B0HSP2ZT5Q": "2026-12-19T12:44:21.968994+00:00",
   "amz:B09B8RF4PY": "2026-12-19T13:41:24.822920+00:00",
-  "amz:B000C1UFPM": "2026-12-19T14:42:45.708682+00:00"
+  "amz:B000C1UFPM": "2026-12-19T14:42:45.708682+00:00",
+  "amz:B097NC27K7": "2026-12-19T15:43:07.219381+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5723,6 +5724,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B097NC27K7": {
+   "posted": "2026-12-19T15:43:07.219381+00:00",
+   "origin": "api",
+   "asin": "B097NC27K7",
+   "price": 7.12,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/411acs+k7BL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 371,
+     "kind": "photo",
+     "text": "Questo vola via\n🚨 <b>Revlon ColorStay Day To Night Eyeshadow Quad, Palette Ombretti</b>\n\n💰 Scende a <b>7,12 €</b> (era <s>18,50 €</s>)\n🔻 Sconto <b>62%</b> · 11,38 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B097NC27K7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5777,8 +5795,6 @@
   "caricatore usb c gan"
  ],
  "hub_kw_recent": [
-  "levi's 501",
-  "seggiolone pappa",
   "cintura uomo pelle",
   "sacchetti spazzatura",
   "piastra capelli",
@@ -5816,6 +5832,8 @@
   "docking station usb c",
   "potatore telescopico",
   "la roche posay",
-  "profumo donna"
+  "profumo donna",
+  "cancelletto sicurezza",
+  "palette ombretti"
  ]
 }
