@@ -1050,7 +1050,9 @@
   "amz:B07W7MQMDH": "2026-12-19T16:10:35.088024+00:00",
   "amz:B0D5CY7GT2": "2026-12-19T16:10:35.088024+00:00",
   "amz:B0GMRRY447": "2026-12-19T16:45:09.830745+00:00",
-  "amz:B0F5BN2K5V": "2026-12-19T16:45:09.830745+00:00"
+  "amz:B0F5BN2K5V": "2026-12-19T16:45:09.830745+00:00",
+  "amz:B07L6Z451S": "2026-12-19T17:04:13.879149+00:00",
+  "amz:B09GG7LYV6": "2026-12-19T17:04:13.879149+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5694,6 +5696,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B07L6Z451S": {
+   "posted": "2026-12-19T17:04:13.879149+00:00",
+   "origin": "api",
+   "asin": "B07L6Z451S",
+   "price": 63.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51L1g27dqAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 92,
+     "kind": "photo",
+     "text": "🛠️ <b>Einhell Avvitatore a batteria per cartongesso TE-DY 18 Li-Solo</b>\n⚠️ Batteria e caricatore NON inclusi\n\n💶 Scende a <b>63,99 €</b> (era <s>103,95 €</s>)\n🔻 Sconto <b>38%</b> · 39,96 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B07L6Z451S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09GG7LYV6": {
+   "posted": "2026-12-19T17:04:13.879149+00:00",
+   "origin": "api",
+   "asin": "B09GG7LYV6",
+   "price": 179.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51ZzGFEJnwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 151,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n🍼 <b>KIDUKU® 3 in 1 Passeggino Completo Trio</b>\n\n💸 <b>A 179,90 €</b> invece di <s>257,79 €</s>\n🔻 Sconto <b>30%</b> · 77,89 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09GG7LYV6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5706,10 +5742,6 @@
  },
  "last_price_refresh": "2026-12-19T12:44:21.968994+00:00",
  "kw_recent": [
-  "ventilatore a colonna",
-  "action cam",
-  "sciarpa",
-  "carrello porta attrezzi",
   "cipria",
   "lego",
   "skechers donna",
@@ -5745,7 +5777,11 @@
   "materasso memory",
   "luci led striscia",
   "bilancia pesapersone smart",
-  "tablet"
+  "tablet",
+  "sega circolare",
+  "passeggino leggero",
+  "bosch professional avvitatore",
+  "avvitatore a batteria"
  ],
  "hub_kw_recent": [
   "ssd nvme 1tb",
