@@ -1035,44 +1035,18 @@
   "amz:B0D17PZSL4": "2026-12-19T12:05:06.032583+00:00",
   "amz:B0D6WHDSSH": "2026-12-19T12:05:06.032583+00:00",
   "amz:B0050AJY20": "2026-12-19T12:05:06.032583+00:00",
-  "amz:B0BXYNKNQC": "2026-12-19T12:05:06.032583+00:00"
+  "amz:B0BXYNKNQC": "2026-12-19T12:05:06.032583+00:00",
+  "amz:B0D9895N55": "2026-12-19T12:44:21.968994+00:00",
+  "amz:B0CMS24BBD": "2026-12-19T12:44:21.968994+00:00",
+  "amz:B00BN7XKOW": "2026-12-19T12:44:21.968994+00:00",
+  "amz:B07XSRVBY6": "2026-12-19T12:44:21.968994+00:00",
+  "amz:B0D1RB1L66": "2026-12-19T12:44:21.968994+00:00",
+  "amz:B0G3953TXC": "2026-12-19T12:44:21.968994+00:00",
+  "amz:B0HSPCG6KT": "2026-12-19T12:44:21.968994+00:00",
+  "amz:B0HSP2ZT5Q": "2026-12-19T12:44:21.968994+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B01518MOZE": {
-   "posted": "2026-12-16T12:09:28.903015+00:00",
-   "origin": "api",
-   "asin": "B01518MOZE",
-   "price": 15.1,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/317-Bg-jDbL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 137,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n⚡ <b>Gerovital Tratament Expert Kit Siero Capelli Rigenerante con</b>\n\n💶 Ora a <b>15,10 €</b>, prima <s>23,90 €</s>\n📉 <b>-37%</b> · risparmi 8,80 €\n\n👉 <a href=\"https://www.amazon.it/dp/B01518MOZE?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B085LL8BF5": {
-   "posted": "2026-12-16T12:09:28.903015+00:00",
-   "origin": "api",
-   "asin": "B085LL8BF5",
-   "price": 84.27,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31jT9oWulOL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 119,
-     "kind": "photo",
-     "text": "🩺 <b>BABYBJÖRN Marsupio Mini, 3D Jersey, Grigio Carbone</b>\n\n💶 <b>A 84,27 €</b> invece di <s>119,90 €</s>\n🤑 <b>-30%</b>, risparmi 35,63 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B085LL8BF5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0GZVQD8WY": {
    "posted": "2026-12-16T12:45:40.867769+00:00",
    "origin": "api",
@@ -5527,23 +5501,6 @@
     }
    ]
   },
-  "amz:B0BLZ2DW5Q": {
-   "posted": "2026-12-19T11:42:22.184044+00:00",
-   "origin": "api",
-   "asin": "B0BLZ2DW5Q",
-   "price": 8.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31obHAlO6qL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 147,
-     "kind": "photo",
-     "text": "⚡ <b>HiPP - Baby Care - Crema Cambio Quotidiana</b>\n\n💰 <b>8,00 €</b> anziché <s>13,90 €</s>\n📉 Risparmi 5,90 € (<b>-42%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BLZ2DW5Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0CNMVR3H4": {
    "posted": "2026-12-19T11:42:22.184044+00:00",
    "origin": "api",
@@ -5764,6 +5721,142 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0D9895N55": {
+   "posted": "2026-12-19T12:44:21.968994+00:00",
+   "origin": "api",
+   "asin": "B0D9895N55",
+   "price": 15.14,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51rs8jsR6OL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 177,
+     "kind": "photo",
+     "text": "🔌 <b>EA SPORTS FC 25 Standard Edition PS5 | Videogiochi</b>\n\n💶 <b>15,14 €</b> <s>29,99 €</s>\n📉 <b>-50%</b> · risparmi 14,85 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D9895N55?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CMS24BBD": {
+   "posted": "2026-12-19T12:44:21.968994+00:00",
+   "origin": "api",
+   "asin": "B0CMS24BBD",
+   "price": 73.44,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/313kgxMDznL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 192,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n⚡ <b>Sorel Explorer III, Stivaletti Impermeabili Slip-On da Donna</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>73,44 €</b> anziché <s>140,00 €</s>\n📉 Risparmi 66,56 € (<b>-48%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CMS24BBD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B00BN7XKOW": {
+   "posted": "2026-12-19T12:44:21.968994+00:00",
+   "origin": "api",
+   "asin": "B00BN7XKOW",
+   "price": 6.48,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31DAPECJOwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 197,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n💄 <b>Neutrogena Formula Norvegese Lozione Crema Corpo CICA Riparatrice</b>\n\n💰 Scende a <b>6,48 €</b> (era <s>11,54 €</s>)\n🤑 <b>-44%</b>, risparmi 5,06 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B00BN7XKOW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07XSRVBY6": {
+   "posted": "2026-12-19T12:44:21.968994+00:00",
+   "origin": "api",
+   "asin": "B07XSRVBY6",
+   "price": 64.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31C+uZgTu9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 248,
+     "kind": "photo",
+     "text": "💣 <b>Ufesa SV1200 Manichino, Stira Camice Automatico</b>\n\n💰 <b>64,99 €</b> anziché <s>99,99 €</s>\n📉 Risparmi 35,00 € (<b>-35%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B07XSRVBY6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D1RB1L66": {
+   "posted": "2026-12-19T12:44:21.968994+00:00",
+   "origin": "api",
+   "asin": "B0D1RB1L66",
+   "price": 20.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21xn2A5bPcL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 178,
+     "kind": "photo",
+     "text": "Occhio a questo 👀\n🔌 <b>Anker Nano II 65W Caricatore USB C Rapido 735 Pod a 3 Porte PPS</b>\n\n💰 Ora a <b>20,99 €</b>, prima <s>31,99 €</s>\n🔻 Sconto <b>34%</b> · 11,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D1RB1L66?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0G3953TXC": {
+   "posted": "2026-12-19T12:44:21.968994+00:00",
+   "origin": "api",
+   "asin": "B0G3953TXC",
+   "price": 9.93,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41sC8Z63GwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 149,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🚼 <b>Huggies Bottoms (2-Pack) Baby Girl Pink</b>\n\n💸 <b>A 9,93 €</b> invece di <s>15,00 €</s>\n🔻 Sconto <b>34%</b> · 5,07 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0G3953TXC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HSPCG6KT": {
+   "posted": "2026-12-19T12:44:21.968994+00:00",
+   "origin": "api",
+   "asin": "B0HSPCG6KT",
+   "price": 659.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51UTvrN8B4L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 367,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🚨 <b>15.6'' PC Portatile Notebook, i7 7600U Laptop da Gaming</b>\n\n💰 Ora a <b>659,99 €</b>, prima <s>2.073,16 €</s>\n🔻 Sconto <b>68%</b> · 1.413,17 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0HSPCG6KT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HSP2ZT5Q": {
+   "posted": "2026-12-19T12:44:21.968994+00:00",
+   "origin": "api",
+   "asin": "B0HSP2ZT5Q",
+   "price": 959.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/517e6FSkYHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 368,
+     "kind": "photo",
+     "text": "Ribasso forte!\n⚡ <b>Laptop Ryzen 7 6800H 32 GB + 1 TB 15,6\"</b>\n\n💶 <b>959,99 €</b> anziché <s>2.124,91 €</s>\n🤑 <b>-55%</b>, risparmi 1.164,92 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HSP2ZT5Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5774,19 +5867,8 @@
   "moda": 5,
   "bimbi": 6
  },
- "last_price_refresh": "2026-12-19T06:42:12.647926+00:00",
+ "last_price_refresh": "2026-12-19T12:44:21.968994+00:00",
  "kw_recent": [
-  "dispositivo antiabbandono",
-  "levigatrice orbitale",
-  "lampadina smart",
-  "profumo uomo",
-  "camicia uomo",
-  "bilancia da cucina",
-  "passeggino leggero",
-  "morsa da banco",
-  "friggitrice ad aria",
-  "aerosol bambini",
-  "compressore portatile",
   "tablet",
   "profumo donna",
   "presa smart",
@@ -5815,10 +5897,20 @@
   "dewalt trapano",
   "biberon anticolica",
   "avviatore emergenza auto",
-  "borsa fasciatoio zaino"
+  "borsa fasciatoio zaino",
+  "einhell power x-change kit",
+  "ps5",
+  "pannolini huggies",
+  "ugg stivali",
+  "crema corpo",
+  "capsule lavatrice",
+  "chiave dinamometrica",
+  "monitor 27 pollici",
+  "stiratore verticale",
+  "makita avvitatore",
+  "caricatore usb c gan"
  ],
  "hub_kw_recent": [
-  "caricatore usb c gan",
   "sterilizzatore biberon",
   "salviette umidificate bambini",
   "kit trucco",
@@ -5857,6 +5949,7 @@
   "rasoio elettrico",
   "crema viso antirughe",
   "stufetta elettrica",
-  "cialde caffè"
+  "cialde caffè",
+  "notebook"
  ]
 }
