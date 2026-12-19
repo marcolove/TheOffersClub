@@ -1096,95 +1096,18 @@
   "amz:B0CB6WH1DR": "2026-12-19T20:09:14.285067+00:00",
   "amz:B071Z87GJR": "2026-12-19T20:09:14.285067+00:00",
   "amz:B0HDDJ9MW5": "2026-12-19T20:09:14.285067+00:00",
-  "amz:B0HG9NJYMF": "2026-12-19T20:09:14.285067+00:00"
+  "amz:B0HG9NJYMF": "2026-12-19T20:09:14.285067+00:00",
+  "amz:B0BTFGK3VP": "2026-12-19T20:16:03.701411+00:00",
+  "amz:B076GT6XJ9": "2026-12-19T20:16:03.701411+00:00",
+  "amz:B0GF77ZF18": "2026-12-19T20:16:03.701411+00:00",
+  "amz:B0GR1F2XCS": "2026-12-19T20:16:03.701411+00:00",
+  "amz:B08F6ZQYG9": "2026-12-19T20:16:03.701411+00:00",
+  "amz:B0G1MK47WG": "2026-12-19T20:16:03.701411+00:00",
+  "amz:B0C2KDYX4Q": "2026-12-19T20:16:03.701411+00:00",
+  "amz:B0F3J363BH": "2026-12-19T20:16:03.701411+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0CS4GQWG4": {
-   "posted": "2026-12-16T20:12:02.915238+00:00",
-   "origin": "api",
-   "asin": "B0CS4GQWG4",
-   "price": 69.95,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31x+0BmNedL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 127,
-     "kind": "photo",
-     "text": "Ribasso forte!\n💣 <b>Marsupio Stokke Limas Flex, Terracotta (OCS)</b>\n\n💶 Ora a <b>69,95 €</b>, prima <s>149,00 €</s>\n🤑 <b>-53%</b>, risparmi 79,05 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CS4GQWG4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B015GYQFQW": {
-   "posted": "2026-12-16T20:12:02.915238+00:00",
-   "origin": "api",
-   "asin": "B015GYQFQW",
-   "price": 10.47,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21amaVUwkiL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 147,
-     "kind": "photo",
-     "text": "🤑 <b>L'Oréal Paris Fondotinta Liquido, Incarnato Uniforme e Illuminato</b>\n\n💸 <b>10,47 €</b> anziché <s>19,95 €</s>\n🤑 <b>-48%</b>, risparmi 9,48 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B015GYQFQW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07W6HCFYX": {
-   "posted": "2026-12-16T20:12:02.915238+00:00",
-   "origin": "api",
-   "asin": "B07W6HCFYX",
-   "price": 13.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21tDUCpjqdL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 133,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🤑 <b>Logitech M240 Silenzioso Bluetooth Mouse, Wireless, Compatto</b>\n\n💶 <b>13,99 €</b> <s>22,99 €</s>\n🤑 <b>-39%</b>, risparmi 9,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07W6HCFYX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B081CTPP9K": {
-   "posted": "2026-12-16T20:12:02.915238+00:00",
-   "origin": "api",
-   "asin": "B081CTPP9K",
-   "price": 18.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21-XgW+r6FL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 148,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n😱 <b>MÁDARA Organic Skincare | The Concealer #15 VANILLA</b>\n\n💶 <b>A 18,00 €</b> invece di <s>27,95 €</s>\n📉 Risparmi 9,95 € (<b>-36%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B081CTPP9K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0H1N6NHGH": {
-   "posted": "2026-12-16T20:12:02.915238+00:00",
-   "origin": "api",
-   "asin": "B0H1N6NHGH",
-   "price": 6.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21hVtrjNthL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 333,
-     "kind": "photo",
-     "text": "💣 <b>Flormar Extreme Tattoo Stick Eyeliner e Ombretto Gel 001 Onyx</b>\n\n💰 <b>6,99 €</b> <s>14,99 €</s>\n📉 <b>-53%</b> · risparmi 8,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H1N6NHGH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B071ZFMC9Q": {
    "posted": "2026-12-16T20:42:57.169898+00:00",
    "origin": "api",
@@ -5995,6 +5918,142 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0BTFGK3VP": {
+   "posted": "2026-12-19T20:16:03.701411+00:00",
+   "origin": "api",
+   "asin": "B0BTFGK3VP",
+   "price": 20.1,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31H5bs4Z7mL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 201,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n👜 <b>Calvin Klein Uomo T-Shirt Maniche Corte Regular Tee con Etichetta con</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>20,10 €</b> anziché <s>39,90 €</s>\n🤑 <b>-50%</b>, risparmi 19,80 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BTFGK3VP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B076GT6XJ9": {
+   "posted": "2026-12-19T20:16:03.701411+00:00",
+   "origin": "api",
+   "asin": "B076GT6XJ9",
+   "price": 49.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/316ZNpLdbFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 189,
+     "kind": "photo",
+     "text": "🔥 <b>HyperX Cloud Alpha, Cuffie Gaming Cablate, Jack 3,5 mm, Nero/Rosso</b>\n\n💸 <b>49,99 €</b> <s>99,99 €</s>\n🔻 Sconto <b>50%</b> · 50,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B076GT6XJ9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GF77ZF18": {
+   "posted": "2026-12-19T20:16:03.701411+00:00",
+   "origin": "api",
+   "asin": "B0GF77ZF18",
+   "price": 21.55,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/313bXmxGisL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 202,
+     "kind": "photo",
+     "text": "Questo vola via\n👟 <b>Calvin Klein Men T-Shirts SS 30S Micro MONOLOGO TEELV04RB866G White</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 21,55 €</b> invece di <s>39,90 €</s>\n📉 Risparmi 18,35 € (<b>-46%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GF77ZF18?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GR1F2XCS": {
+   "posted": "2026-12-19T20:16:03.701411+00:00",
+   "origin": "api",
+   "asin": "B0GR1F2XCS",
+   "price": 13.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31tb97EKCOL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 155,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🧩 <b>Bambino Mio, Rivoluzionario Pannolino di Stoffa Riutilizzabile</b>\n\n💶 <b>13,80 €</b> <s>24,99 €</s>\n🔻 Sconto <b>45%</b> · 11,19 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GR1F2XCS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08F6ZQYG9": {
+   "posted": "2026-12-19T20:16:03.701411+00:00",
+   "origin": "api",
+   "asin": "B08F6ZQYG9",
+   "price": 16.79,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Ia4s2ZCdL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 208,
+     "kind": "photo",
+     "text": "🚨 <b>Pantene PRO-V Shampoo Linea Classica 6x300ml per Capelli Normali e</b>\n\n💰 <b>A 16,79 €</b> invece di <s>29,80 €</s>\n🤑 <b>-44%</b>, risparmi 13,01 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08F6ZQYG9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0G1MK47WG": {
+   "posted": "2026-12-19T20:16:03.701411+00:00",
+   "origin": "api",
+   "asin": "B0G1MK47WG",
+   "price": 66.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51q87QHUEOL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 255,
+     "kind": "photo",
+     "text": "🛋️ <b>AAOBOSI Stufa Elettrica 3000 W con Telecomando per Garage e Officina</b>\n\n💶 Scende a <b>66,49 €</b> (era <s>99,99 €</s>)\n📉 <b>-34%</b> · risparmi 33,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0G1MK47WG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C2KDYX4Q": {
+   "posted": "2026-12-19T20:16:03.701411+00:00",
+   "origin": "api",
+   "asin": "B0C2KDYX4Q",
+   "price": 23.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41hXL6+sy7L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 379,
+     "kind": "photo",
+     "text": "🚨 <b>Cuffie Bluetooth, Auricolari 5.4 con Stereo HiFi Immersivo</b>\n\n🏷️ Ora a <b>23,99 €</b>, prima <s>49,99 €</s>\n📉 Risparmi 26,00 € (<b>-52%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0C2KDYX4Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F3J363BH": {
+   "posted": "2026-12-19T20:16:03.701411+00:00",
+   "origin": "api",
+   "asin": "B0F3J363BH",
+   "price": 39.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41d6iiKFs4L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 380,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💻 <b>SoundPEATS Air5 Pro In-Ear ANC 55dB Hi-Res 37h BT5.4</b>\n\n🏷️ <b>A 39,80 €</b> invece di <s>79,99 €</s>\n🔻 Sconto <b>50%</b> · 40,19 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F3J363BH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6007,17 +6066,6 @@
  },
  "last_price_refresh": "2026-12-19T19:08:35.963686+00:00",
  "kw_recent": [
-  "auricolari true wireless",
-  "zaino scuola bambini",
-  "estrattore di succo",
-  "asciugacapelli",
-  "compressore auto",
-  "pannolini pampers",
-  "set chiavi a bussola",
-  "macchina sottovuoto",
-  "mouse wireless",
-  "cassetta attrezzi",
-  "deodorante uomo",
   "new balance 574",
   "trio passeggino",
   "tagliaerba a batteria",
@@ -6046,11 +6094,20 @@
   "cancelletto sicurezza",
   "parkside kit",
   "pannolini huggies",
-  "kit batteria caricatore"
+  "kit batteria caricatore",
+  "shampoo",
+  "cuffie gaming",
+  "seggiolino auto isofix",
+  "smacchiatore bucato",
+  "calvin klein t-shirt",
+  "avvitatore a batteria",
+  "blocca ante cassetti",
+  "stufetta elettrica",
+  "troncatrice",
+  "mutandine pannolino",
+  "livella laser"
  ],
  "hub_kw_recent": [
-  "ralph lauren polo",
-  "rasoio elettrico",
   "crema viso antirughe",
   "stufetta elettrica",
   "cialde caffè",
@@ -6088,6 +6145,8 @@
   "tassellatore",
   "stazione saldante",
   "cuffie bluetooth",
-  "spazzola asciugacapelli"
+  "spazzola asciugacapelli",
+  "seggiolino auto isofix",
+  "auricolari true wireless"
  ]
 }
