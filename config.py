@@ -33,7 +33,7 @@ MAX_HOUR = 22
 # ------------------------------------------------------------------ Fasce orarie di punta
 # Nelle ore di punta il bot pubblica di più, nelle altre meno (ora italiana).
 PEAK_HOURS = [12, 13, 19, 20, 21]            # pranzo e sera
-PEAK_MAX_POSTS = 2                           # post massimi per canale a giro nelle ore di punta
+PEAK_MAX_POSTS = 1                           # post massimi per canale a giro nelle ore di punta
 OFFPEAK_POST_CHANCE = 0.4                    # fuori punta: probabilità di pubblicare a ogni giro
 # ------------------------------------------------------------------ Parole chiave prioritarie
 # Le parole in "top_keywords" di ogni nicchia vengono cercate TOP_KEYWORD_WEIGHT volte più spesso
