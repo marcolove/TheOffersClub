@@ -1019,197 +1019,20 @@
   "amz:B009V6SXT4": "2026-12-19T08:44:14.438048+00:00",
   "amz:B0834ZP1F8": "2026-12-19T08:44:14.438048+00:00",
   "amz:B08Y6RCQY2": "2026-12-19T10:45:15.835097+00:00",
-  "amz:B08WX5NLKS": "2026-12-19T10:45:15.835097+00:00"
+  "amz:B08WX5NLKS": "2026-12-19T10:45:15.835097+00:00",
+  "amz:B081K439WF": "2026-12-19T11:42:22.184044+00:00",
+  "amz:B0864TCG2Q": "2026-12-19T11:42:22.184044+00:00",
+  "amz:B0BLZ2DW5Q": "2026-12-19T11:42:22.184044+00:00",
+  "amz:B0CNMVR3H4": "2026-12-19T11:42:22.184044+00:00",
+  "amz:B0DQSDRXWX": "2026-12-19T11:42:22.184044+00:00",
+  "amz:B07C8PHWL8": "2026-12-19T11:42:22.184044+00:00",
+  "amz:B092J7CGXT": "2026-12-19T11:42:22.184044+00:00",
+  "amz:B0F18K542C": "2026-12-19T11:42:22.184044+00:00",
+  "amz:B0DTV613KH": "2026-12-19T11:42:22.184044+00:00",
+  "amz:B07ZGDHSLX": "2026-12-19T11:42:22.184044+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0151NW9EA": {
-   "posted": "2026-12-16T11:07:50.297680+00:00",
-   "origin": "api",
-   "asin": "B0151NW9EA",
-   "price": 6.75,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21Nk4yCDqpL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 134,
-     "kind": "photo",
-     "text": "💣 <b>Maybelline New York Mascara Ciglia Sensazionali, Volumizzante</b>\n\n💸 Scende a <b>6,75 €</b> (era <s>12,50 €</s>)\n🔻 Sconto <b>46%</b> · 5,75 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0151NW9EA?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HFWRWZZL": {
-   "posted": "2026-12-16T11:07:50.297680+00:00",
-   "origin": "api",
-   "asin": "B0HFWRWZZL",
-   "price": 199.49,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41etno8UBQL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 121,
-     "kind": "photo",
-     "text": "🔥 <b>Rugged Smartphone Android 16, 32GB RAM+128GB/2TB TF</b>\n\n🏷️ <b>A 199,49 €</b> invece di <s>319,99 €</s>\n📉 <b>-38%</b> · risparmi 120,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HFWRWZZL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07N1JP56L": {
-   "posted": "2026-12-16T11:07:50.297680+00:00",
-   "origin": "api",
-   "asin": "B07N1JP56L",
-   "price": 31.89,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41qqlKkeZiL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 117,
-     "kind": "photo",
-     "text": "🤑 <b>Fisher-Price Peluche, Lontra Coccolosa</b>\n\n💰 Ora a <b>31,89 €</b>, prima <s>49,99 €</s>\n📉 <b>-36%</b> · risparmi 18,10 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07N1JP56L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HMVWTTVV": {
-   "posted": "2026-12-16T11:07:50.297680+00:00",
-   "origin": "api",
-   "asin": "B0HMVWTTVV",
-   "price": 89.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41PBqrf+ONL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 122,
-     "kind": "photo",
-     "text": "Segnalazione del giorno\n📱 <b>NOTE 10 Smartphone 4G per Anziani, Altoparlante Potente</b>\n\n💶 <b>A 89,99 €</b> invece di <s>129,99 €</s>\n📉 Risparmi 40,00 € (<b>-31%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HMVWTTVV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0GPR9BRP9": {
-   "posted": "2026-12-16T11:07:50.297680+00:00",
-   "origin": "api",
-   "asin": "B0GPR9BRP9",
-   "price": 69.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41GboSYOWLL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 201,
-     "kind": "photo",
-     "text": "Per chi lo cercava\n🧼 <b>Solac Macchina Caffè Espresso 20 Bar Inox con Montalatte e Serbatoio</b>\n\n💶 <b>69,99 €</b> <s>99,99 €</s>\n📉 <b>-30%</b> · risparmi 30,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GPR9BRP9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FDC52FK9": {
-   "posted": "2026-12-16T11:07:50.297680+00:00",
-   "origin": "api",
-   "asin": "B0FDC52FK9",
-   "price": 49.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41eFXLg-mDL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 133,
-     "kind": "photo",
-     "text": "🎒 <b>Skechers Sneaker Hotshot da Donna, Marrone Naturale, 36</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>49,00 €</b> anziché <s>69,95 €</s>\n📉 <b>-30%</b> · risparmi 20,95 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDC52FK9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FXLQLL1Y": {
-   "posted": "2026-12-16T11:07:50.297680+00:00",
-   "origin": "api",
-   "asin": "B0FXLQLL1Y",
-   "price": 17.1,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31u8lPoDLqL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 321,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🔥 <b>adidas Unisex - Bimbi 0-24 Essentials Jogger Track_Suit</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>17,10 €</b>, prima <s>40,00 €</s>\n🔻 Sconto <b>57%</b> · 22,90 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FXLQLL1Y?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B00OX5N76W": {
-   "posted": "2026-12-16T11:42:13.354687+00:00",
-   "origin": "api",
-   "asin": "B00OX5N76W",
-   "price": 9.8,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31R0QXyumgL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 135,
-     "kind": "photo",
-     "text": "Non capita spesso\n😱 <b>KORRES ARGAN OIL Colorant</b>\n\n💶 Ora a <b>9,80 €</b>, prima <s>19,99 €</s>\n📉 <b>-51%</b> · risparmi 10,19 €\n\n👉 <a href=\"https://www.amazon.it/dp/B00OX5N76W?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B08CND55T5": {
-   "posted": "2026-12-16T11:42:13.354687+00:00",
-   "origin": "api",
-   "asin": "B08CND55T5",
-   "price": 34.88,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41n1oLjTepL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 123,
-     "kind": "photo",
-     "text": "⚡ <b>BENFEI - Set di 10 adattatori da HDMI a VGA (da maschio a femmina)</b>\n\n🏷️ <b>34,88 €</b> <s>63,75 €</s>\n🔻 Sconto <b>45%</b> · 28,87 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B08CND55T5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F8JCL796": {
-   "posted": "2026-12-16T11:42:13.354687+00:00",
-   "origin": "api",
-   "asin": "B0F8JCL796",
-   "price": 28.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51sPl-oqmTL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 203,
-     "kind": "photo",
-     "text": "Non capita spesso\n🧽 <b>Lenor Ammorbidente Lavatrice Concentrato 440 Lavaggi (8X55)</b>\n\n🏷️ Ora a <b>28,99 €</b>, prima <s>47,99 €</s>\n📉 <b>-40%</b> · risparmi 19,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F8JCL796?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B08P9V4DSX": {
-   "posted": "2026-12-16T11:42:13.354687+00:00",
-   "origin": "api",
-   "asin": "B08P9V4DSX",
-   "price": 166.8,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51K6uhyErIL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 118,
-     "kind": "photo",
-     "text": "Non capita spesso\n🤑 <b>KESSER® Carrozzina 3in1 Loops, Carrozzina Combinata con navicella</b>\n\n🏷️ <b>166,80 €</b> anziché <s>257,80 €</s>\n📉 Risparmi 91,00 € (<b>-35%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B08P9V4DSX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 16/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B01518MOZE": {
    "posted": "2026-12-16T12:09:28.903015+00:00",
    "origin": "api",
@@ -3981,23 +3804,6 @@
     }
    ]
   },
-  "amz:B002SNA890": {
-   "posted": "2026-12-18T11:12:16.338882+00:00",
-   "origin": "api",
-   "asin": "B002SNA890",
-   "price": 18.3,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41SoZ8eTykL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 166,
-     "kind": "photo",
-     "text": "Questo vola via\n🚨 <b>Crocs Crocband Infradito, Blu Navy, Unisex, EU 45-46</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>18,30 €</b>, prima <s>34,99 €</s>\n🔻 Sconto <b>48%</b> · 16,69 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B002SNA890?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0987W5VK6": {
    "posted": "2026-12-18T11:12:16.338882+00:00",
    "origin": "api",
@@ -5680,6 +5486,176 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B081K439WF": {
+   "posted": "2026-12-19T11:42:22.184044+00:00",
+   "origin": "api",
+   "asin": "B081K439WF",
+   "price": 27.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/310J0qqxefL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 188,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n⚡ <b>Skechers Graceful Get Connected, Sneaker Donna, Gray Mesh Coral Trim</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>27,99 €</b> anziché <s>59,95 €</s>\n🔻 Sconto <b>53%</b> · 31,96 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B081K439WF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0864TCG2Q": {
+   "posted": "2026-12-19T11:42:22.184044+00:00",
+   "origin": "api",
+   "asin": "B0864TCG2Q",
+   "price": 35.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/3197524nWQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 189,
+     "kind": "photo",
+     "text": "🚨 <b>Skechers Bambino Uno Stand On Air Sneakers, White Synthetic &amp; Trim</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>35,95 €</b> (era <s>69,95 €</s>)\n📉 Risparmi 34,00 € (<b>-49%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0864TCG2Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BLZ2DW5Q": {
+   "posted": "2026-12-19T11:42:22.184044+00:00",
+   "origin": "api",
+   "asin": "B0BLZ2DW5Q",
+   "price": 8.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31obHAlO6qL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 147,
+     "kind": "photo",
+     "text": "⚡ <b>HiPP - Baby Care - Crema Cambio Quotidiana</b>\n\n💰 <b>8,00 €</b> anziché <s>13,90 €</s>\n📉 Risparmi 5,90 € (<b>-42%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BLZ2DW5Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CNMVR3H4": {
+   "posted": "2026-12-19T11:42:22.184044+00:00",
+   "origin": "api",
+   "asin": "B0CNMVR3H4",
+   "price": 16.23,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31ni9gatHtL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 195,
+     "kind": "photo",
+     "text": "🌿 <b>Bionike Defence Color - Cipria Compatta Soft Touch N.102 Miel</b>\n\n💰 <b>A 16,23 €</b> invece di <s>26,50 €</s>\n🤑 <b>-39%</b>, risparmi 10,27 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CNMVR3H4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DQSDRXWX": {
+   "posted": "2026-12-19T11:42:22.184044+00:00",
+   "origin": "api",
+   "asin": "B0DQSDRXWX",
+   "price": 93.69,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41xsYrXBKcL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 91,
+     "kind": "photo",
+     "text": "⚡ <b>HITBOX HBM145 145A 230V 4 in 1 Saldatrice a Filo Continuo</b>\n\n🏷️ Scende a <b>93,69 €</b> (era <s>149,99 €</s>)\n🔻 Sconto <b>38%</b> · 56,30 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DQSDRXWX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07C8PHWL8": {
+   "posted": "2026-12-19T11:42:22.184044+00:00",
+   "origin": "api",
+   "asin": "B07C8PHWL8",
+   "price": 139.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ZQf+k9XTL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 148,
+     "kind": "photo",
+     "text": "🤑 <b>Winter Village Fire Station</b>\n\n💸 Ora a <b>139,99 €</b>, prima <s>219,85 €</s>\n🤑 <b>-36%</b>, risparmi 79,86 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07C8PHWL8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B092J7CGXT": {
+   "posted": "2026-12-19T11:42:22.184044+00:00",
+   "origin": "api",
+   "asin": "B092J7CGXT",
+   "price": 70.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21ji4Ivr-QL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 246,
+     "kind": "photo",
+     "text": "💣 <b>Cecotec Ventilatore a Piantana EnergySilence 1030 SmartExtreme</b>\n\n💸 Ora a <b>70,99 €</b>, prima <s>109,90 €</s>\n🔻 Sconto <b>35%</b> · 38,91 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B092J7CGXT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F18K542C": {
+   "posted": "2026-12-19T11:42:22.184044+00:00",
+   "origin": "api",
+   "asin": "B0F18K542C",
+   "price": 53.19,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Y6bVyWNSL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 174,
+     "kind": "photo",
+     "text": "🖥️ <b>Apexcam Nuova M80PRO Action Cam 4K 64MP EIS Touch Screen Con 64GB</b>\n\n💰 <b>A 53,19 €</b> invece di <s>79,99 €</s>\n🔻 Sconto <b>34%</b> · 26,80 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F18K542C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DTV613KH": {
+   "posted": "2026-12-19T11:42:22.184044+00:00",
+   "origin": "api",
+   "asin": "B0DTV613KH",
+   "price": 11.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31-i7+lPm5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 365,
+     "kind": "photo",
+     "text": "Non capita spesso\n💄 <b>Rilastil Difesa Make Up, MATT Fondotinta Correttivo ad azione</b>\n\n💸 Scende a <b>11,90 €</b> (era <s>32,90 €</s>)\n🤑 <b>-64%</b>, risparmi 21,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DTV613KH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07ZGDHSLX": {
+   "posted": "2026-12-19T11:42:22.184044+00:00",
+   "origin": "api",
+   "asin": "B07ZGDHSLX",
+   "price": 33.15,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/3198BjGE+bL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 366,
+     "kind": "photo",
+     "text": "Questo vola via\n💣 <b>Calvin Klein Jeans Maglietta Polo Maniche Corte Uomo Slim Fit</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>33,15 €</b> anziché <s>69,90 €</s>\n📉 <b>-53%</b> · risparmi 36,75 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07ZGDHSLX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5692,16 +5668,6 @@
  },
  "last_price_refresh": "2026-12-19T06:42:12.647926+00:00",
  "kw_recent": [
-  "caricatore usb c gan",
-  "potatore telescopico",
-  "vaschetta bagnetto",
-  "stampante multifunzione",
-  "valigetta attrezzi",
-  "salviette umidificate bambini",
-  "console",
-  "motosega a batteria",
-  "baby monitor",
-  "samsonite trolley",
   "misuratore di pressione",
   "ps5",
   "stufetta elettrica",
@@ -5731,13 +5697,19 @@
   "capsule lavastoviglie",
   "nintendo switch",
   "macinacaffè",
-  "borraccia termica"
+  "borraccia termica",
+  "ventilatore a colonna",
+  "action cam",
+  "sciarpa",
+  "carrello porta attrezzi",
+  "cipria",
+  "lego",
+  "skechers donna",
+  "compressore",
+  "crema cambio pannolino",
+  "saldatrice a filo continuo"
  ],
  "hub_kw_recent": [
-  "memoria ram ddr5",
-  "integratore magnesio",
-  "nike air max",
-  "cuffie noise cancelling",
   "einhell power x-change kit",
   "pile alcaline",
   "profumo donna",
@@ -5773,6 +5745,10 @@
   "valigia trolley",
   "compressore auto",
   "avviatore emergenza auto",
-  "smart tv 55 pollici"
+  "smart tv 55 pollici",
+  "correttore",
+  "the north face giacca",
+  "supporto tv da parete",
+  "ralph lauren polo"
  ]
 }
