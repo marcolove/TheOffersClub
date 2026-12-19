@@ -1046,44 +1046,12 @@
   "amz:B0HSP2ZT5Q": "2026-12-19T12:44:21.968994+00:00",
   "amz:B09B8RF4PY": "2026-12-19T13:41:24.822920+00:00",
   "amz:B000C1UFPM": "2026-12-19T14:42:45.708682+00:00",
-  "amz:B097NC27K7": "2026-12-19T15:43:07.219381+00:00"
+  "amz:B097NC27K7": "2026-12-19T15:43:07.219381+00:00",
+  "amz:B07W7MQMDH": "2026-12-19T16:10:35.088024+00:00",
+  "amz:B0D5CY7GT2": "2026-12-19T16:10:35.088024+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0D6NBZFPZ": {
-   "posted": "2026-12-16T15:44:13.478564+00:00",
-   "origin": "api",
-   "asin": "B0D6NBZFPZ",
-   "price": 60.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31d6KZK11FL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 138,
-     "kind": "photo",
-     "text": "🔥 <b>Geox D Jaysen E, Scarpe da Ginnastica Donna, White/Lt Gold, 39 EU</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>60,99 €</b>, prima <s>109,90 €</s>\n🔻 Sconto <b>45%</b> · 48,91 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D6NBZFPZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0GKNYMVFR": {
-   "posted": "2026-12-16T15:44:13.478564+00:00",
-   "origin": "api",
-   "asin": "B0GKNYMVFR",
-   "price": 13.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41ppWZ9VWkL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 120,
-     "kind": "photo",
-     "text": "👶 <b>Kikido Materassino Fasciatoio Portatile Neonato 40x60 cm - Pinguini</b>\n\n💸 <b>A 13,99 €</b> invece di <s>19,90 €</s>\n📉 <b>-30%</b> · risparmi 5,91 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GKNYMVFR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 16/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0FPXTZ1YK": {
    "posted": "2026-12-16T16:43:01.579430+00:00",
    "origin": "api",
@@ -5741,6 +5709,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B07W7MQMDH": {
+   "posted": "2026-12-19T16:10:35.088024+00:00",
+   "origin": "api",
+   "asin": "B07W7MQMDH",
+   "price": 44.59,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31oko2zQS1L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 179,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔌 <b>Logitech G G413 SE Tastiera Meccanica Gaming Full Size ITA QWERTY</b>\n\n🏷️ <b>A 44,59 €</b> invece di <s>79,99 €</s>\n🤑 <b>-44%</b>, risparmi 35,40 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07W7MQMDH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D5CY7GT2": {
+   "posted": "2026-12-19T16:10:35.088024+00:00",
+   "origin": "api",
+   "asin": "B0D5CY7GT2",
+   "price": 22.32,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41SoacQldNL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 150,
+     "kind": "photo",
+     "text": "💣 <b>Tommee Tippee Ricariche Mangiapannolini Twist &amp; Click, 10,5 m</b>\n\n💰 <b>A 22,32 €</b> invece di <s>34,99 €</s>\n🤑 <b>-36%</b>, risparmi 12,67 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D5CY7GT2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5753,11 +5755,6 @@
  },
  "last_price_refresh": "2026-12-19T12:44:21.968994+00:00",
  "kw_recent": [
-  "tablet",
-  "profumo donna",
-  "presa smart",
-  "capsule lavastoviglie",
-  "nintendo switch",
   "macinacaffè",
   "borraccia termica",
   "ventilatore a colonna",
@@ -5792,13 +5789,14 @@
   "monitor 27 pollici",
   "stiratore verticale",
   "makita avvitatore",
-  "caricatore usb c gan"
+  "caricatore usb c gan",
+  "tastiera meccanica",
+  "rotoli carta cucina",
+  "pannolini taglia 4",
+  "materasso memory",
+  "luci led striscia"
  ],
  "hub_kw_recent": [
-  "cintura uomo pelle",
-  "sacchetti spazzatura",
-  "piastra capelli",
-  "valigetta attrezzi",
   "ssd nvme 1tb",
   "fire tv stick",
   "macchina sottovuoto",
@@ -5834,6 +5832,10 @@
   "la roche posay",
   "profumo donna",
   "cancelletto sicurezza",
-  "palette ombretti"
+  "palette ombretti",
+  "powerbank",
+  "levigatrice orbitale",
+  "multiutensile oscillante",
+  "carrello porta attrezzi"
  ]
 }
