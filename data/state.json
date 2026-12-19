@@ -1052,7 +1052,8 @@
   "amz:B0GMRRY447": "2026-12-19T16:45:09.830745+00:00",
   "amz:B0F5BN2K5V": "2026-12-19T16:45:09.830745+00:00",
   "amz:B07L6Z451S": "2026-12-19T17:04:13.879149+00:00",
-  "amz:B09GG7LYV6": "2026-12-19T17:04:13.879149+00:00"
+  "amz:B09GG7LYV6": "2026-12-19T17:04:13.879149+00:00",
+  "amz:B09WY98WGF": "2026-12-19T17:12:04.064361+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5730,6 +5731,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B09WY98WGF": {
+   "posted": "2026-12-19T17:12:04.064361+00:00",
+   "origin": "api",
+   "asin": "B09WY98WGF",
+   "price": 52.59,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/4153KgyOh3L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 193,
+     "kind": "photo",
+     "text": "👜 <b>Orologio BERING da uomo con movimento al quarzo, Nero &amp; Argento</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Scende a <b>52,59 €</b> (era <s>119,00 €</s>)\n🤑 <b>-56%</b>, risparmi 66,41 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B09WY98WGF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5742,7 +5760,6 @@
  },
  "last_price_refresh": "2026-12-19T12:44:21.968994+00:00",
  "kw_recent": [
-  "cipria",
   "lego",
   "skechers donna",
   "compressore",
@@ -5781,13 +5798,10 @@
   "sega circolare",
   "passeggino leggero",
   "bosch professional avvitatore",
-  "avvitatore a batteria"
+  "avvitatore a batteria",
+  "orologio fossil"
  ],
  "hub_kw_recent": [
-  "ssd nvme 1tb",
-  "fire tv stick",
-  "macchina sottovuoto",
-  "kerastase",
   "dewalt trapano",
   "new balance 574",
   "cassa bluetooth",
@@ -5823,6 +5837,10 @@
   "powerbank",
   "levigatrice orbitale",
   "multiutensile oscillante",
-  "carrello porta attrezzi"
+  "carrello porta attrezzi",
+  "ugg stivali",
+  "set chiavi a bussola",
+  "occhiali da sole ray-ban",
+  "samsonite trolley"
  ]
 }
