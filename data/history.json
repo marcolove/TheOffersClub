@@ -217,15 +217,16 @@
   "title": "Bambino Mio, Rivoluzionario Pannolino di Stoffa Riutilizzabile - MENTA - pannolino lavabile",
   "url": "https://www.amazon.it/dp/B0GR1F2XCS?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31tb97EKCOL._SL500_.jpg",
-  "price": 13.8,
-  "old_price": 24.99,
-  "discount": 45,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Bambino Mio",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0GR1F2XCS?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "19/12",
-  "seen": "2026-12-19T20:16:03.701411+00:00"
+  "seen": "2026-12-19T20:16:03.701411+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0GF77ZF18",
@@ -1833,15 +1834,16 @@
   "title": "MODO by Roncato LUMEN Trolley medio 64 cm - Nero",
   "url": "https://www.amazon.it/dp/B0GYF7Q8SM?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31d-AAhOBNL._SL500_.jpg",
-  "price": 70.6,
-  "old_price": 159.9,
-  "discount": 56,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "MODO BY RV",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0GYF7Q8SM?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "18/12",
-  "seen": "2026-12-18T21:58:34.104286+00:00"
+  "seen": "2026-12-18T21:58:34.104286+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0CQXQNJNX",
