@@ -49,7 +49,7 @@ MIN_DISCOUNT = 30                            # sconto minimo % nei canali temati
 MIN_SAVING_VALUE = 5                         # risparmio minimo in euro (-1 = disattivato); per nicchia: "min_saving"
 HUB_MIN_DISCOUNT = 50                        # sconto minimo % delle offerte del General (ricerca indipendente)
 HUB_POSTS_PER_RUN = 1                        # post massimi del General a giro (fuori punta)
-HUB_PEAK_POSTS = 2                           # post massimi del General a giro nelle ore di punta
+HUB_PEAK_POSTS = 1                           # post massimi del General a giro nelle ore di punta
 HUB_SEARCHES_PER_ROUND = 6                   # ricerche massime a giro per il General
 # Peso delle nicchie nella ricerca del General (più alto = cercata più spesso).
 # 25+25+25+11+11+3 = 100: moda, tech e casa alla pari; persona e utensili dopo; bimbi pochissimo.
