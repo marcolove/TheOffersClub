@@ -1158,7 +1158,8 @@
   "amz:B01N6LB4V4": "2026-12-20T16:44:43.100903+00:00",
   "amz:B0F1M8FRW3": "2026-12-20T17:10:30.091555+00:00",
   "amz:B007PTUEFU": "2026-12-20T17:10:30.091555+00:00",
-  "amz:B0DTV4F4SP": "2026-12-20T17:22:57.281433+00:00"
+  "amz:B0DTV4F4SP": "2026-12-20T17:22:57.281433+00:00",
+  "amz:B0F8QSLQLK": "2026-12-20T17:42:51.683985+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4511,23 +4512,6 @@
     }
    ]
   },
-  "amz:B0FNM25FNN": {
-   "posted": "2026-12-19T18:41:49.394148+00:00",
-   "origin": "api",
-   "asin": "B0FNM25FNN",
-   "price": 99.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41hHpdC2pFL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 251,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🧼 <b>AMZCHEF Estrattore Frutta e Verdura</b>\n\n💰 <b>99,99 €</b> <s>199,99 €</s>\n📉 <b>-50%</b> · risparmi 100,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FNM25FNN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B08KG78XDC": {
    "posted": "2026-12-19T18:41:49.394148+00:00",
    "origin": "api",
@@ -6074,6 +6058,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0F8QSLQLK": {
+   "posted": "2026-12-20T17:42:51.683985+00:00",
+   "origin": "api",
+   "asin": "B0F8QSLQLK",
+   "price": 139.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31q1RYlZJML._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 266,
+     "kind": "photo",
+     "text": "🚨 <b>Tineco Floor ONE i5 Stretch Lavapavimenti</b>\n\n💸 <b>A 139,00 €</b> invece di <s>299,00 €</s>\n📉 Risparmi 160,00 € (<b>-54%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F8QSLQLK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6086,11 +6087,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "la roche posay",
-  "saldatrice inverter",
-  "sterilizzatore biberon",
-  "cipria",
-  "chiave dinamometrica",
   "vaschetta bagnetto",
   "avvitatore a batteria",
   "nike air force 1",
@@ -6125,7 +6121,12 @@
   "lampada uv unghie",
   "costume da bagno",
   "salviette umidificate bambini",
-  "monopattino bambini"
+  "monopattino bambini",
+  "compressore portatile",
+  "friggitrice ad aria",
+  "einhell power x-change kit",
+  "aspirapolvere senza fili",
+  "compressore"
  ],
  "hub_kw_recent": [
   "nike air max",
