@@ -1149,27 +1149,12 @@
   "amz:B0FP5BX1WZ": "2026-12-20T14:09:57.755421+00:00",
   "amz:B0GF3BQR55": "2026-12-20T14:09:57.755421+00:00",
   "amz:B07SYV2ZKF": "2026-12-20T14:42:07.115675+00:00",
-  "amz:B01EOX0B0C": "2026-12-20T14:42:07.115675+00:00"
+  "amz:B01EOX0B0C": "2026-12-20T14:42:07.115675+00:00",
+  "amz:B083YCDK5T": "2026-12-20T15:07:52.802357+00:00",
+  "amz:B0HKJKJWN2": "2026-12-20T15:07:52.802357+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0BVG7R8K3": {
-   "posted": "2026-12-17T14:44:51.512535+00:00",
-   "origin": "api",
-   "asin": "B0BVG7R8K3",
-   "price": 25.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31UOkeRnJCL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 217,
-     "kind": "photo",
-     "text": "Ribasso forte!\n⚡ <b>Tritatutto universale</b>\n\n💸 Scende a <b>25,99 €</b> (era <s>54,99 €</s>)\n📉 <b>-53%</b> · risparmi 29,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BVG7R8K3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0CJ2LXM6N": {
    "posted": "2026-12-17T15:12:03.907132+00:00",
    "origin": "api",
@@ -6031,6 +6016,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B083YCDK5T": {
+   "posted": "2026-12-20T15:07:52.802357+00:00",
+   "origin": "api",
+   "asin": "B083YCDK5T",
+   "price": 37.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Jb+xurVaL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 214,
+     "kind": "photo",
+     "text": "Questo vola via\n🕶️ <b>Kipling ABANU M Tracolla media, Blue Bleu 2 (Blu)</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>37,00 €</b> <s>94,90 €</s>\n🤑 <b>-61%</b>, risparmi 57,90 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B083YCDK5T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HKJKJWN2": {
+   "posted": "2026-12-20T15:07:52.802357+00:00",
+   "origin": "api",
+   "asin": "B0HKJKJWN2",
+   "price": 329.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31SCx40HqHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 265,
+     "kind": "photo",
+     "text": "Questo vola via\n💣 <b>roborock F25 Steam Set Aspirapolvere Lavapavimenti a Vapore Senza</b>\n\n💰 <b>329,00 €</b> <s>599,00 €</s>\n🔻 Sconto <b>45%</b> · 270,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HKJKJWN2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6043,9 +6062,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "capsule lavatrice",
-  "seggiolino auto isofix",
-  "compressore auto",
   "spazzolino elettrico",
   "powerbank",
   "portafoglio uomo pelle",
@@ -6082,13 +6098,12 @@
   "passeggino leggero",
   "giochi da tavolo",
   "stiratore verticale",
-  "the north face giacca"
+  "the north face giacca",
+  "cialde caffè",
+  "borsa a tracolla donna",
+  "robot aspirapolvere"
  ],
  "hub_kw_recent": [
-  "spazzola asciugacapelli",
-  "seggiolino auto isofix",
-  "auricolari true wireless",
-  "zaino eastpak",
   "capsule caffè",
   "tommy hilfiger polo",
   "salviette umidificate bambini",
@@ -6124,6 +6139,10 @@
   "pannolini huggies",
   "idropulitrice",
   "stampante 3d",
-  "capsule lavastoviglie"
+  "capsule lavastoviglie",
+  "set chiavi a bussola",
+  "lego duplo",
+  "sgrassatore",
+  "cappello new era"
  ]
 }
