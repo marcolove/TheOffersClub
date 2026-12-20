@@ -1172,61 +1172,16 @@
   "amz:B097N333FP": "2026-12-20T18:41:30.433325+00:00",
   "amz:B0DPGDBGG4": "2026-12-20T18:41:30.433325+00:00",
   "amz:B0F8J9SKFX": "2026-12-20T19:10:52.478754+00:00",
-  "amz:B0B2WZLXWS": "2026-12-20T19:10:52.478754+00:00"
+  "amz:B0B2WZLXWS": "2026-12-20T19:10:52.478754+00:00",
+  "amz:B078ZB3DBJ": "2026-12-20T19:46:00.913736+00:00",
+  "amz:B0CNS15D6K": "2026-12-20T19:46:00.913736+00:00",
+  "amz:B002JCSSPG": "2026-12-20T19:46:00.913736+00:00",
+  "amz:B074NZRQYR": "2026-12-20T19:46:00.913736+00:00",
+  "amz:B079QCQGMF": "2026-12-20T19:46:00.913736+00:00",
+  "amz:B0DT1D2F22": "2026-12-20T19:46:00.913736+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0FJY461CJ": {
-   "posted": "2026-12-17T19:41:19.903495+00:00",
-   "origin": "api",
-   "asin": "B0FJY461CJ",
-   "price": 24.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51I2-e7ijnL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 147,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🚨 <b>Battlefield 6 Standard Edition PS5 | Disco | Videogiochi | Italiano</b>\n\n💰 Scende a <b>24,90 €</b> (era <s>59,99 €</s>)\n📉 Risparmi 35,09 € (<b>-58%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FJY461CJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B004U4WUFU": {
-   "posted": "2026-12-17T19:41:19.903495+00:00",
-   "origin": "api",
-   "asin": "B004U4WUFU",
-   "price": 33.85,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41pNYXaFi3L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 167,
-     "kind": "photo",
-     "text": "Da tenere d'occhio\n🌿 <b>ESN Designer Whey Protein, Cioccolato, 1000 g</b>\n\n💰 Ora a <b>33,85 €</b>, prima <s>50,90 €</s>\n🤑 <b>-33%</b>, risparmi 17,05 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B004U4WUFU?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CL7D1Q99": {
-   "posted": "2026-12-17T19:41:19.903495+00:00",
-   "origin": "api",
-   "asin": "B0CL7D1Q99",
-   "price": 9.6,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31O-8L0FV7L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 347,
-     "kind": "photo",
-     "text": "Questo vola via\n🔥 <b>Bottega Verde - Retinolo BV Plus, Crema Viso Antirughe e Antietà</b>\n\n💶 <b>A 9,60 €</b> invece di <s>34,00 €</s>\n📉 <b>-72%</b> · risparmi 24,40 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CL7D1Q99?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0C23HGXSZ": {
    "posted": "2026-12-17T20:11:35.873609+00:00",
    "origin": "api",
@@ -5120,23 +5075,6 @@
     }
    ]
   },
-  "amz:B0D1RJYP78": {
-   "posted": "2026-12-20T11:44:56.293572+00:00",
-   "origin": "api",
-   "asin": "B0D1RJYP78",
-   "price": 39.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51KKxMkamAL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 192,
-     "kind": "photo",
-     "text": "Ribasso forte!\n⌨️ <b>JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto</b>\n\n🏷️ Ora a <b>39,99 €</b>, prima <s>79,50 €</s>\n📉 <b>-50%</b> · risparmi 39,51 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D1RJYP78?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B07VLHRQTC": {
    "posted": "2026-12-20T11:44:56.293572+00:00",
    "origin": "api",
@@ -5935,6 +5873,108 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B078ZB3DBJ": {
+   "posted": "2026-12-20T19:46:00.913736+00:00",
+   "origin": "api",
+   "asin": "B078ZB3DBJ",
+   "price": 81.6,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41yeA0dd-bL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 224,
+     "kind": "photo",
+     "text": "🪒 <b>Remington Asciugacapelli 1800W - Leggero e Potente</b>\n\n🏷️ <b>81,60 €</b> anziché <s>208,00 €</s>\n📉 <b>-61%</b> · risparmi 126,40 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B078ZB3DBJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CNS15D6K": {
+   "posted": "2026-12-20T19:46:00.913736+00:00",
+   "origin": "api",
+   "asin": "B0CNS15D6K",
+   "price": 29.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51JwngJzHqL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 198,
+     "kind": "photo",
+     "text": "Non capita spesso\n🎮 <b>Cyberpunk 2077 Ultimate Edition PS5</b>\n\n💰 <b>A 29,90 €</b> invece di <s>59,99 €</s>\n📉 Risparmi 30,09 € (<b>-50%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0CNS15D6K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B002JCSSPG": {
+   "posted": "2026-12-20T19:46:00.913736+00:00",
+   "origin": "api",
+   "asin": "B002JCSSPG",
+   "price": 34.28,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41pMZjBVAxL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 219,
+     "kind": "photo",
+     "text": "🤑 <b>Crocs Crocband Clog, Unisex, 36-37 EU, Black</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>34,28 €</b> <s>59,99 €</s>\n📉 <b>-43%</b> · risparmi 25,71 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B002JCSSPG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B074NZRQYR": {
+   "posted": "2026-12-20T19:46:00.913736+00:00",
+   "origin": "api",
+   "asin": "B074NZRQYR",
+   "price": 34.22,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51HHNhw6GCL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 103,
+     "kind": "photo",
+     "text": "Non capita spesso\n😱 <b>Livella laser autolivellante a linee incrociate con treppiede 1,2 m</b>\n\n💰 <b>34,22 €</b> anziché <s>54,99 €</s>\n📉 <b>-38%</b> · risparmi 20,77 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B074NZRQYR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B079QCQGMF": {
+   "posted": "2026-12-20T19:46:00.913736+00:00",
+   "origin": "api",
+   "asin": "B079QCQGMF",
+   "price": 11.36,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41kHlz+BT3L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 267,
+     "kind": "photo",
+     "text": "Questo merita\n☕ <b>Amazon Basics Set copripiumino Singolo in microfibra, 2 pezzi</b>\n\n💶 <b>A 11,36 €</b> invece di <s>17,09 €</s>\n📉 <b>-34%</b> · risparmi 5,73 €\n\n👉 <a href=\"https://www.amazon.it/dp/B079QCQGMF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DT1D2F22": {
+   "posted": "2026-12-20T19:46:00.913736+00:00",
+   "origin": "api",
+   "asin": "B0DT1D2F22",
+   "price": 21.89,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31CE-22J6tL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 393,
+     "kind": "photo",
+     "text": "🤑 <b>Tommy Hilfiger Uomo Pantaloncini Boxer Confezione da 3 con Fascia con</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>21,89 €</b> <s>44,90 €</s>\n📉 Risparmi 23,01 € (<b>-51%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DT1D2F22?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5947,17 +5987,6 @@
  },
  "last_price_refresh": "2026-12-20T18:41:30.433325+00:00",
  "kw_recent": [
-  "monopattino bambini",
-  "compressore portatile",
-  "friggitrice ad aria",
-  "einhell power x-change kit",
-  "aspirapolvere senza fili",
-  "compressore",
-  "metro laser",
-  "adidas superstar",
-  "integratore magnesio",
-  "notebook",
-  "umidificatore cameretta",
   "fornetto elettrico",
   "router wifi 6",
   "fasciatoio",
@@ -5986,10 +6015,20 @@
   "smartphone",
   "makita avvitatore",
   "detergente pavimenti",
-  "piatto ventosa bambini"
+  "piatto ventosa bambini",
+  "crocs",
+  "cialde caffè",
+  "asciugacapelli",
+  "avvitatore a impulsi",
+  "ps5",
+  "lettino da viaggio",
+  "piumone",
+  "avvitatore a batteria",
+  "salviette umidificate bambini",
+  "livella laser",
+  "paraspigoli"
  ],
  "hub_kw_recent": [
-  "aspirapolvere senza fili",
   "laptop gaming",
   "lampadina smart",
   "drone",
@@ -6028,6 +6067,7 @@
   "borsa fasciatoio zaino",
   "vaschetta bagnetto",
   "ugg stivali",
-  "motosega a batteria"
+  "motosega a batteria",
+  "calvin klein boxer"
  ]
 }
