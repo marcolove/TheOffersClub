@@ -1145,27 +1145,12 @@
   "amz:B0D9KKV93X": "2026-12-20T12:40:58.586761+00:00",
   "amz:B07HYYD8CM": "2026-12-20T12:40:58.586761+00:00",
   "amz:B09F6WXCH8": "2026-12-20T12:40:58.586761+00:00",
-  "amz:B00I98ANR0": "2026-12-20T13:12:16.339411+00:00"
+  "amz:B00I98ANR0": "2026-12-20T13:12:16.339411+00:00",
+  "amz:B0FP5BX1WZ": "2026-12-20T14:09:57.755421+00:00",
+  "amz:B0GF3BQR55": "2026-12-20T14:09:57.755421+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0CJ9LCPQH": {
-   "posted": "2026-12-17T13:43:50.143525+00:00",
-   "origin": "api",
-   "asin": "B0CJ9LCPQH",
-   "price": 22.24,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31OPx07WbUL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 153,
-     "kind": "photo",
-     "text": "🧥 <b>Fila Pigiama Uomo Cotone 100%, Set Maglietta e Pantaloni Corti Uomo</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>22,24 €</b>, prima <s>39,90 €</s>\n📉 <b>-44%</b> · risparmi 17,66 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CJ9LCPQH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0BVG7R8K3": {
    "posted": "2026-12-17T14:44:51.512535+00:00",
    "origin": "api",
@@ -5976,6 +5961,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0FP5BX1WZ": {
+   "posted": "2026-12-20T14:09:57.755421+00:00",
+   "origin": "api",
+   "asin": "B0FP5BX1WZ",
+   "price": 34.17,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41zQxJsj78L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 163,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🚗 <b>Cranio Creations - Ants - Formiche Alla Conquista Del Giardino</b>\n\n💶 Scende a <b>34,17 €</b> (era <s>59,99 €</s>)\n🤑 <b>-43%</b>, risparmi 25,82 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FP5BX1WZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GF3BQR55": {
+   "posted": "2026-12-20T14:09:57.755421+00:00",
+   "origin": "api",
+   "asin": "B0GF3BQR55",
+   "price": 30.89,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Dak0g5HxL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 212,
+     "kind": "photo",
+     "text": "🕶️ <b>Tommy Hilfiger Men 3P Low Rise Trunk UM0UM03762 Low Rise Trunk</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>30,89 €</b> (era <s>44,90 €</s>)\n📉 <b>-31%</b> · risparmi 14,01 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GF3BQR55?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5988,10 +6007,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "levi's 501",
-  "hard disk esterno",
-  "piastra capelli",
-  "lucidatrice auto",
   "cassa bluetooth",
   "robot tagliaerba",
   "capsule lavatrice",
@@ -6027,13 +6042,13 @@
   "tinta capelli",
   "set lenzuola",
   "carta igienica",
-  "capsule caffè"
+  "capsule caffè",
+  "calvin klein boxer",
+  "lampada notturna bambini",
+  "passeggino leggero",
+  "giochi da tavolo"
  ],
  "hub_kw_recent": [
-  "padella antiaderente",
-  "smartphone",
-  "vans old skool",
-  "valigetta attrezzi",
   "pigiama donna",
   "tassellatore",
   "stazione saldante",
@@ -6069,6 +6084,10 @@
   "cuscino memory",
   "blocca ante cassetti",
   "monitor gaming 144hz",
-  "intimo termico"
+  "intimo termico",
+  "chiave a impulsi",
+  "echo dot",
+  "occhiali da sole ray-ban",
+  "detersivo piatti"
  ]
 }
