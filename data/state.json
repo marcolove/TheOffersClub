@@ -1159,7 +1159,13 @@
   "amz:B0F1M8FRW3": "2026-12-20T17:10:30.091555+00:00",
   "amz:B007PTUEFU": "2026-12-20T17:10:30.091555+00:00",
   "amz:B0DTV4F4SP": "2026-12-20T17:22:57.281433+00:00",
-  "amz:B0F8QSLQLK": "2026-12-20T17:42:51.683985+00:00"
+  "amz:B0F8QSLQLK": "2026-12-20T17:42:51.683985+00:00",
+  "amz:B0GGVW3BX9": "2026-12-20T18:07:59.027397+00:00",
+  "amz:B0CKJ9CCBP": "2026-12-20T18:07:59.027397+00:00",
+  "amz:B0DY4XV8ZV": "2026-12-20T18:07:59.027397+00:00",
+  "amz:B0BDFDD1ZF": "2026-12-20T18:07:59.027397+00:00",
+  "amz:B0B8N12LXB": "2026-12-20T18:07:59.027397+00:00",
+  "amz:B0C7VJWMT8": "2026-12-20T18:07:59.027397+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6075,6 +6081,108 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0GGVW3BX9": {
+   "posted": "2026-12-20T18:07:59.027397+00:00",
+   "origin": "api",
+   "asin": "B0GGVW3BX9",
+   "price": 49.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/314tix32f7L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 196,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🤑 <b>Ring Spioncino digitale 2K (ultimo modello), porta 32,5-60 mm</b>\n\n💰 <b>A 49,99 €</b> invece di <s>99,99 €</s>\n🤑 <b>-50%</b>, risparmi 50,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GGVW3BX9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CKJ9CCBP": {
+   "posted": "2026-12-20T18:07:59.027397+00:00",
+   "origin": "api",
+   "asin": "B0CKJ9CCBP",
+   "price": 33.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31CrmyASOkL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 216,
+     "kind": "photo",
+     "text": "🧣 <b>PUMA Sneakers Club II Era Unisex, Black-White-Gold, 44 EU</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 33,00 €</b> invece di <s>64,95 €</s>\n🤑 <b>-49%</b>, risparmi 31,95 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CKJ9CCBP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DY4XV8ZV": {
+   "posted": "2026-12-20T18:07:59.027397+00:00",
+   "origin": "api",
+   "asin": "B0DY4XV8ZV",
+   "price": 9.45,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41GQ-Zv6EnL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 221,
+     "kind": "photo",
+     "text": "🤑 <b>FUNZIONE ENERGIA, Integratore Stanchezza Fisica e Mentale</b>\n\n💶 Ora a <b>9,45 €</b>, prima <s>14,95 €</s>\n📉 <b>-37%</b> · risparmi 5,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DY4XV8ZV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BDFDD1ZF": {
+   "posted": "2026-12-20T18:07:59.027397+00:00",
+   "origin": "api",
+   "asin": "B0BDFDD1ZF",
+   "price": 166.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51FdxrMly5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 165,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🩺 <b>KESSER® Carrozzina 3in1 Loops, Carrozzina Combinata con navicella</b>\n\n💸 Scende a <b>166,80 €</b> (era <s>257,80 €</s>)\n📉 Risparmi 91,00 € (<b>-35%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BDFDD1ZF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0B8N12LXB": {
+   "posted": "2026-12-20T18:07:59.027397+00:00",
+   "origin": "api",
+   "asin": "B0B8N12LXB",
+   "price": 27.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31hUkx-lhYL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 101,
+     "kind": "photo",
+     "text": "Segnalazione del giorno\n🪛 <b>HOTO Metro Laser, 30m Misuratore Laser Distanza Mini</b>\n\n🏷️ <b>A 27,99 €</b> invece di <s>39,99 €</s>\n🔻 Sconto <b>30%</b> · 12,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0B8N12LXB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C7VJWMT8": {
+   "posted": "2026-12-20T18:07:59.027397+00:00",
+   "origin": "api",
+   "asin": "B0C7VJWMT8",
+   "price": 189.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41DXj2juZIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 392,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n👖 <b>WITTCHEN Set di 3 valigie Trolley resistente in policarbonato 4 ruote</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>189,99 €</b> <s>459,00 €</s>\n🔻 Sconto <b>59%</b> · 269,01 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0C7VJWMT8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6087,17 +6195,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "vaschetta bagnetto",
-  "avvitatore a batteria",
-  "nike air force 1",
-  "regolabarba",
-  "chiave a impulsi",
-  "seggiolino auto gruppo 2 3",
-  "presa smart",
-  "borraccia termica",
-  "stazione saldante",
-  "dispositivo antiabbandono",
-  "smartband",
   "baby monitor",
   "tinta capelli",
   "set lenzuola",
@@ -6126,12 +6223,20 @@
   "friggitrice ad aria",
   "einhell power x-change kit",
   "aspirapolvere senza fili",
-  "compressore"
+  "compressore",
+  "metro laser",
+  "adidas superstar",
+  "integratore magnesio",
+  "notebook",
+  "umidificatore cameretta",
+  "fornetto elettrico",
+  "router wifi 6",
+  "fasciatoio",
+  "luci led striscia",
+  "videocitofono smart",
+  "umidificatore"
  ],
  "hub_kw_recent": [
-  "nike air max",
-  "dewalt trapano",
-  "alimentatore pc",
   "frullatore a immersione",
   "calzini sportivi",
   "pannolini pampers",
@@ -6168,6 +6273,9 @@
   "capsule lavatrice",
   "rotoli carta cucina",
   "avvitatore a impulsi",
-  "saldatrice a filo continuo"
+  "saldatrice a filo continuo",
+  "morsa da banco",
+  "biberon anticolica",
+  "valigia trolley"
  ]
 }
