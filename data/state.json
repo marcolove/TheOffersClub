@@ -1122,112 +1122,15 @@
   "amz:B00INT8DM2": "2026-12-20T11:11:29.510888+00:00",
   "amz:B0DJR8VXLY": "2026-12-20T11:11:29.510888+00:00",
   "amz:B08N68PSV4": "2026-12-20T11:11:29.510888+00:00",
-  "amz:B0BFCPPS4T": "2026-12-20T11:11:29.510888+00:00"
+  "amz:B0BFCPPS4T": "2026-12-20T11:11:29.510888+00:00",
+  "amz:B0F1TNNV12": "2026-12-20T11:44:56.293572+00:00",
+  "amz:B0D1RJYP78": "2026-12-20T11:44:56.293572+00:00",
+  "amz:B07VLHRQTC": "2026-12-20T11:44:56.293572+00:00",
+  "amz:B09T3P6C6H": "2026-12-20T11:44:56.293572+00:00",
+  "amz:B0D9B67WJS": "2026-12-20T11:44:56.293572+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B08NPPLG26": {
-   "posted": "2026-12-17T11:43:28.022596+00:00",
-   "origin": "api",
-   "asin": "B08NPPLG26",
-   "price": 7.34,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31ScVKTwGTL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 154,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🚨 <b>Wella Professionals COLOR FRESH MASK Maschera Colorata per Capelli</b>\n\n🏷️ Scende a <b>7,34 €</b> (era <s>19,20 €</s>)\n🤑 <b>-62%</b>, risparmi 11,86 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08NPPLG26?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0DJ1DGY6J": {
-   "posted": "2026-12-17T11:43:28.022596+00:00",
-   "origin": "api",
-   "asin": "B0DJ1DGY6J",
-   "price": 9.02,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41mjmtlbdkL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 129,
-     "kind": "photo",
-     "text": "💣 <b>Hoffenbach Set di 30 prese elettriche con meccanismo rotante</b>\n\n💸 <b>9,02 €</b> <s>13,99 €</s>\n🔻 Sconto <b>36%</b> · 4,97 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DJ1DGY6J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0D9225HPL": {
-   "posted": "2026-12-17T11:43:28.022596+00:00",
-   "origin": "api",
-   "asin": "B0D9225HPL",
-   "price": 22.4,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/316jlRlZPgL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 149,
-     "kind": "photo",
-     "text": "🤑 <b>PUMA PL BB cap, Cappucci BB Unisex - Adulto, PUMA Black,</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>22,40 €</b> anziché <s>34,95 €</s>\n🔻 Sconto <b>36%</b> · 12,55 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D9225HPL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FLX78XVF": {
-   "posted": "2026-12-17T11:43:28.022596+00:00",
-   "origin": "api",
-   "asin": "B0FLX78XVF",
-   "price": 73.14,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41zQhk-CWYL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 138,
-     "kind": "photo",
-     "text": "Segnalazione del giorno\n💻 <b>YUNZII C75 Tastiera Meccanica Wireless Gaming (Beige, Candy Switch)</b>\n\n💸 Ora a <b>73,14 €</b>, prima <s>109,99 €</s>\n📉 <b>-34%</b> · risparmi 36,85 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FLX78XVF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B01KVOFPUO": {
-   "posted": "2026-12-17T11:43:28.022596+00:00",
-   "origin": "api",
-   "asin": "B01KVOFPUO",
-   "price": 21.38,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/316cPYhBdUL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 155,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n🧴 <b>Wella Professionals OIL REFLECTIONS Maschera per capelli (500ml)</b>\n\n💸 Scende a <b>21,38 €</b> (era <s>30,90 €</s>)\n🤑 <b>-31%</b>, risparmi 9,52 €\n\n👉 <a href=\"https://www.amazon.it/dp/B01KVOFPUO?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FW47TV84": {
-   "posted": "2026-12-17T11:43:28.022596+00:00",
-   "origin": "api",
-   "asin": "B0FW47TV84",
-   "price": 17.38,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/414rlVFUjWL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 150,
-     "kind": "photo",
-     "text": "👕 <b>adidas Unisex - Adulto Terrex Multi Beanie Hat, Pulse Mint, M-L</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Scende a <b>17,38 €</b> (era <s>25,00 €</s>)\n📉 Risparmi 7,62 € (<b>-30%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FW47TV84?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0CZ7HPQPS": {
    "posted": "2026-12-17T12:08:38.504669+00:00",
    "origin": "api",
@@ -5919,6 +5822,91 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0F1TNNV12": {
+   "posted": "2026-12-20T11:44:56.293572+00:00",
+   "origin": "api",
+   "asin": "B0F1TNNV12",
+   "price": 16.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/61de2EGgfrL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 161,
+     "kind": "photo",
+     "text": "💣 <b>COOLJOYA Costruzioni Magnetiche per Bambini,Giocattolo Educativo</b>\n\n💸 <b>16,99 €</b> anziché <s>39,99 €</s>\n🤑 <b>-58%</b>, risparmi 23,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F1TNNV12?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D1RJYP78": {
+   "posted": "2026-12-20T11:44:56.293572+00:00",
+   "origin": "api",
+   "asin": "B0D1RJYP78",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51KKxMkamAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 192,
+     "kind": "photo",
+     "text": "Ribasso forte!\n⌨️ <b>JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto</b>\n\n🏷️ Ora a <b>39,99 €</b>, prima <s>79,50 €</s>\n📉 <b>-50%</b> · risparmi 39,51 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D1RJYP78?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07VLHRQTC": {
+   "posted": "2026-12-20T11:44:56.293572+00:00",
+   "origin": "api",
+   "asin": "B07VLHRQTC",
+   "price": 28.27,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31aKxf-9DQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 208,
+     "kind": "photo",
+     "text": "Ribasso forte!\n😱 <b>WRANGLER - Jeans Uomo - Vestibilità Regular - Red Kabel - Blu Nero</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>28,27 €</b> <s>49,95 €</s>\n🔻 Sconto <b>43%</b> · 21,68 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B07VLHRQTC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09T3P6C6H": {
+   "posted": "2026-12-20T11:44:56.293572+00:00",
+   "origin": "api",
+   "asin": "B09T3P6C6H",
+   "price": 20.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31LEi-kASvL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 215,
+     "kind": "photo",
+     "text": "🚨 <b>Rowenta x Karl Lagerfeld, ferro arricciacapelli, ricci duraturi</b>\n\n💰 <b>20,99 €</b> anziché <s>32,99 €</s>\n📉 Risparmi 12,00 € (<b>-36%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B09T3P6C6H?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D9B67WJS": {
+   "posted": "2026-12-20T11:44:56.293572+00:00",
+   "origin": "api",
+   "asin": "B0D9B67WJS",
+   "price": 10.29,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31ix1M6PgEL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 260,
+     "kind": "photo",
+     "text": "Scelto per voi\n🧽 <b>TATAY Contenitore Alimenti Standard Adatto alla Lavastoviglie</b>\n\n💶 Ora a <b>10,29 €</b>, prima <s>15,39 €</s>\n🔻 Sconto <b>33%</b> · 5,10 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D9B67WJS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5931,15 +5919,6 @@
  },
  "last_price_refresh": "2026-12-20T06:08:02.559994+00:00",
  "kw_recent": [
-  "smacchiatore bucato",
-  "calvin klein t-shirt",
-  "avvitatore a batteria",
-  "blocca ante cassetti",
-  "stufetta elettrica",
-  "troncatrice",
-  "mutandine pannolino",
-  "livella laser",
-  "avviatore emergenza auto",
   "profumo donna",
   "aspirapolvere senza fili",
   "calvin klein boxer",
@@ -5970,13 +5949,18 @@
   "carta igienica",
   "new balance 574",
   "xbox series",
-  "ryobi one+ kit"
+  "ryobi one+ kit",
+  "gioco educativo montessori",
+  "dewalt trapano",
+  "contenitori ermetici",
+  "levi's 501",
+  "hard disk esterno",
+  "piastra capelli",
+  "lucidatrice auto",
+  "cassa bluetooth",
+  "robot tagliaerba"
  ],
  "hub_kw_recent": [
-  "powerbank",
-  "levigatrice orbitale",
-  "multiutensile oscillante",
-  "carrello porta attrezzi",
   "ugg stivali",
   "set chiavi a bussola",
   "occhiali da sole ray-ban",
@@ -6012,6 +5996,10 @@
   "dewalt trapano",
   "alimentatore pc",
   "frullatore a immersione",
-  "calzini sportivi"
+  "calzini sportivi",
+  "pannolini pampers",
+  "crema corpo",
+  "makita avvitatore",
+  "smalto semipermanente"
  ]
 }
