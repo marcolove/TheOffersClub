@@ -1117,40 +1117,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0CKBTJ5QX": {
-   "posted": "2026-12-17T08:09:16.887084+00:00",
-   "origin": "api",
-   "asin": "B0CKBTJ5QX",
-   "price": 7.85,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21w8+C608nL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 151,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n⚡ <b>L'Oréal Paris, Rossetto Color Riche, Con Finish Matte</b>\n\n💸 <b>A 7,85 €</b> invece di <s>12,50 €</s>\n📉 Risparmi 4,65 € (<b>-37%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CKBTJ5QX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F4X54K57": {
-   "posted": "2026-12-17T08:09:16.887084+00:00",
-   "origin": "api",
-   "asin": "B0F4X54K57",
-   "price": 12.5,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41vGXdrGqIL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 334,
-     "kind": "photo",
-     "text": "💣 <b>Ystyle Coprimaterasso Matrimoniale Trapuntato, 160 x 200 cm</b>\n\n🏷️ <b>A 12,50 €</b> invece di <s>24,99 €</s>\n📉 <b>-50%</b> · risparmi 12,49 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F4X54K57?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DYPFXNYJ": {
    "posted": "2026-12-17T08:42:25.062124+00:00",
    "origin": "api",
