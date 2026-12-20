@@ -1134,7 +1134,11 @@
   "amz:B0FWRM1YK6": "2026-12-20T12:10:40.841626+00:00",
   "amz:B0F936ZL31": "2026-12-20T12:10:40.841626+00:00",
   "amz:B0D6W5PBKX": "2026-12-20T12:10:40.841626+00:00",
-  "amz:B0HTFJ7MQF": "2026-12-20T12:10:40.841626+00:00"
+  "amz:B0HTFJ7MQF": "2026-12-20T12:10:40.841626+00:00",
+  "amz:B0CKS1WYJZ": "2026-12-20T12:15:27.563539+00:00",
+  "amz:B01IDX5RJO": "2026-12-20T12:15:27.563539+00:00",
+  "amz:B0GVQSJ2F7": "2026-12-20T12:15:27.563539+00:00",
+  "amz:B0CRSKLX2L": "2026-12-20T12:15:27.563539+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5897,6 +5901,74 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CKS1WYJZ": {
+   "posted": "2026-12-20T12:15:27.563539+00:00",
+   "origin": "api",
+   "asin": "B0CKS1WYJZ",
+   "price": 33.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/210+W5Z3UTL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 210,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💣 <b>adidas Uomo Runfalcon 5 Running Shoes</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>33,00 €</b> (era <s>60,00 €</s>)\n🔻 Sconto <b>45%</b> · 27,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CKS1WYJZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B01IDX5RJO": {
+   "posted": "2026-12-20T12:15:27.563539+00:00",
+   "origin": "api",
+   "asin": "B01IDX5RJO",
+   "price": 27.75,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/311Pxv2SZVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 262,
+     "kind": "photo",
+     "text": "🧽 <b>Ariete Pimmy 500W, Frullatore a Immersione, 3 Prodotti in 1, 500 W</b>\n\n🏷️ <b>A 27,75 €</b> invece di <s>42,70 €</s>\n📉 Risparmi 14,95 € (<b>-35%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B01IDX5RJO?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GVQSJ2F7": {
+   "posted": "2026-12-20T12:15:27.563539+00:00",
+   "origin": "api",
+   "asin": "B0GVQSJ2F7",
+   "price": 69.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41oMPJnM9qL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 194,
+     "kind": "photo",
+     "text": "Occhio a questo 👀\n⌨️ <b>EZVIZ CP8 Kit Video Campanello Wi-Fi con Telecamera 3K a Batteria</b>\n\n💰 Ora a <b>69,99 €</b>, prima <s>99,99 €</s>\n🤑 <b>-30%</b>, risparmi 30,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GVQSJ2F7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CRSKLX2L": {
+   "posted": "2026-12-20T12:15:27.563539+00:00",
+   "origin": "api",
+   "asin": "B0CRSKLX2L",
+   "price": 6.92,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31eC84UDOtL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 217,
+     "kind": "photo",
+     "text": "Questo merita\n💆 <b>NYX Professional Makeup Bronzer, Per un Look Abbronzato e Luminoso</b>\n\n💸 <b>6,92 €</b> anziché <s>9,95 €</s>\n📉 Risparmi 3,03 € (<b>-30%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0CRSKLX2L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5909,17 +5981,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "lego duplo",
-  "nike air force 1",
-  "siero vitamina c",
-  "porta merenda bambini",
-  "aerosol bambini",
-  "giochi da tavolo",
-  "palette ombretti",
-  "maschera per saldatura",
-  "tagliasiepi",
-  "potatore telescopico",
-  "presa smart",
   "cric idraulico",
   "detersivo lavatrice",
   "bavaglini silicone",
@@ -5948,14 +6009,20 @@
   "portafoglio uomo pelle",
   "multicooker",
   "tiralatte elettrico",
-  "piumone"
+  "piumone",
+  "frullatore a immersione",
+  "scarpe running uomo",
+  "videocitofono smart",
+  "borraccia bambini",
+  "la roche posay",
+  "saldatrice inverter",
+  "sterilizzatore biberon",
+  "cipria",
+  "chiave dinamometrica",
+  "vaschetta bagnetto",
+  "avvitatore a batteria"
  ],
  "hub_kw_recent": [
-  "detersivo lavatrice",
-  "baby monitor",
-  "seggiolone pappa",
-  "chiave a impulsi",
-  "friggitrice ad aria",
   "pistola termica",
   "cintura uomo pelle",
   "padella antiaderente",
@@ -5990,6 +6057,11 @@
   "chiave dinamometrica",
   "robot aspirapolvere",
   "aspirapolvere senza fili",
-  "laptop gaming"
+  "laptop gaming",
+  "lampadina smart",
+  "drone",
+  "orologio casio",
+  "cuscino memory",
+  "blocca ante cassetti"
  ]
 }
