@@ -1154,7 +1154,8 @@
   "amz:B0HKJKJWN2": "2026-12-20T15:07:52.802357+00:00",
   "amz:B0DVC9PJC9": "2026-12-20T15:41:14.153815+00:00",
   "amz:B0D9P8VMX2": "2026-12-20T15:41:14.153815+00:00",
-  "amz:B0D2KR8M6X": "2026-12-20T16:10:36.523696+00:00"
+  "amz:B0D2KR8M6X": "2026-12-20T16:10:36.523696+00:00",
+  "amz:B01N6LB4V4": "2026-12-20T16:44:43.100903+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -6036,6 +6037,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B01N6LB4V4": {
+   "posted": "2026-12-20T16:44:43.100903+00:00",
+   "origin": "api",
+   "asin": "B01N6LB4V4",
+   "price": 171.17,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51NrVi0YcJL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 100,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n🏗️ <b>MEISTER Trolley a outils 156 pieces</b>\n\n💸 <b>A 171,17 €</b> invece di <s>245,16 €</s>\n🤑 <b>-30%</b>, risparmi 73,99 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B01N6LB4V4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6048,7 +6066,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "piumone",
   "frullatore a immersione",
   "scarpe running uomo",
   "videocitofono smart",
@@ -6087,7 +6104,8 @@
   "compressore auto",
   "orologio gps bambini",
   "lettino co-sleeping",
-  "crema cambio pannolino"
+  "crema cambio pannolino",
+  "valigetta attrezzi"
  ],
  "hub_kw_recent": [
   "caricabatterie auto",
