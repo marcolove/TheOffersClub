@@ -1147,7 +1147,9 @@
   "amz:B09F6WXCH8": "2026-12-20T12:40:58.586761+00:00",
   "amz:B00I98ANR0": "2026-12-20T13:12:16.339411+00:00",
   "amz:B0FP5BX1WZ": "2026-12-20T14:09:57.755421+00:00",
-  "amz:B0GF3BQR55": "2026-12-20T14:09:57.755421+00:00"
+  "amz:B0GF3BQR55": "2026-12-20T14:09:57.755421+00:00",
+  "amz:B07SYV2ZKF": "2026-12-20T14:42:07.115675+00:00",
+  "amz:B01EOX0B0C": "2026-12-20T14:42:07.115675+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5995,6 +5997,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B07SYV2ZKF": {
+   "posted": "2026-12-20T14:42:07.115675+00:00",
+   "origin": "api",
+   "asin": "B07SYV2ZKF",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31eCG3nuzHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 264,
+     "kind": "photo",
+     "text": "💣 <b>Weasy Stiratore Verticale Portatile HVP10,Pronto in 30 Secondi</b>\n\n🏷️ <b>29,99 €</b> anziché <s>59,00 €</s>\n📉 Risparmi 29,01 € (<b>-49%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07SYV2ZKF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B01EOX0B0C": {
+   "posted": "2026-12-20T14:42:07.115675+00:00",
+   "origin": "api",
+   "asin": "B01EOX0B0C",
+   "price": 76.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31FyL7P0xPL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 213,
+     "kind": "photo",
+     "text": "Questo vola via\n💣 <b>Helly Hansen Dubliner Jacket, Giacca Uomo, XL, Nero (Black)</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>76,95 €</b> (era <s>135,00 €</s>)\n📉 Risparmi 58,05 € (<b>-43%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B01EOX0B0C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6007,8 +6043,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "cassa bluetooth",
-  "robot tagliaerba",
   "capsule lavatrice",
   "seggiolino auto isofix",
   "compressore auto",
@@ -6046,13 +6080,11 @@
   "calvin klein boxer",
   "lampada notturna bambini",
   "passeggino leggero",
-  "giochi da tavolo"
+  "giochi da tavolo",
+  "stiratore verticale",
+  "the north face giacca"
  ],
  "hub_kw_recent": [
-  "pigiama donna",
-  "tassellatore",
-  "stazione saldante",
-  "cuffie bluetooth",
   "spazzola asciugacapelli",
   "seggiolino auto isofix",
   "auricolari true wireless",
@@ -6088,6 +6120,10 @@
   "chiave a impulsi",
   "echo dot",
   "occhiali da sole ray-ban",
-  "detersivo piatti"
+  "detersivo piatti",
+  "pannolini huggies",
+  "idropulitrice",
+  "stampante 3d",
+  "capsule lavastoviglie"
  ]
 }
