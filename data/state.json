@@ -1183,7 +1183,11 @@
   "amz:B01NCQ8ST4": "2026-12-20T20:11:48.637113+00:00",
   "amz:B0C8HXVWVB": "2026-12-20T20:11:48.637113+00:00",
   "amz:B0GT5WJ59W": "2026-12-20T20:11:48.637113+00:00",
-  "amz:B07W4KVGWZ": "2026-12-20T20:11:48.637113+00:00"
+  "amz:B07W4KVGWZ": "2026-12-20T20:11:48.637113+00:00",
+  "amz:B0DMP714NX": "2026-12-20T20:41:01.757434+00:00",
+  "amz:B0FW3XQ7WB": "2026-12-20T20:41:01.757434+00:00",
+  "amz:B09BJMRJVS": "2026-12-20T20:41:01.757434+00:00",
+  "amz:B07D3FH46K": "2026-12-20T20:41:01.757434+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5997,6 +6001,74 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DMP714NX": {
+   "posted": "2026-12-20T20:41:01.757434+00:00",
+   "origin": "api",
+   "asin": "B0DMP714NX",
+   "price": 38.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31w0jRKoiKL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 226,
+     "kind": "photo",
+     "text": "🚨 <b>Korff Crema Ricca Viso Antietà, Collagen Age Filler</b>\n\n🏷️ Scende a <b>38,99 €</b> (era <s>78,00 €</s>)\n📉 Risparmi 39,01 € (<b>-50%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DMP714NX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FW3XQ7WB": {
+   "posted": "2026-12-20T20:41:01.757434+00:00",
+   "origin": "api",
+   "asin": "B0FW3XQ7WB",
+   "price": 22.55,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31EUSHiHNDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 200,
+     "kind": "photo",
+     "text": "Questo vola via\n🕹️ <b>SoundPEATS C30 Cuffie Bluetooth 6.0 In-Ear, ANC Ibrido 52 dB</b>\n\n💸 <b>22,55 €</b> <s>39,99 €</s>\n📉 Risparmi 17,44 € (<b>-44%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FW3XQ7WB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09BJMRJVS": {
+   "posted": "2026-12-20T20:41:01.757434+00:00",
+   "origin": "api",
+   "asin": "B09BJMRJVS",
+   "price": 19.98,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41CP0yjmjSL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 221,
+     "kind": "photo",
+     "text": "💣 <b>Vlazom Pigiami Donna Lunghi Invernale Top Manica Lunghe e Pantaloni</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>19,98 €</b>, prima <s>34,99 €</s>\n🔻 Sconto <b>43%</b> · 15,01 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B09BJMRJVS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07D3FH46K": {
+   "posted": "2026-12-20T20:41:01.757434+00:00",
+   "origin": "api",
+   "asin": "B07D3FH46K",
+   "price": 15.57,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41cz2WBRE7L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 394,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🚨 <b>Amazon Basics Termoventilatore oscillante in ceramica da 1800 Watt</b>\n\n💸 <b>15,57 €</b> anziché <s>31,34 €</s>\n🤑 <b>-50%</b>, risparmi 15,77 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07D3FH46K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6009,18 +6081,6 @@
  },
  "last_price_refresh": "2026-12-20T18:41:30.433325+00:00",
  "kw_recent": [
-  "pc desktop",
-  "filtri caraffa",
-  "bagnoschiuma bambini",
-  "materasso memory",
-  "piastra capelli",
-  "nike air force 1",
-  "fire tv stick",
-  "trapano avvitatore",
-  "ferro con caldaia",
-  "seggiolino auto isofix",
-  "xbox series",
-  "motosega a batteria",
   "set lenzuola",
   "materasso lettino",
   "smartphone",
@@ -6048,11 +6108,21 @@
   "cassa bluetooth",
   "cassetta attrezzi",
   "estrattore di succo",
-  "mutandine pannolino"
+  "mutandine pannolino",
+  "sgabello bagno bambini",
+  "multiutensile oscillante",
+  "crema viso antirughe",
+  "auricolari true wireless",
+  "pigiama donna",
+  "ammorbidente",
+  "fasciatoio",
+  "morsa da banco",
+  "carta igienica",
+  "tiralatte elettrico",
+  "idropulitrice",
+  "sacchetti spazzatura"
  ],
  "hub_kw_recent": [
-  "blocca ante cassetti",
-  "monitor gaming 144hz",
   "intimo termico",
   "chiave a impulsi",
   "echo dot",
@@ -6090,6 +6160,8 @@
   "powerbank",
   "ssd nvme 1tb",
   "portafoglio uomo pelle",
-  "capsule nespresso compatibili"
+  "capsule nespresso compatibili",
+  "lampada uv unghie",
+  "stufetta elettrica"
  ]
 }
