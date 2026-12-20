@@ -1138,7 +1138,13 @@
   "amz:B0CKS1WYJZ": "2026-12-20T12:15:27.563539+00:00",
   "amz:B01IDX5RJO": "2026-12-20T12:15:27.563539+00:00",
   "amz:B0GVQSJ2F7": "2026-12-20T12:15:27.563539+00:00",
-  "amz:B0CRSKLX2L": "2026-12-20T12:15:27.563539+00:00"
+  "amz:B0CRSKLX2L": "2026-12-20T12:15:27.563539+00:00",
+  "amz:B0BL2BRX57": "2026-12-20T12:40:58.586761+00:00",
+  "amz:B09KHKWVVC": "2026-12-20T12:40:58.586761+00:00",
+  "amz:B0HKZH7TQ3": "2026-12-20T12:40:58.586761+00:00",
+  "amz:B0D9KKV93X": "2026-12-20T12:40:58.586761+00:00",
+  "amz:B07HYYD8CM": "2026-12-20T12:40:58.586761+00:00",
+  "amz:B09F6WXCH8": "2026-12-20T12:40:58.586761+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5969,6 +5975,108 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0BL2BRX57": {
+   "posted": "2026-12-20T12:40:58.586761+00:00",
+   "origin": "api",
+   "asin": "B0BL2BRX57",
+   "price": 28.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31TtowqdcBL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 195,
+     "kind": "photo",
+     "text": "Non capita spesso\n⚡ <b>RUIMEN Smartwatch Donna Chiamate Bluetooth Musica Orologio Sportive</b>\n\n🏷️ Ora a <b>28,49 €</b>, prima <s>99,99 €</s>\n🔻 Sconto <b>72%</b> · 71,50 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0BL2BRX57?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09KHKWVVC": {
+   "posted": "2026-12-20T12:40:58.586761+00:00",
+   "origin": "api",
+   "asin": "B09KHKWVVC",
+   "price": 249.98,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51YPXbtDTGL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 218,
+     "kind": "photo",
+     "text": "Non capita spesso\n😱 <b>Braun Serie 9 Pro+ Rasoio Elettrico Barba</b>\n\n🏷️ <b>A 249,98 €</b> invece di <s>479,99 €</s>\n📉 Risparmi 230,01 € (<b>-48%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B09KHKWVVC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HKZH7TQ3": {
+   "posted": "2026-12-20T12:40:58.586761+00:00",
+   "origin": "api",
+   "asin": "B0HKZH7TQ3",
+   "price": 16.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/414PpFPRtOL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 98,
+     "kind": "photo",
+     "text": "Questo vola via\n🪛 <b>Cecotec Saldatore e Stazioni di Saldatura Soldador sin cables</b>\n\n💶 Ora a <b>16,90 €</b>, prima <s>26,60 €</s>\n📉 Risparmi 9,70 € (<b>-36%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HKZH7TQ3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D9KKV93X": {
+   "posted": "2026-12-20T12:40:58.586761+00:00",
+   "origin": "api",
+   "asin": "B0D9KKV93X",
+   "price": 16.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31yEF6+iT-L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 263,
+     "kind": "photo",
+     "text": "🔥 <b>ION8 Borraccia in acciaio isolata sottovuoto, Unicorni Lilla</b>\n\n💶 <b>16,90 €</b> <s>25,99 €</s>\n🔻 Sconto <b>35%</b> · 9,09 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D9KKV93X?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07HYYD8CM": {
+   "posted": "2026-12-20T12:40:58.586761+00:00",
+   "origin": "api",
+   "asin": "B07HYYD8CM",
+   "price": 32.11,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31LYk-2mDgL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 211,
+     "kind": "photo",
+     "text": "👖 <b>NIKE AR5339-002 W AF1 Sage Low Donna, Black/Black-White EU 42</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>32,11 €</b>, prima <s>47,10 €</s>\n🤑 <b>-32%</b>, risparmi 14,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07HYYD8CM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09F6WXCH8": {
+   "posted": "2026-12-20T12:40:58.586761+00:00",
+   "origin": "api",
+   "asin": "B09F6WXCH8",
+   "price": 34.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/312PnPVjOAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 389,
+     "kind": "photo",
+     "text": "Non capita spesso\n⚡ <b>DANISH ENDURANCE Maglia Termica Donna, Lana Merino, Nero, S</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>34,95 €</b>, prima <s>71,94 €</s>\n🤑 <b>-51%</b>, risparmi 36,99 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B09F6WXCH8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5981,16 +6089,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "cric idraulico",
-  "detersivo lavatrice",
-  "bavaglini silicone",
-  "occhiali da sole ray-ban",
-  "olio per capelli",
-  "termostato smart",
-  "einhell power x-change kit",
-  "carta igienica",
-  "new balance 574",
-  "xbox series",
   "ryobi one+ kit",
   "gioco educativo montessori",
   "dewalt trapano",
@@ -6020,11 +6118,19 @@
   "cipria",
   "chiave dinamometrica",
   "vaschetta bagnetto",
-  "avvitatore a batteria"
+  "avvitatore a batteria",
+  "nike air force 1",
+  "regolabarba",
+  "chiave a impulsi",
+  "seggiolino auto gruppo 2 3",
+  "presa smart",
+  "borraccia termica",
+  "stazione saldante",
+  "dispositivo antiabbandono",
+  "smartband",
+  "baby monitor"
  ],
  "hub_kw_recent": [
-  "pistola termica",
-  "cintura uomo pelle",
   "padella antiaderente",
   "smartphone",
   "vans old skool",
@@ -6062,6 +6168,8 @@
   "drone",
   "orologio casio",
   "cuscino memory",
-  "blocca ante cassetti"
+  "blocca ante cassetti",
+  "monitor gaming 144hz",
+  "intimo termico"
  ]
 }
