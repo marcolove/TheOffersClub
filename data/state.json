@@ -1116,7 +1116,8 @@
   "amz:B0FVNY5NK9": "2026-12-20T07:45:19.356060+00:00",
   "amz:B0GVKVSFPT": "2026-12-20T08:41:33.186710+00:00",
   "amz:B0CCSRJCF5": "2026-12-20T09:11:59.361958+00:00",
-  "amz:B0FG5B1NJF": "2026-12-20T10:07:40.819141+00:00"
+  "amz:B0FG5B1NJF": "2026-12-20T10:07:40.819141+00:00",
+  "amz:B0F338FBK2": "2026-12-20T10:42:37.701887+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -5778,23 +5779,6 @@
     }
    ]
   },
-  "amz:B001BEAWZM": {
-   "posted": "2026-12-19T20:44:00.285815+00:00",
-   "origin": "api",
-   "asin": "B001BEAWZM",
-   "price": 28.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/418U32+aWrL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 205,
-     "kind": "photo",
-     "text": "⚡ <b>Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Intimo</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>28,00 €</b> anziché <s>44,90 €</s>\n📉 Risparmi 16,90 € (<b>-38%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B001BEAWZM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0FPXT9M6Y": {
    "posted": "2026-12-19T20:44:00.285815+00:00",
    "origin": "api",
@@ -5930,6 +5914,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0F338FBK2": {
+   "posted": "2026-12-20T10:42:37.701887+00:00",
+   "origin": "api",
+   "asin": "B0F338FBK2",
+   "price": 21.41,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21YPHYRdWbL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 386,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🧢 <b>adidas Donna Breaknet Sleek Shoes, Shadow Navy/Ftwr White/Core Black</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>21,41 €</b>, prima <s>60,00 €</s>\n📉 Risparmi 38,59 € (<b>-64%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F338FBK2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5942,9 +5943,6 @@
  },
  "last_price_refresh": "2026-12-20T06:08:02.559994+00:00",
  "kw_recent": [
-  "ebook reader",
-  "capsule caffè",
-  "shampoo professionale",
   "seggiolone pappa",
   "valigetta attrezzi",
   "lacoste polo",
@@ -5981,12 +5979,12 @@
   "porta merenda bambini",
   "aerosol bambini",
   "giochi da tavolo",
-  "palette ombretti"
+  "palette ombretti",
+  "maschera per saldatura",
+  "tagliasiepi",
+  "potatore telescopico"
  ],
  "hub_kw_recent": [
-  "maschera capelli",
-  "docking station usb c",
-  "potatore telescopico",
   "la roche posay",
   "profumo donna",
   "cancelletto sicurezza",
@@ -6023,6 +6021,9 @@
   "salviette umidificate bambini",
   "monitor 27 pollici",
   "caricabatterie auto",
-  "lacoste polo"
+  "lacoste polo",
+  "ammorbidente",
+  "sacchetti spazzatura",
+  "nike air max"
  ]
 }
