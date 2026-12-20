@@ -1111,61 +1111,12 @@
   "amz:B001BEAWZM": "2026-12-19T20:44:00.285815+00:00",
   "amz:B0FPXT9M6Y": "2026-12-19T20:44:00.285815+00:00",
   "amz:B0C3WR8P3M": "2026-12-19T20:44:00.285815+00:00",
-  "amz:B01MA1M6VP": "2026-12-19T20:44:00.285815+00:00"
+  "amz:B01MA1M6VP": "2026-12-19T20:44:00.285815+00:00",
+  "amz:B0BNND6KNL": "2026-12-20T07:45:19.356060+00:00",
+  "amz:B0FVNY5NK9": "2026-12-20T07:45:19.356060+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0G7X5KZGL": {
-   "posted": "2026-12-17T07:11:18.043507+00:00",
-   "origin": "api",
-   "asin": "B0G7X5KZGL",
-   "price": 126.33,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/517GqtMy7cL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 213,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🔥 <b>Lefant M330 Plus Robot Aspirapolvere Lavapavimenti Grigio Morbido</b>\n\n💸 Ora a <b>126,33 €</b>, prima <s>419,98 €</s>\n📉 <b>-70%</b> · risparmi 293,65 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0G7X5KZGL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CP5GHKHH": {
-   "posted": "2026-12-17T07:11:18.043507+00:00",
-   "origin": "api",
-   "asin": "B0CP5GHKHH",
-   "price": 119.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41L0VzKk3CL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 78,
-     "kind": "photo",
-     "text": "🪛 <b>3 in 1 Saldatrice a Filo Continuo No Gas 130A, Saldatrice MIG/MMA</b>\n\n💸 Scende a <b>119,00 €</b> (era <s>169,00 €</s>)\n📉 <b>-30%</b> · risparmi 50,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CP5GHKHH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0814Y71RD": {
-   "posted": "2026-12-17T07:44:58.105201+00:00",
-   "origin": "api",
-   "asin": "B0814Y71RD",
-   "price": 16.31,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31msCH1u5ML._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 147,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n⌚ <b>Champion Felpa con Cappuccio e Zip Intera con Grafica KK001</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>16,31 €</b> <s>34,99 €</s>\n📉 Risparmi 18,68 € (<b>-53%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0814Y71RD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0CKBTJ5QX": {
    "posted": "2026-12-17T08:09:16.887084+00:00",
    "origin": "api",
@@ -5976,6 +5927,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0BNND6KNL": {
+   "posted": "2026-12-20T07:45:19.356060+00:00",
+   "origin": "api",
+   "asin": "B0BNND6KNL",
+   "price": 33.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31iJI40Zm6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 206,
+     "kind": "photo",
+     "text": "Questo vola via\n🔥 <b>PUMA Sneakers Carina Street Donna, White-Frosty Pink-Alpine Snow</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>33,00 €</b> (era <s>69,95 €</s>)\n🔻 Sconto <b>53%</b> · 36,95 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0BNND6KNL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FVNY5NK9": {
+   "posted": "2026-12-20T07:45:19.356060+00:00",
+   "origin": "api",
+   "asin": "B0FVNY5NK9",
+   "price": 26.87,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31znT8+zG9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 385,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🧣 <b>Tommy Jeans Uomo Maglietta Polo Tipped Regular Fit</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>26,87 €</b> anziché <s>74,90 €</s>\n📉 Risparmi 48,03 € (<b>-64%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FVNY5NK9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5988,7 +5973,6 @@
  },
  "last_price_refresh": "2026-12-20T06:08:02.559994+00:00",
  "kw_recent": [
-  "costume da bagno",
   "misuratore di pressione",
   "pile alcaline",
   "tagliasiepi",
@@ -6027,11 +6011,10 @@
   "smartwatch",
   "spazzolino elettrico bambini",
   "chiave a impulsi",
-  "lego duplo"
+  "lego duplo",
+  "nike air force 1"
  ],
  "hub_kw_recent": [
-  "stufetta elettrica",
-  "cialde caffè",
   "notebook",
   "bosch professional avvitatore",
   "sgrassatore",
@@ -6069,6 +6052,8 @@
   "spazzola asciugacapelli",
   "seggiolino auto isofix",
   "auricolari true wireless",
-  "zaino eastpak"
+  "zaino eastpak",
+  "capsule caffè",
+  "tommy hilfiger polo"
  ]
 }
