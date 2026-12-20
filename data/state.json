@@ -1117,112 +1117,15 @@
   "amz:B0GVKVSFPT": "2026-12-20T08:41:33.186710+00:00",
   "amz:B0CCSRJCF5": "2026-12-20T09:11:59.361958+00:00",
   "amz:B0FG5B1NJF": "2026-12-20T10:07:40.819141+00:00",
-  "amz:B0F338FBK2": "2026-12-20T10:42:37.701887+00:00"
+  "amz:B0F338FBK2": "2026-12-20T10:42:37.701887+00:00",
+  "amz:B0FK5BM8D9": "2026-12-20T11:11:29.510888+00:00",
+  "amz:B00INT8DM2": "2026-12-20T11:11:29.510888+00:00",
+  "amz:B0DJR8VXLY": "2026-12-20T11:11:29.510888+00:00",
+  "amz:B08N68PSV4": "2026-12-20T11:11:29.510888+00:00",
+  "amz:B0BFCPPS4T": "2026-12-20T11:11:29.510888+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0FV8VT8RW": {
-   "posted": "2026-12-17T10:42:41.742984+00:00",
-   "origin": "api",
-   "asin": "B0FV8VT8RW",
-   "price": 77.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/4170UHsXGnL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 128,
-     "kind": "photo",
-     "text": "⭐ <b>KIDUKU® Seggiolone Pappa Neonato 3 in 1 con Riduttore &amp; Bavaglino</b>\n\n💶 <b>77,90 €</b> anziché <s>114,79 €</s>\n🔻 Sconto <b>32%</b> · 36,89 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FV8VT8RW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B073BTZGVZ": {
-   "posted": "2026-12-17T11:08:28.371362+00:00",
-   "origin": "api",
-   "asin": "B073BTZGVZ",
-   "price": 54.68,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/311K4DcjPCL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 148,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n😱 <b>Saucony Jazz Original Vintage, Scarpe da ginnastica Uomo</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Scende a <b>54,68 €</b> (era <s>114,99 €</s>)\n🤑 <b>-52%</b>, risparmi 60,31 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B073BTZGVZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B01LYU0W2H": {
-   "posted": "2026-12-17T11:08:28.371362+00:00",
-   "origin": "api",
-   "asin": "B01LYU0W2H",
-   "price": 14.2,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31VQMzyTZKL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 152,
-     "kind": "photo",
-     "text": "😱 <b>LUMENE Nordic-C [VALO] Glow Boost Essence | Ricco di antiossidanti</b>\n\n🏷️ Ora a <b>14,20 €</b>, prima <s>25,50 €</s>\n🤑 <b>-44%</b>, risparmi 11,30 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B01LYU0W2H?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0GQY4ZJN6": {
-   "posted": "2026-12-17T11:08:28.371362+00:00",
-   "origin": "api",
-   "asin": "B0GQY4ZJN6",
-   "price": 8.84,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31YwhYnhLnL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 153,
-     "kind": "photo",
-     "text": "💣 <b>Himalaya Super Serum Radiance Boost Siero illuminante quotidiano con</b>\n\n🏷️ Ora a <b>8,84 €</b>, prima <s>14,99 €</s>\n📉 Risparmi 6,15 € (<b>-41%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GQY4ZJN6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0D5H5JPF9": {
-   "posted": "2026-12-17T11:08:28.371362+00:00",
-   "origin": "api",
-   "asin": "B0D5H5JPF9",
-   "price": 88.39,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31Wu18N11RL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 136,
-     "kind": "photo",
-     "text": "Segnalazione del giorno\n📱 <b>Donner Amplificatore Audio</b>\n\n🏷️ Scende a <b>88,39 €</b> (era <s>129,99 €</s>)\n🔻 Sconto <b>32%</b> · 41,60 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D5H5JPF9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0DQW917GK": {
-   "posted": "2026-12-17T11:08:28.371362+00:00",
-   "origin": "api",
-   "asin": "B0DQW917GK",
-   "price": 10.51,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31kWje1QGAL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 215,
-     "kind": "photo",
-     "text": "☕ <b>Amazon Basics Set Copripiumino Singolo in Microfibra Spazzolata e</b>\n\n💸 <b>10,51 €</b> anziché <s>15,02 €</s>\n🤑 <b>-30%</b>, risparmi 4,51 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DQW917GK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 17/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B08NPPLG26": {
    "posted": "2026-12-17T11:43:28.022596+00:00",
    "origin": "api",
@@ -5931,6 +5834,91 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0FK5BM8D9": {
+   "posted": "2026-12-20T11:11:29.510888+00:00",
+   "origin": "api",
+   "asin": "B0FK5BM8D9",
+   "price": 55.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31c9Tp6jC6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 207,
+     "kind": "photo",
+     "text": "💣 <b>New Balance 370 Sneaker</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>55,00 €</b> anziché <s>120,00 €</s>\n📉 Risparmi 65,00 € (<b>-54%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FK5BM8D9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B00INT8DM2": {
+   "posted": "2026-12-20T11:11:29.510888+00:00",
+   "origin": "api",
+   "asin": "B00INT8DM2",
+   "price": 11.36,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/3150+sLp8QL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 259,
+     "kind": "photo",
+     "text": "⚡ <b>Jofel Ae57000 Dispenser Portarotoli, 300 M, Bianco</b>\n\n💸 <b>A 11,36 €</b> invece di <s>22,37 €</s>\n📉 Risparmi 11,01 € (<b>-49%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B00INT8DM2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DJR8VXLY": {
+   "posted": "2026-12-20T11:11:29.510888+00:00",
+   "origin": "api",
+   "asin": "B0DJR8VXLY",
+   "price": 14.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/317dl9gJlwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 214,
+     "kind": "photo",
+     "text": "Segnalazione del giorno\n🌿 <b>Moerie Ultimate Hair Oil for frizzy, dry and damaged Hair</b>\n\n💰 <b>14,95 €</b> anziché <s>21,95 €</s>\n🤑 <b>-32%</b>, risparmi 7,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DJR8VXLY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08N68PSV4": {
+   "posted": "2026-12-20T11:11:29.510888+00:00",
+   "origin": "api",
+   "asin": "B08N68PSV4",
+   "price": 16.03,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51oI1SnyOWL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 160,
+     "kind": "photo",
+     "text": "Occhio a questo 👀\n🚗 <b>Elodie Details Bavaglino Impermeabile per Bimbo e Bimba Design</b>\n\n💰 <b>A 16,03 €</b> invece di <s>22,90 €</s>\n📉 <b>-30%</b> · risparmi 6,87 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B08N68PSV4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BFCPPS4T": {
+   "posted": "2026-12-20T11:11:29.510888+00:00",
+   "origin": "api",
+   "asin": "B0BFCPPS4T",
+   "price": 18.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/417eMnO3RJL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 387,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n💣 <b>NUOZA Calze Uomo 12 Paia Calzini Sportivi Nero Cotone Business</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>18,99 €</b>, prima <s>49,99 €</s>\n🤑 <b>-62%</b>, risparmi 31,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0BFCPPS4T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5943,18 +5931,6 @@
  },
  "last_price_refresh": "2026-12-20T06:08:02.559994+00:00",
  "kw_recent": [
-  "seggiolone pappa",
-  "valigetta attrezzi",
-  "lacoste polo",
-  "fornetto elettrico",
-  "crema viso antirughe",
-  "cancelletto sicurezza",
-  "parkside kit",
-  "pannolini huggies",
-  "kit batteria caricatore",
-  "shampoo",
-  "cuffie gaming",
-  "seggiolino auto isofix",
   "smacchiatore bucato",
   "calvin klein t-shirt",
   "avvitatore a batteria",
@@ -5982,13 +5958,21 @@
   "palette ombretti",
   "maschera per saldatura",
   "tagliasiepi",
-  "potatore telescopico"
+  "potatore telescopico",
+  "presa smart",
+  "cric idraulico",
+  "detersivo lavatrice",
+  "bavaglini silicone",
+  "occhiali da sole ray-ban",
+  "olio per capelli",
+  "termostato smart",
+  "einhell power x-change kit",
+  "carta igienica",
+  "new balance 574",
+  "xbox series",
+  "ryobi one+ kit"
  ],
  "hub_kw_recent": [
-  "la roche posay",
-  "profumo donna",
-  "cancelletto sicurezza",
-  "palette ombretti",
   "powerbank",
   "levigatrice orbitale",
   "multiutensile oscillante",
@@ -6024,6 +6008,10 @@
   "lacoste polo",
   "ammorbidente",
   "sacchetti spazzatura",
-  "nike air max"
+  "nike air max",
+  "dewalt trapano",
+  "alimentatore pc",
+  "frullatore a immersione",
+  "calzini sportivi"
  ]
 }
