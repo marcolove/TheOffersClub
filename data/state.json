@@ -1178,78 +1178,15 @@
   "amz:B002JCSSPG": "2026-12-20T19:46:00.913736+00:00",
   "amz:B074NZRQYR": "2026-12-20T19:46:00.913736+00:00",
   "amz:B079QCQGMF": "2026-12-20T19:46:00.913736+00:00",
-  "amz:B0DT1D2F22": "2026-12-20T19:46:00.913736+00:00"
+  "amz:B0DT1D2F22": "2026-12-20T19:46:00.913736+00:00",
+  "amz:B0CX1X84LR": "2026-12-20T20:11:48.637113+00:00",
+  "amz:B01NCQ8ST4": "2026-12-20T20:11:48.637113+00:00",
+  "amz:B0C8HXVWVB": "2026-12-20T20:11:48.637113+00:00",
+  "amz:B0GT5WJ59W": "2026-12-20T20:11:48.637113+00:00",
+  "amz:B07W4KVGWZ": "2026-12-20T20:11:48.637113+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0C23HGXSZ": {
-   "posted": "2026-12-17T20:11:35.873609+00:00",
-   "origin": "api",
-   "asin": "B0C23HGXSZ",
-   "price": 12.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41dr61Btt9L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 168,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🪒 <b>Cetaphil Crema Idratante Viso e Corpo 450g + Emulsione Detergente 29ml</b>\n\n💶 Scende a <b>12,99 €</b> (era <s>25,90 €</s>)\n📉 Risparmi 12,91 € (<b>-50%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0C23HGXSZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B01ENLI66G": {
-   "posted": "2026-12-17T20:11:35.873609+00:00",
-   "origin": "api",
-   "asin": "B01ENLI66G",
-   "price": 6.1,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31iCfDV1gYL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 169,
-     "kind": "photo",
-     "text": "Questo vola via\n🤑 <b>La Roche Posay - La Roche Posay Cicaplast Baume B5 SPF50 40ml</b>\n\n🏷️ Ora a <b>6,10 €</b>, prima <s>11,50 €</s>\n🤑 <b>-47%</b>, risparmi 5,40 €\n\n👉 <a href=\"https://www.amazon.it/dp/B01ENLI66G?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FV8ZPQQY": {
-   "posted": "2026-12-17T20:11:35.873609+00:00",
-   "origin": "api",
-   "asin": "B0FV8ZPQQY",
-   "price": 77.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41B+NW0VBPL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 135,
-     "kind": "photo",
-     "text": "🧩 <b>KIDUKU® Seggiolone Pappa Neonato 3 in 1 con Riduttore &amp; Bavaglino</b>\n\n💸 <b>A 77,90 €</b> invece di <s>114,79 €</s>\n📉 <b>-32%</b> · risparmi 36,89 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FV8ZPQQY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CQ3NL4QG": {
-   "posted": "2026-12-17T20:11:35.873609+00:00",
-   "origin": "api",
-   "asin": "B0CQ3NL4QG",
-   "price": 139.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41f8ureYb5L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 148,
-     "kind": "photo",
-     "text": "Scelto per voi\n🕹️ <b>PDP Victrix Pro BFG Wireless Controller: White For Xbox Series X|S</b>\n\n💶 Ora a <b>139,99 €</b>, prima <s>199,99 €</s>\n🤑 <b>-30%</b>, risparmi 60,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CQ3NL4QG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 17/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HSJXTZB9": {
    "posted": "2026-12-17T20:45:02.369105+00:00",
    "origin": "api",
@@ -5975,6 +5912,91 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CX1X84LR": {
+   "posted": "2026-12-20T20:11:48.637113+00:00",
+   "origin": "api",
+   "asin": "B0CX1X84LR",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41wjXEzCnbL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 199,
+     "kind": "photo",
+     "text": "💣 <b>Sony ULT FIELD 1 Speaker Bluetooth portatile wireless</b>\n\n💰 <b>59,99 €</b> anziché <s>139,00 €</s>\n📉 <b>-57%</b> · risparmi 79,01 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CX1X84LR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B01NCQ8ST4": {
+   "posted": "2026-12-20T20:11:48.637113+00:00",
+   "origin": "api",
+   "asin": "B01NCQ8ST4",
+   "price": 93.94,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Ky78uhtIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 268,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🚨 <b>RGV Juice Art New - Estrattore di Succo 400W</b>\n\n💰 Scende a <b>93,94 €</b> (era <s>179,00 €</s>)\n🔻 Sconto <b>48%</b> · 85,06 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B01NCQ8ST4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C8HXVWVB": {
+   "posted": "2026-12-20T20:11:48.637113+00:00",
+   "origin": "api",
+   "asin": "B0C8HXVWVB",
+   "price": 43.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41HPnNzFmDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 220,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🚨 <b>Skechers Donna Uno Stand On Air scarpe da ginnastica</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>43,95 €</b> (era <s>79,95 €</s>)\n🔻 Sconto <b>45%</b> · 36,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0C8HXVWVB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GT5WJ59W": {
+   "posted": "2026-12-20T20:11:48.637113+00:00",
+   "origin": "api",
+   "asin": "B0GT5WJ59W",
+   "price": 8.39,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41XYYGI6BeL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 225,
+     "kind": "photo",
+     "text": "🚨 <b>Massigen Magnesio Donna – Integratore in Polvere con Magnesio</b>\n\n🏷️ <b>8,39 €</b> anziché <s>13,90 €</s>\n📉 <b>-40%</b> · risparmi 5,51 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GT5WJ59W?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07W4KVGWZ": {
+   "posted": "2026-12-20T20:11:48.637113+00:00",
+   "origin": "api",
+   "asin": "B07W4KVGWZ",
+   "price": 16.09,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51DXP2kUBHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 104,
+     "kind": "photo",
+     "text": "Segnalazione del giorno\n🔧 <b>Amazon Basics Set di Utensili per la Casa</b>\n\n💸 <b>16,09 €</b> <s>22,99 €</s>\n📉 Risparmi 6,90 € (<b>-30%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B07W4KVGWZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -5987,17 +6009,6 @@
  },
  "last_price_refresh": "2026-12-20T18:41:30.433325+00:00",
  "kw_recent": [
-  "fornetto elettrico",
-  "router wifi 6",
-  "fasciatoio",
-  "luci led striscia",
-  "videocitofono smart",
-  "umidificatore",
-  "detersivo lavatrice",
-  "pistola colla a caldo",
-  "marsupio neonato",
-  "valigia trolley",
-  "regolabarba",
   "pc desktop",
   "filtri caraffa",
   "bagnoschiuma bambini",
@@ -6026,14 +6037,20 @@
   "avvitatore a batteria",
   "salviette umidificate bambini",
   "livella laser",
-  "paraspigoli"
+  "paraspigoli",
+  "scarpe running donna",
+  "seggiolone pappa",
+  "integratore magnesio",
+  "caricatore usb c gan",
+  "pistola termica",
+  "macchina caffè capsule",
+  "specchietto auto neonato",
+  "cassa bluetooth",
+  "cassetta attrezzi",
+  "estrattore di succo",
+  "mutandine pannolino"
  ],
  "hub_kw_recent": [
-  "laptop gaming",
-  "lampadina smart",
-  "drone",
-  "orologio casio",
-  "cuscino memory",
   "blocca ante cassetti",
   "monitor gaming 144hz",
   "intimo termico",
@@ -6068,6 +6085,11 @@
   "vaschetta bagnetto",
   "ugg stivali",
   "motosega a batteria",
-  "calvin klein boxer"
+  "calvin klein boxer",
+  "troncatrice",
+  "powerbank",
+  "ssd nvme 1tb",
+  "portafoglio uomo pelle",
+  "capsule nespresso compatibili"
  ]
 }
