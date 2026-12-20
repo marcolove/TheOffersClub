@@ -1873,15 +1873,16 @@
   "title": "Logitech G G413 SE Tastiera Meccanica Gaming Full Size ITA QWERTY | Tastiera Retroilluminata, Switch Meccanici Tattili, Anti-Ghosting, Windows/macOS, Alluminio Nero",
   "url": "https://www.amazon.it/dp/B07W7MQMDH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31oko2zQS1L._SL500_.jpg",
-  "price": 44.59,
-  "old_price": 79.99,
-  "discount": 44,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Logitech G",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B07W7MQMDH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "19/12",
-  "seen": "2026-12-19T16:10:35.088024+00:00"
+  "seen": "2026-12-19T16:10:35.088024+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B097NC27K7",

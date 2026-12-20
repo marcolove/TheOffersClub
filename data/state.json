@@ -4362,23 +4362,6 @@
     }
    ]
   },
-  "amz:B07W7MQMDH": {
-   "posted": "2026-12-19T16:10:35.088024+00:00",
-   "origin": "api",
-   "asin": "B07W7MQMDH",
-   "price": 44.59,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31oko2zQS1L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 179,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🔌 <b>Logitech G G413 SE Tastiera Meccanica Gaming Full Size ITA QWERTY</b>\n\n🏷️ <b>A 44,59 €</b> invece di <s>79,99 €</s>\n🤑 <b>-44%</b>, risparmi 35,40 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07W7MQMDH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0D5CY7GT2": {
    "posted": "2026-12-19T16:10:35.088024+00:00",
    "origin": "api",
@@ -6005,9 +5988,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "gioco educativo montessori",
-  "dewalt trapano",
-  "contenitori ermetici",
   "levi's 501",
   "hard disk esterno",
   "piastra capelli",
@@ -6044,7 +6024,10 @@
   "dispositivo antiabbandono",
   "smartband",
   "baby monitor",
-  "tinta capelli"
+  "tinta capelli",
+  "set lenzuola",
+  "carta igienica",
+  "capsule caffè"
  ],
  "hub_kw_recent": [
   "padella antiaderente",
