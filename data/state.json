@@ -1151,27 +1151,12 @@
   "amz:B07SYV2ZKF": "2026-12-20T14:42:07.115675+00:00",
   "amz:B01EOX0B0C": "2026-12-20T14:42:07.115675+00:00",
   "amz:B083YCDK5T": "2026-12-20T15:07:52.802357+00:00",
-  "amz:B0HKJKJWN2": "2026-12-20T15:07:52.802357+00:00"
+  "amz:B0HKJKJWN2": "2026-12-20T15:07:52.802357+00:00",
+  "amz:B0DVC9PJC9": "2026-12-20T15:41:14.153815+00:00",
+  "amz:B0D9P8VMX2": "2026-12-20T15:41:14.153815+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0CJ2LXM6N": {
-   "posted": "2026-12-17T15:12:03.907132+00:00",
-   "origin": "api",
-   "asin": "B0CJ2LXM6N",
-   "price": 18.35,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31IoNrK0MML._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 160,
-     "kind": "photo",
-     "text": "🚨 <b>Wella Professionals NUTRICURLS Shampoo per Capelli Ricci (1L)</b>\n\n💸 Scende a <b>18,35 €</b> (era <s>29,84 €</s>)\n🔻 Sconto <b>39%</b> · 11,49 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0CJ2LXM6N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 17/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0D9YN1QY9": {
    "posted": "2026-12-17T15:45:19.496792+00:00",
    "origin": "api",
@@ -6050,6 +6035,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DVC9PJC9": {
+   "posted": "2026-12-20T15:41:14.153815+00:00",
+   "origin": "api",
+   "asin": "B0DVC9PJC9",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41m+E6dS85L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 99,
+     "kind": "photo",
+     "text": "🔨 <b>INTERPHONE Air Pump Mini Compressore Portatile</b>\n\n💰 Scende a <b>29,99 €</b> (era <s>49,90 €</s>)\n📉 Risparmi 19,91 € (<b>-40%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DVC9PJC9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D9P8VMX2": {
+   "posted": "2026-12-20T15:41:14.153815+00:00",
+   "origin": "api",
+   "asin": "B0D9P8VMX2",
+   "price": 8.17,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31i7WtYdMLL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 390,
+     "kind": "photo",
+     "text": "😱 <b>Wella Professionals COLOR FRESH MASK Maschera Colorata per Capelli</b>\n\n💰 Scende a <b>8,17 €</b> (era <s>17,90 €</s>)\n📉 <b>-54%</b> · risparmi 9,73 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D9P8VMX2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6062,8 +6081,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "spazzolino elettrico",
-  "powerbank",
   "portafoglio uomo pelle",
   "multicooker",
   "tiralatte elettrico",
@@ -6101,10 +6118,11 @@
   "the north face giacca",
   "cialde caffè",
   "borsa a tracolla donna",
-  "robot aspirapolvere"
+  "robot aspirapolvere",
+  "idropulitrice",
+  "compressore auto"
  ],
  "hub_kw_recent": [
-  "capsule caffè",
   "tommy hilfiger polo",
   "salviette umidificate bambini",
   "monitor 27 pollici",
@@ -6143,6 +6161,7 @@
   "set chiavi a bussola",
   "lego duplo",
   "sgrassatore",
-  "cappello new era"
+  "cappello new era",
+  "tinta capelli"
  ]
 }
