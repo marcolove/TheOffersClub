@@ -1155,7 +1155,9 @@
   "amz:B0DVC9PJC9": "2026-12-20T15:41:14.153815+00:00",
   "amz:B0D9P8VMX2": "2026-12-20T15:41:14.153815+00:00",
   "amz:B0D2KR8M6X": "2026-12-20T16:10:36.523696+00:00",
-  "amz:B01N6LB4V4": "2026-12-20T16:44:43.100903+00:00"
+  "amz:B01N6LB4V4": "2026-12-20T16:44:43.100903+00:00",
+  "amz:B0F1M8FRW3": "2026-12-20T17:10:30.091555+00:00",
+  "amz:B007PTUEFU": "2026-12-20T17:10:30.091555+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3025,23 +3027,6 @@
      "id": 145,
      "kind": "photo",
      "text": "Ve lo segnalo\n🚗 <b>Disney Joumma Zenia Mickey Zaino Antracite 27x32x13 cm Poliestere</b>\n\n💰 <b>A 34,88 €</b> invece di <s>50,00 €</s>\n📉 <b>-30%</b> · risparmi 15,12 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GTRY1CBF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0D7N16F5W": {
-   "posted": "2026-12-18T17:11:58.965807+00:00",
-   "origin": "api",
-   "asin": "B0D7N16F5W",
-   "price": 171.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41oFt4HKg7L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 175,
-     "kind": "photo",
-     "text": "🔥 <b>Michael Kors LG SHOULDER Borsa a spalla</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>171,99 €</b> anziché <s>275,00 €</s>\n🔻 Sconto <b>37%</b> · 103,01 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D7N16F5W?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -6054,6 +6039,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0F1M8FRW3": {
+   "posted": "2026-12-20T17:10:30.091555+00:00",
+   "origin": "api",
+   "asin": "B0F1M8FRW3",
+   "price": 18.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31pmO5VhyfL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 215,
+     "kind": "photo",
+     "text": "Non capita spesso\n🧣 <b>Tuopuda Costume da Bagno Intero Donna Sexy Scollo a V Costumi da Mare</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>18,50 €</b> <s>35,99 €</s>\n📉 <b>-49%</b> · risparmi 17,49 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F1M8FRW3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B007PTUEFU": {
+   "posted": "2026-12-20T17:10:30.091555+00:00",
+   "origin": "api",
+   "asin": "B007PTUEFU",
+   "price": 6.65,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31TWULXLxdL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 220,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n💣 <b>Essie Gel Couture Smalto Semipermanente, Anti sbeccatura</b>\n\n💰 <b>6,65 €</b> <s>12,95 €</s>\n🔻 Sconto <b>49%</b> · 6,30 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B007PTUEFU?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -6066,8 +6085,6 @@
  },
  "last_price_refresh": "2026-12-20T12:10:40.841626+00:00",
  "kw_recent": [
-  "frullatore a immersione",
-  "scarpe running uomo",
   "videocitofono smart",
   "borraccia bambini",
   "la roche posay",
@@ -6105,7 +6122,9 @@
   "orologio gps bambini",
   "lettino co-sleeping",
   "crema cambio pannolino",
-  "valigetta attrezzi"
+  "valigetta attrezzi",
+  "lampada uv unghie",
+  "costume da bagno"
  ],
  "hub_kw_recent": [
   "caricabatterie auto",
