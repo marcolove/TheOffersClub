@@ -1235,7 +1235,11 @@
   "amz:B0F48G1MFV": "2026-12-21T18:45:22.116080+00:00",
   "amz:B08WK4F2W8": "2026-12-21T18:45:22.116080+00:00",
   "amz:B0CV4V486Q": "2026-12-21T18:45:22.116080+00:00",
-  "amz:B0HRK1RDND": "2026-12-21T18:45:22.116080+00:00"
+  "amz:B0HRK1RDND": "2026-12-21T18:45:22.116080+00:00",
+  "amz:B0CWLGLWVL": "2026-12-21T19:10:01.987380+00:00",
+  "amz:B0814VKRMG": "2026-12-21T19:10:01.987380+00:00",
+  "amz:B0GMKQB2LJ": "2026-12-21T19:10:01.987380+00:00",
+  "amz:B0FGD22JHX": "2026-12-21T19:10:01.987380+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2544,23 +2548,6 @@
      "id": 387,
      "kind": "photo",
      "text": "Offerta top di oggi\n💣 <b>NUOZA Calze Uomo 12 Paia Calzini Sportivi Nero Cotone Business</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>18,99 €</b>, prima <s>49,99 €</s>\n🤑 <b>-62%</b>, risparmi 31,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0BFCPPS4T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 20/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F1TNNV12": {
-   "posted": "2026-12-20T11:44:56.293572+00:00",
-   "origin": "api",
-   "asin": "B0F1TNNV12",
-   "price": 16.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/61de2EGgfrL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 161,
-     "kind": "photo",
-     "text": "💣 <b>COOLJOYA Costruzioni Magnetiche per Bambini,Giocattolo Educativo</b>\n\n💸 <b>16,99 €</b> anziché <s>39,99 €</s>\n🤑 <b>-58%</b>, risparmi 23,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F1TNNV12?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
@@ -3992,6 +3979,74 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CWLGLWVL": {
+   "posted": "2026-12-21T19:10:01.987380+00:00",
+   "origin": "api",
+   "asin": "B0CWLGLWVL",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/413oklypbYL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 209,
+     "kind": "photo",
+     "text": "Questo vola via\n🎧 <b>RUIMEN Smartwatch Uomo Chiamate Bluetooth Orologio Sportive</b>\n\n💶 Ora a <b>29,99 €</b>, prima <s>99,99 €</s>\n🤑 <b>-70%</b>, risparmi 70,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CWLGLWVL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 21/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0814VKRMG": {
+   "posted": "2026-12-21T19:10:01.987380+00:00",
+   "origin": "api",
+   "asin": "B0814VKRMG",
+   "price": 28.94,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31tlhwsDM6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 231,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n👠 <b>Champion Tuta da uomo BS561</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>28,94 €</b> (era <s>59,99 €</s>)\n📉 <b>-52%</b> · risparmi 31,05 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0814VKRMG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GMKQB2LJ": {
+   "posted": "2026-12-21T19:10:01.987380+00:00",
+   "origin": "api",
+   "asin": "B0GMKQB2LJ",
+   "price": 29.92,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41TYjFs1tvL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 239,
+     "kind": "photo",
+     "text": "Per chi lo cercava\n💆 <b>MORE Protein Caffè Freddo, 650g, Vaniglia Chocolate Chip Cookie</b>\n\n🏷️ <b>29,92 €</b> anziché <s>44,99 €</s>\n🔻 Sconto <b>33%</b> · 15,07 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GMKQB2LJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 21/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FGD22JHX": {
+   "posted": "2026-12-21T19:10:01.987380+00:00",
+   "origin": "api",
+   "asin": "B0FGD22JHX",
+   "price": 17.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51yOrAwDyAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 399,
+     "kind": "photo",
+     "text": "👜 <b>Ekouaer Maglietta Termica da Donna a Maniche Lunghe</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>17,99 €</b>, prima <s>39,99 €</s>\n🤑 <b>-55%</b>, risparmi 22,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FGD22JHX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4004,20 +4059,6 @@
  },
  "last_price_refresh": "2026-12-21T18:45:22.116080+00:00",
  "kw_recent": [
-  "kerastase",
-  "eyeliner",
-  "ugg stivali",
-  "orologio fossil",
-  "mascara",
-  "lettino da viaggio",
-  "trapano avvitatore",
-  "nintendo switch",
-  "lego duplo",
-  "einhell power x-change kit",
-  "pannolini pampers",
-  "parkside kit",
-  "estrattore di succo",
-  "orologio casio",
   "columbia giacca",
   "spazzola asciugacapelli",
   "robot da cucina",
@@ -4043,11 +4084,23 @@
   "capsule lavastoviglie",
   "seggiolone pappa",
   "stazione saldante",
-  "vasino"
+  "vasino",
+  "felpa champion",
+  "gioco educativo montessori",
+  "proteine whey",
+  "laptop gaming",
+  "ryobi one+ kit",
+  "aspirapolvere senza fili",
+  "robot cucina neonato",
+  "smart tv 65 pollici",
+  "bosch professional avvitatore",
+  "pulitore a vapore",
+  "seggiolino auto isofix",
+  "presa smart",
+  "troncatrice",
+  "ammorbidente"
  ],
  "hub_kw_recent": [
-  "motosega a batteria",
-  "calvin klein boxer",
   "troncatrice",
   "powerbank",
   "ssd nvme 1tb",
@@ -4085,6 +4138,8 @@
   "maschera capelli",
   "microfono usb",
   "piatto ventosa bambini",
-  "ssd esterno"
+  "ssd esterno",
+  "asciugacapelli",
+  "intimo termico"
  ]
 }
