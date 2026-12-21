@@ -1214,27 +1214,12 @@
   "amz:B0CB6SFVSV": "2026-12-21T12:41:58.860160+00:00",
   "amz:B00IWRRS6C": "2026-12-21T13:08:44.562391+00:00",
   "amz:B081HSJ2VL": "2026-12-21T13:45:33.254437+00:00",
-  "amz:B079X5GLW2": "2026-12-21T13:45:33.254437+00:00"
+  "amz:B079X5GLW2": "2026-12-21T13:45:33.254437+00:00",
+  "amz:B00NHOIWBA": "2026-12-21T14:09:31.469177+00:00",
+  "amz:B0DCVNTSRX": "2026-12-21T14:09:31.469177+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HRKZ126V": {
-   "posted": "2026-12-18T14:08:17.954867+00:00",
-   "origin": "api",
-   "asin": "B0HRKZ126V",
-   "price": 49.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41ocwegNMuL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 183,
-     "kind": "photo",
-     "text": "🔥 <b>Mini Rasoio Elettrico Uomo Portatile</b>\n\n💸 Scende a <b>49,99 €</b> (era <s>129,99 €</s>)\n📉 <b>-62%</b> · risparmi 80,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HRKZ126V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0H94LV5WL": {
    "posted": "2026-12-18T15:10:39.345677+00:00",
    "origin": "api",
@@ -1809,23 +1794,6 @@
      "id": 364,
      "kind": "photo",
      "text": "💣 <b>MODO by Roncato LUMEN Trolley medio 64 cm - Nero</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>70,60 €</b> anziché <s>159,90 €</s>\n📉 Risparmi 89,30 € (<b>-56%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0GYF7Q8SM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B009V6SXT4": {
-   "posted": "2026-12-19T08:44:14.438048+00:00",
-   "origin": "api",
-   "asin": "B009V6SXT4",
-   "price": 7.39,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41emXVsZu+L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 194,
-     "kind": "photo",
-     "text": "Ribasso forte!\n💅 <b>Elizabeth Arden Eau De Toilette Donna Green Tea Lavender 100 ml</b>\n\n💸 <b>7,39 €</b> <s>16,50 €</s>\n🤑 <b>-55%</b>, risparmi 9,11 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B009V6SXT4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
@@ -3666,23 +3634,6 @@
     }
    ]
   },
-  "amz:B0GSC9J93N": {
-   "posted": "2026-12-21T11:08:56.281482+00:00",
-   "origin": "api",
-   "asin": "B0GSC9J93N",
-   "price": 18.8,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51bcjiSM7ZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 271,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🧽 <b>Fairy Platinum Pastiglie Lavastoviglie Tutto in Uno, 125 Caps</b>\n\n🏷️ <b>A 18,80 €</b> invece di <s>43,86 €</s>\n🔻 Sconto <b>57%</b> · 25,06 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GSC9J93N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 21/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B083YF46KJ": {
    "posted": "2026-12-21T11:08:56.281482+00:00",
    "origin": "api",
@@ -4039,6 +3990,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B00NHOIWBA": {
+   "posted": "2026-12-21T14:09:31.469177+00:00",
+   "origin": "api",
+   "asin": "B00NHOIWBA",
+   "price": 6.71,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21XLDBolstL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 234,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🔥 <b>Bourjois - Eyeliner Contour Clubbing Waterproof</b>\n\n🏷️ Ora a <b>6,71 €</b>, prima <s>11,90 €</s>\n📉 <b>-44%</b> · risparmi 5,19 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B00NHOIWBA?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 21/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DCVNTSRX": {
+   "posted": "2026-12-21T14:09:31.469177+00:00",
+   "origin": "api",
+   "asin": "B0DCVNTSRX",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41V4lKHfSXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 226,
+     "kind": "photo",
+     "text": "👗 <b>Jifenkla Stivali da Neve Donna,Foderato Caldo Stivaletti invernali</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>19,99 €</b> anziché <s>29,99 €</s>\n🤑 <b>-33%</b>, risparmi 10,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DCVNTSRX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 21/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4051,8 +4036,6 @@
  },
  "last_price_refresh": "2026-12-21T12:41:58.860160+00:00",
  "kw_recent": [
-  "milwaukee avvitatore",
-  "passeggino leggero",
   "compressore portatile",
   "lego",
   "cuffie gaming",
@@ -4090,13 +4073,11 @@
   "potatore telescopico",
   "misuratore di pressione",
   "sega circolare",
-  "kerastase"
+  "kerastase",
+  "eyeliner",
+  "ugg stivali"
  ],
  "hub_kw_recent": [
-  "avvitatore a impulsi",
-  "saldatrice a filo continuo",
-  "morsa da banco",
-  "biberon anticolica",
   "valigia trolley",
   "seggiolone pappa",
   "tiralatte elettrico",
@@ -4132,6 +4113,10 @@
   "scarpe running donna",
   "levi's jeans uomo",
   "dr martens stivali",
-  "bollitore elettrico"
+  "bollitore elettrico",
+  "pc desktop",
+  "smartphone",
+  "bagnoschiuma bambini",
+  "idropulsore dentale"
  ]
 }
