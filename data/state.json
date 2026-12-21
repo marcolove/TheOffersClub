@@ -1188,7 +1188,8 @@
   "amz:B0FW3XQ7WB": "2026-12-20T20:41:01.757434+00:00",
   "amz:B09BJMRJVS": "2026-12-20T20:41:01.757434+00:00",
   "amz:B07D3FH46K": "2026-12-20T20:41:01.757434+00:00",
-  "amz:B0GM1GRB7M": "2026-12-21T07:10:43.049946+00:00"
+  "amz:B0GM1GRB7M": "2026-12-21T07:10:43.049946+00:00",
+  "amz:B0CB6WCC6J": "2026-12-21T09:11:41.107534+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4217,6 +4218,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0CB6WCC6J": {
+   "posted": "2026-12-21T09:11:41.107534+00:00",
+   "origin": "api",
+   "asin": "B0CB6WCC6J",
+   "price": 9.02,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21K4g98zMXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 227,
+     "kind": "photo",
+     "text": "Non capita spesso\n😱 <b>Wella Professionals Elements Renewing Shampoo</b>\n\n💶 <b>9,02 €</b> <s>13,90 €</s>\n📉 <b>-35%</b> · risparmi 4,88 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CB6WCC6J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4229,7 +4247,6 @@
  },
  "last_price_refresh": "2026-12-21T06:12:20.223951+00:00",
  "kw_recent": [
-  "detergente pavimenti",
   "piatto ventosa bambini",
   "crocs",
   "cialde caffè",
@@ -4268,7 +4285,8 @@
   "smart tv 65 pollici",
   "decespugliatore",
   "levigatrice orbitale",
-  "dewalt trapano"
+  "dewalt trapano",
+  "shampoo"
  ],
  "hub_kw_recent": [
   "detersivo piatti",
