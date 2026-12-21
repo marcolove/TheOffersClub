@@ -1222,7 +1222,9 @@
   "amz:B0FGL1VSPZ": "2026-12-21T15:18:37.445162+00:00",
   "amz:B0D4CGZ5J9": "2026-12-21T16:10:39.666817+00:00",
   "amz:B0HGBRW272": "2026-12-21T16:10:39.666817+00:00",
-  "amz:B0CNRKX5L6": "2026-12-21T16:10:39.666817+00:00"
+  "amz:B0CNRKX5L6": "2026-12-21T16:10:39.666817+00:00",
+  "amz:B0C37HBNPC": "2026-12-21T17:09:32.823091+00:00",
+  "amz:B07FN4CL35": "2026-12-21T17:09:32.823091+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4064,6 +4066,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0C37HBNPC": {
+   "posted": "2026-12-21T17:09:32.823091+00:00",
+   "origin": "api",
+   "asin": "B0C37HBNPC",
+   "price": 17.45,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/316ci4cfRRL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 236,
+     "kind": "photo",
+     "text": "Non capita spesso\n🤑 <b>ghd The Blow Dryer - Spazzola in ceramica (misura 1)</b>\n\n💶 <b>17,45 €</b> <s>33,90 €</s>\n🤑 <b>-49%</b>, risparmi 16,45 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0C37HBNPC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 21/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07FN4CL35": {
+   "posted": "2026-12-21T17:09:32.823091+00:00",
+   "origin": "api",
+   "asin": "B07FN4CL35",
+   "price": 99.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41iTejp4NCL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 275,
+     "kind": "photo",
+     "text": "🧽 <b>Philips Avent SCF883/01 EasyPappa Plus 4 in 1 Cuocipappa</b>\n\n🏷️ <b>99,99 €</b> anziché <s>169,79 €</s>\n🔻 Sconto <b>41%</b> · 69,80 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B07FN4CL35?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4076,8 +4112,6 @@
  },
  "last_price_refresh": "2026-12-21T12:41:58.860160+00:00",
  "kw_recent": [
-  "robot aspirapolvere",
-  "pile alcaline",
   "multimetro digitale",
   "marsupio neonato",
   "regolabarba",
@@ -4115,7 +4149,9 @@
   "parkside kit",
   "estrattore di succo",
   "orologio casio",
-  "columbia giacca"
+  "columbia giacca",
+  "spazzola asciugacapelli",
+  "robot da cucina"
  ],
  "hub_kw_recent": [
   "tiralatte elettrico",
