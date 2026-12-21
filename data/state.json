@@ -1187,44 +1187,11 @@
   "amz:B0DMP714NX": "2026-12-20T20:41:01.757434+00:00",
   "amz:B0FW3XQ7WB": "2026-12-20T20:41:01.757434+00:00",
   "amz:B09BJMRJVS": "2026-12-20T20:41:01.757434+00:00",
-  "amz:B07D3FH46K": "2026-12-20T20:41:01.757434+00:00"
+  "amz:B07D3FH46K": "2026-12-20T20:41:01.757434+00:00",
+  "amz:B0GM1GRB7M": "2026-12-21T07:10:43.049946+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0D5DJFDBQ": {
-   "posted": "2026-12-18T07:10:36.937691+00:00",
-   "origin": "api",
-   "asin": "B0D5DJFDBQ",
-   "price": 89.98,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31XaihPqjTL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 224,
-     "kind": "photo",
-     "text": "🧼 <b>BISSELL Little Green Lavatappeti 340W 4098N</b>\n\n💶 <b>89,98 €</b> anziché <s>129,99 €</s>\n📉 Risparmi 40,01 € (<b>-31%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D5DJFDBQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FDL41LM5": {
-   "posted": "2026-12-18T07:10:36.937691+00:00",
-   "origin": "api",
-   "asin": "B0FDL41LM5",
-   "price": 69.17,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31rvz8jxeIL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 349,
-     "kind": "photo",
-     "text": "😱 <b>Tommy Hilfiger Uomo Giacca da Mezza Stagione Cotton Harrington con</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>69,17 €</b> anziché <s>279,90 €</s>\n📉 <b>-75%</b> · risparmi 210,73 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FDL41LM5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B000VZC9PI": {
    "posted": "2026-12-18T07:44:51.832884+00:00",
    "origin": "api",
@@ -4335,6 +4302,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0GM1GRB7M": {
+   "posted": "2026-12-21T07:10:43.049946+00:00",
+   "origin": "api",
+   "asin": "B0GM1GRB7M",
+   "price": 400.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41SLFDpXI9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 201,
+     "kind": "photo",
+     "text": "Questo vola via\n📡 <b>Hisense 65E6ST Smart TV 65\" Direct LED Ultra HD 4K HDR 10</b>\n\n💶 Ora a <b>400,00 €</b>, prima <s>749,00 €</s>\n🔻 Sconto <b>47%</b> · 349,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GM1GRB7M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 21/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4347,7 +4331,6 @@
  },
  "last_price_refresh": "2026-12-21T06:12:20.223951+00:00",
  "kw_recent": [
-  "set lenzuola",
   "materasso lettino",
   "smartphone",
   "makita avvitatore",
@@ -4386,7 +4369,8 @@
   "carta igienica",
   "tiralatte elettrico",
   "idropulitrice",
-  "sacchetti spazzatura"
+  "sacchetti spazzatura",
+  "smart tv 65 pollici"
  ],
  "hub_kw_recent": [
   "intimo termico",
