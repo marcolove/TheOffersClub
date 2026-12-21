@@ -1276,15 +1276,16 @@
   "title": "Wella Professionals COLOR FRESH MASK Maschera Colorata per Capelli (150ml) | Crema Colorante con Olio di Avocado - Colore Temporaneo Idratante - Pink Blush",
   "url": "https://www.amazon.it/dp/B0D9P8VMX2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31i7WtYdMLL._SL500_.jpg",
-  "price": 8.17,
-  "old_price": 17.9,
-  "discount": 54,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Wella Professionals",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0D9P8VMX2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "20/12",
-  "seen": "2026-12-20T15:41:14.153815+00:00"
+  "seen": "2026-12-20T15:41:14.153815+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DVC9PJC9",
@@ -1295,15 +1296,16 @@
   "title": "INTERPHONE Air Pump Mini Compressore Portatile, Compressore Aria Portatile e Ricaricabile Che gonfia gomme Auto, Moto e Bici, Gonfia Fino a 4 Pneumatici in 4 min a Gomma, Oltre 6 Mesi di Stand-by",
   "url": "https://www.amazon.it/dp/B0DVC9PJC9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41m+E6dS85L._SL500_.jpg",
-  "price": 29.99,
-  "old_price": 49.9,
-  "discount": 40,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "INTERPHONE",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DVC9PJC9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "20/12",
-  "seen": "2026-12-20T15:41:14.153815+00:00"
+  "seen": "2026-12-20T15:41:14.153815+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HKJKJWN2",
