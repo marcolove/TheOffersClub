@@ -1189,27 +1189,12 @@
   "amz:B09BJMRJVS": "2026-12-20T20:41:01.757434+00:00",
   "amz:B07D3FH46K": "2026-12-20T20:41:01.757434+00:00",
   "amz:B0GM1GRB7M": "2026-12-21T07:10:43.049946+00:00",
-  "amz:B0CB6WCC6J": "2026-12-21T09:11:41.107534+00:00"
+  "amz:B0CB6WCC6J": "2026-12-21T09:11:41.107534+00:00",
+  "amz:B088PHB8SV": "2026-12-21T09:42:48.082191+00:00",
+  "amz:B0D5WXX7Q6": "2026-12-21T09:42:48.082191+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0FF3Z742L": {
-   "posted": "2026-12-18T09:42:03.644571+00:00",
-   "origin": "api",
-   "asin": "B0FF3Z742L",
-   "price": 72.19,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41G+dNns-BL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 137,
-     "kind": "photo",
-     "text": "Nuovo arrivo nel club\n🧸 <b>Besrey Triciclo Evolutivo 5-in-1</b>\n\n💶 Scende a <b>72,19 €</b> (era <s>109,99 €</s>)\n🔻 Sconto <b>34%</b> · 37,80 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FF3Z742L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0DBLV5HHM": {
    "posted": "2026-12-18T10:08:05.522454+00:00",
    "origin": "api",
@@ -3896,23 +3881,6 @@
     }
    ]
   },
-  "amz:B0F8QSLQLK": {
-   "posted": "2026-12-20T17:42:51.683985+00:00",
-   "origin": "api",
-   "asin": "B0F8QSLQLK",
-   "price": 139.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31q1RYlZJML._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 266,
-     "kind": "photo",
-     "text": "🚨 <b>Tineco Floor ONE i5 Stretch Lavapavimenti</b>\n\n💸 <b>A 139,00 €</b> invece di <s>299,00 €</s>\n📉 Risparmi 160,00 € (<b>-54%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F8QSLQLK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0GGVW3BX9": {
    "posted": "2026-12-20T18:07:59.027397+00:00",
    "origin": "api",
@@ -4235,6 +4203,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B088PHB8SV": {
+   "posted": "2026-12-21T09:42:48.082191+00:00",
+   "origin": "api",
+   "asin": "B088PHB8SV",
+   "price": 14.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31YY0MOBCTL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 269,
+     "kind": "photo",
+     "text": "🤑 <b>SEVERIN BA 3261 Ferro da stiro a vapore e secco 2400W</b>\n\n💶 <b>14,99 €</b> anziché <s>39,99 €</s>\n🤑 <b>-63%</b>, risparmi 25,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B088PHB8SV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 21/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D5WXX7Q6": {
+   "posted": "2026-12-21T09:42:48.082191+00:00",
+   "origin": "api",
+   "asin": "B0D5WXX7Q6",
+   "price": 21.18,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41AOa0X990L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 228,
+     "kind": "photo",
+     "text": "🚨 <b>Nioxin Scalp + Hair Thickening Sistema 1 Kit Trifasico</b>\n\n💸 <b>A 21,18 €</b> invece di <s>39,95 €</s>\n🤑 <b>-47%</b>, risparmi 18,77 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D5WXX7Q6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4247,9 +4249,6 @@
  },
  "last_price_refresh": "2026-12-21T06:12:20.223951+00:00",
  "kw_recent": [
-  "piatto ventosa bambini",
-  "crocs",
-  "cialde caffè",
   "asciugacapelli",
   "avvitatore a impulsi",
   "ps5",
@@ -4286,7 +4285,10 @@
   "decespugliatore",
   "levigatrice orbitale",
   "dewalt trapano",
-  "shampoo"
+  "shampoo",
+  "bilancia da cucina",
+  "shampoo anticaduta",
+  "ferro da stiro a vapore"
  ],
  "hub_kw_recent": [
   "detersivo piatti",
