@@ -1212,61 +1212,12 @@
   "amz:B01HHWFSPU": "2026-12-21T12:41:58.860160+00:00",
   "amz:B0GSVB7B5C": "2026-12-21T12:41:58.860160+00:00",
   "amz:B0CB6SFVSV": "2026-12-21T12:41:58.860160+00:00",
-  "amz:B00IWRRS6C": "2026-12-21T13:08:44.562391+00:00"
+  "amz:B00IWRRS6C": "2026-12-21T13:08:44.562391+00:00",
+  "amz:B081HSJ2VL": "2026-12-21T13:45:33.254437+00:00",
+  "amz:B079X5GLW2": "2026-12-21T13:45:33.254437+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B00BN7XH2C": {
-   "posted": "2026-12-18T13:09:30.913468+00:00",
-   "origin": "api",
-   "asin": "B00BN7XH2C",
-   "price": 7.25,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31dc5+M6h-L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 181,
-     "kind": "photo",
-     "text": "🚨 <b>Neutrogena Formula Norvegese Lozione Corpo Idratazione Intensa</b>\n\n🏷️ <b>A 7,25 €</b> invece di <s>13,50 €</s>\n🔻 Sconto <b>46%</b> · 6,25 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B00BN7XH2C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0GK2WKWQN": {
-   "posted": "2026-12-18T13:09:30.913468+00:00",
-   "origin": "api",
-   "asin": "B0GK2WKWQN",
-   "price": 23.92,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51M2DAHfbKL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 235,
-     "kind": "photo",
-     "text": "💣 <b>Coccolino Ammorbidente Concentrato Delicato e Soffice Nuvola di</b>\n\n💸 <b>23,92 €</b> <s>39,92 €</s>\n🔻 Sconto <b>40%</b> · 16,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GK2WKWQN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0F5QM3HSK": {
-   "posted": "2026-12-18T13:41:12.905831+00:00",
-   "origin": "api",
-   "asin": "B0F5QM3HSK",
-   "price": 20.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/5138OppmkmL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 357,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🔥 <b>2026 Cuffie Bluetooth Sport</b>\n\n🏷️ <b>20,99 €</b> anziché <s>89,99 €</s>\n🤑 <b>-77%</b>, risparmi 69,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F5QM3HSK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0HRKZ126V": {
    "posted": "2026-12-18T14:08:17.954867+00:00",
    "origin": "api",
@@ -2385,23 +2336,6 @@
      "id": 372,
      "kind": "photo",
      "text": "😱 <b>Tommy Hilfiger Uomo Cintura New Aly Belt Cintura in Pelle</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>24,25 €</b> anziché <s>49,90 €</s>\n🤑 <b>-51%</b>, risparmi 25,65 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B09DV2TF41?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0BQRX3RZ4": {
-   "posted": "2026-12-19T19:08:35.963686+00:00",
-   "origin": "api",
-   "asin": "B0BQRX3RZ4",
-   "price": 9.42,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51TxDdAUGML._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 202,
-     "kind": "photo",
-     "text": "⚡ <b>Dove, Deodorante Roll On Advanced Care Melograno</b>\n\n💶 <b>A 9,42 €</b> invece di <s>22,69 €</s>\n🤑 <b>-58%</b>, risparmi 13,27 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BQRX3RZ4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 19/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -4071,6 +4005,40 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B081HSJ2VL": {
+   "posted": "2026-12-21T13:45:33.254437+00:00",
+   "origin": "api",
+   "asin": "B081HSJ2VL",
+   "price": 24.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41UQSD3HLAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 106,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🤑 <b>kwb lama circolare da cantiere in metallo duro, Ø 315 x 30 mm, Z 48</b>\n\n💸 Scende a <b>24,99 €</b> (era <s>40,49 €</s>)\n🤑 <b>-38%</b>, risparmi 15,50 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B081HSJ2VL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 21/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B079X5GLW2": {
+   "posted": "2026-12-21T13:45:33.254437+00:00",
+   "origin": "api",
+   "asin": "B079X5GLW2",
+   "price": 6.04,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/316W9NRV7nL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 233,
+     "kind": "photo",
+     "text": "Non capita spesso\n💪 <b>Wella Professionals EIMI Thermal Image</b>\n\n💶 <b>A 6,04 €</b> invece di <s>9,50 €</s>\n📉 Risparmi 3,46 € (<b>-36%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B079X5GLW2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4083,8 +4051,6 @@
  },
  "last_price_refresh": "2026-12-21T12:41:58.860160+00:00",
  "kw_recent": [
-  "drone",
-  "orologio gps bambini",
   "milwaukee avvitatore",
   "passeggino leggero",
   "compressore portatile",
@@ -4122,13 +4088,11 @@
   "tommy hilfiger polo",
   "collagene",
   "potatore telescopico",
-  "misuratore di pressione"
+  "misuratore di pressione",
+  "sega circolare",
+  "kerastase"
  ],
  "hub_kw_recent": [
-  "styler multifunzione capelli",
-  "nike air force 1",
-  "capsule lavatrice",
-  "rotoli carta cucina",
   "avvitatore a impulsi",
   "saldatrice a filo continuo",
   "morsa da banco",
@@ -4164,6 +4128,10 @@
   "pulitore a vapore",
   "fire tv stick",
   "echo dot",
-  "shampoo professionale"
+  "shampoo professionale",
+  "scarpe running donna",
+  "levi's jeans uomo",
+  "dr martens stivali",
+  "bollitore elettrico"
  ]
 }
