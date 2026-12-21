@@ -1216,7 +1216,8 @@
   "amz:B081HSJ2VL": "2026-12-21T13:45:33.254437+00:00",
   "amz:B079X5GLW2": "2026-12-21T13:45:33.254437+00:00",
   "amz:B00NHOIWBA": "2026-12-21T14:09:31.469177+00:00",
-  "amz:B0DCVNTSRX": "2026-12-21T14:09:31.469177+00:00"
+  "amz:B0DCVNTSRX": "2026-12-21T14:09:31.469177+00:00",
+  "amz:B009BEO81I": "2026-12-21T14:43:05.297045+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4024,6 +4025,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B009BEO81I": {
+   "posted": "2026-12-21T14:43:05.297045+00:00",
+   "origin": "api",
+   "asin": "B009BEO81I",
+   "price": 72.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41El0aBeCeL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 227,
+     "kind": "photo",
+     "text": "🤑 <b>Fossil Orologio Riley da donna, movimento al quarzo multifunzione</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>72,00 €</b> <s>179,00 €</s>\n🔻 Sconto <b>60%</b> · 107,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B009BEO81I?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 21/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4036,7 +4054,6 @@
  },
  "last_price_refresh": "2026-12-21T12:41:58.860160+00:00",
  "kw_recent": [
-  "compressore portatile",
   "lego",
   "cuffie gaming",
   "crema anticellulite",
@@ -4075,7 +4092,8 @@
   "sega circolare",
   "kerastase",
   "eyeliner",
-  "ugg stivali"
+  "ugg stivali",
+  "orologio fossil"
  ],
  "hub_kw_recent": [
   "valigia trolley",
