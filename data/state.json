@@ -1191,27 +1191,11 @@
   "amz:B0GM1GRB7M": "2026-12-21T07:10:43.049946+00:00",
   "amz:B0CB6WCC6J": "2026-12-21T09:11:41.107534+00:00",
   "amz:B088PHB8SV": "2026-12-21T09:42:48.082191+00:00",
-  "amz:B0D5WXX7Q6": "2026-12-21T09:42:48.082191+00:00"
+  "amz:B0D5WXX7Q6": "2026-12-21T09:42:48.082191+00:00",
+  "amz:B0FV3FXNNW": "2026-12-21T10:08:27.527083+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DBLV5HHM": {
-   "posted": "2026-12-18T10:08:05.522454+00:00",
-   "origin": "api",
-   "asin": "B0DBLV5HHM",
-   "price": 40.04,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21bEy2HZibL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 351,
-     "kind": "photo",
-     "text": "Ribasso forte!\n👜 <b>Fly London P144939007 DIGO939FLY Sandal, 38</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>40,04 €</b> <s>130,00 €</s>\n📉 <b>-69%</b> · risparmi 89,96 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DBLV5HHM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0BL27BC6G": {
    "posted": "2026-12-18T10:43:45.961217+00:00",
    "origin": "api",
@@ -4237,6 +4221,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0FV3FXNNW": {
+   "posted": "2026-12-21T10:08:27.527083+00:00",
+   "origin": "api",
+   "asin": "B0FV3FXNNW",
+   "price": 47.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31HNIcz0GlL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 270,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n🏠 <b>Lagostina Nettuno, Set Padelle Antiaderenti Ø 20/24/28 cm, 3 Pezzi</b>\n\n💶 Scende a <b>47,99 €</b> (era <s>68,24 €</s>)\n🔻 Sconto <b>30%</b> · 20,25 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FV3FXNNW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4249,9 +4250,6 @@
  },
  "last_price_refresh": "2026-12-21T06:12:20.223951+00:00",
  "kw_recent": [
-  "asciugacapelli",
-  "avvitatore a impulsi",
-  "ps5",
   "lettino da viaggio",
   "piumone",
   "avvitatore a batteria",
@@ -4288,7 +4286,10 @@
   "shampoo",
   "bilancia da cucina",
   "shampoo anticaduta",
-  "ferro da stiro a vapore"
+  "ferro da stiro a vapore",
+  "padella antiaderente",
+  "contenitori ermetici",
+  "set pentole antiaderenti"
  ],
  "hub_kw_recent": [
   "detersivo piatti",
