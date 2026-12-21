@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0FGL1VSPZ",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0FGL1VSPZ",
+  "niche": "tech",
+  "title": "EA SPORTS FC 26 Standard Edition Switch 2 | Chiave elettronica con software I Videogiochi | Italiano",
+  "url": "https://www.amazon.it/dp/B0FGL1VSPZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/51-b-sBwEaL._SL500_.jpg",
+  "price": 14.99,
+  "old_price": 29.99,
+  "discount": 50,
+  "note": "",
+  "brand": "Electronic Arts",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0FGL1VSPZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "21/12",
+  "seen": "2026-12-21T15:18:37.445162+00:00"
+ },
+ {
   "key": "amz:B0DHCYMWG8",
   "source": "amazon",
   "origin": "api",
@@ -7144,26 +7163,6 @@
   "preview_url": "https://www.amazon.it/dp/B09NTNTVRJ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "17/12",
   "seen": "2026-12-17T13:11:53.764742+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0F5Q7DBM7",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0F5Q7DBM7",
-  "niche": "tech",
-  "title": "YUNZII QL75 Tastiera Meccanica Wireless Typewriter (rosa, onyx tactile) | 75% Layout, QMK/VIA Programmabile, Hot-Swap, con Supporto Integrato, Retroilluminazione RGB, 2.4GHz/Type-C/BT, Retrò Keyboard",
-  "url": "https://www.amazon.it/dp/B0F5Q7DBM7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41zvwcbw0BL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "YUNZII",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0F5Q7DBM7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "17/12",
-  "seen": "2026-12-17T13:03:09.075413+00:00",
   "price_expired": true
  },
  {
