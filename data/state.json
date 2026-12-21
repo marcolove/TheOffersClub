@@ -1197,129 +1197,13 @@
   "amz:B083YF46KJ": "2026-12-21T11:08:56.281482+00:00",
   "amz:B0F943GKS3": "2026-12-21T11:08:56.281482+00:00",
   "amz:B08M3B1DCV": "2026-12-21T11:08:56.281482+00:00",
-  "amz:B0FNWFJ8KK": "2026-12-21T11:08:56.281482+00:00"
+  "amz:B0FNWFJ8KK": "2026-12-21T11:08:56.281482+00:00",
+  "amz:B0DBJ169Y8": "2026-12-21T11:42:51.710072+00:00",
+  "amz:B0H34BG77J": "2026-12-21T11:42:51.710072+00:00",
+  "amz:B083X25B6K": "2026-12-21T11:42:51.710072+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0H4L89RBY": {
-   "posted": "2026-12-18T11:12:16.338882+00:00",
-   "origin": "api",
-   "asin": "B0H4L89RBY",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41aBwgqwpZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 139,
-     "kind": "photo",
-     "text": "💣 <b>VITOACE Giochi Montessori 1 Anni, Giochi Bambini 1 2 3 Anno</b>\n\n💰 <b>A 19,99 €</b> invece di <s>45,99 €</s>\n🤑 <b>-57%</b>, risparmi 26,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H4L89RBY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0HCV1WBGT": {
-   "posted": "2026-12-18T11:12:16.338882+00:00",
-   "origin": "api",
-   "asin": "B0HCV1WBGT",
-   "price": 1499.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/411878HQAHL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 86,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n⚙️ <b>Aliencell X1 20W Incisore Laser Chiuso Classe 1 con Doppia 8MP</b>\n\n💸 <b>1.499,99 €</b> anziché <s>2.399,99 €</s>\n🔻 Sconto <b>38%</b> · 900,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HCV1WBGT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B07W5JKP66": {
-   "posted": "2026-12-18T11:12:16.338882+00:00",
-   "origin": "api",
-   "asin": "B07W5JKP66",
-   "price": 99.49,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21bbBCGR+tL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 154,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🤑 <b>Logitech G PRO X SUPERLIGHT 2 - mouse gaming wireless</b>\n\n💸 Ora a <b>99,49 €</b>, prima <s>159,99 €</s>\n📉 Risparmi 60,50 € (<b>-38%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B07W5JKP66?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0CB6T49TF": {
-   "posted": "2026-12-18T11:12:16.338882+00:00",
-   "origin": "api",
-   "asin": "B0CB6T49TF",
-   "price": 6.97,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31VelW9RJuL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 354,
-     "kind": "photo",
-     "text": "⚡ <b>Wella Professionals INVIGO COLOR BRILLIANCE Shampoo (300ml)</b>\n\n💰 <b>A 6,97 €</b> invece di <s>15,01 €</s>\n🔻 Sconto <b>54%</b> · 8,04 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CB6T49TF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n<i>Prezzo rilevato il 18/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0BVKG8877": {
-   "posted": "2026-12-18T11:42:23.092858+00:00",
-   "origin": "api",
-   "asin": "B0BVKG8877",
-   "price": 69.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31NR-4vmAjL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 169,
-     "kind": "photo",
-     "text": "Questo vola via\n🔥 <b>Occhiali da Sole Carrera CARRERA 302/S Black White/Grey Shaded</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 69,00 €</b> invece di <s>139,00 €</s>\n📉 Risparmi 70,00 € (<b>-50%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BVKG8877?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 18/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0D9YGG9QY": {
-   "posted": "2026-12-18T11:42:23.092858+00:00",
-   "origin": "api",
-   "asin": "B0D9YGG9QY",
-   "price": 84.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41f-P1kJNaL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 176,
-     "kind": "photo",
-     "text": "🚨 <b>BaByliss Air Wand, Asciugacapelli, Piastra Lisciante e Styler</b>\n\n💰 <b>84,90 €</b> anziché <s>149,90 €</s>\n🔻 Sconto <b>43%</b> · 65,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D9YGG9QY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FCFRKLLM": {
-   "posted": "2026-12-18T11:42:23.092858+00:00",
-   "origin": "api",
-   "asin": "B0FCFRKLLM",
-   "price": 23.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31eqSIsFB1L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 156,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n🖱️ <b>Tenda Ripetitore WiFi AC1200, Amplificatore WiFi Extender Dual Band</b>\n\n💸 <b>23,99 €</b> anziché <s>34,07 €</s>\n📉 <b>-30%</b> · risparmi 10,08 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FCFRKLLM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 18/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0D1TWWV4R": {
    "posted": "2026-12-18T12:08:58.025614+00:00",
    "origin": "api",
@@ -4175,6 +4059,57 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DBJ169Y8": {
+   "posted": "2026-12-21T11:42:51.710072+00:00",
+   "origin": "api",
+   "asin": "B0DBJ169Y8",
+   "price": 44.74,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41zaK8wy7iL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 105,
+     "kind": "photo",
+     "text": "🚨 <b>Eigotrav Booster Avviamento Auto con Compressore d'aria Avviatore</b>\n\n💰 Ora a <b>44,74 €</b>, prima <s>69,99 €</s>\n📉 Risparmi 25,25 € (<b>-36%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DBJ169Y8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H34BG77J": {
+   "posted": "2026-12-21T11:42:51.710072+00:00",
+   "origin": "api",
+   "asin": "B0H34BG77J",
+   "price": 101.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21qjnSoxmAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 223,
+     "kind": "photo",
+     "text": "Scelto per voi\n🧥 <b>GUESS borsa a tracolla Ella Hobo Cognac marrone</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>101,50 €</b> (era <s>145,00 €</s>)\n📉 Risparmi 43,50 € (<b>-30%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H34BG77J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 21/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B083X25B6K": {
+   "posted": "2026-12-21T11:42:51.710072+00:00",
+   "origin": "api",
+   "asin": "B083X25B6K",
+   "price": 69.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31AjyXEMPrL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 203,
+     "kind": "photo",
+     "text": "📱 <b>JBL Quantum 400, Cuffie Gaming Over-Ear con Filo USB, Nero</b>\n\n🏷️ Ora a <b>69,90 €</b>, prima <s>99,99 €</s>\n🔻 Sconto <b>30%</b> · 30,09 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B083X25B6K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 21/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4187,18 +4122,6 @@
  },
  "last_price_refresh": "2026-12-21T06:12:20.223951+00:00",
  "kw_recent": [
-  "macchina caffè capsule",
-  "specchietto auto neonato",
-  "cassa bluetooth",
-  "cassetta attrezzi",
-  "estrattore di succo",
-  "mutandine pannolino",
-  "sgabello bagno bambini",
-  "multiutensile oscillante",
-  "crema viso antirughe",
-  "auricolari true wireless",
-  "pigiama donna",
-  "ammorbidente",
   "fasciatoio",
   "morsa da banco",
   "carta igienica",
@@ -4226,13 +4149,21 @@
   "orologio gps bambini",
   "milwaukee avvitatore",
   "passeggino leggero",
-  "compressore portatile"
+  "compressore portatile",
+  "lego",
+  "cuffie gaming",
+  "crema anticellulite",
+  "set lenzuola",
+  "compressore auto",
+  "guess borsa",
+  "trio passeggino",
+  "rossetto",
+  "piumone",
+  "borraccia bambini",
+  "integratore magnesio",
+  "robot aspirapolvere"
  ],
  "hub_kw_recent": [
-  "pannolini huggies",
-  "idropulitrice",
-  "stampante 3d",
-  "capsule lavastoviglie",
   "set chiavi a bussola",
   "lego duplo",
   "sgrassatore",
@@ -4268,6 +4199,10 @@
   "seggiolino auto isofix",
   "chiave dinamometrica",
   "mutandine pannolino",
-  "aspirapolvere senza fili"
+  "aspirapolvere senza fili",
+  "multiutensile oscillante",
+  "nintendo switch",
+  "einhell power x-change kit",
+  "piastra capelli"
  ]
 }
