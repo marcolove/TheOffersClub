@@ -1217,7 +1217,8 @@
   "amz:B079X5GLW2": "2026-12-21T13:45:33.254437+00:00",
   "amz:B00NHOIWBA": "2026-12-21T14:09:31.469177+00:00",
   "amz:B0DCVNTSRX": "2026-12-21T14:09:31.469177+00:00",
-  "amz:B009BEO81I": "2026-12-21T14:43:05.297045+00:00"
+  "amz:B009BEO81I": "2026-12-21T14:43:05.297045+00:00",
+  "amz:B0DHCYMWG8": "2026-12-21T15:09:32.715753+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4042,6 +4043,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0DHCYMWG8": {
+   "posted": "2026-12-21T15:09:32.715753+00:00",
+   "origin": "api",
+   "asin": "B0DHCYMWG8",
+   "price": 10.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31iImdi8E7L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 235,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n💅 <b>Maybelline New York Mascara Allungante e Volumizzante</b>\n\n🏷️ Ora a <b>10,00 €</b>, prima <s>14,50 €</s>\n📉 <b>-31%</b> · risparmi 4,50 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DHCYMWG8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4054,7 +4072,6 @@
  },
  "last_price_refresh": "2026-12-21T12:41:58.860160+00:00",
  "kw_recent": [
-  "lego",
   "cuffie gaming",
   "crema anticellulite",
   "set lenzuola",
@@ -4093,7 +4110,8 @@
   "kerastase",
   "eyeliner",
   "ugg stivali",
-  "orologio fossil"
+  "orologio fossil",
+  "mascara"
  ],
  "hub_kw_recent": [
   "valigia trolley",
