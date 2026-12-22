@@ -1251,15 +1251,16 @@
   "title": "Nioxin Scalp + Hair Thickening Sistema 1 Kit Trifasico - Per Capelli Naturali con Assottigliamento Lieve - Shampoo, Balsamo e Trattamento Cuoio Capelluto (150+150+50ml)",
   "url": "https://www.amazon.it/dp/B0D5WXX7Q6?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41AOa0X990L._SL500_.jpg",
-  "price": 21.18,
-  "old_price": 39.95,
-  "discount": 47,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "NIOXIN",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0D5WXX7Q6?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "21/12",
-  "seen": "2026-12-21T09:42:48.082191+00:00"
+  "seen": "2026-12-21T09:42:48.082191+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B088PHB8SV",
@@ -1270,15 +1271,16 @@
   "title": "SEVERIN BA 3261 Ferro da stiro a vapore e secco 2400W, colpo vapore fino a 85 g, Ferro a vapore con funzione spray, antigoccia e autopulente, 175ml, Ferro a secco Bianco/verde",
   "url": "https://www.amazon.it/dp/B088PHB8SV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31YY0MOBCTL._SL500_.jpg",
-  "price": 14.99,
-  "old_price": 39.99,
-  "discount": 63,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Severin",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B088PHB8SV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "21/12",
-  "seen": "2026-12-21T09:42:48.082191+00:00"
+  "seen": "2026-12-21T09:42:48.082191+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0CB6WCC6J",
