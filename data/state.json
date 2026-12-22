@@ -1231,7 +1231,8 @@
   "amz:B081T57XHD": "2026-12-22T07:43:09.170140+00:00",
   "amz:B08CVQLZHP": "2026-12-22T08:10:04.644536+00:00",
   "amz:B0H8P38V5Z": "2026-12-22T08:42:06.151554+00:00",
-  "amz:B0FNM1BXMH": "2026-12-22T09:09:44.605584+00:00"
+  "amz:B0FNM1BXMH": "2026-12-22T09:09:44.605584+00:00",
+  "amz:B0HDDD12CX": "2026-12-22T10:02:31.946375+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3879,7 +3880,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T09:58:54.033566+00:00"
+   "checked": "2026-12-22T10:02:31.946375+00:00"
   },
   "amz:B08CVQLZHP": {
    "posted": "2026-12-22T08:10:04.644536+00:00",
@@ -3897,7 +3898,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T09:58:54.033566+00:00"
+   "checked": "2026-12-22T10:02:31.946375+00:00"
   },
   "amz:B0H8P38V5Z": {
    "posted": "2026-12-22T08:42:06.151554+00:00",
@@ -3915,7 +3916,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T09:58:54.033566+00:00"
+   "checked": "2026-12-22T10:02:31.946375+00:00"
   },
   "amz:B0FNM1BXMH": {
    "posted": "2026-12-22T09:09:44.605584+00:00",
@@ -3933,7 +3934,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T09:58:54.033566+00:00"
+   "checked": "2026-12-22T10:02:31.946375+00:00"
+  },
+  "amz:B0HDDD12CX": {
+   "posted": "2026-12-22T10:02:31.946375+00:00",
+   "origin": "api",
+   "asin": "B0HDDD12CX",
+   "price": 66.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41nsWTIQ+vL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 243,
+     "kind": "photo",
+     "text": "Questo vola via\n🦷 <b>Faszin Asciugacapelli Professionale 110.000 RPM Leggero Ionico</b>\n\n🏷️ <b>66,49 €</b> anziché <s>199,99 €</s>\n🤑 <b>-67%</b>, risparmi 133,50 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HDDD12CX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3946,11 +3964,6 @@
  },
  "last_price_refresh": "2026-12-22T06:11:15.193622+00:00",
  "kw_recent": [
-  "baby monitor",
-  "chiave dinamometrica",
-  "sterilizzatore biberon",
-  "tagliasiepi",
-  "potatore telescopico",
   "auricolari true wireless",
   "lego",
   "samsonite trolley",
@@ -3985,14 +3998,14 @@
   "powerbank",
   "riduttore wc",
   "echo dot",
-  "sgabello bagno bambini"
+  "sgabello bagno bambini",
+  "crema cambio pannolino",
+  "siero vitamina c",
+  "aspiratore nasale elettrico",
+  "spazzola asciugacapelli",
+  "fasciatoio"
  ],
  "hub_kw_recent": [
-  "pulitore a vapore",
-  "fire tv stick",
-  "echo dot",
-  "shampoo professionale",
-  "scarpe running donna",
   "levi's jeans uomo",
   "dr martens stivali",
   "bollitore elettrico",
@@ -4027,7 +4040,12 @@
   "olaplex",
   "lego",
   "levigatrice orbitale",
-  "estrattore di succo"
+  "estrattore di succo",
+  "rossetto",
+  "chiavetta usb 256gb",
+  "caricatore belkin",
+  "avvitatore a batteria",
+  "orologio emporio armani"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4079,5 +4097,14 @@
    "errors": 0
   }
  },
- "admin": {}
+ "admin": {},
+ "report": {
+  "day": "2026-12-22",
+  "posts": {
+   "@theoffersclub_persona": 1
+  },
+  "expired": 0,
+  "errors": 1,
+  "sent": false
+ }
 }
