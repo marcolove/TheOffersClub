@@ -1,271 +1,242 @@
 """
 Funzioni aggiuntive del bot:
- 4) STORICO PREZZI del bot (data/price_history.json)
-    - riga nel post: "📊 Prezzo più basso rilevato dal bot dal 12/12" oppure
-      "📊 Minimo rilevato dal bot: 39,99 € (15/12)";
-    - filtro "sconti gonfiati": se il prezzo di solito è già questo, lo sconto non è reale.
-    La Creators API non dà lo storico: il bot lo costruisce da solo con i prezzi che vede
-    (ricerche, controllo dei post, aggiornamento prezzi del sito). Serve qualche giorno di dati.
- 5) COLLEGAMENTO CLASSIFICHE: se il prodotto è in una classifica del sito, il post lo dice
-    con il link alla pagina ("🏆 N° 2 tra Le migliori friggitrici ad aria").
- 7) REPORT E AVVISI in privato su Telegram (serve TELEGRAM_ADMIN_CHAT_ID):
-    - avviso subito se nel giro ci sono errori (stesso errore: al massimo ogni ALERT_REPEAT_HOURS);
-    - report giornaliero dopo REPORT_HOUR: post per canale, ricerche a vuoto, offerte terminate.
+ 4) storico prezzi costruito dal bot (data/prices_hist.json) + filtro sconti gonfiati
+    + riga "prezzo più basso degli ultimi N giorni" nei post;
+ 5) link dai post alla classifica del sito collegata al prodotto;
+ 7) avvisi di errore e report giornaliero in privato (secret TELEGRAM_ADMIN_CHAT_ID).
+Tutte le soglie si possono cambiare in config.py (valori predefiniti qui sotto).
 """
-import hashlib
 import html
-import io
 import json
 import os
 import re
-import statistics
 import sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import config
+from bot import site
+from bot.telegram import CAPTION_MAX
 ROOT = os.path.dirname(os.path.dirname(__file__))
 DATA = os.path.join(ROOT, "data")
-HISTORY_FILE = os.path.join(DATA, "price_history.json")
-RANKS_FILE = os.path.join(DATA, "classifiche.json")
-PRICES_FILE = os.path.join(DATA, "prices.json")
+HIST = os.path.join(DATA, "prices_hist.json")
 ROME = ZoneInfo("Europe/Rome")
-CAPTION_MAX = 950                     # come in telegram.py: oltre, Telegram toglierebbe la foto
-# ------------------------------------------------------------------ impostazioni (config.py facoltativo)
-PRICE_HISTORY = getattr(config, "PRICE_HISTORY", True)               # riga storico nei post
-PRICE_HISTORY_MIN_DAYS = getattr(config, "PRICE_HISTORY_MIN_DAYS", 3)  # giorni di dati prima di mostrarla
-PRICE_HISTORY_KEEP_DAYS = getattr(config, "PRICE_HISTORY_KEEP_DAYS", 90)
-FAKE_DISCOUNT_FILTER = getattr(config, "FAKE_DISCOUNT_FILTER", True)
-FAKE_MIN_POINTS = getattr(config, "FAKE_MIN_POINTS", 5)                # rilevazioni minime per giudicare
-FAKE_MIN_DAYS = getattr(config, "FAKE_MIN_DAYS", 7)                    # su almeno N giorni
-FAKE_TOLERANCE = getattr(config, "FAKE_TOLERANCE", 0.05)               # prezzo "solito" entro +5%
-RANK_LINK_IN_POSTS = getattr(config, "RANK_LINK_IN_POSTS", True)
-REPORT_HOUR = getattr(config, "REPORT_HOUR", 21)                       # report dopo quest'ora (italiana)
-ALERT_REPEAT_HOURS = getattr(config, "ALERT_REPEAT_HOURS", 6)
-ERROR_PATTERNS = re.compile(r"errore|ATTENZIONE|non pubblicata|non creato|non ottenuto|"
-                            r"non aggiornato|non verificabile|Traceback|Exception", re.I)
-IGNORE_PATTERNS = re.compile(r"message is not modified|nessun risultato|NoResults|ItemsNotFound", re.I)
-SEARCH_RX = re.compile(r"^\[(amazon-api|hub)\] (\S+)/.* p\d+: (\d+) prodotti, (\d+) utili")
+# 4) storico prezzi
+HIST_DAYS = getattr(config, "PRICE_HISTORY_DAYS", 60)            # giorni di storico tenuti
+HIST_MAX_ASINS = getattr(config, "PRICE_HISTORY_MAX_ASINS", 3000)
+LOW_DAYS = getattr(config, "PRICE_LOW_DAYS", 30)                 # "prezzo più basso degli ultimi N giorni"
+MIN_HIST_DAYS = getattr(config, "PRICE_HISTORY_MIN_DAYS", 5)     # giorni distinti di rilevazioni per giudicare
+INFLATED_FILTER = getattr(config, "INFLATED_FILTER", True)
+INFLATED_TOLERANCE = getattr(config, "INFLATED_TOLERANCE", 0.03) # prezzo "uguale" alla mediana entro il 3%
+# 5) link classifiche
+RANK_LINK = getattr(config, "RANK_LINK_IN_POSTS", True)
+# 7) report
+REPORT_HOUR = getattr(config, "REPORT_HOUR", 21)                 # ora italiana del report giornaliero
+ALERT_MAX = 15                                                   # righe di errore per messaggio
+IGNORE_ERRORS = ("message is not modified", "message to edit not found")
+ERR_RX = re.compile(r"errore|error|traceback|exception|attenzione|non creato|non installata", re.I)
 def _load(path, default):
     try:
         return json.load(open(path, encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
         return default
-def _save(path, obj):
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=0)
-def eur(x):
+def _eur(x):
     return f"{x:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
-class Tee(io.TextIOBase):
-    """Copia tutto quello che il bot stampa: serve al report e agli avvisi di errore."""
-    def __init__(self, stream):
-        self.stream, self.lines, self._buf = stream, [], ""
+class Tee:
+    """Copia di quello che il bot scrive nel log, per trovare gli errori da segnalare."""
+    def __init__(self, out):
+        self.out, self.lines = out, []
+        self.encoding = getattr(out, "encoding", "utf-8")
     def write(self, s):
-        self.stream.write(s)
-        self._buf += s
-        while "\n" in self._buf:
-            line, self._buf = self._buf.split("\n", 1)
-            self.lines.append(line)
-        return len(s)
+        self.out.write(s)
+        for ln in s.splitlines():
+            if ln.strip():
+                self.lines.append(ln)
     def flush(self):
-        self.stream.flush()
+        self.out.flush()
+    def isatty(self):
+        return False
 class Extras:
     def __init__(self, state, site_url, now, dry=False):
         self.state, self.now, self.dry = state, now, dry
         self.site_url = (site_url or "").rstrip("/")
-        self.hist = _load(HISTORY_FILE, {})
+        self.day = now.astimezone(ROME).strftime("%Y-%m-%d")
+        self.hist = _load(HIST, {})
+        self.expired = 0
+        self.verdict = {}                       # (asin, prezzo) -> True/False: un solo controllo per giro
+        self.ranks = self._load_ranks()
         self.tee = Tee(sys.stdout)
         sys.stdout = self.tee
-        self._ranks = None
-        self.posts = {}                  # chat -> post pubblicati in questo giro
-        self.expired = 0
-    # ============================================================== 4) storico prezzi
-    def observe(self, asin, price, when=None):
-        """Registra un prezzo visto (al massimo un punto ogni 3 ore per prodotto)."""
+    # ------------------------------------------------------------------ 4) storico prezzi
+    def observe(self, asin, price):
+        """Una rilevazione al giorno per prodotto: si tiene il prezzo più basso del giorno."""
         if not asin or not price or price <= 0:
             return
-        when = when or self.now
-        h = self.hist.setdefault(asin, {"first": when.isoformat(), "pts": []})
-        pts = h["pts"]
-        if pts:
-            last_at = datetime.fromisoformat(pts[-1][0])
-            if when - last_at < timedelta(hours=3):
-                if price < pts[-1][1]:
-                    pts[-1] = [pts[-1][0], round(float(price), 2)]
-                return
-        pts.append([when.isoformat(), round(float(price), 2)])
+        h = self.hist.setdefault(asin, {})
+        h[self.day] = round(min(price, h.get(self.day, price)), 2)
     def observe_offers(self, offers):
         for o in offers or []:
-            if o.get("origin") == "api":
-                self.observe(o.get("asin"), o.get("price"))
+            if o.get("origin") == "api" and o.get("asin") and o.get("price"):
+                self.observe(o["asin"], o["price"])
     def ingest_prices_json(self):
-        """Prezzi aggiornati dal bot per il sito (rankings.refresh_prices / update)."""
-        for asin, c in _load(PRICES_FILE, {}).items():
-            if c.get("price") and c.get("at"):
-                try:
-                    self.observe(asin, c["price"], datetime.fromisoformat(c["at"]))
-                except ValueError:
-                    pass
-    def _points(self, asin, days=None):
-        h = self.hist.get(asin)
-        if not h:
-            return None, []
-        pts = h["pts"]
-        if days:
-            lim = (self.now - timedelta(days=days)).isoformat()
-            pts = [p for p in pts if p[0] >= lim]
-        return datetime.fromisoformat(h["first"]), pts
-    def history_line(self, o):
-        """Riga per il post (vuota se i dati sono pochi). Va calcolata PRIMA di registrare
-        il prezzo attuale."""
-        if not PRICE_HISTORY or not o.get("price") or o.get("origin") != "api":
-            return ""
-        first, pts = self._points(o.get("asin"))
-        if not pts or self.now - first < timedelta(days=PRICE_HISTORY_MIN_DAYS):
-            return ""
-        low_at, low = min(pts, key=lambda p: p[1])
-        since = first.astimezone(ROME).strftime("%d/%m")
-        if o["price"] <= low + 0.01:
-            return f"📊 Prezzo più basso rilevato dal bot dal {since}"
-        when = datetime.fromisoformat(low_at).astimezone(ROME).strftime("%d/%m")
-        return f"📊 Minimo rilevato dal bot: {eur(low)} ({when})"
-    def is_inflated(self, o):
-        """True se lo sconto sembra gonfiato: nelle ultime settimane il prezzo era già di solito
-        questo (mediana entro FAKE_TOLERANCE), quindi il prezzo barrato non è reale."""
-        if not FAKE_DISCOUNT_FILTER or not o.get("price") or o.get("origin") != "api":
-            return False
-        first, pts = self._points(o.get("asin"), days=30)
-        if len(pts) < FAKE_MIN_POINTS:
-            return False
-        span = datetime.fromisoformat(pts[-1][0]) - datetime.fromisoformat(pts[0][0])
-        if span < timedelta(days=FAKE_MIN_DAYS):
-            return False
-        typical = statistics.median(p[1] for p in pts)
-        if typical <= o["price"] * (1 + FAKE_TOLERANCE):
-            print(f"[storico] scartato {o.get('asin')}: prezzo solito {eur(typical)}, "
-                  f"oggi {eur(o['price'])} (sconto dichiarato {o.get('discount')}%)")
-            return True
-        return False
-    def save_history(self):
-        lim = (self.now - timedelta(days=PRICE_HISTORY_KEEP_DAYS)).isoformat()
-        out = {}
-        for asin, h in self.hist.items():
-            pts = [p for p in h["pts"] if p[0] >= lim]
-            if pts:
-                out[asin] = {"first": max(h["first"], pts[0][0]) if h["first"] < lim else h["first"],
-                             "pts": pts}
-        self.hist = out
-        if not self.dry:
-            _save(HISTORY_FILE, out)
-    # ============================================================== 5) collegamento classifiche
-    def _rank_index(self):
-        if self._ranks is None:
-            self._ranks = {}
-            data = _load(RANKS_FILE, {})
-            titles = {}
+        """Prezzi letti OGGI da classifiche/refresh_prices (data/prices.json) entrano nello storico."""
+        for asin, v in _load(os.path.join(DATA, "prices.json"), {}).items():
+            if not isinstance(v, dict) or not v.get("price"):
+                continue
             try:
-                from bot import site
-                titles = {a["slug"]: a["title"] for a in site.load_articles("classifiche", "")}
-            except Exception as ex:
-                print(f"[classifiche] titoli non letti: {ex}")
-            for slug, r in data.items():
-                if slug not in titles:                  # classifica tolta o in bozza
-                    continue
-                for i, p in enumerate(r.get("items", []), 1):
-                    if p.get("asin") and p["asin"] not in self._ranks:
-                        self._ranks[p["asin"]] = (slug, i, titles[slug])
-        return self._ranks
-    def rank_line(self, o):
-        if not RANK_LINK_IN_POSTS or not self.site_url or not o.get("asin"):
-            return ""
-        hit = self._rank_index().get(o["asin"])
-        if not hit:
-            return ""
-        slug, pos, title = hit
-        url = f"{self.site_url}/classifiche/{slug}/#p{pos}"
-        label = html.escape(title, quote=False)
-        return f'🏆 N° {pos} tra <a href="{html.escape(url, quote=True)}">{label}</a>'
-    # ============================================================== testo del post
-    def enrich(self, text, o):
-        """Aggiunge storico e classifica sopra la riga finale (avviso affiliato), senza superare
-        il limite della didascalia (altrimenti Telegram pubblicherebbe senza foto)."""
-        extra = [x for x in (self.history_line(o), self.rank_line(o)) if x]
-        lines = text.split("\n")
-        while extra:
-            new = lines[:-2] + [""] + extra + lines[-2:] if len(lines) >= 2 else lines + [""] + extra
-            out = "\n".join(new)
-            if not o.get("image") or len(out) <= CAPTION_MAX:
-                return out
-            extra.pop()                                 # troppo lungo: tolgo l'ultima riga aggiunta
-        return text
-    # ============================================================== 7) report e avvisi
-    def count_post(self, chat):
-        self.posts[chat] = self.posts.get(chat, 0) + 1
-    def _admin(self):
-        return (os.getenv("TELEGRAM_ADMIN_CHAT_ID", "").strip()
-                or str(getattr(config, "ADMIN_CHAT_ID", "") or "").strip())
-    def _send_admin(self, tg, text):
-        chat = self._admin()
-        if not chat or self.dry or tg.dry:
+                at = datetime.fromisoformat(v["at"]).astimezone(ROME).strftime("%Y-%m-%d")
+            except (KeyError, ValueError, TypeError):
+                continue
+            if at == self.day:
+                self.observe(asin, v["price"])
+    def _past(self, asin, days):
+        """Prezzi dei giorni PRECEDENTI a oggi, negli ultimi 'days' giorni."""
+        start = (self.now.astimezone(ROME) - timedelta(days=days)).strftime("%Y-%m-%d")
+        return [p for d, p in self.hist.get(asin, {}).items() if start <= d < self.day]
+    def is_inflated(self, o):
+        """True se il prezzo "scontato" non è più basso del prezzo abituale rilevato dal bot:
+        cioè il prezzo di listino è stato alzato per mostrare uno sconto finto."""
+        if not INFLATED_FILTER or o.get("origin") != "api" or not o.get("asin") or not o.get("price"):
             return False
-        return bool(tg.call("sendMessage", chat_id=chat, text=text[:4000], parse_mode="HTML",
-                            disable_web_page_preview="true"))
-    def _accumulate(self):
-        """Somma le statistiche del giro in state["stats"][giorno]."""
-        day = self.now.astimezone(ROME).strftime("%Y-%m-%d")
-        st = self.state.setdefault("stats", {})
-        d = st.setdefault(day, {"runs": 0, "posts": {}, "searches": 0, "empty": {}, "expired": 0, "errors": 0})
-        d["runs"] += 1
-        for chat, n in self.posts.items():
-            d["posts"][chat] = d["posts"].get(chat, 0) + n
-        d["expired"] += self.expired
-        errors = []
-        for ln in self.tee.lines:
-            m = SEARCH_RX.match(ln.strip())
-            if m:
-                d["searches"] += 1
-                if m.group(4) == "0":
-                    key = m.group(2)
-                    d["empty"][key] = d["empty"].get(key, 0) + 1
-            if ERROR_PATTERNS.search(ln) and not IGNORE_PATTERNS.search(ln):
-                errors.append(ln.strip()[:300])
-        d["errors"] += len(errors)
-        for k in sorted(st)[:-7]:                       # tiene solo gli ultimi 7 giorni
-            del st[k]
-        return day, d, errors
-    def finish(self, tg):
-        """Fine giro: statistiche, avviso errori, report giornaliero. Mai bloccante."""
+        key = (o["asin"], o["price"])
+        if key in self.verdict:
+            return self.verdict[key]
+        past = self._past(o["asin"], LOW_DAYS)
+        res = False
+        if len(past) >= MIN_HIST_DAYS:
+            s = sorted(past)
+            median = s[len(s) // 2]
+            res = o["price"] >= median * (1 - INFLATED_TOLERANCE)
+            if res:
+                print(f"[storico] scartato {o['asin']}: {_eur(o['price'])} è il prezzo abituale "
+                      f"(mediana {len(past)} giorni {_eur(median)}), sconto non reale")
+        self.verdict[key] = res
+        return res
+    def low_line(self, o):
+        past = self._past(o.get("asin", ""), LOW_DAYS)
+        if len(past) >= MIN_HIST_DAYS and o.get("price") and o["price"] < min(past) - 0.005:
+            return f"📊 Prezzo più basso degli ultimi {LOW_DAYS} giorni"
+        return ""
+    def save_history(self):
+        if self.dry:
+            return
+        start = (self.now.astimezone(ROME) - timedelta(days=HIST_DAYS)).strftime("%Y-%m-%d")
+        out = {}
+        for a, h in self.hist.items():
+            h = {d: p for d, p in h.items() if d >= start}
+            if h:
+                out[a] = h
+        if len(out) > HIST_MAX_ASINS:                  # tiene i prodotti visti più di recente
+            out = dict(sorted(out.items(), key=lambda kv: max(kv[1]), reverse=True)[:HIST_MAX_ASINS])
+        with open(HIST, "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    # ------------------------------------------------------------------ 5) link classifiche
+    def _load_ranks(self):
+        if not RANK_LINK or not self.site_url:
+            return []
         try:
-            day, d, errors = self._accumulate()
-            meta = self.state.setdefault("admin", {})
-            if errors:
-                sig = hashlib.sha1("\n".join(sorted(set(re.sub(r"\d+", "#", e) for e in errors))).encode()).hexdigest()
-                last = meta.get("alert_at", "")
-                old = (self.now - timedelta(hours=ALERT_REPEAT_HOURS)).isoformat()
-                if sig != meta.get("alert_sig") or last < old:
-                    body = "\n".join(f"• {html.escape(e, quote=False)}" for e in list(dict.fromkeys(errors))[:15])
-                    if self._send_admin(tg, f"⚠️ <b>Errori nel giro del bot</b> ({len(errors)})\n\n{body}"):
-                        meta.update({"alert_sig": sig, "alert_at": self.now.isoformat()})
-            h = self.now.astimezone(ROME).hour
-            if h >= REPORT_HOUR and meta.get("report_day") != day:
-                if self._send_admin(tg, self.report_text(day, d)):
-                    meta["report_day"] = day
-        except Exception as ex:
-            print(f"[report] non inviato: {ex}")
-        finally:
-            sys.stdout = self.tee.stream
-    def report_text(self, day, d):
-        names = {config.HUB["channel"]: "General"}
-        names.update({n["channel"]: n["name"] for n in config.NICHES.values()})
-        tot = sum(d["posts"].values())
-        lines = [f"📈 <b>Report {datetime.fromisoformat(day):%d/%m}</b> · {d['runs']} giri", "",
-                 f"<b>Post pubblicati: {tot}</b>"]
-        for chat, name in names.items():
-            lines.append(f"• {html.escape(name, quote=False)}: {d['posts'].get(chat, 0)}")
-        lines += ["", f"🔎 Ricerche Amazon: {d['searches']}"]
-        if d["empty"]:
-            worst = sorted(d["empty"].items(), key=lambda x: -x[1])
-            lines.append("Ricerche senza offerte utili: " + ", ".join(f"{k} {v}" for k, v in worst))
-        lines.append(f"❌ Offerte segnate come terminate: {d['expired']}")
-        lines.append(f"⚠️ Righe di errore nel log: {d['errors']}")
-        lines.append(f"📊 Prodotti nello storico prezzi: {len(self.hist)}")
-        return "\n".join(lines)
+            arts = site.load_articles("classifiche", "")
+        except Exception as e:
+            print(f"[classifiche] link nei post non disponibili: {e}")
+            return []
+        auto = _load(os.path.join(DATA, "classifiche.json"), {})
+        out = []
+        for a in arts:
+            asins = {p.get("asin") for p in auto.get(a["slug"], {}).get("items", [])}
+            asins |= {p[0] for p in a.get("products") or [] if p}
+            out.append({"slug": a["slug"], "title": a["title"], "niche": a["niche"],
+                        "search": a["search"], "exclude": a["exclude"],
+                        "min": a.get("min_price"), "max": a.get("max_price"), "asins": asins})
+        return out
+    def rank_for(self, o):
+        """Classifica collegata: prima quella che contiene il prodotto, poi per parole chiave."""
+        asin, title = o.get("asin"), (o.get("title") or "").lower()
+        for r in self.ranks:
+            if asin and asin in r["asins"]:
+                return r
+        for r in self.ranks:
+            if not r["search"] or (r["niche"] and r["niche"] != o.get("niche")):
+                continue
+            if not any(w in title for w in r["search"]) or any(w in title for w in r["exclude"]):
+                continue
+            p = o.get("price")
+            if p and ((r["min"] and p < r["min"]) or (r["max"] and p > r["max"])):
+                continue
+            return r
+        return None
+    def rank_line(self, o):
+        r = self.rank_for(o)
+        if not r:
+            return ""
+        url = f"{self.site_url}/classifiche/{r['slug']}/"
+        return (f'🏆 <a href="{html.escape(url, quote=True)}">'
+                f'{html.escape(r["title"], quote=False)}</a>')
+    # ------------------------------------------------------------------ testo del post
+    def enrich(self, text, o):
+        """Aggiunge le righe prima della riga finale (avviso affiliato). Se il post è una foto e
+        il testo supererebbe il limite della didascalia, la riga della classifica viene tolta."""
+        extra = [x for x in (self.low_line(o), self.rank_line(o)) if x]
+        if not extra:
+            return text
+        lines = text.split("\n")
+        if len(lines) >= 2 and lines[-2] == "":
+            new = lines[:-2] + [""] + extra + lines[-2:]
+        else:
+            new = lines + [""] + extra
+        out = "\n".join(new)
+        if o.get("image") and len(out) > CAPTION_MAX and len(extra) > 1:
+            return self.enrich_one(text, extra[0])
+        if o.get("image") and len(out) > CAPTION_MAX:
+            return text
+        return out
+    @staticmethod
+    def enrich_one(text, line):
+        lines = text.split("\n")
+        if len(lines) >= 2 and lines[-2] == "":
+            out = "\n".join(lines[:-2] + ["", line] + lines[-2:])
+        else:
+            out = f"{text}\n\n{line}"
+        return out if len(out) <= CAPTION_MAX else text
+    # ------------------------------------------------------------------ 7) avvisi e report
+    def count_post(self, chat_id):
+        rep = self.state.setdefault("report", {})
+        if rep.get("day") != self.day:
+            rep.clear()
+            rep.update({"day": self.day, "posts": {}, "expired": 0, "errors": 0, "sent": False})
+        if not self.dry:
+            rep["posts"][chat_id] = rep["posts"].get(chat_id, 0) + 1
+    def _errors(self):
+        out = []
+        for ln in self.tee.lines:
+            if ERR_RX.search(ln) and not any(s in ln.lower() for s in IGNORE_ERRORS):
+                out.append(ln.strip()[:300])
+        return list(dict.fromkeys(out))
+    def finish(self, tg):
+        sys.stdout = self.tee.out
+        admin = os.getenv("TELEGRAM_ADMIN_CHAT_ID", "").strip()
+        rep = self.state.setdefault("report", {})
+        if rep.get("day") != self.day:
+            rep.clear()
+            rep.update({"day": self.day, "posts": {}, "expired": 0, "errors": 0, "sent": False})
+        errs = self._errors()
+        if not self.dry:
+            rep["expired"] = rep.get("expired", 0) + self.expired
+            rep["errors"] = rep.get("errors", 0) + len(errs)
+        if not admin:
+            return
+        if errs:
+            body = "\n".join(html.escape(e, quote=False) for e in errs[:ALERT_MAX])
+            more = f"\n… e altri {len(errs) - ALERT_MAX}" if len(errs) > ALERT_MAX else ""
+            tg.call("sendMessage", chat_id=admin, text=f"⚠️ <b>Errori nel giro del bot</b>\n<code>{body}</code>{more}",
+                    parse_mode="HTML", disable_web_page_preview="true")
+        h = self.now.astimezone(ROME).hour
+        if h >= REPORT_HOUR and not rep.get("sent"):
+            tot = sum(rep.get("posts", {}).values())
+            rows = "\n".join(f"• {html.escape(str(c), quote=False)}: {n}"
+                             for c, n in sorted(rep.get("posts", {}).items()))
+            text = (f"📊 <b>Report {self.now.astimezone(ROME):%d/%m}</b>\n"
+                    f"Post pubblicati: {tot}\n{rows}\n"
+                    f"Offerte segnate come terminate: {rep.get('expired', 0)}\n"
+                    f"Righe di errore nei giri: {rep.get('errors', 0)}")
+            if tg.call("sendMessage", chat_id=admin, text=text, parse_mode="HTML",
+                       disable_web_page_preview="true") and not self.dry:
+                rep["sent"] = True

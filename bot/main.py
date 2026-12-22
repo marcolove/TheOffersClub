@@ -317,7 +317,7 @@ def main():
                 limit = {n: posts_limit(h) for n in config.NICHES}
                 if not any(limit.values()):
                     print(f"Ora italiana {h}: giro di pausa (fuori punta), niente post")
-                    found = []                               # nessuna ricerca: si risparmiano richieste API
+                    found = []                           # nessuna ricerca: si risparmiano richieste API
                 else:
                     found = sources.collect_all(
                         tag, wanted={n: k for n, k in limit.items() if k},
@@ -373,7 +373,7 @@ def main():
                 try:
                     rankings.update(tag, now)
                     rankings.refresh_prices(tag, history, state, now)
-                except Exception as ex:                      # un errore qui non deve fermare il bot
+                except Exception as ex:                  # un errore qui non deve fermare il bot
                     print(f"[classifiche/prezzi] errore: {ex}")
             if EXTRA:
                 EXTRA.ingest_prices_json()               # anche i prezzi del sito entrano nello storico
