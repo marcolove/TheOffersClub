@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B0C468T3TM": "2026-12-12T08:08:12.258020+00:00",
-  "amz:B0H2LFDTN3": "2026-12-12T08:08:12.258020+00:00",
   "amz:B01EOX0B6Q": "2026-12-12T08:24:07.470631+00:00",
   "amz:B0FM3PSFMY": "2026-12-12T08:24:07.470631+00:00",
   "amz:B07F831WGV": "2026-12-12T08:33:36.362696+00:00",
@@ -1248,7 +1246,8 @@
   "amz:B0DGG7X3JW": "2026-12-21T20:43:32.378131+00:00",
   "amz:B0F21HYBNZ": "2026-12-21T20:43:32.378131+00:00",
   "amz:B00PS159TI": "2026-12-21T20:43:32.378131+00:00",
-  "amz:B081T57XHD": "2026-12-22T07:43:09.170140+00:00"
+  "amz:B081T57XHD": "2026-12-22T07:43:09.170140+00:00",
+  "amz:B08CVQLZHP": "2026-12-22T08:10:04.644536+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2132,23 +2131,6 @@
      "id": 206,
      "kind": "photo",
      "text": "Questo vola via\n🔥 <b>PUMA Sneakers Carina Street Donna, White-Frosty Pink-Alpine Snow</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>33,00 €</b> (era <s>69,95 €</s>)\n🔻 Sconto <b>53%</b> · 36,95 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0BNND6KNL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
-  "amz:B0FVNY5NK9": {
-   "posted": "2026-12-20T07:45:19.356060+00:00",
-   "origin": "api",
-   "asin": "B0FVNY5NK9",
-   "price": 26.87,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31znT8+zG9L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 385,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🧣 <b>Tommy Jeans Uomo Maglietta Polo Tipped Regular Fit</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>26,87 €</b> anziché <s>74,90 €</s>\n📉 Risparmi 48,03 € (<b>-64%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FVNY5NK9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 20/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -3801,6 +3783,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B08CVQLZHP": {
+   "posted": "2026-12-22T08:10:04.644536+00:00",
+   "origin": "api",
+   "asin": "B08CVQLZHP",
+   "price": 39.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31w2CBpiBRL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 236,
+     "kind": "photo",
+     "text": "🕶️ <b>Tommy Hilfiger Maglietta Polo Maniche Corte Uomo 1985 Regular Fit</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>39,49 €</b>, prima <s>79,90 €</s>\n📉 Risparmi 40,41 € (<b>-51%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08CVQLZHP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 22/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3813,7 +3812,6 @@
  },
  "last_price_refresh": "2026-12-22T06:11:15.193622+00:00",
  "kw_recent": [
-  "troncatrice",
   "ammorbidente",
   "caricatore usb c gan",
   "bollitore elettrico",
@@ -3852,7 +3850,8 @@
   "pistola massaggiante",
   "valigia trolley",
   "matita sopracciglia",
-  "spazzolino elettrico"
+  "spazzolino elettrico",
+  "ralph lauren polo"
  ],
  "hub_kw_recent": [
   "einhell power x-change kit",
