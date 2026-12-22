@@ -1,12 +1,5 @@
 {
  "posted": {
-  "amz:B0CB6T1ZP6": "2026-12-12T12:55:12.533655+00:00",
-  "amz:B09PW4JLRT": "2026-12-12T12:55:12.533655+00:00",
-  "amz:B0FX3D9HC3": "2026-12-12T12:55:12.533655+00:00",
-  "amz:B012ZZP0VQ": "2026-12-12T12:55:12.533655+00:00",
-  "amz:B012ZZP160": "2026-12-12T12:55:12.533655+00:00",
-  "amz:B0FKYRF6JX": "2026-12-12T12:55:12.533655+00:00",
-  "amz:B0FCBSHBZ7": "2026-12-12T12:55:12.533655+00:00",
   "amz:B0FJY1CCQW": "2026-12-12T13:08:47.631618+00:00",
   "amz:B0G49WLC2D": "2026-12-12T13:32:51.740448+00:00",
   "amz:B06XCBPFRN": "2026-12-12T13:32:51.740448+00:00",
@@ -1198,82 +1191,11 @@
   "amz:B0CN3V42LW": "2026-12-22T12:44:04.793809+00:00",
   "amz:B00HPXNSDQ": "2026-12-22T12:44:04.793809+00:00",
   "amz:B07MCV1F56": "2026-12-22T12:44:04.793809+00:00",
-  "amz:B0FDGGKHBX": "2026-12-22T12:44:04.793809+00:00"
+  "amz:B0FDGGKHBX": "2026-12-22T12:44:04.793809+00:00",
+  "amz:B0F8J5SZB3": "2026-12-22T13:08:40.539073+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0D9895N55": {
-   "posted": "2026-12-19T12:44:21.968994+00:00",
-   "origin": "api",
-   "asin": "B0D9895N55",
-   "price": 15.14,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51rs8jsR6OL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 177,
-     "kind": "photo",
-     "text": "🔌 <b>EA SPORTS FC 25 Standard Edition PS5 | Videogiochi</b>\n\n💶 <b>15,14 €</b> <s>29,99 €</s>\n📉 <b>-50%</b> · risparmi 14,85 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D9895N55?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
-  },
-  "amz:B00BN7XKOW": {
-   "posted": "2026-12-19T12:44:21.968994+00:00",
-   "origin": "api",
-   "asin": "B00BN7XKOW",
-   "price": 6.48,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31DAPECJOwL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 197,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n💄 <b>Neutrogena Formula Norvegese Lozione Crema Corpo CICA Riparatrice</b>\n\n💰 Scende a <b>6,48 €</b> (era <s>11,54 €</s>)\n🤑 <b>-44%</b>, risparmi 5,06 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B00BN7XKOW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
-  },
-  "amz:B0HSPCG6KT": {
-   "posted": "2026-12-19T12:44:21.968994+00:00",
-   "origin": "api",
-   "asin": "B0HSPCG6KT",
-   "price": 659.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51UTvrN8B4L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 367,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🚨 <b>15.6'' PC Portatile Notebook, i7 7600U Laptop da Gaming</b>\n\n💰 Ora a <b>659,99 €</b>, prima <s>2.073,16 €</s>\n🔻 Sconto <b>68%</b> · 1.413,17 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0HSPCG6KT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
-  },
-  "amz:B0HSP2ZT5Q": {
-   "posted": "2026-12-19T12:44:21.968994+00:00",
-   "origin": "api",
-   "asin": "B0HSP2ZT5Q",
-   "price": 959.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/517e6FSkYHL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 368,
-     "kind": "photo",
-     "text": "Ribasso forte!\n⚡ <b>Laptop Ryzen 7 6800H 32 GB + 1 TB 15,6\"</b>\n\n💶 <b>959,99 €</b> anziché <s>2.124,91 €</s>\n🤑 <b>-55%</b>, risparmi 1.164,92 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HSP2ZT5Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 19/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
-  },
   "amz:B09B8RF4PY": {
    "posted": "2026-12-19T13:41:24.822920+00:00",
    "origin": "api",
@@ -3612,7 +3534,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B08CVQLZHP": {
    "posted": "2026-12-22T08:10:04.644536+00:00",
@@ -3630,7 +3552,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0H8P38V5Z": {
    "posted": "2026-12-22T08:42:06.151554+00:00",
@@ -3648,7 +3570,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0FNM1BXMH": {
    "posted": "2026-12-22T09:09:44.605584+00:00",
@@ -3666,7 +3588,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0HDDD12CX": {
    "posted": "2026-12-22T10:02:31.946375+00:00",
@@ -3684,7 +3606,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0HKJ4M7XP": {
    "posted": "2026-12-22T10:09:56.494539+00:00",
@@ -3702,7 +3624,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0HB4H6PDF": {
    "posted": "2026-12-22T10:09:56.494539+00:00",
@@ -3720,7 +3642,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0FVXF83LF": {
    "posted": "2026-12-22T10:09:56.494539+00:00",
@@ -3738,7 +3660,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B01ET4MXCK": {
    "posted": "2026-12-22T10:42:51.798132+00:00",
@@ -3756,7 +3678,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B072K2HDKS": {
    "posted": "2026-12-22T11:10:06.511559+00:00",
@@ -3774,7 +3696,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0DY7LQDV4": {
    "posted": "2026-12-22T11:10:06.511559+00:00",
@@ -3792,7 +3714,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0CRSQXXDQ": {
    "posted": "2026-12-22T11:10:06.511559+00:00",
@@ -3810,7 +3732,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:0872884171": {
    "posted": "2026-12-22T11:10:06.511559+00:00",
@@ -3828,7 +3750,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0HBBX96QP": {
    "posted": "2026-12-22T11:10:06.511559+00:00",
@@ -3846,7 +3768,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0H2MGDQNR": {
    "posted": "2026-12-22T11:10:06.511559+00:00",
@@ -3864,7 +3786,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0BN6KZPLK": {
    "posted": "2026-12-22T11:10:06.511559+00:00",
@@ -3882,7 +3804,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B07ZQND9W5": {
    "posted": "2026-12-22T11:41:37.792139+00:00",
@@ -3900,7 +3822,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0H8P5CDJX": {
    "posted": "2026-12-22T11:41:37.792139+00:00",
@@ -3918,7 +3840,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0HNK6WDL1": {
    "posted": "2026-12-22T11:41:37.792139+00:00",
@@ -3936,7 +3858,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0FDGZZ7ZQ": {
    "posted": "2026-12-22T11:41:37.792139+00:00",
@@ -3954,7 +3876,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0G2MJWYPV": {
    "posted": "2026-12-22T12:12:25.722355+00:00",
@@ -3972,7 +3894,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B001BKK3LO": {
    "posted": "2026-12-22T12:12:25.722355+00:00",
@@ -3990,7 +3912,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T12:44:04.793809+00:00"
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0DTHYJBC4": {
    "posted": "2026-12-22T12:44:04.793809+00:00",
@@ -4007,7 +3929,8 @@
      "text": "🌙 <b>Risiko, RisiKo! Alleanze Segrete, Giochi da Tavola, 10+ Anni</b>\n\n💰 <b>11,90 €</b> anziché <s>29,99 €</s>\n📉 <b>-60%</b> · risparmi 18,09 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DTHYJBC4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0CN3V42LW": {
    "posted": "2026-12-22T12:44:04.793809+00:00",
@@ -4024,7 +3947,8 @@
      "text": "⚡ <b>Tommy Hilfiger Donna Piumino Padded Global Stripe Jacket con</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>97,99 €</b> anziché <s>199,90 €</s>\n📉 <b>-51%</b> · risparmi 101,91 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CN3V42LW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-piumini-invernali/\">I migliori piumini invernali da uomo e donna</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B00HPXNSDQ": {
    "posted": "2026-12-22T12:44:04.793809+00:00",
@@ -4041,7 +3965,8 @@
      "text": "😱 <b>DEWALT DCD710D2-qw Trapano Avvitatore, 2 velocità, 2.0 Ah</b>\n\n💸 <b>127,86 €</b> <s>219,01 €</s>\n📉 <b>-42%</b> · risparmi 91,15 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B00HPXNSDQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-trapani-avvitatori-economici/\">I migliori trapani avvitatori a batteria economici</a>\n\n<i>Prezzo rilevato il 22/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B07MCV1F56": {
    "posted": "2026-12-22T12:44:04.793809+00:00",
@@ -4058,7 +3983,8 @@
      "text": "Da tenere d'occhio\n💅 <b>Vitality Integratore Alimentare Tonico a Base di Creatina e Arginina</b>\n\n🏷️ Scende a <b>11,09 €</b> (era <s>16,90 €</s>)\n🔻 Sconto <b>34%</b> · 5,81 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B07MCV1F56?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-22T13:08:40.539073+00:00"
   },
   "amz:B0FDGGKHBX": {
    "posted": "2026-12-22T12:44:04.793809+00:00",
@@ -4075,6 +4001,24 @@
      "text": "🚨 <b>Calvin Klein Donna Cintura Square Buckle Loop 2,5 cm con Logo</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>22,14 €</b> (era <s>49,90 €</s>)\n🤑 <b>-56%</b>, risparmi 27,76 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDGGKHBX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-22T13:08:40.539073+00:00"
+  },
+  "amz:B0F8J5SZB3": {
+   "posted": "2026-12-22T13:08:40.539073+00:00",
+   "origin": "api",
+   "asin": "B0F8J5SZB3",
+   "price": 22.51,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41H5IytMfbL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 407,
+     "kind": "photo",
+     "text": "⌚ <b>NIKE W Aqua Turf Sneaker</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>22,51 €</b> <s>64,99 €</s>\n🔻 Sconto <b>65%</b> · 42,48 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F8J5SZB3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 22/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4088,9 +4032,6 @@
  },
  "last_price_refresh": "2026-12-22T12:12:25.722355+00:00",
  "kw_recent": [
-  "idropulsore dentale",
-  "compressore auto",
-  "trio passeggino",
   "ebook reader",
   "detersivo lavatrice",
   "einhell power x-change kit",
@@ -4127,13 +4068,12 @@
   "avvitatore a batteria",
   "capsule lavatrice",
   "laptop gaming",
-  "rotoli carta cucina"
+  "rotoli carta cucina",
+  "supporto tv da parete",
+  "fire tv stick",
+  "echo dot"
  ],
  "hub_kw_recent": [
-  "ssd esterno",
-  "asciugacapelli",
-  "intimo termico",
-  "carta igienica",
   "materasso memory",
   "arricciacapelli",
   "mouse wireless",
@@ -4169,7 +4109,11 @@
   "lego city",
   "idropulitrice kärcher",
   "idropulsore waterpik",
-  "cintura donna pelle"
+  "cintura donna pelle",
+  "shampoo professionale",
+  "campanello smart",
+  "gelatiera",
+  "scarpe nike"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4228,13 +4172,13 @@
    "@theoffersclub_persona": 5,
    "@TheOffersClub_Tech": 2,
    "@theoffersclub_Utensili": 3,
-   "@theoffersclub_hub": 4,
+   "@theoffersclub_hub": 5,
    "@theoffersclub_moda": 5,
    "@theoffersclub_casa": 2,
    "@theoffersclub_bimbi": 2
   },
   "expired": 1,
-  "errors": 8,
+  "errors": 9,
   "sent": false
  }
 }
