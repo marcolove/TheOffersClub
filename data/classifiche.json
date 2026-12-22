@@ -3353,22 +3353,9 @@
   ]
  },
  "migliori-zaini-per-tutti-i-giorni": {
-  "updated": "2026-12-15T12:08:41.695460+00:00",
-  "tried": "2026-12-15T12:08:41.695460+00:00",
+  "updated": "2026-12-22T13:43:06.970064+00:00",
+  "tried": "2026-12-22T13:43:06.970064+00:00",
   "items": [
-   {
-    "asin": "B0B1QC4D8Q",
-    "title": "ARENA Spiky III Backpack 45 Zaino Sportivo da Piscina, Mare, Palestra e Tempo Libero, Borsa da Viaggio in Tessuto Idrorepellente con Spallacci Imbottiti, Zaino Scuola, 45 Litri",
-    "position": 5,
-    "url": "https://www.amazon.it/dp/B0B1QC4D8Q?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41i06iREiwL._SL500_.jpg",
-    "brand": "ARENA",
-    "price": 54.57,
-    "old_price": 72.0,
-    "discount": 24,
-    "sales_rank": 2899.0,
-    "score": 1.0871
-   },
    {
     "asin": "B0CWBS3B3P",
     "title": "Loungefly Disney Lilo And Stitch Springtime Cosplay Mini Backpack",
@@ -3376,7 +3363,7 @@
     "url": "https://www.amazon.it/dp/B0CWBS3B3P?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41kOTjTwibL._SL500_.jpg",
     "brand": "Loungefly",
-    "price": 123.16,
+    "price": 102.26,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
@@ -3389,7 +3376,7 @@
     "url": "https://www.amazon.it/dp/B08DH5B5B9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41DVONhJQeL._SL500_.jpg",
     "brand": "Loungefly",
-    "price": 130.16,
+    "price": 130.17,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
@@ -3402,11 +3389,24 @@
     "url": "https://www.amazon.it/dp/B07ZHMNYFQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/51yr+1HxqhL._SL500_.jpg",
     "brand": "Disney",
-    "price": 89.35,
+    "price": 90.82,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
     "score": 0.8667
+   },
+   {
+    "asin": "B0DDCMX6ZW",
+    "title": "Thule Roundtrip 60l Zaino Per Scarponi Da Snowboard E Sci | 60L, Black",
+    "position": 23,
+    "url": "https://www.amazon.it/dp/B0DDCMX6ZW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31dM1QaSX-L._SL500_.jpg",
+    "brand": "Thule",
+    "price": 138.36,
+    "old_price": 153.95,
+    "discount": 10,
+    "sales_rank": 329341.0,
+    "score": 0.2816
    },
    {
     "asin": "B08Y685SMT",
