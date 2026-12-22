@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B09RP56GBF": "2026-12-12T08:54:37.035369+00:00",
   "amz:B0F4KPQ6H7": "2026-12-12T09:10:11.032941+00:00",
   "amz:B00I2QCU7U": "2026-12-12T09:10:11.032941+00:00",
   "amz:B094QJNYY2": "2026-12-12T09:10:11.032941+00:00",
@@ -1243,7 +1242,8 @@
   "amz:B00PS159TI": "2026-12-21T20:43:32.378131+00:00",
   "amz:B081T57XHD": "2026-12-22T07:43:09.170140+00:00",
   "amz:B08CVQLZHP": "2026-12-22T08:10:04.644536+00:00",
-  "amz:B0H8P38V5Z": "2026-12-22T08:42:06.151554+00:00"
+  "amz:B0H8P38V5Z": "2026-12-22T08:42:06.151554+00:00",
+  "amz:B0FNM1BXMH": "2026-12-22T09:09:44.605584+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3779,6 +3779,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0FNM1BXMH": {
+   "posted": "2026-12-22T09:09:44.605584+00:00",
+   "origin": "api",
+   "asin": "B0FNM1BXMH",
+   "price": 89.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41WvHZ+qbWL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 400,
+     "kind": "photo",
+     "text": "🤑 <b>AMZCHEF Estrattore Frutta e Verdura</b>\n\n💸 Ora a <b>89,99 €</b>, prima <s>199,99 €</s>\n📉 <b>-55%</b> · risparmi 110,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FNM1BXMH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3833,10 +3850,6 @@
   "purificatore d'aria"
  ],
  "hub_kw_recent": [
-  "einhell power x-change kit",
-  "piastra capelli",
-  "seggiolino auto gruppo 2 3",
-  "caricatore usb c gan",
   "pulitore a vapore",
   "fire tv stick",
   "echo dot",
@@ -3872,6 +3885,10 @@
   "baby monitor",
   "copriprese bambini",
   "idropulitrice",
-  "palette ombretti"
+  "palette ombretti",
+  "olaplex",
+  "lego",
+  "levigatrice orbitale",
+  "estrattore di succo"
  ]
 }
