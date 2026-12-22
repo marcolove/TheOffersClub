@@ -1232,7 +1232,10 @@
   "amz:B08CVQLZHP": "2026-12-22T08:10:04.644536+00:00",
   "amz:B0H8P38V5Z": "2026-12-22T08:42:06.151554+00:00",
   "amz:B0FNM1BXMH": "2026-12-22T09:09:44.605584+00:00",
-  "amz:B0HDDD12CX": "2026-12-22T10:02:31.946375+00:00"
+  "amz:B0HDDD12CX": "2026-12-22T10:02:31.946375+00:00",
+  "amz:B0HKJ4M7XP": "2026-12-22T10:09:56.494539+00:00",
+  "amz:B0HB4H6PDF": "2026-12-22T10:09:56.494539+00:00",
+  "amz:B0FVXF83LF": "2026-12-22T10:09:56.494539+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3880,7 +3883,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T10:02:31.946375+00:00"
+   "checked": "2026-12-22T10:09:56.494539+00:00"
   },
   "amz:B08CVQLZHP": {
    "posted": "2026-12-22T08:10:04.644536+00:00",
@@ -3898,7 +3901,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T10:02:31.946375+00:00"
+   "checked": "2026-12-22T10:09:56.494539+00:00"
   },
   "amz:B0H8P38V5Z": {
    "posted": "2026-12-22T08:42:06.151554+00:00",
@@ -3916,7 +3919,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T10:02:31.946375+00:00"
+   "checked": "2026-12-22T10:09:56.494539+00:00"
   },
   "amz:B0FNM1BXMH": {
    "posted": "2026-12-22T09:09:44.605584+00:00",
@@ -3934,7 +3937,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-22T10:02:31.946375+00:00"
+   "checked": "2026-12-22T10:09:56.494539+00:00"
   },
   "amz:B0HDDD12CX": {
    "posted": "2026-12-22T10:02:31.946375+00:00",
@@ -3951,6 +3954,58 @@
      "text": "Questo vola via\n🦷 <b>Faszin Asciugacapelli Professionale 110.000 RPM Leggero Ionico</b>\n\n🏷️ <b>66,49 €</b> anziché <s>199,99 €</s>\n🤑 <b>-67%</b>, risparmi 133,50 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HDDD12CX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-22T10:09:56.494539+00:00"
+  },
+  "amz:B0HKJ4M7XP": {
+   "posted": "2026-12-22T10:09:56.494539+00:00",
+   "origin": "api",
+   "asin": "B0HKJ4M7XP",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41FxiHGkYDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 213,
+     "kind": "photo",
+     "text": "🔥 <b>AOYBWK Smartwatch Uomo Donna</b>\n\n💰 <b>39,99 €</b> <s>149,99 €</s>\n📉 Risparmi 110,00 € (<b>-73%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HKJ4M7XP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 22/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HB4H6PDF": {
+   "posted": "2026-12-22T10:09:56.494539+00:00",
+   "origin": "api",
+   "asin": "B0HB4H6PDF",
+   "price": 27.05,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51Z9uKG9KnL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 110,
+     "kind": "photo",
+     "text": "😱 <b>BETENST Avvitatore a Batteria 21V</b>\n\n💰 Ora a <b>27,05 €</b>, prima <s>49,99 €</s>\n🤑 <b>-46%</b>, risparmi 22,94 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HB4H6PDF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 22/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FVXF83LF": {
+   "posted": "2026-12-22T10:09:56.494539+00:00",
+   "origin": "api",
+   "asin": "B0FVXF83LF",
+   "price": 52.68,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/3164aNLOxCL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 401,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n💣 <b>Tommy Hilfiger Donna Jeans Katy Flare Fit, Blu (Katy Light), 25W/30L</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>52,68 €</b> <s>129,90 €</s>\n🔻 Sconto <b>59%</b> · 77,22 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FVXF83LF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 22/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3964,8 +4019,6 @@
  },
  "last_price_refresh": "2026-12-22T06:11:15.193622+00:00",
  "kw_recent": [
-  "auricolari true wireless",
-  "lego",
   "samsonite trolley",
   "estrattore di succo",
   "balsamo capelli",
@@ -4003,10 +4056,11 @@
   "siero vitamina c",
   "aspiratore nasale elettrico",
   "spazzola asciugacapelli",
-  "fasciatoio"
+  "fasciatoio",
+  "smartwatch",
+  "trapano avvitatore"
  ],
  "hub_kw_recent": [
-  "levi's jeans uomo",
   "dr martens stivali",
   "bollitore elettrico",
   "pc desktop",
@@ -4045,7 +4099,8 @@
   "chiavetta usb 256gb",
   "caricatore belkin",
   "avvitatore a batteria",
-  "orologio emporio armani"
+  "orologio emporio armani",
+  "levi's 501"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4101,10 +4156,13 @@
  "report": {
   "day": "2026-12-22",
   "posts": {
-   "@theoffersclub_persona": 1
+   "@theoffersclub_persona": 1,
+   "@TheOffersClub_Tech": 1,
+   "@theoffersclub_Utensili": 1,
+   "@theoffersclub_hub": 1
   },
   "expired": 0,
-  "errors": 1,
+  "errors": 2,
   "sent": false
  }
 }
