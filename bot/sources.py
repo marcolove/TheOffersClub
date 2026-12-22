@@ -5,7 +5,6 @@ Fonti delle offerte.
    scadenza e terminata facoltativi
  - eBay Browse API (facoltativa, prezzi reali da subito)
 Ogni fonte restituisce offerte nello STESSO formato: il post che ne esce è identico.
-
 Note Creators API (documentazione ufficiale):
  - la risposta NON contiene valutazioni né numero di recensioni: il filtro sulle stelle si fa
    nella RICHIESTA con minReviewsRating (4 = da 4 stelle in su);
@@ -21,31 +20,20 @@ import re
 import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
-
 import requests
-
 import config
-
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
 ROME = ZoneInfo("Europe/Rome")
-
-
 def _offer(**kw):
     base = {"key": "", "source": "", "origin": "", "asin": "", "niche": "", "title": "", "url": "",
             "image": "", "price": None, "old_price": None, "discount": None, "note": "", "brand": "",
             "manual_price": False, "preview_url": "", "price_date": ""}
     base.update(kw)
     return base
-
-
 def amazon_link(asin, tag):
     return f"https://www.amazon.it/dp/{asin}?tag={tag}"
-
-
 def today_label():
     return datetime.now(ROME).strftime("%d/%m")
-
-
 # --------------------------------------------------------------------------- categorie Amazon.it
 # Regole per canale: (inizio di parola nella parola chiave, categoria Amazon.it). Vince la prima
 # regola che corrisponde; "*" = categoria per tutte le altre parole del canale; se nessuna regola
@@ -138,8 +126,6 @@ INDEX_RULES = {
         ("*", "Baby"),
     ],
 }
-
-
 def search_index(niche_id, keyword):
     """Categoria Amazon.it per una ricerca (vedi INDEX_RULES)."""
     niche = config.NICHES.get(niche_id, {})
@@ -154,8 +140,6 @@ def search_index(niche_id, keyword):
         elif re.search(r"(?<!\w)" + re.escape(start), kw):
             return idx
     return default or niche.get("amazon_search_index", "All")
-
-
 # --------------------------------------------------------------------------- scelta delle ricerche
 def pick_searches(n):
     """Sceglie n ricerche (nicchia, parola chiave) senza ripetizioni.
@@ -174,12 +158,8 @@ def pick_searches(n):
         chosen.append(pick)
         pool = [p for p in pool if p[0] != pick]
     return chosen
-
-
 # --------------------------------------------------------------------------- Amazon Creators API
 _API = None
-
-
 def _api(tag):
     """Client Creators API (creato una volta per giro). None se mancano le credenziali."""
     global _API
@@ -205,12 +185,8 @@ def _api(tag):
         _API = False
         return None
     return _API
-
-
 def api_available(tag):
     return bool(_api(tag))
-
-
 def _filters(min_discount=None):
     """Filtri lato Amazon per SearchItems.
     - min_reviews_rating: stelle minime (intero 1-4; 4 = da 4 stelle in su)
@@ -222,11 +198,7 @@ def _filters(min_discount=None):
     if min_discount:
         f["min_saving_percent"] = int(min_discount)
     return f
-
-
 _FILTERS_OK = True          # diventa False se la libreria non accetta i filtri
-
-
 def _search(api, **kw):
     """search_items con filtri e categoria.
     - se la libreria non accetta i filtri, riprova senza (avviso nel log, una volta sola);
@@ -255,8 +227,6 @@ def _search(api, **kw):
               f"({e}): riprovo in All")
         kw["search_index"] = "All"
         return api.search_items(**kw, **extra)
-
-
 def _pick_keyword(niche_id, avoid=()):
     """Una parola chiave della nicchia (top_keywords pesano di più), evitando quelle usate di recente."""
     ni = config.NICHES[niche_id]
@@ -269,8 +239,32 @@ def _pick_keyword(niche_id, avoid=()):
         return None
     items, weights = zip(*pool)
     return random.choices(items, weights=weights, k=1)[0]
-
-
+def _pick_hub_niche(exclude=()):
+    """Nicchia per una ricerca del General, pesata con HUB_NICHE_WEIGHTS (config.py).
+    Nicchie senza peso indicato: peso 1. Peso 0 = mai cercata dal General."""
+    weights = getattr(config, "HUB_NICHE_WEIGHTS", {}) or {}
+    pool = [(n, weights.get(n, 1)) for n in config.NICHES if n not in exclude]
+    pool = [(n, w) for n, w in pool if w and w > 0]
+    if not pool:
+        return None
+    items, w = zip(*pool)
+    return random.choices(items, weights=w, k=1)[0]
+def _pick_hub_keyword(niche_id, avoid=()):
+    """Parola chiave per il General: parole della nicchia + HUB_KEYWORDS della nicchia (config.py).
+    Le top_keywords e le HUB_KEYWORDS pesano TOP_KEYWORD_WEIGHT volte di più: sono le ricerche
+    dove gli sconti dal HUB_MIN_DISCOUNT% in su sono più frequenti."""
+    ni = config.NICHES[niche_id]
+    w_top = getattr(config, "TOP_KEYWORD_WEIGHT", 1)
+    extra = list((getattr(config, "HUB_KEYWORDS", {}) or {}).get(niche_id, []))
+    strong = set(ni.get("top_keywords", [])) | set(extra)
+    words = list(dict.fromkeys(list(ni["keywords"]) + extra))
+    pool = [(kw, w_top if kw in strong else 1) for kw in words if kw not in avoid]
+    if not pool:                                    # tutte usate di recente: si ricomincia
+        pool = [(kw, w_top if kw in strong else 1) for kw in words]
+    if not pool:
+        return None
+    items, weights = zip(*pool)
+    return random.choices(items, weights=weights, k=1)[0]
 def _run_search(api, niche_id, kw, page, flt, tag):
     """Una ricerca: restituisce la lista di offerte (vuota se nessun risultato o errore)."""
     idx = search_index(niche_id, kw)
@@ -283,8 +277,6 @@ def _run_search(api, niche_id, kw, page, flt, tag):
     time.sleep(1.1)                                 # massimo 1 richiesta al secondo
     out = [o for o in (_parse_amazon_item(it, niche_id, tag) for it in items) if o]
     return out, idx
-
-
 def from_amazon_api(tag, wanted=None, skip_keys=None, accept=None, state=None):
     """Ricerche MIRATE: solo per i canali che in questo giro possono pubblicare.
     - wanted:    {nicchia: post da pubblicare}; None = tutte le nicchie, 1 post ciascuna
@@ -307,7 +299,6 @@ def from_amazon_api(tag, wanted=None, skip_keys=None, accept=None, state=None):
     memory = getattr(config, "AMAZON_KEYWORD_MEMORY", 40)
     recent = list((state or {}).get("kw_recent", []))
     flt = _filters(getattr(config, "MIN_DISCOUNT", 0))
-
     niches = [n for n, k in wanted.items() if k > 0 and n in config.NICHES]
     random.shuffle(niches)
     offers, used, stats = [], 0, {}
@@ -336,7 +327,6 @@ def from_amazon_api(tag, wanted=None, skip_keys=None, accept=None, state=None):
             recent.append(kw)
         if used >= budget:
             break
-
     if state is not None:
         state["kw_recent"] = recent[-memory:]
     dry = [n for n in niches if not stats.get(n)]
@@ -344,11 +334,11 @@ def from_amazon_api(tag, wanted=None, skip_keys=None, accept=None, state=None):
           f"{' (filtri Amazon: ' + str(flt) + ')' if flt and _FILTERS_OK else ''}"
           f"{'; senza offerte utili: ' + ', '.join(dry) if dry else ''}")
     return offers
-
-
 def from_amazon_hub(tag, wanted=1, skip_keys=None, accept=None, state=None):
-    """Ricerca INDIPENDENTE per il General: parole chiave di tutte le nicchie (top_keywords con
-    più peso), solo prodotti con sconto >= HUB_MIN_DISCOUNT (filtro chiesto ad Amazon).
+    """Ricerca INDIPENDENTE per il General, solo prodotti con sconto >= HUB_MIN_DISCOUNT (filtro
+    chiesto ad Amazon).
+    - nicchia scelta con i pesi HUB_NICHE_WEIGHTS (es. moda/tech/casa 25, bimbi 3);
+    - parola chiave tra quelle della nicchia + HUB_KEYWORDS (top_keywords e HUB_KEYWORDS pesano di più).
     Ogni offerta mantiene la nicchia della parola chiave (serve per prezzo minimo, risparmio
     e rimando al canale tematico). Si ferma appena trova 'wanted' offerte utili."""
     api = _api(tag)
@@ -361,11 +351,12 @@ def from_amazon_hub(tag, wanted=1, skip_keys=None, accept=None, state=None):
     memory = getattr(config, "AMAZON_KEYWORD_MEMORY", 40)
     recent = list((state or {}).get("hub_kw_recent", []))
     flt = _filters(getattr(config, "HUB_MIN_DISCOUNT", 50))
-    niches = list(config.NICHES)
     offers, good_n, used = [], 0, 0
     while used < budget and good_n < wanted:
-        nid = random.choice(niches)
-        kw = _pick_keyword(nid, avoid=set(recent))
+        nid = _pick_hub_niche()
+        if not nid:
+            break
+        kw = _pick_hub_keyword(nid, avoid=set(recent))
         if not kw:
             break
         page = random.randint(1, max_page)
@@ -385,8 +376,6 @@ def from_amazon_hub(tag, wanted=1, skip_keys=None, accept=None, state=None):
         state["hub_kw_recent"] = recent[-memory:]
     print(f"[hub] {used} ricerche, {good_n} offerte utili (sconto minimo {flt.get('min_saving_percent')}%)")
     return offers
-
-
 def amazon_offer_details(asins, tag):
     """Dati aggiornati dei prodotti: {asin: {"price", "old_price", "discount", "title", "image",
     "url"}} oppure {asin: None} se non più disponibile. Gli ASIN non controllati (errore,
@@ -429,13 +418,9 @@ def amazon_offer_details(asins, tag):
                 out[a] = None
         time.sleep(1.1)
     return out
-
-
 def amazon_current_prices(asins, tag):
     """Prezzo attuale dei prodotti già pubblicati: {asin: prezzo}, 0 = non più disponibile."""
     return {a: (d["price"] if d else 0.0) for a, d in amazon_offer_details(asins, tag).items()}
-
-
 def amazon_search_ranked(tag, keywords, niche_id="", pages=None, search_index_override=None):
     """Prodotti per le classifiche: fino a 10 x pages risultati, nella categoria Amazon.it adatta.
     Stelle minime filtrate da Amazon (minReviewsRating); ordine per valutazioni medie
@@ -495,15 +480,11 @@ def amazon_search_ranked(tag, keywords, niche_id="", pages=None, search_index_ov
             })
     print(f"[classifiche] '{keywords}' [{idx}]: {len(out)} prodotti da Amazon")
     return out
-
-
 def _num_or_none(x):
     try:
         return float(x) if x is not None else None
     except (TypeError, ValueError):
         return None
-
-
 def _g(obj, path):
     for p in path.split("."):
         if obj is None:
@@ -513,8 +494,6 @@ def _g(obj, path):
         else:
             obj = getattr(obj, p, None)
     return obj
-
-
 def _listing(it):
     """Offerta principale: quella che vince la Buy Box, altrimenti la prima."""
     listings = _g(it, "offers_v2.listings") or []
@@ -522,8 +501,6 @@ def _listing(it):
         if getattr(l, "is_buy_box_winner", False):
             return l
     return listings[0] if listings else None
-
-
 def _parse_amazon_item(it, niche_id, tag):
     title = _g(it, "item_info.title.display_value")
     lst = _listing(it)
@@ -542,8 +519,6 @@ def _parse_amazon_item(it, niche_id, tag):
                   image=_g(it, "images.primary.large.url") or "", price=float(price),
                   old_price=float(old) if old else None, discount=int(disc) if disc else None,
                   brand=brand, price_date=today_label())
-
-
 # --------------------------------------------------------------------------- Lista prodotti (CSV)
 def _num(s):
     """'14,99' / '14.99' / '14,99 €' -> 14.99 (None se vuoto o non valido)."""
@@ -559,8 +534,6 @@ def _num(s):
         return v if v > 0 else None
     except ValueError:
         return None
-
-
 def _date(s):
     for fmt in ("%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y"):
         try:
@@ -568,8 +541,6 @@ def _date(s):
         except ValueError:
             pass
     return None
-
-
 def _deadline(s):
     """'2026-11-18 22:00', '18/11/2026 22:00', '18/11/2026' (= fine giornata) -> datetime italiana."""
     s = (s or "").strip()
@@ -582,19 +553,13 @@ def _deadline(s):
             pass
     d = _date(s)
     return d.replace(hour=23, minute=59, tzinfo=ROME) if d else None
-
-
 def _yes(s):
     return (s or "").strip().lower() in ("si", "sì", "x", "1", "true", "yes", "terminata")
-
-
 def _rows():
     path = os.path.join(DATA_DIR, "prodotti.csv")
     if not os.path.exists(path):
         return []
     return list(csv.DictReader(open(path, encoding="utf-8-sig")))
-
-
 def csv_status():
     """{asin: {"terminata": bool, "scadenza": datetime|None}} per il controllo delle scadenze."""
     out = {}
@@ -603,14 +568,10 @@ def csv_status():
         if asin:
             out[asin] = {"terminata": _yes(r.get("terminata")), "scadenza": _deadline(r.get("scadenza"))}
     return out
-
-
 def _link(r, asin, tag):
     """Usa il link della colonna 'link' (es. link.amazon / amzn.to da SiteStripe) se presente."""
     link = (r.get("link") or "").strip()
     return link if link.startswith("http") else amazon_link(asin, tag)
-
-
 def from_curated_csv(tag, per_niche=3):
     """Legge data/prodotti.csv. Colonne:
        asin, nicchia, titolo                                     (obbligatorie)
@@ -648,8 +609,6 @@ def from_curated_csv(tag, per_niche=3):
                 preview_url=amazon_link(asin, tag), price_date=d.strftime("%d/%m") if fresh else ""))
     print(f"[csv] {len(offers)} prodotti candidati")
     return offers
-
-
 # --------------------------------------------------------------------------- eBay Browse API
 def _ebay_token(cid, secret):
     auth = base64.b64encode(f"{cid}:{secret}".encode()).decode()
@@ -660,8 +619,6 @@ def _ebay_token(cid, secret):
                             "scope": "https://api.ebay.com/oauth/api_scope"})
     r.raise_for_status()
     return r.json()["access_token"]
-
-
 def from_ebay():
     cid, secret, campaign = (os.getenv("EBAY_CLIENT_ID"), os.getenv("EBAY_CLIENT_SECRET"),
                              os.getenv("EBAY_CAMPAIGN_ID"))
@@ -701,8 +658,6 @@ def from_ebay():
             time.sleep(0.5)
     print(f"[ebay] trovate {len(offers)} offerte")
     return offers
-
-
 def collect_all(tag, wanted=None, skip_keys=None, accept=None, state=None):
     offers = from_amazon_api(tag, wanted, skip_keys, accept, state)
     if not offers:                       # finché non c'è l'API usa la lista CSV
