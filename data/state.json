@@ -1,10 +1,5 @@
 {
  "posted": {
-  "amz:B01EOX0B6Q": "2026-12-12T08:24:07.470631+00:00",
-  "amz:B0FM3PSFMY": "2026-12-12T08:24:07.470631+00:00",
-  "amz:B07F831WGV": "2026-12-12T08:33:36.362696+00:00",
-  "amz:B07HCM573N": "2026-12-12T08:41:43.250955+00:00",
-  "amz:B0H1H3DCRX": "2026-12-12T08:41:43.250955+00:00",
   "amz:B09RP56GBF": "2026-12-12T08:54:37.035369+00:00",
   "amz:B0F4KPQ6H7": "2026-12-12T09:10:11.032941+00:00",
   "amz:B00I2QCU7U": "2026-12-12T09:10:11.032941+00:00",
@@ -1247,7 +1242,8 @@
   "amz:B0F21HYBNZ": "2026-12-21T20:43:32.378131+00:00",
   "amz:B00PS159TI": "2026-12-21T20:43:32.378131+00:00",
   "amz:B081T57XHD": "2026-12-22T07:43:09.170140+00:00",
-  "amz:B08CVQLZHP": "2026-12-22T08:10:04.644536+00:00"
+  "amz:B08CVQLZHP": "2026-12-22T08:10:04.644536+00:00",
+  "amz:B0H8P38V5Z": "2026-12-22T08:42:06.151554+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3019,23 +3015,6 @@
     }
    ]
   },
-  "amz:B07JYTYFTH": {
-   "posted": "2026-12-21T12:41:58.860160+00:00",
-   "origin": "api",
-   "asin": "B07JYTYFTH",
-   "price": 25.93,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31f9g5+ZgZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 225,
-     "kind": "photo",
-     "text": "⚡ <b>Tommy Hilfiger Uomo T-Shirt Maniche Corte Core Tommy Logo Scollo</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>25,93 €</b> <s>49,90 €</s>\n📉 Risparmi 23,97 € (<b>-48%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B07JYTYFTH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 21/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B08GCM548C": {
    "posted": "2026-12-21T12:41:58.860160+00:00",
    "origin": "api",
@@ -3580,23 +3559,6 @@
     }
    ]
   },
-  "amz:B08CHH91VY": {
-   "posted": "2026-12-21T19:43:35.533116+00:00",
-   "origin": "api",
-   "asin": "B08CHH91VY",
-   "price": 53.95,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/4192IKCBJWL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 278,
-     "kind": "photo",
-     "text": "Segnalazione del giorno\n🏠 <b>SEVERIN WK 3418 Bollitore per acqua XXL digitale 3000 W da 1,7 L</b>\n\n🏷️ <b>53,95 €</b> <s>79,99 €</s>\n🔻 Sconto <b>33%</b> · 26,04 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B08CHH91VY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ]
-  },
   "amz:B0H1KZZL14": {
    "posted": "2026-12-21T19:43:35.533116+00:00",
    "origin": "api",
@@ -3800,6 +3762,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0H8P38V5Z": {
+   "posted": "2026-12-22T08:42:06.151554+00:00",
+   "origin": "api",
+   "asin": "B0H8P38V5Z",
+   "price": 119.69,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Tw790NHuL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 280,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n💣 <b>KNKA APH2500P PetAir Purificatore d'Aria per Peli di Animali</b>\n\n💰 <b>A 119,69 €</b> invece di <s>189,99 €</s>\n🔻 Sconto <b>37%</b> · 70,30 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0H8P38V5Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 22/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3812,8 +3791,6 @@
  },
  "last_price_refresh": "2026-12-22T06:11:15.193622+00:00",
  "kw_recent": [
-  "ammorbidente",
-  "caricatore usb c gan",
   "bollitore elettrico",
   "the north face giacca",
   "luce pulsata",
@@ -3851,7 +3828,9 @@
   "valigia trolley",
   "matita sopracciglia",
   "spazzolino elettrico",
-  "ralph lauren polo"
+  "ralph lauren polo",
+  "friggitrice ad aria",
+  "purificatore d'aria"
  ],
  "hub_kw_recent": [
   "einhell power x-change kit",
