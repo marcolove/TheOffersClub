@@ -1,9 +1,5 @@
 {
  "posted": {
-  "amz:B0H2F9WBRZ": "2026-12-12T07:23:27.809284+00:00",
-  "amz:B0BVBDQMZH": "2026-12-12T07:23:27.809284+00:00",
-  "amz:B0HHF8QNC5": "2026-12-12T07:38:11.317702+00:00",
-  "amz:B0B2C5G4ML": "2026-12-12T07:38:11.317702+00:00",
   "amz:B0C468T3TM": "2026-12-12T08:08:12.258020+00:00",
   "amz:B0H2LFDTN3": "2026-12-12T08:08:12.258020+00:00",
   "amz:B01EOX0B6Q": "2026-12-12T08:24:07.470631+00:00",
@@ -1251,7 +1247,8 @@
   "amz:B081RM4KC9": "2026-12-21T20:43:32.378131+00:00",
   "amz:B0DGG7X3JW": "2026-12-21T20:43:32.378131+00:00",
   "amz:B0F21HYBNZ": "2026-12-21T20:43:32.378131+00:00",
-  "amz:B00PS159TI": "2026-12-21T20:43:32.378131+00:00"
+  "amz:B00PS159TI": "2026-12-21T20:43:32.378131+00:00",
+  "amz:B081T57XHD": "2026-12-22T07:43:09.170140+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3787,6 +3784,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B081T57XHD": {
+   "posted": "2026-12-22T07:43:09.170140+00:00",
+   "origin": "api",
+   "asin": "B081T57XHD",
+   "price": 60.38,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31FmFdRL1LL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 235,
+     "kind": "photo",
+     "text": "🧥 <b>SUITLINE - Pilot Bagaglio a mano espandible</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>60,38 €</b> (era <s>94,95 €</s>)\n🔻 Sconto <b>36%</b> · 34,57 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B081T57XHD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 22/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3799,10 +3813,6 @@
  },
  "last_price_refresh": "2026-12-22T06:11:15.193622+00:00",
  "kw_recent": [
-  "bosch professional avvitatore",
-  "pulitore a vapore",
-  "seggiolino auto isofix",
-  "presa smart",
   "troncatrice",
   "ammorbidente",
   "caricatore usb c gan",
@@ -3838,7 +3848,11 @@
   "detersivo piatti",
   "lampada notturna bambini",
   "decespugliatore",
-  "capsule caffè"
+  "capsule caffè",
+  "pistola massaggiante",
+  "valigia trolley",
+  "matita sopracciglia",
+  "spazzolino elettrico"
  ],
  "hub_kw_recent": [
   "einhell power x-change kit",
