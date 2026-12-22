@@ -59,8 +59,8 @@ jobs:
           else
             python -m bot.main
           fi
-      - name: Salva lo stato (evita doppioni, classifiche, prezzi, storico prezzi)
-        if: always()
+      - name: Salva lo stato (evita doppioni, classifiche, prezzi)
+        if: always()             # salva lo stato anche se il giro è andato in errore
         run: |
           git config user.name "offerte-bot"
           git config user.email "bot@users.noreply.github.com"
