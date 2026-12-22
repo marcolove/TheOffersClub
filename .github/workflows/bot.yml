@@ -46,6 +46,7 @@ jobs:
           AMAZON_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREDENTIAL_SECRET }}
           AMAZON_API_VERSION: ${{ secrets.AMAZON_API_VERSION }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
           BITLY_TOKEN: ${{ secrets.BITLY_TOKEN }}
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
@@ -58,7 +59,8 @@ jobs:
           else
             python -m bot.main
           fi
-      - name: Salva lo stato (evita doppioni, classifiche, prezzi)
+      - name: Salva lo stato (evita doppioni, classifiche, prezzi, storico prezzi)
+        if: always()
         run: |
           git config user.name "offerte-bot"
           git config user.email "bot@users.noreply.github.com"
