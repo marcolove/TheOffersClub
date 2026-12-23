@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0HH8J6SSL",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0HH8J6SSL",
+  "niche": "utensili",
+  "title": "Aliencell X1 40W Incisore Laser Chiuso Classe 1 con Doppia 8MP Fotocamera | Accel da 20.000 mm/s², Velocità 600 mm/s, 660 x 540 mm letto grande, Taglio e Incisione per Legno, Plexiglass e Pelle",
+  "url": "https://www.amazon.it/dp/B0HH8J6SSL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41Nmu8e4S+L._SL500_.jpg",
+  "price": 1699.99,
+  "old_price": 2799.99,
+  "discount": 39,
+  "note": "",
+  "brand": "aliencell",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0HH8J6SSL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "23/12",
+  "seen": "2026-12-23T15:11:47.641951+00:00"
+ },
+ {
   "key": "amz:B0HJ7T9P78",
   "source": "amazon",
   "origin": "api",
@@ -9512,26 +9531,6 @@
   "preview_url": "https://www.amazon.it/dp/B0BJPTFQJ5?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
   "seen": "2026-12-13T19:12:02.531873+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B07YST399G",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B07YST399G",
-  "niche": "utensili",
-  "title": "Gardena Tagliabordi elettrico ComfortCut 550/28 | Semplicità d’uso, Per lavorare senza fatica",
-  "url": "https://www.amazon.it/dp/B07YST399G?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/31QyyjlpAEL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Gardena",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B07YST399G?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "13/12",
-  "seen": "2026-12-13T18:51:37.779344+00:00",
   "price_expired": true
  }
 ]
