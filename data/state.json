@@ -1139,7 +1139,8 @@
   "amz:B07TC2Y6FT": "2026-12-22T20:45:39.526618+00:00",
   "amz:B0D2Y19CRC": "2026-12-22T20:45:39.526618+00:00",
   "amz:B0GFGC9RFM": "2026-12-22T20:45:39.526618+00:00",
-  "amz:B0GSYM9HRX": "2026-12-22T20:45:39.526618+00:00"
+  "amz:B0GSYM9HRX": "2026-12-22T20:45:39.526618+00:00",
+  "amz:B0HT3T6NDR": "2026-12-23T07:09:49.843273+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3482,6 +3483,23 @@
     }
    ],
    "checked": "2026-12-23T06:10:46.710061+00:00"
+  },
+  "amz:B0HT3T6NDR": {
+   "posted": "2026-12-23T07:09:49.843273+00:00",
+   "origin": "api",
+   "asin": "B0HT3T6NDR",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41xf2ga7OTL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 416,
+     "kind": "photo",
+     "text": "💣 <b>KIUVKAS Smartwatch Uomo Donna,1.95\" Orologio Smartwatch con</b>\n\n💶 Ora a <b>29,99 €</b>, prima <s>129,99 €</s>\n🔻 Sconto <b>77%</b> · 100,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HT3T6NDR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 23/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3536,7 +3554,6 @@
   "rotoli carta cucina"
  ],
  "hub_kw_recent": [
-  "timberland scarponcini",
   "impastatrice",
   "power bank anker",
   "capsule lavatrice",
@@ -3575,7 +3592,8 @@
   "aspirapolvere hoover",
   "stufa elettrica",
   "ssd samsung",
-  "lampada smart"
+  "lampada smart",
+  "smartwatch"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3630,9 +3648,11 @@
  "admin": {},
  "report": {
   "day": "2026-12-23",
-  "posts": {},
+  "posts": {
+   "@theoffersclub_hub": 1
+  },
   "expired": 37,
-  "errors": 0,
+  "errors": 1,
   "sent": false
  }
 }
