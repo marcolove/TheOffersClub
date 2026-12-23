@@ -1,11 +1,5 @@
 {
  "posted": {
-  "amz:B07FNHV4MW": "2026-12-13T18:51:37.779344+00:00",
-  "amz:B07YST399G": "2026-12-13T18:51:37.779344+00:00",
-  "amz:B076H6QYT7": "2026-12-13T18:51:37.779344+00:00",
-  "amz:B0H5C6YCN7": "2026-12-13T18:51:37.779344+00:00",
-  "amz:B0F59WXZV1": "2026-12-13T18:51:37.779344+00:00",
-  "amz:B0CN8K2QL6": "2026-12-13T18:51:37.779344+00:00",
   "amz:B085SR12GB": "2026-12-13T19:12:02.531873+00:00",
   "amz:B0B6GKHS2S": "2026-12-13T19:12:02.531873+00:00",
   "amz:B084PMMS2H": "2026-12-13T19:12:02.531873+00:00",
@@ -1096,7 +1090,12 @@
   "amz:B0HCVJFDM2": "2026-12-23T18:44:33.514987+00:00",
   "amz:B0F6436L5P": "2026-12-23T18:44:33.514987+00:00",
   "amz:B0D54PK4X9": "2026-12-23T18:44:33.514987+00:00",
-  "amz:B0FGPTY4CZ": "2026-12-23T18:44:33.514987+00:00"
+  "amz:B0FGPTY4CZ": "2026-12-23T18:44:33.514987+00:00",
+  "amz:B0GWCVH86K": "2026-12-23T19:07:52.314234+00:00",
+  "amz:B0F8J3XZSY": "2026-12-23T19:07:52.314234+00:00",
+  "amz:B0CLRQKMKJ": "2026-12-23T19:07:52.314234+00:00",
+  "amz:B0DB8DPNLN": "2026-12-23T19:07:52.314234+00:00",
+  "amz:B09233BZ29": "2026-12-23T19:07:52.314234+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3492,7 +3491,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0CMD67T4M": {
    "posted": "2026-12-23T13:42:41.100457+00:00",
@@ -3510,7 +3509,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B09LM5SZ5K": {
    "posted": "2026-12-23T13:42:41.100457+00:00",
@@ -3528,7 +3527,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0CKS2FC97": {
    "posted": "2026-12-23T13:47:36.929785+00:00",
@@ -3546,7 +3545,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0FX418XT8": {
    "posted": "2026-12-23T13:47:36.929785+00:00",
@@ -3564,7 +3563,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B08CVRBP5Y": {
    "posted": "2026-12-23T13:47:36.929785+00:00",
@@ -3582,7 +3581,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0H1PWBFFR": {
    "posted": "2026-12-23T14:12:21.975790+00:00",
@@ -3600,7 +3599,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B08553PNYK": {
    "posted": "2026-12-23T14:41:58.572260+00:00",
@@ -3618,7 +3617,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0HJ7T9P78": {
    "posted": "2026-12-23T14:41:58.572260+00:00",
@@ -3636,7 +3635,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0HH8J6SSL": {
    "posted": "2026-12-23T15:11:47.641951+00:00",
@@ -3654,7 +3653,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0DJ8NNKR3": {
    "posted": "2026-12-23T15:42:41.537247+00:00",
@@ -3672,7 +3671,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B086PKMZ21": {
    "posted": "2026-12-23T16:43:03.021739+00:00",
@@ -3690,7 +3689,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0DSWLY63K": {
    "posted": "2026-12-23T17:45:42.096197+00:00",
@@ -3708,7 +3707,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0F2HLLY72": {
    "posted": "2026-12-23T18:12:30.677413+00:00",
@@ -3726,7 +3725,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B078KGZS3Y": {
    "posted": "2026-12-23T18:12:30.677413+00:00",
@@ -3744,7 +3743,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0GX9JNFGJ": {
    "posted": "2026-12-23T18:12:30.677413+00:00",
@@ -3762,7 +3761,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B078VGJPKD": {
    "posted": "2026-12-23T18:12:30.677413+00:00",
@@ -3780,7 +3779,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T18:44:33.514987+00:00"
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0HCVJFDM2": {
    "posted": "2026-12-23T18:44:33.514987+00:00",
@@ -3797,7 +3796,8 @@
      "text": "Prezzo da non perdere\n🤑 <b>Cecotec Arricciacapelli con Pinza SurfCare 1600 CurlClip Olive</b>\n\n💶 Ora a <b>9,28 €</b>, prima <s>22,90 €</s>\n🔻 Sconto <b>59%</b> · 13,62 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0HCVJFDM2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 23/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0F6436L5P": {
    "posted": "2026-12-23T18:44:33.514987+00:00",
@@ -3814,7 +3814,8 @@
      "text": "😱 <b>Ring Videocitofono 2K Plus a batteria (ultimo modello)</b>\n\n💶 Ora a <b>89,99 €</b>, prima <s>179,99 €</s>\n📉 <b>-50%</b> · risparmi 90,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F6436L5P?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 23/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0D54PK4X9": {
    "posted": "2026-12-23T18:44:33.514987+00:00",
@@ -3831,7 +3832,8 @@
      "text": "⚡ <b>Levi's Jeans da Donna Ribcage Wide Leg, Polar Perimiter, 27W x 30L</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 72,39 €</b> invece di <s>130,00 €</s>\n🔻 Sconto <b>44%</b> · 57,61 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D54PK4X9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 23/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-23T19:07:52.314234+00:00"
   },
   "amz:B0FGPTY4CZ": {
    "posted": "2026-12-23T18:44:33.514987+00:00",
@@ -3848,6 +3850,92 @@
      "text": "🧢 <b>Lavalen Portafoglio Uomo Slim Pelle PopUp</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>19,99 €</b> <s>39,99 €</s>\n📉 <b>-50%</b> · risparmi 20,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FGPTY4CZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 23/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-23T19:07:52.314234+00:00"
+  },
+  "amz:B0GWCVH86K": {
+   "posted": "2026-12-23T19:07:52.314234+00:00",
+   "origin": "api",
+   "asin": "B0GWCVH86K",
+   "price": 109.98,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41coLiIRAXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 297,
+     "kind": "photo",
+     "text": "🚨 <b>Lefant V1 Aspirapolvere Senza Fili Potente, 40000Pa Scopa Elettrica</b>\n\n💸 <b>109,98 €</b> anziché <s>339,99 €</s>\n🤑 <b>-68%</b>, risparmi 230,01 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GWCVH86K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-aspirapolvere-senza-fili/\">I migliori aspirapolvere senza fili</a>\n\n<i>Prezzo del 23/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F8J3XZSY": {
+   "posted": "2026-12-23T19:07:52.314234+00:00",
+   "origin": "api",
+   "asin": "B0F8J3XZSY",
+   "price": 17.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41bbu92-jwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 259,
+     "kind": "photo",
+     "text": "🔥 <b>Crocs Peanuts Crocband Zoccolo, Multicolore, Bimbi Piccoli</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>17,30 €</b> anziché <s>41,93 €</s>\n🤑 <b>-59%</b>, risparmi 24,63 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F8J3XZSY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 23/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CLRQKMKJ": {
+   "posted": "2026-12-23T19:07:52.314234+00:00",
+   "origin": "api",
+   "asin": "B0CLRQKMKJ",
+   "price": 16.44,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41euDgCTHpL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 184,
+     "kind": "photo",
+     "text": "Non capita spesso\n🧩 <b>NUK Set biberon Perfect Match | 3+ mesi</b>\n\n💰 Ora a <b>16,44 €</b>, prima <s>29,99 €</s>\n🔻 Sconto <b>45%</b> · 13,55 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CLRQKMKJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 23/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DB8DPNLN": {
+   "posted": "2026-12-23T19:07:52.314234+00:00",
+   "origin": "api",
+   "asin": "B0DB8DPNLN",
+   "price": 59.88,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ZyqfzFKIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 229,
+     "kind": "photo",
+     "text": "⌨️ <b>ULTIMATE EARS MINIROLL Altoparlante Bluetooth impermeabile</b>\n\n💸 <b>59,88 €</b> anziché <s>84,99 €</s>\n📉 <b>-30%</b> · risparmi 25,11 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DB8DPNLN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 23/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09233BZ29": {
+   "posted": "2026-12-23T19:07:52.314234+00:00",
+   "origin": "api",
+   "asin": "B09233BZ29",
+   "price": 15.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31PDneKROiL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 424,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n👠 <b>Eastpak THE ONE Borsa a Tracolla, 2.5 L - Ultra Marine (Blu)</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>15,00 €</b> <s>30,00 €</s>\n🤑 <b>-50%</b>, risparmi 15,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09233BZ29?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 23/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3861,18 +3949,6 @@
  },
  "last_price_refresh": "2026-12-23T13:47:36.929785+00:00",
  "kw_recent": [
-  "tagliasiepi",
-  "trio passeggino",
-  "livella laser",
-  "lettino da viaggio",
-  "termometro infrarossi bambini",
-  "pantaloni tuta adidas",
-  "avvitatore a batteria",
-  "cric idraulico",
-  "einhell power x-change kit",
-  "vasino",
-  "seggiolino auto isofix",
-  "aspiratore nasale elettrico",
   "ventilatore a colonna",
   "robot da cucina",
   "cambio pannolino portatile",
@@ -3900,11 +3976,21 @@
   "estrattore di succo",
   "blocca ante cassetti",
   "milwaukee avvitatore",
-  "carta igienica"
+  "carta igienica",
+  "crocs",
+  "sega a gattuccio",
+  "scaldabiberon",
+  "rossetto",
+  "robot aspirapolvere",
+  "fire tv stick",
+  "troncatrice",
+  "biberon anticolica",
+  "misuratore di pressione",
+  "cassa bluetooth",
+  "bosch professional avvitatore",
+  "profumo donna"
  ],
  "hub_kw_recent": [
-  "zaino scuola invicta",
-  "piastra capelli ceramica",
   "aspirapolvere hoover",
   "stufa elettrica",
   "ssd samsung",
@@ -3942,7 +4028,9 @@
   "plaid",
   "orologio casio",
   "smartphone",
-  "portafoglio uomo"
+  "portafoglio uomo",
+  "smartphone xiaomi",
+  "borsa a mano donna"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3998,16 +4086,16 @@
  "report": {
   "day": "2026-12-23",
   "posts": {
-   "@theoffersclub_hub": 8,
-   "@TheOffersClub_Tech": 7,
-   "@theoffersclub_bimbi": 3,
-   "@theoffersclub_moda": 9,
+   "@theoffersclub_hub": 9,
+   "@TheOffersClub_Tech": 8,
+   "@theoffersclub_bimbi": 4,
+   "@theoffersclub_moda": 10,
    "@theoffersclub_persona": 9,
    "@theoffersclub_Utensili": 5,
-   "@theoffersclub_casa": 8
+   "@theoffersclub_casa": 9
   },
   "expired": 42,
-  "errors": 20,
+  "errors": 21,
   "sent": false
  }
 }
