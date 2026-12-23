@@ -1506,15 +1506,16 @@
   "title": "Helly Hansen Donna Rivestimento isolante W aden, Nero, M",
   "url": "https://www.amazon.it/dp/B01ET4MXCK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31VM9vMyI6L._SL500_.jpg",
-  "price": 91.99,
-  "old_price": 180.0,
-  "discount": 49,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Helly Hansen",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B01ET4MXCK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "22/12",
-  "seen": "2026-12-22T10:42:51.798132+00:00"
+  "seen": "2026-12-22T10:42:51.798132+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FVXF83LF",

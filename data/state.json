@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B0HMJ2RBRH": "2026-12-13T10:32:53.853923+00:00",
-  "amz:B07SRHC9NP": "2026-12-13T10:32:53.853923+00:00",
   "amz:B01F9ZT2ZE": "2026-12-13T10:51:28.215330+00:00",
   "amz:B0FNJWY5D8": "2026-12-13T10:51:28.215330+00:00",
   "amz:B0DTK2Y4XW": "2026-12-13T10:51:28.215330+00:00",
@@ -3423,7 +3421,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T10:11:30.310559+00:00"
+   "checked": "2026-12-23T10:45:25.404316+00:00"
   },
   "amz:B09BZWZS6S": {
    "posted": "2026-12-23T08:10:21.819703+00:00",
@@ -3441,7 +3439,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T10:11:30.310559+00:00"
+   "checked": "2026-12-23T10:45:25.404316+00:00"
   },
   "amz:B0FNY58KNK": {
    "posted": "2026-12-23T09:12:01.530544+00:00",
@@ -3459,7 +3457,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T10:11:30.310559+00:00"
+   "checked": "2026-12-23T10:45:25.404316+00:00"
   },
   "amz:B0FDR4ZG93": {
    "posted": "2026-12-23T09:12:01.530544+00:00",
@@ -3477,7 +3475,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T10:11:30.310559+00:00"
+   "checked": "2026-12-23T10:45:25.404316+00:00"
   },
   "amz:B0BLCJYLT9": {
    "posted": "2026-12-23T09:12:01.530544+00:00",
@@ -3495,7 +3493,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T10:11:30.310559+00:00"
+   "checked": "2026-12-23T10:45:25.404316+00:00"
   },
   "amz:B0DQWLLM7Z": {
    "posted": "2026-12-23T09:12:01.530544+00:00",
@@ -3513,7 +3511,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T10:11:30.310559+00:00"
+   "checked": "2026-12-23T10:45:25.404316+00:00"
   },
   "amz:B08NT2SZK7": {
    "posted": "2026-12-23T09:12:01.530544+00:00",
@@ -3531,7 +3529,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T10:11:30.310559+00:00"
+   "checked": "2026-12-23T10:45:25.404316+00:00"
   },
   "amz:B01BFCMB80": {
    "posted": "2026-12-23T09:12:01.530544+00:00",
@@ -3549,7 +3547,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T10:11:30.310559+00:00"
+   "checked": "2026-12-23T10:45:25.404316+00:00"
   },
   "amz:B0015Q7D80": {
    "posted": "2026-12-23T09:44:04.174715+00:00",
@@ -3567,7 +3565,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T10:11:30.310559+00:00"
+   "checked": "2026-12-23T10:45:25.404316+00:00"
   }
  },
  "pins": {
@@ -3580,12 +3578,6 @@
  },
  "last_price_refresh": "2026-12-23T07:43:31.660202+00:00",
  "kw_recent": [
-  "powerbank",
-  "maglione donna",
-  "carta igienica",
-  "maschera per saldatura",
-  "shampoo",
-  "tiralatte elettrico",
   "ssd esterno",
   "piumone",
   "kit batteria caricatore",
@@ -3619,7 +3611,13 @@
   "monopattino bambini",
   "tagliaerba a batteria",
   "compressore auto",
-  "morsa da banco"
+  "morsa da banco",
+  "trapano a percussione",
+  "ammorbidente",
+  "pistola colla a caldo",
+  "macchina caffè espresso",
+  "dewalt trapano",
+  "frullatore a immersione"
  ],
  "hub_kw_recent": [
   "capsule lavatrice",
