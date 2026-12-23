@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0015Q7D80",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0015Q7D80",
+  "niche": "utensili",
+  "title": "STANLEY Morsa da banco resistente 125mm MaxSteel, 1-83-067 | Si fissa direttamente al banco da lavoro, base girevole bloccabile, barra cromata resistente alla corrosione",
+  "url": "https://www.amazon.it/dp/B0015Q7D80?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41wh79rji-L._SL500_.jpg",
+  "price": 88.89,
+  "old_price": 128.0,
+  "discount": 31,
+  "note": "",
+  "brand": "STANLEY",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0015Q7D80?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "23/12",
+  "seen": "2026-12-23T09:44:04.174715+00:00"
+ },
+ {
   "key": "amz:B01BFCMB80",
   "source": "amazon",
   "origin": "api",
@@ -9512,26 +9531,6 @@
   "preview_url": "https://www.amazon.it/dp/B09PHSWWSF?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "13/12",
   "seen": "2026-12-13T17:34:16.372191+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0GMHKTTY1",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0GMHKTTY1",
-  "niche": "utensili",
-  "title": "𝟏𝟏𝟎𝟎𝟎𝐀 Booster Avviamento Auto - Avviatore Batteria Auto | per Auto/Moto (Fino a 9.0L e Diesel a 8.5L), Starter Batteria Auto Portatile con LED/LCD, Upgrade Avviatore di Emergenza",
-  "url": "https://www.amazon.it/dp/B0GMHKTTY1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/417vzWe3yTL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "JDMCAR",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0GMHKTTY1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "13/12",
-  "seen": "2026-12-13T15:32:54.065284+00:00",
   "price_expired": true
  }
 ]
