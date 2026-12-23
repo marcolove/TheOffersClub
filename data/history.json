@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0DSWLY63K",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0DSWLY63K",
+  "niche": "casa",
+  "title": "Bestron Robot da cucina Super Silent (65db) 4-1 robot da cucina con motore DC, ciotola da 6 litri, con gancio per impastare, frusta e mazza per impasto, 6 livelli di velocità + funzione impulsi,",
+  "url": "https://www.amazon.it/dp/B0DSWLY63K?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41CWhhf-I1L._SL500_.jpg",
+  "price": 45.0,
+  "old_price": 96.99,
+  "discount": 54,
+  "note": "",
+  "brand": "Bestron",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0DSWLY63K?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "23/12",
+  "seen": "2026-12-23T17:45:42.096197+00:00"
+ },
+ {
   "key": "amz:B086PKMZ21",
   "source": "amazon",
   "origin": "api",
@@ -8070,26 +8089,6 @@
   "preview_url": "https://www.amazon.it/dp/B0GCZSWVNG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "17/12",
   "seen": "2026-12-17T18:26:16.576978+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B07HP4YZ8N",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B07HP4YZ8N",
-  "niche": "casa",
-  "title": "Klarstein DryFy 10 - Deumidificatore a Compressione, Deumidificatore Professionale per Stanze di 15-20 m² (fino 50m³/h), 10 L/24h, 240 W, 1,8 L, Timer, Modalità Silenziosa, Antracite'",
-  "url": "https://www.amazon.it/dp/B07HP4YZ8N?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41aoZMIjuwL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "KLARSTEIN",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B07HP4YZ8N?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "17/12",
-  "seen": "2026-12-17T18:12:14.747023+00:00",
   "price_expired": true
  },
  {

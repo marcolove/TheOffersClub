@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0FQTKPKYK": "2026-12-13T17:34:16.372191+00:00",
-  "amz:B0CKBLFY4Y": "2026-12-13T17:34:16.372191+00:00",
-  "amz:B09PHSWWSF": "2026-12-13T17:34:16.372191+00:00",
   "amz:B0HFJTPH2Z": "2026-12-13T17:55:00.640877+00:00",
   "amz:B0FLFDNMRW": "2026-12-13T18:10:30.182799+00:00",
   "amz:B0CPPVMBK2": "2026-12-13T18:10:30.182799+00:00",
@@ -1106,7 +1103,8 @@
   "amz:B0HJ7T9P78": "2026-12-23T14:41:58.572260+00:00",
   "amz:B0HH8J6SSL": "2026-12-23T15:11:47.641951+00:00",
   "amz:B0DJ8NNKR3": "2026-12-23T15:42:41.537247+00:00",
-  "amz:B086PKMZ21": "2026-12-23T16:43:03.021739+00:00"
+  "amz:B086PKMZ21": "2026-12-23T16:43:03.021739+00:00",
+  "amz:B0DSWLY63K": "2026-12-23T17:45:42.096197+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3466,7 +3464,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B0F8BDNM35": {
    "posted": "2026-12-23T12:08:25.614673+00:00",
@@ -3484,7 +3482,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B07B9FRR6Z": {
    "posted": "2026-12-23T12:08:25.614673+00:00",
@@ -3502,7 +3500,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B07N339WN1": {
    "posted": "2026-12-23T12:45:40.020049+00:00",
@@ -3520,7 +3518,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B00YUIM2J0": {
    "posted": "2026-12-23T12:45:40.020049+00:00",
@@ -3538,7 +3536,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B0B3JBQY2L": {
    "posted": "2026-12-23T12:45:40.020049+00:00",
@@ -3556,7 +3554,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B0GCZZLLSZ": {
    "posted": "2026-12-23T12:45:40.020049+00:00",
@@ -3574,7 +3572,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B075QHZWNZ": {
    "posted": "2026-12-23T13:11:39.912709+00:00",
@@ -3592,7 +3590,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B0CMD67T4M": {
    "posted": "2026-12-23T13:42:41.100457+00:00",
@@ -3610,7 +3608,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B09LM5SZ5K": {
    "posted": "2026-12-23T13:42:41.100457+00:00",
@@ -3628,7 +3626,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B0CKS2FC97": {
    "posted": "2026-12-23T13:47:36.929785+00:00",
@@ -3646,7 +3644,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B0FX418XT8": {
    "posted": "2026-12-23T13:47:36.929785+00:00",
@@ -3664,7 +3662,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B08CVRBP5Y": {
    "posted": "2026-12-23T13:47:36.929785+00:00",
@@ -3682,7 +3680,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B0H1PWBFFR": {
    "posted": "2026-12-23T14:12:21.975790+00:00",
@@ -3700,7 +3698,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B08553PNYK": {
    "posted": "2026-12-23T14:41:58.572260+00:00",
@@ -3718,7 +3716,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B0HJ7T9P78": {
    "posted": "2026-12-23T14:41:58.572260+00:00",
@@ -3736,7 +3734,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B0HH8J6SSL": {
    "posted": "2026-12-23T15:11:47.641951+00:00",
@@ -3754,7 +3752,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B0DJ8NNKR3": {
    "posted": "2026-12-23T15:42:41.537247+00:00",
@@ -3772,7 +3770,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
   },
   "amz:B086PKMZ21": {
    "posted": "2026-12-23T16:43:03.021739+00:00",
@@ -3790,7 +3788,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T17:11:50.781891+00:00"
+   "checked": "2026-12-23T17:45:42.096197+00:00"
+  },
+  "amz:B0DSWLY63K": {
+   "posted": "2026-12-23T17:45:42.096197+00:00",
+   "origin": "api",
+   "asin": "B0DSWLY63K",
+   "price": 45.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41CWhhf-I1L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 295,
+     "kind": "photo",
+     "text": "Non capita spesso\n🤑 <b>Bestron Robot da cucina Super Silent (65db) 4-1 robot da cucina con</b>\n\n💸 Scende a <b>45,00 €</b> (era <s>96,99 €</s>)\n🤑 <b>-54%</b>, risparmi 51,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DSWLY63K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 23/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3803,8 +3818,6 @@
  },
  "last_price_refresh": "2026-12-23T13:47:36.929785+00:00",
  "kw_recent": [
-  "tagliaerba a batteria",
-  "orologio fossil",
   "ps5",
   "tagliacapelli",
   "aerosol bambini",
@@ -3842,7 +3855,9 @@
   "einhell power x-change kit",
   "vasino",
   "seggiolino auto isofix",
-  "aspiratore nasale elettrico"
+  "aspiratore nasale elettrico",
+  "ventilatore a colonna",
+  "robot da cucina"
  ],
  "hub_kw_recent": [
   "finish quantum",
@@ -3946,10 +3961,10 @@
    "@theoffersclub_moda": 7,
    "@theoffersclub_persona": 7,
    "@theoffersclub_Utensili": 5,
-   "@theoffersclub_casa": 6
+   "@theoffersclub_casa": 7
   },
   "expired": 42,
-  "errors": 17,
+  "errors": 18,
   "sent": false
  }
 }
