@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0BYP63YCW": "2026-12-13T07:53:25.368850+00:00",
   "amz:B0GRJM8K8R": "2026-12-13T08:51:29.740501+00:00",
   "amz:B0D3XDNXSZ": "2026-12-13T08:51:29.740501+00:00",
   "amz:B08G1RSDZJ": "2026-12-13T09:12:21.728280+00:00",
@@ -1137,28 +1136,11 @@
   "amz:B0D2Y19CRC": "2026-12-22T20:45:39.526618+00:00",
   "amz:B0GFGC9RFM": "2026-12-22T20:45:39.526618+00:00",
   "amz:B0GSYM9HRX": "2026-12-22T20:45:39.526618+00:00",
-  "amz:B0HT3T6NDR": "2026-12-23T07:09:49.843273+00:00"
+  "amz:B0HT3T6NDR": "2026-12-23T07:09:49.843273+00:00",
+  "amz:B09BZWZS6S": "2026-12-23T08:10:21.819703+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0BNND6KNL": {
-   "posted": "2026-12-20T07:45:19.356060+00:00",
-   "origin": "api",
-   "asin": "B0BNND6KNL",
-   "price": 33.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31iJI40Zm6L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 206,
-     "kind": "photo",
-     "text": "Questo vola via\n🔥 <b>PUMA Sneakers Carina Street Donna, White-Frosty Pink-Alpine Snow</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>33,00 €</b> (era <s>69,95 €</s>)\n🔻 Sconto <b>53%</b> · 36,95 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0BNND6KNL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 20/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-23T06:10:46.710061+00:00"
-  },
   "amz:B0GVKVSFPT": {
    "posted": "2026-12-20T08:41:33.186710+00:00",
    "origin": "api",
@@ -3497,7 +3479,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-23T07:43:31.660202+00:00"
+   "checked": "2026-12-23T08:10:21.819703+00:00"
+  },
+  "amz:B09BZWZS6S": {
+   "posted": "2026-12-23T08:10:21.819703+00:00",
+   "origin": "api",
+   "asin": "B09BZWZS6S",
+   "price": 139.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31NhjAxevIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 222,
+     "kind": "photo",
+     "text": "Non capita spesso\n⚡ <b>Amazon Fire TV Cube (ultimo modello)</b>\n\n💶 <b>A 139,99 €</b> invece di <s>229,99 €</s>\n🔻 Sconto <b>39%</b> · 90,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09BZWZS6S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 23/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3510,12 +3509,6 @@
  },
  "last_price_refresh": "2026-12-23T07:43:31.660202+00:00",
  "kw_recent": [
-  "chromecast",
-  "ammorbidente",
-  "pistola colla a caldo",
-  "lucidatrice auto",
-  "set pentole antiaderenti",
-  "smalto semipermanente",
   "vans old skool",
   "pc desktop",
   "dispositivo antiabbandono",
@@ -3549,7 +3542,13 @@
   "soffiatore foglie",
   "pile alcaline",
   "baby monitor video",
-  "rotoli carta cucina"
+  "rotoli carta cucina",
+  "router wifi 6",
+  "blocca ante cassetti",
+  "alimentatore pc",
+  "trio passeggino",
+  "fire tv stick",
+  "aerosol bambini"
  ],
  "hub_kw_recent": [
   "impastatrice",
@@ -3647,10 +3646,11 @@
  "report": {
   "day": "2026-12-23",
   "posts": {
-   "@theoffersclub_hub": 1
+   "@theoffersclub_hub": 1,
+   "@TheOffersClub_Tech": 1
   },
   "expired": 37,
-  "errors": 1,
+  "errors": 2,
   "sent": false
  }
 }
