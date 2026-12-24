@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B079MH3V55",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B079MH3V55",
+  "niche": "persona",
+  "title": "Il deodorante Deo Pure offre protezione contro gli odori e la traspirazione fino a 48H. Con il suo ampio applicatore roll-on offre una maggiore facilità d'uso.",
+  "url": "https://www.amazon.it/dp/B079MH3V55?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/21PCm5c0qxL._SL500_.jpg",
+  "price": 15.23,
+  "old_price": 29.0,
+  "discount": 47,
+  "note": "",
+  "brand": "Biotherm",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B079MH3V55?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "24/12",
+  "seen": "2026-12-24T07:44:57.470728+00:00"
+ },
+ {
   "key": "amz:B0FVXWBLSV",
   "source": "amazon",
   "origin": "api",
@@ -1456,15 +1475,16 @@
   "title": "KIUVKAS Smartwatch Uomo Donna,1.95\" Orologio Smartwatch con Effettua/Risposta Chiamate,140+ Sportive Fitness Tracker con Pressione Sanguigna e Monitor Sonno,IP68 Smart Watch per Android/iOS",
   "url": "https://www.amazon.it/dp/B0HT3T6NDR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41xf2ga7OTL._SL500_.jpg",
-  "price": 29.99,
-  "old_price": 129.99,
-  "discount": 77,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "KIUVKAS",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0HT3T6NDR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
-  "seen": "2026-12-23T07:09:49.843273+00:00"
+  "seen": "2026-12-23T07:09:49.843273+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0GSYM9HRX",
@@ -6764,26 +6784,6 @@
   "preview_url": "https://www.amazon.it/dp/B07L6Z451S?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "19/12",
   "seen": "2026-12-19T17:04:13.879149+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0F5BN2K5V",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0F5BN2K5V",
-  "niche": "persona",
-  "title": "Beurer BF 990 Bilancia digitale con sensori manuali, connessione app tramite WIFI/Bluetooth, 25 valori di misurazione, 8 elettrodi, trasmissione a Apple Health & co",
-  "url": "https://www.amazon.it/dp/B0F5BN2K5V?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/51w3PWmc6tL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Beurer",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0F5BN2K5V?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "19/12",
-  "seen": "2026-12-19T16:45:09.830745+00:00",
   "price_expired": true
  },
  {

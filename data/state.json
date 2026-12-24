@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0DNSTW8XR": "2026-12-14T07:11:14.871251+00:00",
-  "amz:B07DP514B7": "2026-12-14T07:33:53.277894+00:00",
-  "amz:B0GHPCGFQ1": "2026-12-14T07:33:53.277894+00:00",
   "amz:B00DOQF5D4": "2026-12-14T07:55:13.879771+00:00",
   "amz:B0FPXFDFV8": "2026-12-14T08:08:34.665141+00:00",
   "amz:B0CCZ1QNKG": "2026-12-14T08:08:34.665141+00:00",
@@ -1072,7 +1069,8 @@
   "amz:B0CCYQDKK4": "2026-12-23T20:44:41.894434+00:00",
   "amz:B000P3BOCK": "2026-12-23T20:44:41.894434+00:00",
   "amz:B07D734P9L": "2026-12-23T20:44:41.894434+00:00",
-  "amz:B0FVXWBLSV": "2026-12-23T20:44:41.894434+00:00"
+  "amz:B0FVXWBLSV": "2026-12-23T20:44:41.894434+00:00",
+  "amz:B079MH3V55": "2026-12-24T07:44:57.470728+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4063,6 +4061,23 @@
     }
    ],
    "checked": "2026-12-24T06:10:45.350190+00:00"
+  },
+  "amz:B079MH3V55": {
+   "posted": "2026-12-24T07:44:57.470728+00:00",
+   "origin": "api",
+   "asin": "B079MH3V55",
+   "price": 15.23,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21PCm5c0qxL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 271,
+     "kind": "photo",
+     "text": "🚨 <b>Il deodorante Deo Pure offre protezione contro gli odori e la</b>\n\n💰 Scende a <b>15,23 €</b> (era <s>29,00 €</s>)\n📉 <b>-47%</b> · risparmi 13,77 €\n\n👉 <a href=\"https://www.amazon.it/dp/B079MH3V55?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4075,8 +4090,6 @@
  },
  "last_price_refresh": "2026-12-24T06:10:45.350190+00:00",
  "kw_recent": [
-  "controller wireless",
-  "maschera per saldatura",
   "stiratore verticale",
   "timberland scarponcini",
   "kit sbiancamento denti",
@@ -4114,7 +4127,9 @@
   "set pentole antiaderenti",
   "piastra capelli",
   "monopattino bambini",
-  "pc desktop"
+  "pc desktop",
+  "profumo uomo",
+  "deodorante uomo"
  ],
  "hub_kw_recent": [
   "kindle",
@@ -4211,9 +4226,11 @@
  "admin": {},
  "report": {
   "day": "2026-12-24",
-  "posts": {},
+  "posts": {
+   "@theoffersclub_persona": 1
+  },
   "expired": 7,
-  "errors": 0,
+  "errors": 1,
   "sent": false
  }
 }
