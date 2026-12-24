@@ -1,16 +1,5 @@
 {
  "posted": {
-  "amz:B0H5WBNPGJ": "2026-12-14T10:52:00.753405+00:00",
-  "amz:B08BJBZHF5": "2026-12-14T11:08:43.749149+00:00",
-  "amz:B0FFBR4WLR": "2026-12-14T11:08:43.749149+00:00",
-  "amz:B0FFBNS1CN": "2026-12-14T11:08:43.749149+00:00",
-  "amz:B006A2Q81M": "2026-12-14T11:08:43.749149+00:00",
-  "amz:B0DVZM81SF": "2026-12-14T11:08:43.749149+00:00",
-  "amz:B0DVZBQL49": "2026-12-14T11:08:43.749149+00:00",
-  "amz:B0GT9G27JY": "2026-12-14T11:08:43.749149+00:00",
-  "amz:2364803586": "2026-12-14T11:08:43.749149+00:00",
-  "amz:B0FDL87FM9": "2026-12-14T11:08:43.749149+00:00",
-  "amz:B0D9MX2N1V": "2026-12-14T11:08:43.749149+00:00",
   "amz:B0HJ5GCHNL": "2026-12-14T11:36:07.915602+00:00",
   "amz:B0HSKY8Z53": "2026-12-14T11:36:07.915602+00:00",
   "amz:B0HMHR225J": "2026-12-14T11:36:07.915602+00:00",
@@ -1067,46 +1056,14 @@
   "amz:B0FL7QLH89": "2026-12-24T09:08:49.699935+00:00",
   "amz:B0F2GBL5Q1": "2026-12-24T09:42:51.636684+00:00",
   "amz:B0HMHLTBWH": "2026-12-24T10:12:32.347139+00:00",
-  "amz:B0CL9625YG": "2026-12-24T10:44:11.240980+00:00"
+  "amz:B0CL9625YG": "2026-12-24T10:44:11.240980+00:00",
+  "amz:B0H94XJ1YY": "2026-12-24T11:10:32.835220+00:00",
+  "amz:B083FLKGH8": "2026-12-24T11:10:32.835220+00:00",
+  "amz:B0CL7D99ZL": "2026-12-24T11:10:32.835220+00:00",
+  "amz:B0H5C6YCN7": "2026-12-24T11:10:32.835220+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B08M3B1DCV": {
-   "posted": "2026-12-21T11:08:56.281482+00:00",
-   "origin": "api",
-   "asin": "B08M3B1DCV",
-   "price": 14.55,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41HtDB-utmL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 202,
-     "kind": "photo",
-     "text": "🤑 <b>TATTU 6s Lipo Batteria 1300mAh 22,2 V 75C 6S1P con Connectore XT60</b>\n\n💰 <b>A 14,55 €</b> invece di <s>25,99 €</s>\n📉 Risparmi 11,44 € (<b>-44%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B08M3B1DCV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 21/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-24T09:42:51.636684+00:00"
-  },
-  "amz:B0FNWFJ8KK": {
-   "posted": "2026-12-21T11:08:56.281482+00:00",
-   "origin": "api",
-   "asin": "B0FNWFJ8KK",
-   "price": 99.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41dzaTWJbuL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 395,
-     "kind": "photo",
-     "text": "🔥 <b>Lefant M210P Robot Aspirapolvere Ultra Sottile 7,8cm Anti-Groviglio</b>\n\n💸 <b>99,99 €</b> anziché <s>199,99 €</s>\n📉 <b>-50%</b> · risparmi 100,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FNWFJ8KK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 21/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-24T09:42:51.636684+00:00"
-  },
   "amz:B0DBJ169Y8": {
    "posted": "2026-12-21T11:42:51.710072+00:00",
    "origin": "api",
@@ -4057,7 +4014,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:44:11.240980+00:00"
+   "checked": "2026-12-24T11:10:32.835220+00:00"
   },
   "amz:B07DP764GY": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -4075,7 +4032,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:44:11.240980+00:00"
+   "checked": "2026-12-24T11:10:32.835220+00:00"
   },
   "amz:B0FKGJYFC8": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -4093,7 +4050,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:44:11.240980+00:00"
+   "checked": "2026-12-24T11:10:32.835220+00:00"
   },
   "amz:B0FY366C5D": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
@@ -4111,7 +4068,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:44:11.240980+00:00"
+   "checked": "2026-12-24T11:10:32.835220+00:00"
   },
   "amz:B00IXWOQA2": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
@@ -4129,7 +4086,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:44:11.240980+00:00"
+   "checked": "2026-12-24T11:10:32.835220+00:00"
   },
   "amz:B0FL7QLH89": {
    "posted": "2026-12-24T09:08:49.699935+00:00",
@@ -4147,7 +4104,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:44:11.240980+00:00"
+   "checked": "2026-12-24T11:10:32.835220+00:00"
   },
   "amz:B0F2GBL5Q1": {
    "posted": "2026-12-24T09:42:51.636684+00:00",
@@ -4165,7 +4122,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:44:11.240980+00:00"
+   "checked": "2026-12-24T11:10:32.835220+00:00"
   },
   "amz:B0HMHLTBWH": {
    "posted": "2026-12-24T10:12:32.347139+00:00",
@@ -4183,7 +4140,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:44:11.240980+00:00"
+   "checked": "2026-12-24T11:10:32.835220+00:00"
   },
   "amz:B0CL9625YG": {
    "posted": "2026-12-24T10:44:11.240980+00:00",
@@ -4200,6 +4157,75 @@
      "text": "Prezzo da non perdere\n📱 <b>2027 Cuffie Bluetooth 5.4, Cuffie in Ear 60 Ore di Riproduzione</b>\n\n💶 Ora a <b>23,99 €</b>, prima <s>89,99 €</s>\n🔻 Sconto <b>73%</b> · 66,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CL9625YG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-auricolari-wireless-sotto-100-euro/\">I migliori auricolari true wireless sotto i 100 euro</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-24T11:10:32.835220+00:00"
+  },
+  "amz:B0H94XJ1YY": {
+   "posted": "2026-12-24T11:10:32.835220+00:00",
+   "origin": "api",
+   "asin": "B0H94XJ1YY",
+   "price": 62.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51me+5Y+Z6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 125,
+     "kind": "photo",
+     "text": "Non capita spesso\n🤑 <b>12000A Booster Avviamento Auto</b>\n\n🏷️ Scende a <b>62,99 €</b> (era <s>156,99 €</s>)\n📉 Risparmi 94,00 € (<b>-60%</b>)\n\n🛍️ https://amzn.to/4fxYamL\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B083FLKGH8": {
+   "posted": "2026-12-24T11:10:32.835220+00:00",
+   "origin": "api",
+   "asin": "B083FLKGH8",
+   "price": 43.2,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31v4V6IG7aL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 265,
+     "kind": "photo",
+     "text": "Questo vola via\n💣 <b>Geox U Gladwin B, Scarpe Uomo, Nero, 44 EU</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>43,20 €</b> (era <s>99,90 €</s>)\n📉 <b>-57%</b> · risparmi 56,70 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B083FLKGH8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CL7D99ZL": {
+   "posted": "2026-12-24T11:10:32.835220+00:00",
+   "origin": "api",
+   "asin": "B0CL7D99ZL",
+   "price": 32.64,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41nrhUNarjL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 274,
+     "kind": "photo",
+     "text": "💪 <b>Cecotec Asciugacapelli Bamba IoniCare Rockstar Nano IonTech. 1600 W</b>\n\n💸 Scende a <b>32,64 €</b> (era <s>72,59 €</s>)\n📉 <b>-55%</b> · risparmi 39,95 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CL7D99ZL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-asciugacapelli/\">I migliori asciugacapelli</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H5C6YCN7": {
+   "posted": "2026-12-24T11:10:32.835220+00:00",
+   "origin": "api",
+   "asin": "B0H5C6YCN7",
+   "price": 79.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41l-aqRrL+L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 302,
+     "kind": "photo",
+     "text": "🛋️ <b>COLDFILL Montalatte Elettrico 8 in 1, Cappuccinatore 450 ml</b>\n\n🏷️ <b>A 79,99 €</b> invece di <s>129,99 €</s>\n📉 <b>-38%</b> · risparmi 50,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H5C6YCN7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4213,18 +4239,6 @@
  },
  "last_price_refresh": "2026-12-24T06:10:45.350190+00:00",
  "kw_recent": [
-  "zaino the north face",
-  "detersivo lavatrice",
-  "robot cucina neonato",
-  "siero vitamina c",
-  "avviatore emergenza auto",
-  "lettino da viaggio",
-  "cuscino allattamento",
-  "seggiolone pappa",
-  "presa smart",
-  "the north face giacca",
-  "set cacciaviti",
-  "pile alcaline",
   "palette ombretti",
   "riduttore wc",
   "nintendo switch",
@@ -4252,13 +4266,21 @@
   "proiettore",
   "smacchiatore bucato",
   "memoria ram ddr5",
-  "condizionatore portatile"
+  "condizionatore portatile",
+  "montalatte",
+  "geox uomo",
+  "ssd nvme 1tb",
+  "epilatore",
+  "paraspigoli",
+  "milwaukee avvitatore",
+  "action cam",
+  "asciugacapelli",
+  "aspiratore nasale elettrico",
+  "compressore auto",
+  "tablet",
+  "vaschetta bagnetto"
  ],
  "hub_kw_recent": [
-  "capsule caffè",
-  "ralph lauren polo",
-  "tastiera logitech",
-  "nike air force 1",
   "auricolari sport",
   "tiralatte elettrico",
   "pulitore a vapore",
@@ -4294,7 +4316,11 @@
   "aspirapolvere dreame",
   "milwaukee avvitatore",
   "stufa elettrica",
-  "cuffie wireless"
+  "cuffie wireless",
+  "chiave a impulsi",
+  "capsule lavastoviglie",
+  "shampoo anticaduta",
+  "set inserti avvitatore"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4350,13 +4376,15 @@
  "report": {
   "day": "2026-12-24",
   "posts": {
-   "@theoffersclub_persona": 3,
-   "@theoffersclub_moda": 1,
+   "@theoffersclub_persona": 4,
+   "@theoffersclub_moda": 2,
    "@TheOffersClub_Tech": 2,
-   "@theoffersclub_hub": 3
+   "@theoffersclub_hub": 3,
+   "@theoffersclub_Utensili": 1,
+   "@theoffersclub_casa": 1
   },
   "expired": 7,
-  "errors": 9,
+  "errors": 10,
   "sent": false
  }
 }
