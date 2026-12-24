@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0DNSV7JS6": "2026-12-14T13:50:58.187977+00:00",
   "amz:B0DJGCX6Q2": "2026-12-14T14:32:56.248908+00:00",
   "amz:B0CKJRQZNN": "2026-12-14T14:52:32.976492+00:00",
   "amz:B0DN674Z1Z": "2026-12-14T15:34:17.575076+00:00",
@@ -1024,24 +1023,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B081HSJ2VL": {
-   "posted": "2026-12-21T13:45:33.254437+00:00",
-   "origin": "api",
-   "asin": "B081HSJ2VL",
-   "price": 24.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41UQSD3HLAL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 106,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🤑 <b>kwb lama circolare da cantiere in metallo duro, Ø 315 x 30 mm, Z 48</b>\n\n💸 Scende a <b>24,99 €</b> (era <s>40,49 €</s>)\n🤑 <b>-38%</b>, risparmi 15,50 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B081HSJ2VL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 21/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
-  },
   "amz:B0DCVNTSRX": {
    "posted": "2026-12-21T14:09:31.469177+00:00",
    "origin": "api",
@@ -3830,7 +3811,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0FKGJYFC8": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -3848,7 +3829,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0FY366C5D": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
@@ -3866,7 +3847,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B00IXWOQA2": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
@@ -3884,7 +3865,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0FL7QLH89": {
    "posted": "2026-12-24T09:08:49.699935+00:00",
@@ -3902,7 +3883,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0F2GBL5Q1": {
    "posted": "2026-12-24T09:42:51.636684+00:00",
@@ -3920,7 +3901,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0HMHLTBWH": {
    "posted": "2026-12-24T10:12:32.347139+00:00",
@@ -3938,7 +3919,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0CL9625YG": {
    "posted": "2026-12-24T10:44:11.240980+00:00",
@@ -3956,7 +3937,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0H94XJ1YY": {
    "posted": "2026-12-24T11:10:32.835220+00:00",
@@ -3974,7 +3955,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B083FLKGH8": {
    "posted": "2026-12-24T11:10:32.835220+00:00",
@@ -3992,7 +3973,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0CL7D99ZL": {
    "posted": "2026-12-24T11:10:32.835220+00:00",
@@ -4010,7 +3991,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0H5C6YCN7": {
    "posted": "2026-12-24T11:10:32.835220+00:00",
@@ -4028,7 +4009,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0CQRRCRXY": {
    "posted": "2026-12-24T11:45:24.481278+00:00",
@@ -4046,7 +4027,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0DHZV2N19": {
    "posted": "2026-12-24T11:45:24.481278+00:00",
@@ -4064,7 +4045,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0H69NTNX6": {
    "posted": "2026-12-24T11:45:24.481278+00:00",
@@ -4082,7 +4063,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0FDFJ1RHM": {
    "posted": "2026-12-24T11:45:24.481278+00:00",
@@ -4100,7 +4081,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0HPN2LWPQ": {
    "posted": "2026-12-24T12:08:57.984554+00:00",
@@ -4118,7 +4099,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B00VGIPPXM": {
    "posted": "2026-12-24T12:08:57.984554+00:00",
@@ -4136,7 +4117,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0FTZ4S7MS": {
    "posted": "2026-12-24T12:08:57.984554+00:00",
@@ -4154,7 +4135,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0DQVFFXN2": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4172,7 +4153,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0CYTCF1NZ": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4190,7 +4171,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0GM1S9LV7": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4208,7 +4189,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B004XYLH5Q": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4226,7 +4207,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0C636NRVL": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4244,7 +4225,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0FVXV1R7Q": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4262,7 +4243,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0H3BQHMN2": {
    "posted": "2026-12-24T13:08:49.001346+00:00",
@@ -4280,7 +4261,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T13:44:56.669141+00:00"
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B091CV6XMC": {
    "posted": "2026-12-24T13:44:56.669141+00:00",
@@ -4297,7 +4278,8 @@
      "text": "Questo vola via\n📱 <b>Belkin BoostCharge Caricabatteria da parete da 25 W con PPS</b>\n\n🏷️ <b>12,99 €</b> anziché <s>19,99 €</s>\n🔻 Sconto <b>35%</b> · 7,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B091CV6XMC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   },
   "amz:B0HV3ZNBLT": {
    "posted": "2026-12-24T13:44:56.669141+00:00",
@@ -4314,7 +4296,8 @@
      "text": "Questo vola via\n🕹️ <b>AFERIY P280 Power Station con Pannello Solare 400W</b>\n\n💶 <b>A 1.228,00 €</b> invece di <s>2.999,00 €</s>\n📉 <b>-59%</b> · risparmi 1.771,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HV3ZNBLT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-24T13:52:02.203432+00:00"
   }
  },
  "pins": {
@@ -4327,9 +4310,6 @@
  },
  "last_price_refresh": "2026-12-24T12:45:23.846345+00:00",
  "kw_recent": [
-  "rasoio elettrico",
-  "friggitrice ad aria",
-  "potatore telescopico",
   "smartphone",
   "pannolini taglia 4",
   "set coltelli cucina",
@@ -4366,13 +4346,12 @@
   "ventilatore a colonna",
   "cambio pannolino portatile",
   "lettino co-sleeping",
-  "caricatore usb c gan"
+  "caricatore usb c gan",
+  "cancelletto sicurezza",
+  "scaldabiberon",
+  "lego duplo"
  ],
  "hub_kw_recent": [
-  "smartphone",
-  "portafoglio uomo",
-  "smartphone xiaomi",
-  "borsa a mano donna",
   "occhiali da sole uomo",
   "einhell power x-change kit",
   "makita trapano",
@@ -4408,7 +4387,11 @@
   "piumino leggero",
   "orologio emporio armani",
   "carta igienica",
-  "stazione di ricarica"
+  "stazione di ricarica",
+  "multipresa",
+  "hard disk portatile",
+  "fire tv",
+  "barbecue"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {

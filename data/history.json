@@ -1378,15 +1378,16 @@
   "title": "Tommy Hilfiger Maglietta Polo Maniche Corte Uomo 1985 Slim Fit, Bianco (White), S",
   "url": "https://www.amazon.it/dp/B08CVRBP5Y?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31qtTcEDcYL._SL500_.jpg",
-  "price": 34.31,
-  "old_price": 79.9,
-  "discount": 57,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Tommy Hilfiger",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B08CVRBP5Y?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
-  "seen": "2026-12-23T13:47:36.929785+00:00"
+  "seen": "2026-12-23T13:47:36.929785+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FX418XT8",
@@ -1397,15 +1398,16 @@
   "title": "Arencia Vitamina C Booster Shot Siero con glutatione, niacinamide e vitamina E per pelle radiosa, 29,9 ml",
   "url": "https://www.amazon.it/dp/B0FX418XT8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/319iXEJFhRL._SL500_.jpg",
-  "price": 11.91,
-  "old_price": 17.49,
-  "discount": 32,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "ARENCIA",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0FX418XT8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
-  "seen": "2026-12-23T13:47:36.929785+00:00"
+  "seen": "2026-12-23T13:47:36.929785+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0CKS2FC97",
@@ -1416,15 +1418,16 @@
   "title": "adidas Donna Ultrarun 5 Running Shoes, Core Black/Cloud White/Core Black, 38 EU",
   "url": "https://www.amazon.it/dp/B0CKS2FC97?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31DGx6Obw5L._SL500_.jpg",
-  "price": 31.73,
-  "old_price": 80.0,
-  "discount": 60,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "adidas",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CKS2FC97?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
-  "seen": "2026-12-23T13:47:36.929785+00:00"
+  "seen": "2026-12-23T13:47:36.929785+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B09LM5SZ5K",
