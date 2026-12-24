@@ -1,9 +1,5 @@
 {
  "posted": {
-  "amz:B0FPXFDFV8": "2026-12-14T08:08:34.665141+00:00",
-  "amz:B0CCZ1QNKG": "2026-12-14T08:08:34.665141+00:00",
-  "amz:B0C2S2J7JP": "2026-12-14T08:22:49.074365+00:00",
-  "amz:B0FGJQVTL7": "2026-12-14T08:33:05.196222+00:00",
   "amz:B0BFJGHTT3": "2026-12-14T09:31:51.507617+00:00",
   "amz:B0H94XJ1YY": "2026-12-14T09:31:51.507617+00:00",
   "amz:B00IHMX1GS": "2026-12-14T09:55:27.807904+00:00",
@@ -1071,7 +1067,9 @@
   "amz:B0FVXWBLSV": "2026-12-23T20:44:41.894434+00:00",
   "amz:B079MH3V55": "2026-12-24T07:44:57.470728+00:00",
   "amz:B07DP764GY": "2026-12-24T08:08:26.580053+00:00",
-  "amz:B0FKGJYFC8": "2026-12-24T08:08:26.580053+00:00"
+  "amz:B0FKGJYFC8": "2026-12-24T08:08:26.580053+00:00",
+  "amz:B0FY366C5D": "2026-12-24T08:43:13.977420+00:00",
+  "amz:B00IXWOQA2": "2026-12-24T08:43:13.977420+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4079,7 +4077,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T08:08:26.580053+00:00"
+   "checked": "2026-12-24T08:43:13.977420+00:00"
   },
   "amz:B07DP764GY": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -4096,7 +4094,8 @@
      "text": "🧣 <b>Eastpak Tranverz M Valigia 78L Media Morbida con Ruote Bagaglio da</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>114,60 €</b>, prima <s>185,00 €</s>\n🤑 <b>-38%</b>, risparmi 70,40 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07DP764GY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-24T08:43:13.977420+00:00"
   },
   "amz:B0FKGJYFC8": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -4113,6 +4112,41 @@
      "text": "Per chi lo cercava\n💆 <b>Dr. Althea 345 crema sollievo</b>\n\n💶 <b>19,30 €</b> anziché <s>27,60 €</s>\n🤑 <b>-30%</b>, risparmi 8,30 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FKGJYFC8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-24T08:43:13.977420+00:00"
+  },
+  "amz:B0FY366C5D": {
+   "posted": "2026-12-24T08:43:13.977420+00:00",
+   "origin": "api",
+   "asin": "B0FY366C5D",
+   "price": 23.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/5134zin+PAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 233,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🤑 <b>Cuffie Bluetooth Sport, Auricolari Bluetooth 5.4 HiFi Stereo</b>\n\n💰 Scende a <b>23,99 €</b> (era <s>69,99 €</s>)\n🤑 <b>-66%</b>, risparmi 46,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FY366C5D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-auricolari-wireless-sotto-100-euro/\">I migliori auricolari true wireless sotto i 100 euro</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B00IXWOQA2": {
+   "posted": "2026-12-24T08:43:13.977420+00:00",
+   "origin": "api",
+   "asin": "B00IXWOQA2",
+   "price": 11.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/210RRIS+zYL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 273,
+     "kind": "photo",
+     "text": "🔥 <b>Rilastil Olio Elasticizzante, Trattamento Corpo Emolliente</b>\n\n💶 Scende a <b>11,99 €</b> (era <s>18,90 €</s>)\n📉 Risparmi 6,91 € (<b>-37%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B00IXWOQA2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4126,10 +4160,6 @@
  },
  "last_price_refresh": "2026-12-24T06:10:45.350190+00:00",
  "kw_recent": [
-  "spazzolino elettrico bambini",
-  "makita trapano",
-  "borsa fasciatoio zaino",
-  "scarpe running donna",
   "bavaglini silicone",
   "tostapane",
   "matita sopracciglia",
@@ -4165,7 +4195,11 @@
   "valigetta attrezzi",
   "styler multifunzione capelli",
   "trapano avvitatore",
-  "retinolo"
+  "retinolo",
+  "cuffie bluetooth",
+  "contorno occhi",
+  "la roche posay",
+  "crema corpo"
  ],
  "hub_kw_recent": [
   "kindle",
@@ -4263,11 +4297,12 @@
  "report": {
   "day": "2026-12-24",
   "posts": {
-   "@theoffersclub_persona": 2,
-   "@theoffersclub_moda": 1
+   "@theoffersclub_persona": 3,
+   "@theoffersclub_moda": 1,
+   "@TheOffersClub_Tech": 1
   },
   "expired": 7,
-  "errors": 2,
+  "errors": 3,
   "sent": false
  }
 }
