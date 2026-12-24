@@ -1,15 +1,5 @@
 {
  "posted": {
-  "amz:B0HSB3FT8G": "2026-12-14T12:51:26.162303+00:00",
-  "amz:B0DCGNRC1K": "2026-12-14T12:51:26.162303+00:00",
-  "amz:B0H8YDSMZN": "2026-12-14T12:51:26.162303+00:00",
-  "amz:B0DYNWM1J1": "2026-12-14T12:51:26.162303+00:00",
-  "amz:B0DM3W9VJN": "2026-12-14T12:51:26.162303+00:00",
-  "amz:B07HJ6M7K9": "2026-12-14T12:51:26.162303+00:00",
-  "amz:B09TFYBTKK": "2026-12-14T12:51:26.162303+00:00",
-  "amz:B0FSLLD41R": "2026-12-14T12:51:26.162303+00:00",
-  "amz:B09WRRB1YR": "2026-12-14T12:51:26.162303+00:00",
-  "amz:B0DT4R8CKY": "2026-12-14T13:08:23.865372+00:00",
   "amz:B0DZ76ZRJ4": "2026-12-14T13:32:37.936902+00:00",
   "amz:B001C9XRVC": "2026-12-14T13:32:37.936902+00:00",
   "amz:B0DNSV7JS6": "2026-12-14T13:50:58.187977+00:00",
@@ -1029,7 +1019,8 @@
   "amz:B0GM1S9LV7": "2026-12-24T12:45:23.846345+00:00",
   "amz:B004XYLH5Q": "2026-12-24T12:45:23.846345+00:00",
   "amz:B0C636NRVL": "2026-12-24T12:45:23.846345+00:00",
-  "amz:B0FVXV1R7Q": "2026-12-24T12:45:23.846345+00:00"
+  "amz:B0FVXV1R7Q": "2026-12-24T12:45:23.846345+00:00",
+  "amz:B0H3BQHMN2": "2026-12-24T13:08:49.001346+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3821,7 +3812,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B07DP764GY": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -3839,7 +3830,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0FKGJYFC8": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -3857,7 +3848,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0FY366C5D": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
@@ -3875,7 +3866,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B00IXWOQA2": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
@@ -3893,7 +3884,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0FL7QLH89": {
    "posted": "2026-12-24T09:08:49.699935+00:00",
@@ -3911,7 +3902,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0F2GBL5Q1": {
    "posted": "2026-12-24T09:42:51.636684+00:00",
@@ -3929,7 +3920,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0HMHLTBWH": {
    "posted": "2026-12-24T10:12:32.347139+00:00",
@@ -3947,7 +3938,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0CL9625YG": {
    "posted": "2026-12-24T10:44:11.240980+00:00",
@@ -3965,7 +3956,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0H94XJ1YY": {
    "posted": "2026-12-24T11:10:32.835220+00:00",
@@ -3983,7 +3974,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B083FLKGH8": {
    "posted": "2026-12-24T11:10:32.835220+00:00",
@@ -4001,7 +3992,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0CL7D99ZL": {
    "posted": "2026-12-24T11:10:32.835220+00:00",
@@ -4019,7 +4010,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0H5C6YCN7": {
    "posted": "2026-12-24T11:10:32.835220+00:00",
@@ -4037,7 +4028,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0CQRRCRXY": {
    "posted": "2026-12-24T11:45:24.481278+00:00",
@@ -4055,7 +4046,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0DHZV2N19": {
    "posted": "2026-12-24T11:45:24.481278+00:00",
@@ -4073,7 +4064,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0H69NTNX6": {
    "posted": "2026-12-24T11:45:24.481278+00:00",
@@ -4091,7 +4082,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0FDFJ1RHM": {
    "posted": "2026-12-24T11:45:24.481278+00:00",
@@ -4109,7 +4100,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0HPN2LWPQ": {
    "posted": "2026-12-24T12:08:57.984554+00:00",
@@ -4127,7 +4118,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B00VGIPPXM": {
    "posted": "2026-12-24T12:08:57.984554+00:00",
@@ -4145,7 +4136,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0FTZ4S7MS": {
    "posted": "2026-12-24T12:08:57.984554+00:00",
@@ -4163,7 +4154,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T12:45:23.846345+00:00"
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0DQVFFXN2": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4180,7 +4171,8 @@
      "text": "Sconto pazzesco!\n💣 <b>Braun Serie 3 Rasoio Elettrico Barba Proskin</b>\n\n💶 Scende a <b>65,69 €</b> (era <s>129,99 €</s>)\n📉 <b>-49%</b> · risparmi 64,30 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DQVFFXN2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0CYTCF1NZ": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4197,7 +4189,8 @@
      "text": "Questo vola via\n👠 <b>adidas Donna VL Court Bold Shoes, Ftwr White/Core Black/Wonder Beige</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>42,25 €</b> <s>80,00 €</s>\n🔻 Sconto <b>47%</b> · 37,75 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CYTCF1NZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0GM1S9LV7": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4214,7 +4207,8 @@
      "text": "Prezzo da non perdere\n🎧 <b>Hisense 75E7DS Smart TV 75\" QLED Ultra HD 4K HDR Dolby Vision IQ</b>\n\n💶 Ora a <b>649,90 €</b>, prima <s>1.199,00 €</s>\n🔻 Sconto <b>46%</b> · 549,10 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GM1S9LV7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B004XYLH5Q": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4231,7 +4225,8 @@
      "text": "⚡ <b>Huggies Little Swimmers, 20 Pannolini Costumino</b>\n\n💸 <b>8,99 €</b> <s>16,59 €</s>\n📉 <b>-46%</b> · risparmi 7,60 €\n\n👉 <a href=\"https://www.amazon.it/dp/B004XYLH5Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0C636NRVL": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4248,7 +4243,8 @@
      "text": "🔥 <b>Bio Presto Power Caps Igiene &amp; Freschezza Detersivo Lavatrice 144</b>\n\n💰 Ora a <b>28,44 €</b>, prima <s>50,30 €</s>\n📉 <b>-43%</b> · risparmi 21,86 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0C636NRVL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-24T13:08:49.001346+00:00"
   },
   "amz:B0FVXV1R7Q": {
    "posted": "2026-12-24T12:45:23.846345+00:00",
@@ -4265,6 +4261,24 @@
      "text": "🧣 <b>Tommy Hilfiger Piumino da donna Lw Down Packable WW0WW51094 Puffer</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 85,85 €</b> invece di <s>199,90 €</s>\n🤑 <b>-57%</b>, risparmi 114,05 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FVXV1R7Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-piumini-invernali/\">I migliori piumini invernali da uomo e donna</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-24T13:08:49.001346+00:00"
+  },
+  "amz:B0H3BQHMN2": {
+   "posted": "2026-12-24T13:08:49.001346+00:00",
+   "origin": "api",
+   "asin": "B0H3BQHMN2",
+   "price": 29.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51EsPYNG4XL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 305,
+     "kind": "photo",
+     "text": "Questo merita\n🛁 <b>Cecotec Ventilatore da Tavolo 400 RetroDesk Beige Cool</b>\n\n💶 <b>29,90 €</b> <s>43,39 €</s>\n📉 Risparmi 13,49 € (<b>-31%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H3BQHMN2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4278,10 +4292,6 @@
  },
  "last_price_refresh": "2026-12-24T12:45:23.846345+00:00",
  "kw_recent": [
-  "vaschetta bagnetto",
-  "troncatrice",
-  "adidas stan smith",
-  "mesh wifi",
   "dispositivo antiabbandono",
   "rasoio elettrico",
   "friggitrice ad aria",
@@ -4317,7 +4327,11 @@
   "biberon anticolica",
   "smart tv 65 pollici",
   "compressore",
-  "pannolini pampers"
+  "pannolini pampers",
+  "seggiolone pappa",
+  "ventilatore a colonna",
+  "cambio pannolino portatile",
+  "lettino co-sleeping"
  ],
  "hub_kw_recent": [
   "set coltelli",
@@ -4420,11 +4434,11 @@
    "@TheOffersClub_Tech": 5,
    "@theoffersclub_hub": 5,
    "@theoffersclub_Utensili": 1,
-   "@theoffersclub_casa": 3,
+   "@theoffersclub_casa": 4,
    "@theoffersclub_bimbi": 1
   },
   "expired": 9,
-  "errors": 13,
+  "errors": 14,
   "sent": false
  }
 }
