@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0HMHLTBWH",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0HMHLTBWH",
+  "niche": "casa",
+  "title": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa | Rullo autopulente con acqua pulita, mappatura ToF, 85 mm, 800 ml, zone vietate, App, Alexa e Wi-Fi 2,4 GHz",
+  "url": "https://www.amazon.it/dp/B0HMHLTBWH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41-jryYwBPL._SL500_.jpg",
+  "price": 199.99,
+  "old_price": 499.99,
+  "discount": 60,
+  "note": "",
+  "brand": "Lefant",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0HMHLTBWH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "24/12",
+  "seen": "2026-12-24T10:12:32.347139+00:00"
+ },
+ {
   "key": "amz:B0F2GBL5Q1",
   "source": "amazon",
   "origin": "api",
@@ -1436,15 +1455,16 @@
   "title": "STANLEY Morsa da banco resistente 125mm MaxSteel, 1-83-067 | Si fissa direttamente al banco da lavoro, base girevole bloccabile, barra cromata resistente alla corrosione",
   "url": "https://www.amazon.it/dp/B0015Q7D80?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41wh79rji-L._SL500_.jpg",
-  "price": 88.89,
-  "old_price": 128.0,
-  "discount": 31,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "STANLEY",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0015Q7D80?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
-  "seen": "2026-12-23T09:44:04.174715+00:00"
+  "seen": "2026-12-23T09:44:04.174715+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B01BFCMB80",
@@ -8024,26 +8044,6 @@
   "preview_url": "https://www.amazon.it/dp/B0DV5RJ6ZV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "18/12",
   "seen": "2026-12-18T09:12:24.061966+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0GD75FQ94",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0GD75FQ94",
-  "niche": "casa",
-  "title": "LEHMANN Stiratore Verticale, 1600W, 25 g/min di Vapore, Serbatoio acqua rimovibile da 320ml, Riscaldamento Rapido, Stiro Verticale e Orizzontale, 2 Accessori, Compatto e Leggero, Nero/Rosa Oro",
-  "url": "https://www.amazon.it/dp/B0GD75FQ94?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/413mfqApAgL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "LEHMANN",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0GD75FQ94?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "18/12",
-  "seen": "2026-12-18T08:44:40.358796+00:00",
   "price_expired": true
  },
  {

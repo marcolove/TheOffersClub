@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B00IHMX1GS": "2026-12-14T09:55:27.807904+00:00",
-  "amz:B0HMQPWS9M": "2026-12-14T09:55:27.807904+00:00",
   "amz:B0DSCJ49Y9": "2026-12-14T10:34:12.505813+00:00",
   "amz:B000Y8ZGCA": "2026-12-14T10:34:12.505813+00:00",
   "amz:B0H5WBNPGJ": "2026-12-14T10:52:00.753405+00:00",
@@ -1069,7 +1067,8 @@
   "amz:B0FY366C5D": "2026-12-24T08:43:13.977420+00:00",
   "amz:B00IXWOQA2": "2026-12-24T08:43:13.977420+00:00",
   "amz:B0FL7QLH89": "2026-12-24T09:08:49.699935+00:00",
-  "amz:B0F2GBL5Q1": "2026-12-24T09:42:51.636684+00:00"
+  "amz:B0F2GBL5Q1": "2026-12-24T09:42:51.636684+00:00",
+  "amz:B0HMHLTBWH": "2026-12-24T10:12:32.347139+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4059,7 +4058,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T09:42:51.636684+00:00"
+   "checked": "2026-12-24T10:12:32.347139+00:00"
   },
   "amz:B07DP764GY": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -4077,7 +4076,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T09:42:51.636684+00:00"
+   "checked": "2026-12-24T10:12:32.347139+00:00"
   },
   "amz:B0FKGJYFC8": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -4095,7 +4094,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T09:42:51.636684+00:00"
+   "checked": "2026-12-24T10:12:32.347139+00:00"
   },
   "amz:B0FY366C5D": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
@@ -4113,7 +4112,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T09:42:51.636684+00:00"
+   "checked": "2026-12-24T10:12:32.347139+00:00"
   },
   "amz:B00IXWOQA2": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
@@ -4131,7 +4130,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T09:42:51.636684+00:00"
+   "checked": "2026-12-24T10:12:32.347139+00:00"
   },
   "amz:B0FL7QLH89": {
    "posted": "2026-12-24T09:08:49.699935+00:00",
@@ -4149,7 +4148,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T09:42:51.636684+00:00"
+   "checked": "2026-12-24T10:12:32.347139+00:00"
   },
   "amz:B0F2GBL5Q1": {
    "posted": "2026-12-24T09:42:51.636684+00:00",
@@ -4166,6 +4165,24 @@
      "text": "🧥 <b>adidas Uomo Kaptir Base Shoes, Core Black/Ftwr White/Core Black, 44 EU</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>26,19 €</b> anziché <s>65,00 €</s>\n📉 Risparmi 38,81 € (<b>-60%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F2GBL5Q1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-24T10:12:32.347139+00:00"
+  },
+  "amz:B0HMHLTBWH": {
+   "posted": "2026-12-24T10:12:32.347139+00:00",
+   "origin": "api",
+   "asin": "B0HMHLTBWH",
+   "price": 199.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41-jryYwBPL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 429,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n💣 <b>Lefant M210 Omni Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa</b>\n\n💸 <b>A 199,99 €</b> invece di <s>499,99 €</s>\n📉 Risparmi 300,00 € (<b>-60%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HMHLTBWH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4179,12 +4196,6 @@
  },
  "last_price_refresh": "2026-12-24T06:10:45.350190+00:00",
  "kw_recent": [
-  "matita sopracciglia",
-  "decespugliatore",
-  "caricatore usb c gan",
-  "mutandine pannolino",
-  "avvitatore a batteria",
-  "echo dot",
   "zaino the north face",
   "detersivo lavatrice",
   "robot cucina neonato",
@@ -4218,13 +4229,15 @@
   "la roche posay",
   "crema corpo",
   "fire tv stick",
-  "ps5"
+  "ps5",
+  "stampante multifunzione",
+  "detersivo piatti",
+  "proiettore",
+  "smacchiatore bucato",
+  "memoria ram ddr5",
+  "condizionatore portatile"
  ],
  "hub_kw_recent": [
-  "orologio michael kors",
-  "hard disk esterno",
-  "magnesio potassio",
-  "profumo uomo eau de toilette",
   "aspiratore kärcher",
   "router tp-link",
   "aspiratore nasale elettrico",
@@ -4260,43 +4273,47 @@
   "telecamera blink",
   "trapunta",
   "crema viso clinique",
-  "sneakers uomo"
+  "sneakers uomo",
+  "ring video doorbell",
+  "mascara",
+  "speaker bluetooth portatile",
+  "aspirapolvere dreame"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
    "hash": "68e8157f20d09d62a0d2a24e7930d05ef041a41a",
    "id": 10,
-   "at": "2026-12-23T09:44:04.174715+00:00"
+   "at": "2026-12-24T10:12:32.347139+00:00"
   },
   "@TheOffersClub_Tech": {
    "hash": "2b0dda19c058eaa38c25e5256135ae02e6c67eca",
    "id": 7,
-   "at": "2026-12-23T09:44:04.174715+00:00"
+   "at": "2026-12-24T10:12:32.347139+00:00"
   },
   "@theoffersclub_casa": {
    "hash": "556b683b33e08c6c02cae26fedcc64b90912a987",
    "id": 57,
-   "at": "2026-12-23T09:44:04.174715+00:00"
+   "at": "2026-12-24T10:12:32.347139+00:00"
   },
   "@theoffersclub_Utensili": {
    "hash": "920474891c7b60ef7965c9cb69085458b09fbed0",
    "id": 7,
-   "at": "2026-12-23T09:44:04.174715+00:00"
+   "at": "2026-12-24T10:12:32.347139+00:00"
   },
   "@theoffersclub_persona": {
    "hash": "9d78d08e22da93f883e85fed5bfe969c83ad3162",
    "id": 6,
-   "at": "2026-12-23T09:44:04.174715+00:00"
+   "at": "2026-12-24T10:12:32.347139+00:00"
   },
   "@theoffersclub_moda": {
    "hash": "083dc66f8c2f4e5f9be3a52e6e1cd66002c97497",
    "id": 5,
-   "at": "2026-12-23T09:44:04.174715+00:00"
+   "at": "2026-12-24T10:12:32.347139+00:00"
   },
   "@theoffersclub_bimbi": {
    "hash": "61f4592119fad88b659a2f21b6f012b926c3c6cc",
    "id": 6,
-   "at": "2026-12-23T09:44:04.174715+00:00"
+   "at": "2026-12-24T10:12:32.347139+00:00"
   }
  },
  "stats": {
@@ -4319,10 +4336,10 @@
    "@theoffersclub_persona": 3,
    "@theoffersclub_moda": 1,
    "@TheOffersClub_Tech": 2,
-   "@theoffersclub_hub": 1
+   "@theoffersclub_hub": 2
   },
   "expired": 7,
-  "errors": 5,
+  "errors": 8,
   "sent": false
  }
 }
