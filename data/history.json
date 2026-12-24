@@ -635,15 +635,16 @@
   "title": "Hisense Smart TV RGB MiniLED 180Hz 55\" 4K 55UR8S | Schermo Anti-Riflesso, Full Array Local Dimming, Dolby Atmos 2.1.2, IMAX, VIDAA OS, WiFi 6E, BT, Airplay2, Alexa, 2026 Model",
   "url": "https://www.amazon.it/dp/B0GX9JNFGJ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/51X7ck-AyPL._SL500_.jpg",
-  "price": 749.0,
-  "old_price": 1499.0,
-  "discount": 50,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Hisense",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0GX9JNFGJ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
-  "seen": "2026-12-23T18:12:30.677413+00:00"
+  "seen": "2026-12-23T18:12:30.677413+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B078KGZS3Y",
@@ -1263,15 +1264,16 @@
   "title": "Weleda Deodorante Spray Limone Senza Alluminio 24h Naturale 100ml | deodorante spray limone, weleda, deo senza alluminio, 24h protezione, oli essenziali naturali, profumo fresco agrumi",
   "url": "https://www.amazon.it/dp/B000T5O87M?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31-M6VUu4rL._SL500_.jpg",
-  "price": 9.0,
-  "old_price": 15.9,
-  "discount": 43,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "WELEDA",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B000T5O87M?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
-  "seen": "2026-12-23T11:10:15.877832+00:00"
+  "seen": "2026-12-23T11:10:15.877832+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0CYTF1G61",
