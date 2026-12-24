@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B00DOQF5D4": "2026-12-14T07:55:13.879771+00:00",
   "amz:B0FPXFDFV8": "2026-12-14T08:08:34.665141+00:00",
   "amz:B0CCZ1QNKG": "2026-12-14T08:08:34.665141+00:00",
   "amz:B0C2S2J7JP": "2026-12-14T08:22:49.074365+00:00",
@@ -1070,7 +1069,9 @@
   "amz:B000P3BOCK": "2026-12-23T20:44:41.894434+00:00",
   "amz:B07D734P9L": "2026-12-23T20:44:41.894434+00:00",
   "amz:B0FVXWBLSV": "2026-12-23T20:44:41.894434+00:00",
-  "amz:B079MH3V55": "2026-12-24T07:44:57.470728+00:00"
+  "amz:B079MH3V55": "2026-12-24T07:44:57.470728+00:00",
+  "amz:B07DP764GY": "2026-12-24T08:08:26.580053+00:00",
+  "amz:B0FKGJYFC8": "2026-12-24T08:08:26.580053+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4077,6 +4078,41 @@
      "text": "🚨 <b>Il deodorante Deo Pure offre protezione contro gli odori e la</b>\n\n💰 Scende a <b>15,23 €</b> (era <s>29,00 €</s>)\n📉 <b>-47%</b> · risparmi 13,77 €\n\n👉 <a href=\"https://www.amazon.it/dp/B079MH3V55?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-24T08:08:26.580053+00:00"
+  },
+  "amz:B07DP764GY": {
+   "posted": "2026-12-24T08:08:26.580053+00:00",
+   "origin": "api",
+   "asin": "B07DP764GY",
+   "price": 114.6,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31v3Bf6Ps4S._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 264,
+     "kind": "photo",
+     "text": "🧣 <b>Eastpak Tranverz M Valigia 78L Media Morbida con Ruote Bagaglio da</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>114,60 €</b>, prima <s>185,00 €</s>\n🤑 <b>-38%</b>, risparmi 70,40 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07DP764GY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FKGJYFC8": {
+   "posted": "2026-12-24T08:08:26.580053+00:00",
+   "origin": "api",
+   "asin": "B0FKGJYFC8",
+   "price": 19.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31D6F6Pup2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 272,
+     "kind": "photo",
+     "text": "Per chi lo cercava\n💆 <b>Dr. Althea 345 crema sollievo</b>\n\n💶 <b>19,30 €</b> anziché <s>27,60 €</s>\n🤑 <b>-30%</b>, risparmi 8,30 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FKGJYFC8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4090,13 +4126,6 @@
  },
  "last_price_refresh": "2026-12-24T06:10:45.350190+00:00",
  "kw_recent": [
-  "stiratore verticale",
-  "timberland scarponcini",
-  "kit sbiancamento denti",
-  "termometro infrarossi bambini",
-  "tablet",
-  "aspiratore solidi liquidi",
-  "cofanetto profumo",
   "spazzolino elettrico bambini",
   "makita trapano",
   "borsa fasciatoio zaino",
@@ -4129,7 +4158,14 @@
   "monopattino bambini",
   "pc desktop",
   "profumo uomo",
-  "deodorante uomo"
+  "deodorante uomo",
+  "valigia trolley",
+  "soffiatore foglie",
+  "proteine whey",
+  "valigetta attrezzi",
+  "styler multifunzione capelli",
+  "trapano avvitatore",
+  "retinolo"
  ],
  "hub_kw_recent": [
   "kindle",
@@ -4227,10 +4263,11 @@
  "report": {
   "day": "2026-12-24",
   "posts": {
-   "@theoffersclub_persona": 1
+   "@theoffersclub_persona": 2,
+   "@theoffersclub_moda": 1
   },
   "expired": 7,
-  "errors": 1,
+  "errors": 2,
   "sent": false
  }
 }
