@@ -1224,15 +1224,16 @@
   "title": "Pyrex Classic Casseruola tonda con coperchio a tegame in vetro borosilicato, 4.9 L",
   "url": "https://www.amazon.it/dp/B000KGEUZ0?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31KVTbrZqsL._SL500_.jpg",
-  "price": 19.95,
-  "old_price": 32.22,
-  "discount": 38,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "PYREX",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B000KGEUZ0?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
-  "seen": "2026-12-23T11:10:15.877832+00:00"
+  "seen": "2026-12-23T11:10:15.877832+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0H4PSL43R",
@@ -1472,15 +1473,16 @@
   "title": "Camcorder 5K 48MP Videocamera YouTube Vlogging, Visione Notturna Webcam, zoom digitale 16X, Schermo Tattile 3\" 270°, Camera Vlog con luce di riempimento, telecomando, Batteria per Principianti",
   "url": "https://www.amazon.it/dp/B0GSYM9HRX?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41k4gy8WfbL._SL500_.jpg",
-  "price": 81.44,
-  "old_price": 119.99,
-  "discount": 32,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "CAMWORLD",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0GSYM9HRX?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "22/12",
-  "seen": "2026-12-22T20:45:39.526618+00:00"
+  "seen": "2026-12-22T20:45:39.526618+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0GFGC9RFM",
@@ -1531,15 +1533,16 @@
   "title": "WORX WG584E.9 Soffiatore a batteria 40V, senza batteria e caricabatterie | Velocità dell’aria 145 km/h, portata 12 m³/min, motore brushless, tecnologia Turbine, leggero e compatto",
   "url": "https://www.amazon.it/dp/B07TC2Y6FT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31MPvKvo-cS._SL500_.jpg",
-  "price": 114.95,
-  "old_price": 204.35,
-  "discount": 44,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "WORX",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B07TC2Y6FT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "22/12",
-  "seen": "2026-12-22T20:45:39.526618+00:00"
+  "seen": "2026-12-22T20:45:39.526618+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0H2Q6G2MK",
