@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B0DSCJ49Y9": "2026-12-14T10:34:12.505813+00:00",
-  "amz:B000Y8ZGCA": "2026-12-14T10:34:12.505813+00:00",
   "amz:B0H5WBNPGJ": "2026-12-14T10:52:00.753405+00:00",
   "amz:B08BJBZHF5": "2026-12-14T11:08:43.749149+00:00",
   "amz:B0FFBR4WLR": "2026-12-14T11:08:43.749149+00:00",
@@ -1068,7 +1066,8 @@
   "amz:B00IXWOQA2": "2026-12-24T08:43:13.977420+00:00",
   "amz:B0FL7QLH89": "2026-12-24T09:08:49.699935+00:00",
   "amz:B0F2GBL5Q1": "2026-12-24T09:42:51.636684+00:00",
-  "amz:B0HMHLTBWH": "2026-12-24T10:12:32.347139+00:00"
+  "amz:B0HMHLTBWH": "2026-12-24T10:12:32.347139+00:00",
+  "amz:B0CL9625YG": "2026-12-24T10:44:11.240980+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4058,7 +4057,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:12:32.347139+00:00"
+   "checked": "2026-12-24T10:44:11.240980+00:00"
   },
   "amz:B07DP764GY": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -4076,7 +4075,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:12:32.347139+00:00"
+   "checked": "2026-12-24T10:44:11.240980+00:00"
   },
   "amz:B0FKGJYFC8": {
    "posted": "2026-12-24T08:08:26.580053+00:00",
@@ -4094,7 +4093,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:12:32.347139+00:00"
+   "checked": "2026-12-24T10:44:11.240980+00:00"
   },
   "amz:B0FY366C5D": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
@@ -4112,7 +4111,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:12:32.347139+00:00"
+   "checked": "2026-12-24T10:44:11.240980+00:00"
   },
   "amz:B00IXWOQA2": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
@@ -4130,7 +4129,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:12:32.347139+00:00"
+   "checked": "2026-12-24T10:44:11.240980+00:00"
   },
   "amz:B0FL7QLH89": {
    "posted": "2026-12-24T09:08:49.699935+00:00",
@@ -4148,7 +4147,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:12:32.347139+00:00"
+   "checked": "2026-12-24T10:44:11.240980+00:00"
   },
   "amz:B0F2GBL5Q1": {
    "posted": "2026-12-24T09:42:51.636684+00:00",
@@ -4166,7 +4165,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-24T10:12:32.347139+00:00"
+   "checked": "2026-12-24T10:44:11.240980+00:00"
   },
   "amz:B0HMHLTBWH": {
    "posted": "2026-12-24T10:12:32.347139+00:00",
@@ -4181,6 +4180,24 @@
      "id": 429,
      "kind": "photo",
      "text": "Sconto pazzesco!\n💣 <b>Lefant M210 Omni Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa</b>\n\n💸 <b>A 199,99 €</b> invece di <s>499,99 €</s>\n📉 Risparmi 300,00 € (<b>-60%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HMHLTBWH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-24T10:44:11.240980+00:00"
+  },
+  "amz:B0CL9625YG": {
+   "posted": "2026-12-24T10:44:11.240980+00:00",
+   "origin": "api",
+   "asin": "B0CL9625YG",
+   "price": 23.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31ubBuqZppL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 430,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n📱 <b>2027 Cuffie Bluetooth 5.4, Cuffie in Ear 60 Ore di Riproduzione</b>\n\n💶 Ora a <b>23,99 €</b>, prima <s>89,99 €</s>\n🔻 Sconto <b>73%</b> · 66,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CL9625YG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-auricolari-wireless-sotto-100-euro/\">I migliori auricolari true wireless sotto i 100 euro</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -4238,9 +4255,6 @@
   "condizionatore portatile"
  ],
  "hub_kw_recent": [
-  "aspiratore kärcher",
-  "router tp-link",
-  "aspiratore nasale elettrico",
   "capsule caffè",
   "ralph lauren polo",
   "tastiera logitech",
@@ -4277,7 +4291,10 @@
   "ring video doorbell",
   "mascara",
   "speaker bluetooth portatile",
-  "aspirapolvere dreame"
+  "aspirapolvere dreame",
+  "milwaukee avvitatore",
+  "stufa elettrica",
+  "cuffie wireless"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4336,10 +4353,10 @@
    "@theoffersclub_persona": 3,
    "@theoffersclub_moda": 1,
    "@TheOffersClub_Tech": 2,
-   "@theoffersclub_hub": 2
+   "@theoffersclub_hub": 3
   },
   "expired": 7,
-  "errors": 8,
+  "errors": 9,
   "sent": false
  }
 }
