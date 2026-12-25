@@ -1364,15 +1364,16 @@
   "title": "2027 Cuffie Bluetooth 5.4, Cuffie in Ear 60 Ore di Riproduzione, Bianco | Auricolari Bluetooth con 4 ENC Cancellazione Rumore Mic, Cuffie Senza Filo HiFi Stereo IP7 Impermeabili per iOS/Android",
   "url": "https://www.amazon.it/dp/B0CL9625YG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31ubBuqZppL._SL500_.jpg",
-  "price": 23.99,
-  "old_price": 89.99,
-  "discount": 73,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "zakotu",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CL9625YG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
-  "seen": "2026-12-24T10:44:11.240980+00:00"
+  "seen": "2026-12-24T10:44:11.240980+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HMHLTBWH",
@@ -1383,15 +1384,16 @@
   "title": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa | Rullo autopulente con acqua pulita, mappatura ToF, 85 mm, 800 ml, zone vietate, App, Alexa e Wi-Fi 2,4 GHz",
   "url": "https://www.amazon.it/dp/B0HMHLTBWH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41-jryYwBPL._SL500_.jpg",
-  "price": 199.99,
-  "old_price": 499.99,
-  "discount": 60,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Lefant",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0HMHLTBWH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
-  "seen": "2026-12-24T10:12:32.347139+00:00"
+  "seen": "2026-12-24T10:12:32.347139+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0F2GBL5Q1",
