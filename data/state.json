@@ -1,17 +1,5 @@
 {
  "posted": {
-  "amz:B0HR4MMW14": "2026-12-15T10:55:01.280786+00:00",
-  "amz:B0BLVLLFFL": "2026-12-15T11:11:46.672111+00:00",
-  "amz:B0H1CF7JF5": "2026-12-15T11:11:46.672111+00:00",
-  "amz:B0CPQ78KR6": "2026-12-15T11:11:46.672111+00:00",
-  "amz:B0FHWMY32G": "2026-12-15T11:11:46.672111+00:00",
-  "amz:B01DOYUJJ0": "2026-12-15T11:11:46.672111+00:00",
-  "amz:B0H7J1CMNB": "2026-12-15T11:11:46.672111+00:00",
-  "amz:B0DJPRGTXT": "2026-12-15T11:11:46.672111+00:00",
-  "amz:B0D9QT7MPK": "2026-12-15T11:11:46.672111+00:00",
-  "amz:B0H99D4R2X": "2026-12-15T11:11:46.672111+00:00",
-  "amz:B0FDGRKW4S": "2026-12-15T11:11:46.672111+00:00",
-  "amz:B099QBJYB9": "2026-12-15T11:11:46.672111+00:00",
   "amz:B0C9V2L14N": "2026-12-15T11:35:46.512118+00:00",
   "amz:B0H4THSBLX": "2026-12-15T11:35:46.512118+00:00",
   "amz:B0HHM5S68H": "2026-12-15T11:35:46.512118+00:00",
@@ -961,100 +949,14 @@
   "amz:B01LN1R8CM": "2026-12-25T08:10:43.892170+00:00",
   "amz:B0DFNT93NY": "2026-12-25T08:42:16.330606+00:00",
   "amz:B0FDGVKGPW": "2026-12-25T08:42:16.330606+00:00",
-  "amz:B09J8T6TTH": "2026-12-25T08:42:16.330606+00:00"
+  "amz:B09J8T6TTH": "2026-12-25T08:42:16.330606+00:00",
+  "amz:B0HSBSJ2M4": "2026-12-25T11:11:47.682799+00:00",
+  "amz:B0D5HQHTZX": "2026-12-25T11:11:47.682799+00:00",
+  "amz:B07W7KSC8N": "2026-12-25T11:11:47.682799+00:00",
+  "amz:B0FDL4N5WF": "2026-12-25T11:11:47.682799+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DY7LQDV4": {
-   "posted": "2026-12-22T11:10:06.511559+00:00",
-   "origin": "api",
-   "asin": "B0DY7LQDV4",
-   "price": 92.56,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41LXXWD1iOL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 214,
-     "kind": "photo",
-     "text": "Scelto per voi\n🖥️ <b>Inwa Cassa Bluetooth da Esterno</b>\n\n💸 <b>A 92,56 €</b> invece di <s>139,53 €</s>\n📉 <b>-34%</b> · risparmi 46,97 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DY7LQDV4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
-  },
-  "amz:B0CRSQXXDQ": {
-   "posted": "2026-12-22T11:10:06.511559+00:00",
-   "origin": "api",
-   "asin": "B0CRSQXXDQ",
-   "price": 45.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/214QVxNG8DL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 238,
-     "kind": "photo",
-     "text": "👟 <b>BIRKENSTOCK Ciabatte da donna, Tostato, 44 EU</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>45,90 €</b>, prima <s>69,90 €</s>\n🤑 <b>-34%</b>, risparmi 24,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CRSQXXDQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 22/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
-  },
-  "amz:0872884171": {
-   "posted": "2026-12-22T11:10:06.511559+00:00",
-   "origin": "api",
-   "asin": "0872884171",
-   "price": 38.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51FkLuDRAOL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 172,
-     "kind": "photo",
-     "text": "🩺 <b>JD SRS 4050 4250 4450 4650+</b>\n\n💸 <b>A 38,00 €</b> invece di <s>56,50 €</s>\n📉 <b>-33%</b> · risparmi 18,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/0872884171?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
-  },
-  "amz:B0HBBX96QP": {
-   "posted": "2026-12-22T11:10:06.511559+00:00",
-   "origin": "api",
-   "asin": "B0HBBX96QP",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51C4M4TRnLL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 244,
-     "kind": "photo",
-     "text": "Questo merita\n🌿 <b>600ML Set Shampoo e Balsamo per Capelli Rosmarino &amp; Olio di Batana</b>\n\n🏷️ <b>19,99 €</b> anziché <s>29,99 €</s>\n🤑 <b>-33%</b>, risparmi 10,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HBBX96QP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
-  },
-  "amz:B0H2MGDQNR": {
-   "posted": "2026-12-22T11:10:06.511559+00:00",
-   "origin": "api",
-   "asin": "B0H2MGDQNR",
-   "price": 209.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51f5IuA6s4L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 111,
-     "kind": "photo",
-     "text": "🔩 <b>4 in 1 Saldatrice a Filo Continuo No Gas e con Gas 200A</b>\n\n💸 Ora a <b>209,99 €</b>, prima <s>299,99 €</s>\n🔻 Sconto <b>30%</b> · 90,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H2MGDQNR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
-  },
   "amz:B07ZQND9W5": {
    "posted": "2026-12-22T11:41:37.792139+00:00",
    "origin": "api",
@@ -4185,7 +4087,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T10:45:40.162575+00:00"
+   "checked": "2026-12-25T11:11:47.682799+00:00"
   },
   "amz:B01LN1R8CM": {
    "posted": "2026-12-25T08:10:43.892170+00:00",
@@ -4203,7 +4105,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T10:45:40.162575+00:00"
+   "checked": "2026-12-25T11:11:47.682799+00:00"
   },
   "amz:B0DFNT93NY": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -4221,7 +4123,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T10:45:40.162575+00:00"
+   "checked": "2026-12-25T11:11:47.682799+00:00"
   },
   "amz:B0FDGVKGPW": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -4239,7 +4141,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T10:45:40.162575+00:00"
+   "checked": "2026-12-25T11:11:47.682799+00:00"
   },
   "amz:B09J8T6TTH": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -4257,7 +4159,75 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T10:45:40.162575+00:00"
+   "checked": "2026-12-25T11:11:47.682799+00:00"
+  },
+  "amz:B0HSBSJ2M4": {
+   "posted": "2026-12-25T11:11:47.682799+00:00",
+   "origin": "api",
+   "asin": "B0HSBSJ2M4",
+   "price": 149.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Y2r-d657L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 314,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🍽️ <b>VONKO Robot Aspirapolvere Lavapavimenti con Stazione, 15000Pa</b>\n\n💰 <b>149,99 €</b> anziché <s>299,99 €</s>\n📉 <b>-50%</b> · risparmi 150,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HSBSJ2M4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D5HQHTZX": {
+   "posted": "2026-12-25T11:11:47.682799+00:00",
+   "origin": "api",
+   "asin": "B0D5HQHTZX",
+   "price": 64.36,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/311IpD4MbTL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 279,
+     "kind": "photo",
+     "text": "Questo vola via\n💣 <b>Levi's Pantaloni da Donna 501 Originali Lightweight Cropped</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>64,36 €</b> (era <s>120,00 €</s>)\n🔻 Sconto <b>46%</b> · 55,64 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D5HQHTZX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07W7KSC8N": {
+   "posted": "2026-12-25T11:11:47.682799+00:00",
+   "origin": "api",
+   "asin": "B07W7KSC8N",
+   "price": 44.4,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31kJJk6RAaL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 250,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔥 <b>Logitech Brio 300 Webcam Full HD con Otturatore Privacy</b>\n\n💸 Ora a <b>44,40 €</b>, prima <s>69,99 €</s>\n📉 <b>-37%</b> · risparmi 25,59 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07W7KSC8N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDL4N5WF": {
+   "posted": "2026-12-25T11:11:47.682799+00:00",
+   "origin": "api",
+   "asin": "B0FDL4N5WF",
+   "price": 47.63,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/4148Dvr0QGL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 444,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔥 <b>Tommy Hilfiger Bomber Uomo Marca Mw0Mw39199, BLU, XL</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>47,63 €</b>, prima <s>229,90 €</s>\n📉 <b>-79%</b> · risparmi 182,27 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FDL4N5WF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 25/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4270,19 +4240,6 @@
  },
  "last_price_refresh": "2026-12-25T06:09:32.625233+00:00",
  "kw_recent": [
-  "bollitore elettrico",
-  "makita trapano",
-  "giochi da tavolo",
-  "bosch professional avvitatore",
-  "docking station usb c",
-  "borsa fasciatoio zaino",
-  "compressore auto",
-  "set lenzuola",
-  "maglione donna",
-  "pistola massaggiante",
-  "specchietto auto neonato",
-  "einhell power x-change kit",
-  "piastra capelli",
   "riduttore wc",
   "milwaukee avvitatore",
   "bilancia pesapersone smart",
@@ -4309,11 +4266,22 @@
   "vasino",
   "livella laser",
   "tassellatore",
-  "metabo avvitatore"
+  "metabo avvitatore",
+  "borraccia termica",
+  "levi's 501",
+  "culla neonato",
+  "webcam",
+  "pistola termica",
+  "davines",
+  "lavapavimenti",
+  "seggiolino auto isofix",
+  "trapano avvitatore",
+  "proteine whey",
+  "scaldabiberon",
+  "set chiavi a bussola",
+  "misuratore di pressione"
  ],
  "hub_kw_recent": [
-  "scarpe trekking",
-  "intimo termico",
   "valigia bagaglio a mano",
   "radiatore a olio",
   "docking station usb c",
@@ -4351,7 +4319,9 @@
   "carta igienica",
   "vileda",
   "ring video doorbell",
-  "nastro americano"
+  "nastro americano",
+  "purificatore d'aria",
+  "cappotto uomo"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4407,13 +4377,14 @@
  "report": {
   "day": "2026-12-25",
   "posts": {
-   "@theoffersclub_hub": 2,
+   "@theoffersclub_hub": 3,
    "@theoffersclub_persona": 1,
-   "@TheOffersClub_Tech": 1,
-   "@theoffersclub_moda": 1
+   "@TheOffersClub_Tech": 2,
+   "@theoffersclub_moda": 2,
+   "@theoffersclub_casa": 1
   },
   "expired": 12,
-  "errors": 3,
+  "errors": 4,
   "sent": false
  }
 }
