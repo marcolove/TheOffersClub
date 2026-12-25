@@ -1,9 +1,5 @@
 {
  "posted": {
-  "amz:B0FJ9XG43W": "2026-12-15T07:11:04.763812+00:00",
-  "amz:B01KLXFBFE": "2026-12-15T07:11:04.763812+00:00",
-  "amz:B0DDC7FJZC": "2026-12-15T07:11:04.763812+00:00",
-  "amz:B0BTHVZVD5": "2026-12-15T07:33:59.419684+00:00",
   "amz:B0C3CHLNBY": "2026-12-15T07:51:50.239890+00:00",
   "amz:B0GGB8CRW3": "2026-12-15T08:05:42.525577+00:00",
   "amz:B082YPH37Z": "2026-12-15T08:05:42.525577+00:00",
@@ -973,7 +969,8 @@
   "amz:B0HSR5SXMT": "2026-12-24T20:42:47.573848+00:00",
   "amz:B0BM4BBFHJ": "2026-12-24T20:42:47.573848+00:00",
   "amz:B0CGVB3JVQ": "2026-12-24T20:42:47.573848+00:00",
-  "amz:B0HJQFXPVD": "2026-12-24T20:42:47.573848+00:00"
+  "amz:B0HJQFXPVD": "2026-12-24T20:42:47.573848+00:00",
+  "amz:B0F4RBKRXM": "2026-12-25T07:41:01.660904+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4324,6 +4321,23 @@
     }
    ],
    "checked": "2026-12-25T06:09:32.625233+00:00"
+  },
+  "amz:B0F4RBKRXM": {
+   "posted": "2026-12-25T07:41:01.660904+00:00",
+   "origin": "api",
+   "asin": "B0F4RBKRXM",
+   "price": 35.96,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31HnF8VYAWL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 442,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n⌚ <b>Calvin Klein Donna Sneakers con Suola Alta Lace Up in Pelle</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>35,96 €</b> anziché <s>129,90 €</s>\n🔻 Sconto <b>72%</b> · 93,94 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F4RBKRXM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4336,9 +4350,6 @@
  },
  "last_price_refresh": "2026-12-25T06:09:32.625233+00:00",
  "kw_recent": [
-  "geox uomo",
-  "pistola per verniciare",
-  "capsule caffè",
   "profumo uomo",
   "termometro infrarossi bambini",
   "compressore",
@@ -4375,11 +4386,12 @@
   "aspiratore nasale elettrico",
   "avviatore emergenza auto",
   "lego duplo",
-  "baby monitor"
+  "baby monitor",
+  "cancelletto sicurezza",
+  "pannolini pampers",
+  "bavaglini silicone"
  ],
  "hub_kw_recent": [
-  "massaggiatore cervicale",
-  "soundbar con subwoofer",
   "borsone da viaggio",
   "maglione donna",
   "scopa elettrica",
@@ -4417,7 +4429,9 @@
   "auricolari noise cancelling",
   "pulitore vapore",
   "tommy hilfiger polo",
-  "smart tv 4k"
+  "smart tv 4k",
+  "kit trucco",
+  "sneakers donna"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4472,9 +4486,11 @@
  "admin": {},
  "report": {
   "day": "2026-12-25",
-  "posts": {},
+  "posts": {
+   "@theoffersclub_hub": 1
+  },
   "expired": 11,
-  "errors": 0,
+  "errors": 1,
   "sent": false
  }
 }
