@@ -122,15 +122,16 @@
   "title": "Tognana Iridea, Bilancia da Cucina con display LDC e tasti touch screen, verde salvia",
   "url": "https://www.amazon.it/dp/B0CGVB3JVQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/218idfvs8sL._SL500_.jpg",
-  "price": 16.45,
-  "old_price": 25.4,
-  "discount": 35,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Tognana",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CGVB3JVQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
-  "seen": "2026-12-24T20:42:47.573848+00:00"
+  "seen": "2026-12-24T20:42:47.573848+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0BM4BBFHJ",
@@ -1421,15 +1422,16 @@
   "title": "Logitech G G321 LIGHTSPEED, cuffia microfono gaming wireless - Bianco | Comfort e vestibilità dinamici, su braccio a 16 khz, PC, PS4, PS5, Nintendo Switch, Bluetooth, mobile",
   "url": "https://www.amazon.it/dp/B0FL7QLH89?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31UaahLVeiL._SL500_.jpg",
-  "price": 39.99,
-  "old_price": 69.99,
-  "discount": 43,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Logitech G",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0FL7QLH89?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
-  "seen": "2026-12-24T09:08:49.699935+00:00"
+  "seen": "2026-12-24T09:08:49.699935+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B00IXWOQA2",
