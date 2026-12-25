@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0CN6Z9PDF": "2026-12-15T14:31:54.826477+00:00",
   "amz:B0HR56FV79": "2026-12-15T14:52:29.084600+00:00",
   "amz:B09RP4ZR72": "2026-12-15T14:52:29.084600+00:00",
   "amz:B084N4PS9L": "2026-12-15T14:52:29.084600+00:00",
@@ -3875,7 +3874,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0D5HQHTZX": {
    "posted": "2026-12-25T11:11:47.682799+00:00",
@@ -3893,7 +3892,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0FDL4N5WF": {
    "posted": "2026-12-25T11:11:47.682799+00:00",
@@ -3911,7 +3910,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0FJY1CCQW": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -3929,7 +3928,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B01ET4MXR0": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -3947,7 +3946,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0DS29X62J": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -3965,7 +3964,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B08PDQZWCM": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -3983,7 +3982,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0D986FS57": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4001,7 +4000,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0FSYH9Z48": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4019,7 +4018,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B01LXFG7ZF": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4037,7 +4036,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0H6BCX3JN": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4055,7 +4054,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B09Q5V9G5P": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4073,7 +4072,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0DLQY8CY9": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4091,7 +4090,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0C28WFJ8T": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4109,25 +4108,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
-  },
-  "amz:B0BXW7FTNK": {
-   "posted": "2026-12-25T12:42:00.259895+00:00",
-   "origin": "api",
-   "asin": "B0BXW7FTNK",
-   "price": 49.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51SntoH6rlL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 317,
-     "kind": "photo",
-     "text": "🔥 <b>Govee Luci LED da Gioco RGBIC 3m</b>\n\n💰 <b>A 49,99 €</b> invece di <s>84,99 €</s>\n📉 Risparmi 35,00 € (<b>-41%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BXW7FTNK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0DNFFSFG9": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4145,7 +4126,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B006A2Q81M": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4163,7 +4144,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0G58X33BT": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4181,7 +4162,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B07HWY86MY": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4199,7 +4180,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0DJRM5J6B": {
    "posted": "2026-12-25T13:45:29.718003+00:00",
@@ -4217,7 +4198,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B076DSWJPY": {
    "posted": "2026-12-25T13:46:01.910890+00:00",
@@ -4235,7 +4216,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B07W6JNYXV": {
    "posted": "2026-12-25T13:46:01.910890+00:00",
@@ -4253,7 +4234,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B00LBBS022": {
    "posted": "2026-12-25T13:46:01.910890+00:00",
@@ -4271,7 +4252,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0HDCH3YCR": {
    "posted": "2026-12-25T13:46:01.910890+00:00",
@@ -4289,7 +4270,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T14:10:01.880101+00:00"
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0DMW8ZYDY": {
    "posted": "2026-12-25T14:10:01.880101+00:00",
@@ -4306,7 +4287,8 @@
      "text": "👖 <b>Niorasen Calze Uomo Donna in Lana Merino, Calzini Termici Invernali</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>19,99 €</b> <s>29,99 €</s>\n📉 Risparmi 10,00 € (<b>-33%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0DMW8ZYDY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   },
   "amz:B0F7M271NQ": {
    "posted": "2026-12-25T14:10:01.880101+00:00",
@@ -4323,7 +4305,8 @@
      "text": "Sconto pazzesco!\n🧼 <b>Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 150 Caps</b>\n\n💰 <b>A 28,99 €</b> invece di <s>62,40 €</s>\n📉 <b>-54%</b> · risparmi 33,41 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F7M271NQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-25T14:45:49.838866+00:00"
   }
  },
  "pins": {
@@ -4336,9 +4319,6 @@
  },
  "last_price_refresh": "2026-12-25T12:11:00.449730+00:00",
  "kw_recent": [
-  "passeggino leggero",
-  "multiutensile oscillante",
-  "controller wireless",
   "profumo donna",
   "maglione donna",
   "libri tattili neonato",
@@ -4375,12 +4355,12 @@
   "multimetro digitale",
   "calzini sportivi",
   "saldatore a stagno",
-  "trapano avvitatore"
+  "trapano avvitatore",
+  "caricatore usb c gan",
+  "console",
+  "ripetitore wifi"
  ],
  "hub_kw_recent": [
-  "lenor",
-  "gioco nintendo switch",
-  "crocs",
   "lampada da tavolo",
   "ferro con caldaia",
   "pentola a pressione",
@@ -4417,7 +4397,10 @@
   "orologio citizen",
   "borraccia termica",
   "deumidificatore de'longhi",
-  "capsule lavastoviglie"
+  "capsule lavastoviglie",
+  "ugg stivali",
+  "cofanetto regalo uomo",
+  "controller ps5"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4481,7 +4464,7 @@
    "@theoffersclub_Utensili": 2,
    "@theoffersclub_bimbi": 1
   },
-  "expired": 13,
+  "expired": 14,
   "errors": 10,
   "sent": false
  }

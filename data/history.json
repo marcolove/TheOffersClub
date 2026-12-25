@@ -217,15 +217,16 @@
   "title": "Govee Luci LED da Gioco RGBIC 3m, Corda Neon Morbida per Scrivania Gaming | Strisce LED Sincro, Tagliabile, Sincronizzazione Razer Chroma, Controllo App, 11 Modalità Musicali, oltre 64 Modalità Scena",
   "url": "https://www.amazon.it/dp/B0BXW7FTNK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/51SntoH6rlL._SL500_.jpg",
-  "price": 49.99,
-  "old_price": 84.99,
-  "discount": 41,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Govee",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0BXW7FTNK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "25/12",
-  "seen": "2026-12-25T12:42:00.259895+00:00"
+  "seen": "2026-12-25T12:42:00.259895+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0C28WFJ8T",
@@ -1458,15 +1459,16 @@
   "title": "L'Oréal Paris - Duo Mascara Volume Millions de Cils Panorama Chromatic & Crayon Khôl Haute Couleur - Sguardo Panoramico & Ciglia Moltiplicate - Colore Intenso - Tonalità: Blu Suede",
   "url": "https://www.amazon.it/dp/B0FXMRTQJR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31Pebi3FzvL._SL500_.jpg",
-  "price": 13.5,
-  "old_price": 24.28,
-  "discount": 44,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "L'Oreal Paris",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0FXMRTQJR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
-  "seen": "2026-12-24T14:43:45.914035+00:00"
+  "seen": "2026-12-24T14:43:45.914035+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DZ136X3N",
@@ -1477,15 +1479,16 @@
   "title": "Cuffie Bluetooth 5.4, Auricolari Bluetooth Wireless con 48 EQ via App, 60 Ore Stereo HiFi Immersivo, Cuffiette In Ear con ENC Cancellazione Rumore Mic, IP7 Impermeabili Touch Control Cuffie Senza Fil",
   "url": "https://www.amazon.it/dp/B0DZ136X3N?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/418ds6p1s2L._SL500_.jpg",
-  "price": 23.99,
-  "old_price": 89.99,
-  "discount": 73,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Donerton",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DZ136X3N?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
-  "seen": "2026-12-24T14:43:45.914035+00:00"
+  "seen": "2026-12-24T14:43:45.914035+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HV3ZNBLT",
