@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B0HTJJ9LWD": "2026-12-15T08:34:27.425613+00:00",
-  "amz:B07FXQ5NZ7": "2026-12-15T08:34:27.425613+00:00",
   "amz:B0GSZZG7GS": "2026-12-15T09:08:25.117793+00:00",
   "amz:B08L8CYJFT": "2026-12-15T09:32:06.520183+00:00",
   "amz:B0FF4W4C56": "2026-12-15T09:32:06.520183+00:00",
@@ -967,28 +965,13 @@
   "amz:B0CGVB3JVQ": "2026-12-24T20:42:47.573848+00:00",
   "amz:B0HJQFXPVD": "2026-12-24T20:42:47.573848+00:00",
   "amz:B0F4RBKRXM": "2026-12-25T07:41:01.660904+00:00",
-  "amz:B01LN1R8CM": "2026-12-25T08:10:43.892170+00:00"
+  "amz:B01LN1R8CM": "2026-12-25T08:10:43.892170+00:00",
+  "amz:B0DFNT93NY": "2026-12-25T08:42:16.330606+00:00",
+  "amz:B0FDGVKGPW": "2026-12-25T08:42:16.330606+00:00",
+  "amz:B09J8T6TTH": "2026-12-25T08:42:16.330606+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0H8P38V5Z": {
-   "posted": "2026-12-22T08:42:06.151554+00:00",
-   "origin": "api",
-   "asin": "B0H8P38V5Z",
-   "price": 119.69,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31Tw790NHuL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 280,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n💣 <b>KNKA APH2500P PetAir Purificatore d'Aria per Peli di Animali</b>\n\n💰 <b>A 119,69 €</b> invece di <s>189,99 €</s>\n🔻 Sconto <b>37%</b> · 70,30 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0H8P38V5Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 22/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T06:09:32.625233+00:00"
-  },
   "amz:B0FNM1BXMH": {
    "posted": "2026-12-22T09:09:44.605584+00:00",
    "origin": "api",
@@ -4317,7 +4300,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T08:10:43.892170+00:00"
+   "checked": "2026-12-25T08:42:16.330606+00:00"
   },
   "amz:B01LN1R8CM": {
    "posted": "2026-12-25T08:10:43.892170+00:00",
@@ -4334,6 +4317,58 @@
      "text": "Ribasso forte!\n💆 <b>Aveeno Daily Moisturising Spray Corpo Dopo-Doccia, Idratazione 48h</b>\n\n🏷️ Scende a <b>8,00 €</b> (era <s>12,50 €</s>)\n📉 Risparmi 4,50 € (<b>-36%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B01LN1R8CM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 25/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-25T08:42:16.330606+00:00"
+  },
+  "amz:B0DFNT93NY": {
+   "posted": "2026-12-25T08:42:16.330606+00:00",
+   "origin": "api",
+   "asin": "B0DFNT93NY",
+   "price": 249.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31ZtAP+BXFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 249,
+     "kind": "photo",
+     "text": "🔥 <b>Amazon Ember serie 4 da 43\" con Fire TV (ultimo modello)</b>\n\n🏷️ <b>249,99 €</b> anziché <s>499,99 €</s>\n📉 Risparmi 250,00 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DFNT93NY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDGVKGPW": {
+   "posted": "2026-12-25T08:42:16.330606+00:00",
+   "origin": "api",
+   "asin": "B0FDGVKGPW",
+   "price": 96.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41JDNCF0VnL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 278,
+     "kind": "photo",
+     "text": "👕 <b>Tommy Hilfiger Donna Borsa a Tracolla Daily Mono con Tracolla</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>96,99 €</b> anziché <s>159,90 €</s>\n🤑 <b>-39%</b>, risparmi 62,91 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FDGVKGPW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B09J8T6TTH": {
+   "posted": "2026-12-25T08:42:16.330606+00:00",
+   "origin": "api",
+   "asin": "B09J8T6TTH",
+   "price": 28.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41yXVQic9UL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 443,
+     "kind": "photo",
+     "text": "Questo vola via\n🔌 <b>GRV Smartwatch Donna Chiamate e Risposta Orologio Fitness per Android</b>\n\n💸 <b>A 28,49 €</b> invece di <s>99,99 €</s>\n🤑 <b>-72%</b>, risparmi 71,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B09J8T6TTH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4347,9 +4382,6 @@
  },
  "last_price_refresh": "2026-12-25T06:09:32.625233+00:00",
  "kw_recent": [
-  "termometro infrarossi bambini",
-  "compressore",
-  "padella antiaderente",
   "tiralatte elettrico",
   "presa smart",
   "materasso lettino",
@@ -4386,10 +4418,12 @@
   "cancelletto sicurezza",
   "pannolini pampers",
   "bavaglini silicone",
-  "crema corpo"
+  "crema corpo",
+  "tastiera wireless",
+  "borsa a tracolla donna",
+  "fire tv stick"
  ],
  "hub_kw_recent": [
-  "borsone da viaggio",
   "maglione donna",
   "scopa elettrica",
   "aspirapolvere senza fili",
@@ -4428,7 +4462,8 @@
   "tommy hilfiger polo",
   "smart tv 4k",
   "kit trucco",
-  "sneakers donna"
+  "sneakers donna",
+  "apple watch"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4484,11 +4519,13 @@
  "report": {
   "day": "2026-12-25",
   "posts": {
-   "@theoffersclub_hub": 1,
-   "@theoffersclub_persona": 1
+   "@theoffersclub_hub": 2,
+   "@theoffersclub_persona": 1,
+   "@TheOffersClub_Tech": 1,
+   "@theoffersclub_moda": 1
   },
   "expired": 11,
-  "errors": 2,
+  "errors": 3,
   "sent": false
  }
 }
