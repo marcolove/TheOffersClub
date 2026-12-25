@@ -1,17 +1,5 @@
 {
  "posted": {
-  "amz:B0GWC3T7J3": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B0H4LD74PC": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B0CSDXCJS5": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B0HG13PG1J": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B0FFHPNJNP": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B08BLB76XB": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B0DQXM2FVK": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B07W4DGPGF": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B0HJ89375W": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B0FS159B5X": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B0FDC2P72B": "2026-12-15T12:34:10.946436+00:00",
-  "amz:B0DPDWMPD9": "2026-12-15T12:34:10.946436+00:00",
   "amz:B0CYPK3JK1": "2026-12-15T12:53:27.955133+00:00",
   "amz:B09B8X9RGM": "2026-12-15T12:53:27.955133+00:00",
   "amz:B07W864798": "2026-12-15T12:53:27.955133+00:00",
@@ -936,28 +924,17 @@
   "amz:B0FSYH9Z48": "2026-12-25T12:11:00.449730+00:00",
   "amz:B01LXFG7ZF": "2026-12-25T12:11:00.449730+00:00",
   "amz:B0H6BCX3JN": "2026-12-25T12:11:00.449730+00:00",
-  "amz:B09Q5V9G5P": "2026-12-25T12:11:00.449730+00:00"
+  "amz:B09Q5V9G5P": "2026-12-25T12:11:00.449730+00:00",
+  "amz:B0DLQY8CY9": "2026-12-25T12:42:00.259895+00:00",
+  "amz:B0C28WFJ8T": "2026-12-25T12:42:00.259895+00:00",
+  "amz:B0BXW7FTNK": "2026-12-25T12:42:00.259895+00:00",
+  "amz:B0DNFFSFG9": "2026-12-25T12:42:00.259895+00:00",
+  "amz:B006A2Q81M": "2026-12-25T12:42:00.259895+00:00",
+  "amz:B0G58X33BT": "2026-12-25T12:42:00.259895+00:00",
+  "amz:B07HWY86MY": "2026-12-25T12:42:00.259895+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0G2MJWYPV": {
-   "posted": "2026-12-22T12:12:25.722355+00:00",
-   "origin": "api",
-   "asin": "B0G2MJWYPV",
-   "price": 39.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41x0MxGLyCL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 240,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🔥 <b>Asics GEL-1130 GS Sneaker</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>39,00 €</b> anziché <s>85,00 €</s>\n🤑 <b>-54%</b>, risparmi 46,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0G2MJWYPV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
-  },
   "amz:B0DTHYJBC4": {
    "posted": "2026-12-22T12:44:04.793809+00:00",
    "origin": "api",
@@ -3998,7 +3975,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B01LN1R8CM": {
    "posted": "2026-12-25T08:10:43.892170+00:00",
@@ -4016,7 +3993,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B0DFNT93NY": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -4034,7 +4011,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B0FDGVKGPW": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -4052,7 +4029,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B09J8T6TTH": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -4070,7 +4047,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B0HSBSJ2M4": {
    "posted": "2026-12-25T11:11:47.682799+00:00",
@@ -4088,7 +4065,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B0D5HQHTZX": {
    "posted": "2026-12-25T11:11:47.682799+00:00",
@@ -4106,7 +4083,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B0FDL4N5WF": {
    "posted": "2026-12-25T11:11:47.682799+00:00",
@@ -4124,7 +4101,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B0FJY1CCQW": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4142,7 +4119,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B01ET4MXR0": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4160,7 +4137,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B0DS29X62J": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4178,7 +4155,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B08PDQZWCM": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4196,7 +4173,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B0D986FS57": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4214,7 +4191,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T12:11:00.449730+00:00"
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B0FSYH9Z48": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4231,7 +4208,8 @@
      "text": "Non capita spesso\n🚨 <b>Tommy Jeans Donna Giacca in Maglia Cardigan Hood Rib con Zip</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>A 30,58 €</b> invece di <s>109,90 €</s>\n📉 Risparmi 79,32 € (<b>-72%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FSYH9Z48?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 25/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B01LXFG7ZF": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4248,7 +4226,8 @@
      "text": "Non capita spesso\n😱 <b>Laura Biagiotti Roma Passione Donna Eau de Toilette, Vapo - 100 ml</b>\n\n🏷️ Scende a <b>49,03 €</b> (era <s>85,00 €</s>)\n📉 <b>-42%</b> · risparmi 35,97 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B01LXFG7ZF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B0H6BCX3JN": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4265,7 +4244,8 @@
      "text": "Prezzo da non perdere\n🧼 <b>Friggitrice ad Aria 8L 2200W con Doppia Resistenza Superiore e</b>\n\n💸 <b>A 47,99 €</b> invece di <s>79,90 €</s>\n🤑 <b>-40%</b>, risparmi 31,91 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H6BCX3JN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-friggitrici-ad-aria/\">Le migliori friggitrici ad aria</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-25T12:42:00.259895+00:00"
   },
   "amz:B09Q5V9G5P": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4282,6 +4262,126 @@
      "text": "💻 <b>Anker Hub USB C 11 in 1 Docking Station</b>\n\n💸 Scende a <b>59,99 €</b> (era <s>89,99 €</s>)\n🔻 Sconto <b>33%</b> · 30,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B09Q5V9G5P?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-25T12:42:00.259895+00:00"
+  },
+  "amz:B0DLQY8CY9": {
+   "posted": "2026-12-25T12:42:00.259895+00:00",
+   "origin": "api",
+   "asin": "B0DLQY8CY9",
+   "price": 52.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41hUjybTWcL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 282,
+     "kind": "photo",
+     "text": "⚡ <b>Columbia Pouring Adventure III Jacket, Giacca Impermeabile Uomo</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>52,50 €</b>, prima <s>100,00 €</s>\n📉 <b>-48%</b> · risparmi 47,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DLQY8CY9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 25/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0C28WFJ8T": {
+   "posted": "2026-12-25T12:42:00.259895+00:00",
+   "origin": "api",
+   "asin": "B0C28WFJ8T",
+   "price": 31.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31LlQHz4i6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 286,
+     "kind": "photo",
+     "text": "💋 <b>Collistar Crema Termale Anticellulite, Crema Corpo Rassodante</b>\n\n🏷️ <b>31,90 €</b> anziché <s>60,00 €</s>\n📉 Risparmi 28,10 € (<b>-47%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0C28WFJ8T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BXW7FTNK": {
+   "posted": "2026-12-25T12:42:00.259895+00:00",
+   "origin": "api",
+   "asin": "B0BXW7FTNK",
+   "price": 49.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51SntoH6rlL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 317,
+     "kind": "photo",
+     "text": "🔥 <b>Govee Luci LED da Gioco RGBIC 3m</b>\n\n💰 <b>A 49,99 €</b> invece di <s>84,99 €</s>\n📉 Risparmi 35,00 € (<b>-41%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BXW7FTNK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DNFFSFG9": {
+   "posted": "2026-12-25T12:42:00.259895+00:00",
+   "origin": "api",
+   "asin": "B0DNFFSFG9",
+   "price": 14.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/519T+2NF04L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 190,
+     "kind": "photo",
+     "text": "🚨 <b>Mattel Games Pictionary PIC-Tato, Gioco per 3-8 Giocatori, 8+ Anni</b>\n\n🏷️ <b>14,99 €</b> <s>24,99 €</s>\n🔻 Sconto <b>40%</b> · 10,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DNFFSFG9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B006A2Q81M": {
+   "posted": "2026-12-25T12:42:00.259895+00:00",
+   "origin": "api",
+   "asin": "B006A2Q81M",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41BDRjuWuvL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 253,
+     "kind": "photo",
+     "text": "Ribasso forte!\n😱 <b>Logitech C920 HD Pro Webcam</b>\n\n💶 Ora a <b>59,99 €</b>, prima <s>94,99 €</s>\n📉 Risparmi 35,00 € (<b>-37%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B006A2Q81M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 25/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0G58X33BT": {
+   "posted": "2026-12-25T12:42:00.259895+00:00",
+   "origin": "api",
+   "asin": "B0G58X33BT",
+   "price": 97.74,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51TzpllEB+L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 130,
+     "kind": "photo",
+     "text": "Questo merita\n🔨 <b>Eigotrav 9000A Avviatore di Emergenza per Auto Potenziato con</b>\n\n🏷️ Scende a <b>97,74 €</b> (era <s>139,99 €</s>)\n📉 Risparmi 42,25 € (<b>-30%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0G58X33BT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07HWY86MY": {
+   "posted": "2026-12-25T12:42:00.259895+00:00",
+   "origin": "api",
+   "asin": "B07HWY86MY",
+   "price": 89.1,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41m6u+KU4KL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 445,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🧢 <b>Orologio BERING solare da donna con movimento al quarzo</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>89,10 €</b> anziché <s>189,00 €</s>\n📉 Risparmi 99,90 € (<b>-53%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B07HWY86MY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-orologi-sotto-100-euro/\">I migliori orologi sotto i 100 euro</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4295,18 +4395,6 @@
  },
  "last_price_refresh": "2026-12-25T12:11:00.449730+00:00",
  "kw_recent": [
-  "vasino",
-  "livella laser",
-  "tassellatore",
-  "metabo avvitatore",
-  "borraccia termica",
-  "levi's 501",
-  "culla neonato",
-  "webcam",
-  "pistola termica",
-  "davines",
-  "lavapavimenti",
-  "seggiolino auto isofix",
   "trapano avvitatore",
   "proteine whey",
   "scaldabiberon",
@@ -4334,13 +4422,21 @@
   "friggitrice ad aria",
   "docking station usb c",
   "piatto ventosa bambini",
-  "bosch professional avvitatore"
+  "bosch professional avvitatore",
+  "zaino scuola bambini",
+  "columbia giacca",
+  "echo dot",
+  "crema anticellulite",
+  "ventilatore a colonna",
+  "smerigliatrice angolare",
+  "termometro infrarossi bambini",
+  "presa smart",
+  "luci led striscia",
+  "compressore auto",
+  "giochi da tavolo",
+  "tablet"
  ],
  "hub_kw_recent": [
-  "aspirabriciole",
-  "spazzolino oral-b",
-  "smacchiatore bucato",
-  "regina carta",
   "dewalt avvitatore",
   "maglione uomo lana",
   "tablet samsung",
@@ -4376,7 +4472,11 @@
   "omega 3",
   "idropulitrice kärcher",
   "router wifi 6",
-  "radiatore a olio"
+  "radiatore a olio",
+  "magnesio potassio",
+  "fondotinta estée lauder",
+  "detersivo lavatrice",
+  "orologio citizen"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4432,15 +4532,16 @@
  "report": {
   "day": "2026-12-25",
   "posts": {
-   "@theoffersclub_hub": 3,
-   "@theoffersclub_persona": 3,
-   "@TheOffersClub_Tech": 4,
-   "@theoffersclub_moda": 4,
-   "@theoffersclub_casa": 3,
-   "@theoffersclub_Utensili": 1
+   "@theoffersclub_hub": 4,
+   "@theoffersclub_persona": 4,
+   "@TheOffersClub_Tech": 5,
+   "@theoffersclub_moda": 5,
+   "@theoffersclub_casa": 4,
+   "@theoffersclub_Utensili": 2,
+   "@theoffersclub_bimbi": 1
   },
   "expired": 13,
-  "errors": 6,
+  "errors": 7,
   "sent": false
  }
 }
