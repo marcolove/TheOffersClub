@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0F7M271NQ": "2026-12-15T13:09:36.329898+00:00",
-  "amz:B09NXFG68R": "2026-12-15T13:35:22.675203+00:00",
-  "amz:B0BHZTHFQ7": "2026-12-15T13:35:22.675203+00:00",
   "amz:B0DDCHNPBR": "2026-12-15T13:49:51.653205+00:00",
   "amz:B084JH49RG": "2026-12-15T13:49:51.653205+00:00",
   "amz:B0HV1323P7": "2026-12-15T13:49:51.653205+00:00",
@@ -922,46 +919,11 @@
   "amz:B0DNFFSFG9": "2026-12-25T12:42:00.259895+00:00",
   "amz:B006A2Q81M": "2026-12-25T12:42:00.259895+00:00",
   "amz:B0G58X33BT": "2026-12-25T12:42:00.259895+00:00",
-  "amz:B07HWY86MY": "2026-12-25T12:42:00.259895+00:00"
+  "amz:B07HWY86MY": "2026-12-25T12:42:00.259895+00:00",
+  "amz:B0DJRM5J6B": "2026-12-25T13:45:29.718003+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DDY9S8H6": {
-   "posted": "2026-12-22T13:43:06.970064+00:00",
-   "origin": "api",
-   "asin": "B0DDY9S8H6",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41esj2llmrL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 242,
-     "kind": "photo",
-     "text": "🕶️ <b>Lavalen Portafoglio Uomo Slim Pelle PopUp</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 19,99 €</b> invece di <s>39,99 €</s>\n📉 <b>-50%</b> · risparmi 20,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DDY9S8H6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 22/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
-  },
-  "amz:B0FSCW9YPS": {
-   "posted": "2026-12-22T13:43:06.970064+00:00",
-   "origin": "api",
-   "asin": "B0FSCW9YPS",
-   "price": 54.55,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41vWVgVKvyL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 174,
-     "kind": "photo",
-     "text": "🚼 <b>Kidpop Toast Balance Bike Passeggino Bambini Verde</b>\n\n💰 <b>54,55 €</b> <s>79,99 €</s>\n🤑 <b>-32%</b>, risparmi 25,44 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FSCW9YPS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 22/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
-  },
   "amz:B0CHJZC1YT": {
    "posted": "2026-12-22T13:59:27.868246+00:00",
    "origin": "api",
@@ -3876,7 +3838,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0DFNT93NY": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -3894,7 +3856,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0FDGVKGPW": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -3912,7 +3874,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B09J8T6TTH": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -3930,7 +3892,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0HSBSJ2M4": {
    "posted": "2026-12-25T11:11:47.682799+00:00",
@@ -3948,7 +3910,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0D5HQHTZX": {
    "posted": "2026-12-25T11:11:47.682799+00:00",
@@ -3966,7 +3928,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0FDL4N5WF": {
    "posted": "2026-12-25T11:11:47.682799+00:00",
@@ -3984,7 +3946,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0FJY1CCQW": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4002,7 +3964,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B01ET4MXR0": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4020,7 +3982,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0DS29X62J": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4038,7 +4000,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B08PDQZWCM": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4056,7 +4018,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0D986FS57": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -4074,7 +4036,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0FSYH9Z48": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4092,7 +4054,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B01LXFG7ZF": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4110,7 +4072,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0H6BCX3JN": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4128,7 +4090,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B09Q5V9G5P": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4146,7 +4108,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0DLQY8CY9": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4164,7 +4126,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0C28WFJ8T": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4182,7 +4144,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0BXW7FTNK": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4200,7 +4162,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0DNFFSFG9": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4218,7 +4180,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B006A2Q81M": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4236,7 +4198,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B0G58X33BT": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4254,7 +4216,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
   },
   "amz:B07HWY86MY": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4272,7 +4234,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T13:08:49.064548+00:00"
+   "checked": "2026-12-25T13:45:29.718003+00:00"
+  },
+  "amz:B0DJRM5J6B": {
+   "posted": "2026-12-25T13:45:29.718003+00:00",
+   "origin": "api",
+   "asin": "B0DJRM5J6B",
+   "price": 23.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31pRx5cp7zL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 283,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n⚡ <b>PUMA Reggiseno da Donna Cloudspun - Reggiseno Medio (Confezione da 1)</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 23,00 €</b> invece di <s>39,95 €</s>\n📉 Risparmi 16,95 € (<b>-42%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DJRM5J6B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4285,7 +4264,6 @@
  },
  "last_price_refresh": "2026-12-25T12:11:00.449730+00:00",
  "kw_recent": [
-  "trapano avvitatore",
   "proteine whey",
   "scaldabiberon",
   "set chiavi a bussola",
@@ -4324,7 +4302,8 @@
   "luci led striscia",
   "compressore auto",
   "giochi da tavolo",
-  "tablet"
+  "tablet",
+  "reggiseno sportivo"
  ],
  "hub_kw_recent": [
   "dewalt avvitatore",
@@ -4425,13 +4404,13 @@
    "@theoffersclub_hub": 4,
    "@theoffersclub_persona": 4,
    "@TheOffersClub_Tech": 5,
-   "@theoffersclub_moda": 5,
+   "@theoffersclub_moda": 6,
    "@theoffersclub_casa": 4,
    "@theoffersclub_Utensili": 2,
    "@theoffersclub_bimbi": 1
   },
   "expired": 13,
-  "errors": 7,
+  "errors": 8,
   "sent": false
  }
 }

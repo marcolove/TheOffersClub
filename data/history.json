@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0DJRM5J6B",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0DJRM5J6B",
+  "niche": "moda",
+  "title": "PUMA Reggiseno da Donna Cloudspun - Reggiseno Medio (Confezione da 1)",
+  "url": "https://www.amazon.it/dp/B0DJRM5J6B?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31pRx5cp7zL._SL500_.jpg",
+  "price": 23.0,
+  "old_price": 39.95,
+  "discount": 42,
+  "note": "Prezzo e sconto possono variare in base a taglia e colore",
+  "brand": "PUMA",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0DJRM5J6B?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "25/12",
+  "seen": "2026-12-25T13:45:29.718003+00:00"
+ },
+ {
   "key": "amz:B07HWY86MY",
   "source": "amazon",
   "origin": "api",
@@ -1363,15 +1382,16 @@
   "title": "AFERIY P280 Power Station con Pannello Solare 400W, 2800W 2048Wh Centrale Elettrica Portatile, Batteria LiFePO4 Espandibile 10240Wh, Ricarica Rapida, MPPT 1200W, UPS, Generatore Solare per Casa Camper",
   "url": "https://www.amazon.it/dp/B0HV3ZNBLT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/415dcFAw7aL._SL500_.jpg",
-  "price": 1228.0,
-  "old_price": 2999.0,
-  "discount": 59,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "AFERIY",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0HV3ZNBLT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
-  "seen": "2026-12-24T13:44:56.669141+00:00"
+  "seen": "2026-12-24T13:44:56.669141+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B091CV6XMC",
@@ -1382,15 +1402,16 @@
   "title": "Belkin BoostCharge Caricabatteria da parete da 25 W con PPS, USB-C Power Derlivery, caricatore USB C, caricabatterie USB C rapido per iPhone 15, Samsung Galaxy, Note, iPad, Pixel e altri dispositivi",
   "url": "https://www.amazon.it/dp/B091CV6XMC?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/21WjzcFcNJS._SL500_.jpg",
-  "price": 12.99,
-  "old_price": 19.99,
-  "discount": 35,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Belkin",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B091CV6XMC?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
-  "seen": "2026-12-24T13:44:56.669141+00:00"
+  "seen": "2026-12-24T13:44:56.669141+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0H3BQHMN2",
@@ -5490,26 +5511,6 @@
   "preview_url": "https://www.amazon.it/dp/B0D1RLJTL2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "21/12",
   "seen": "2026-12-21T18:45:22.116080+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B08CBDYPLZ",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B08CBDYPLZ",
-  "niche": "moda",
-  "title": "Tommy Hilfiger Uomo Cappellino TH Established Cappellino da Baseball, Nero (Black), Taglia Unica",
-  "url": "https://www.amazon.it/dp/B08CBDYPLZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/31CgFF+-UZL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "Prezzo e sconto possono variare in base a taglia e colore",
-  "brand": "Tommy Hilfiger",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B08CBDYPLZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "21/12",
-  "seen": "2026-12-21T18:07:59.266744+00:00",
   "price_expired": true
  },
  {
