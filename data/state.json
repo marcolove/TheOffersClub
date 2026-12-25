@@ -1,9 +1,5 @@
 {
  "posted": {
-  "amz:B0C3CHLNBY": "2026-12-15T07:51:50.239890+00:00",
-  "amz:B0GGB8CRW3": "2026-12-15T08:05:42.525577+00:00",
-  "amz:B082YPH37Z": "2026-12-15T08:05:42.525577+00:00",
-  "amz:B0DT1LD5X7": "2026-12-15T08:05:42.525577+00:00",
   "amz:B0HTJJ9LWD": "2026-12-15T08:34:27.425613+00:00",
   "amz:B07FXQ5NZ7": "2026-12-15T08:34:27.425613+00:00",
   "amz:B0GSZZG7GS": "2026-12-15T09:08:25.117793+00:00",
@@ -970,28 +966,11 @@
   "amz:B0BM4BBFHJ": "2026-12-24T20:42:47.573848+00:00",
   "amz:B0CGVB3JVQ": "2026-12-24T20:42:47.573848+00:00",
   "amz:B0HJQFXPVD": "2026-12-24T20:42:47.573848+00:00",
-  "amz:B0F4RBKRXM": "2026-12-25T07:41:01.660904+00:00"
+  "amz:B0F4RBKRXM": "2026-12-25T07:41:01.660904+00:00",
+  "amz:B01LN1R8CM": "2026-12-25T08:10:43.892170+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B08CVQLZHP": {
-   "posted": "2026-12-22T08:10:04.644536+00:00",
-   "origin": "api",
-   "asin": "B08CVQLZHP",
-   "price": 39.49,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31w2CBpiBRL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 236,
-     "kind": "photo",
-     "text": "🕶️ <b>Tommy Hilfiger Maglietta Polo Maniche Corte Uomo 1985 Regular Fit</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>39,49 €</b>, prima <s>79,90 €</s>\n📉 Risparmi 40,41 € (<b>-51%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08CVQLZHP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 22/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T06:09:32.625233+00:00"
-  },
   "amz:B0H8P38V5Z": {
    "posted": "2026-12-22T08:42:06.151554+00:00",
    "origin": "api",
@@ -4337,6 +4316,24 @@
      "text": "Offerta top di oggi\n⌚ <b>Calvin Klein Donna Sneakers con Suola Alta Lace Up in Pelle</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>35,96 €</b> anziché <s>129,90 €</s>\n🔻 Sconto <b>72%</b> · 93,94 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F4RBKRXM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-25T08:10:43.892170+00:00"
+  },
+  "amz:B01LN1R8CM": {
+   "posted": "2026-12-25T08:10:43.892170+00:00",
+   "origin": "api",
+   "asin": "B01LN1R8CM",
+   "price": 8.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21ausbHl5aL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 283,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💆 <b>Aveeno Daily Moisturising Spray Corpo Dopo-Doccia, Idratazione 48h</b>\n\n🏷️ Scende a <b>8,00 €</b> (era <s>12,50 €</s>)\n📉 Risparmi 4,50 € (<b>-36%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B01LN1R8CM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 25/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4350,7 +4347,6 @@
  },
  "last_price_refresh": "2026-12-25T06:09:32.625233+00:00",
  "kw_recent": [
-  "profumo uomo",
   "termometro infrarossi bambini",
   "compressore",
   "padella antiaderente",
@@ -4389,7 +4385,8 @@
   "baby monitor",
   "cancelletto sicurezza",
   "pannolini pampers",
-  "bavaglini silicone"
+  "bavaglini silicone",
+  "crema corpo"
  ],
  "hub_kw_recent": [
   "borsone da viaggio",
@@ -4487,10 +4484,11 @@
  "report": {
   "day": "2026-12-25",
   "posts": {
-   "@theoffersclub_hub": 1
+   "@theoffersclub_hub": 1,
+   "@theoffersclub_persona": 1
   },
   "expired": 11,
-  "errors": 1,
+  "errors": 2,
   "sent": false
  }
 }
