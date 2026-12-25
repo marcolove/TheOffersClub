@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0CKBY29QY": "2026-12-15T09:52:31.981545+00:00",
   "amz:B0DP7FRSF7": "2026-12-15T10:11:09.743357+00:00",
   "amz:B0HH424KLF": "2026-12-15T10:33:04.584961+00:00",
   "amz:B0HR4MMW14": "2026-12-15T10:55:01.280786+00:00",
@@ -4260,7 +4259,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
+   "checked": "2026-12-25T10:08:34.027234+00:00"
   },
   "amz:B01LN1R8CM": {
    "posted": "2026-12-25T08:10:43.892170+00:00",
@@ -4278,7 +4277,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
+   "checked": "2026-12-25T10:08:34.027234+00:00"
   },
   "amz:B0DFNT93NY": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -4296,7 +4295,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
+   "checked": "2026-12-25T10:08:34.027234+00:00"
   },
   "amz:B0FDGVKGPW": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -4314,7 +4313,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
+   "checked": "2026-12-25T10:08:34.027234+00:00"
   },
   "amz:B09J8T6TTH": {
    "posted": "2026-12-25T08:42:16.330606+00:00",
@@ -4332,7 +4331,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T09:42:52.991612+00:00"
+   "checked": "2026-12-25T10:08:34.027234+00:00"
   }
  },
  "pins": {
@@ -4345,9 +4344,6 @@
  },
  "last_price_refresh": "2026-12-25T06:09:32.625233+00:00",
  "kw_recent": [
-  "crocs",
-  "auricolari true wireless",
-  "salviette umidificate bambini",
   "bollitore elettrico",
   "makita trapano",
   "giochi da tavolo",
@@ -4384,14 +4380,12 @@
   "fascia porta bebè",
   "sterilizzatore biberon",
   "marsupio neonato",
-  "vasino"
+  "vasino",
+  "livella laser",
+  "tassellatore",
+  "metabo avvitatore"
  ],
  "hub_kw_recent": [
-  "maglione donna",
-  "scopa elettrica",
-  "aspirapolvere senza fili",
-  "estrattore di succo",
-  "caricatore belkin",
   "scarpe trekking",
   "intimo termico",
   "valigia bagaglio a mano",
@@ -4426,7 +4420,12 @@
   "smart tv 4k",
   "kit trucco",
   "sneakers donna",
-  "apple watch"
+  "apple watch",
+  "pinze",
+  "carta igienica",
+  "vileda",
+  "ring video doorbell",
+  "nastro americano"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
