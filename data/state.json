@@ -915,28 +915,11 @@
   "amz:B0DMW8ZYDY": "2026-12-25T14:10:01.880101+00:00",
   "amz:B0F7M271NQ": "2026-12-25T14:10:01.880101+00:00",
   "amz:B0FJ8BSCG7": "2026-12-25T15:08:31.630146+00:00",
-  "amz:B07W864798": "2026-12-25T15:08:31.630146+00:00"
+  "amz:B07W864798": "2026-12-25T15:08:31.630146+00:00",
+  "amz:B0H9XM6LRM": "2026-12-25T16:44:13.262641+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HK855G32": {
-   "posted": "2026-12-22T16:42:55.055363+00:00",
-   "origin": "api",
-   "asin": "B0HK855G32",
-   "price": 25.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41qxGMcxvtL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 409,
-     "kind": "photo",
-     "text": "😱 <b>Asciugacapelli agli ioni di litio, 1500 W, motore AC</b>\n\n💰 <b>25,99 €</b> anziché <s>99,99 €</s>\n🤑 <b>-74%</b>, risparmi 74,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HK855G32?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_persona\">Cura Persona &amp; Salute</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-asciugacapelli/\">I migliori asciugacapelli</a>\n\n<i>Prezzo del 22/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
-  },
   "amz:B0GTZL11BW": {
    "posted": "2026-12-22T18:10:47.524839+00:00",
    "origin": "api",
@@ -3851,7 +3834,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0D5HQHTZX": {
    "posted": "2026-12-25T11:11:47.682799+00:00",
@@ -3869,25 +3852,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
-  },
-  "amz:B0FDL4N5WF": {
-   "posted": "2026-12-25T11:11:47.682799+00:00",
-   "origin": "api",
-   "asin": "B0FDL4N5WF",
-   "price": 47.63,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/4148Dvr0QGL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 444,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🔥 <b>Tommy Hilfiger Bomber Uomo Marca Mw0Mw39199, BLU, XL</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>47,63 €</b>, prima <s>229,90 €</s>\n📉 <b>-79%</b> · risparmi 182,27 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FDL4N5WF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 25/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0FJY1CCQW": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -3905,7 +3870,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B01ET4MXR0": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -3923,7 +3888,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0DS29X62J": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -3941,7 +3906,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B08PDQZWCM": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -3959,7 +3924,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0D986FS57": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
@@ -3977,7 +3942,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0FSYH9Z48": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -3995,7 +3960,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B01LXFG7ZF": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4013,7 +3978,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0H6BCX3JN": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4031,7 +3996,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B09Q5V9G5P": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
@@ -4049,7 +4014,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0DLQY8CY9": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4067,7 +4032,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0C28WFJ8T": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4085,7 +4050,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0DNFFSFG9": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4103,7 +4068,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B006A2Q81M": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4121,7 +4086,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0G58X33BT": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4139,7 +4104,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B07HWY86MY": {
    "posted": "2026-12-25T12:42:00.259895+00:00",
@@ -4157,7 +4122,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0DJRM5J6B": {
    "posted": "2026-12-25T13:45:29.718003+00:00",
@@ -4175,7 +4140,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B076DSWJPY": {
    "posted": "2026-12-25T13:46:01.910890+00:00",
@@ -4193,7 +4158,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B07W6JNYXV": {
    "posted": "2026-12-25T13:46:01.910890+00:00",
@@ -4211,7 +4176,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B00LBBS022": {
    "posted": "2026-12-25T13:46:01.910890+00:00",
@@ -4229,7 +4194,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0HDCH3YCR": {
    "posted": "2026-12-25T13:46:01.910890+00:00",
@@ -4247,7 +4212,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0DMW8ZYDY": {
    "posted": "2026-12-25T14:10:01.880101+00:00",
@@ -4265,7 +4230,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0F7M271NQ": {
    "posted": "2026-12-25T14:10:01.880101+00:00",
@@ -4283,7 +4248,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B0FJ8BSCG7": {
    "posted": "2026-12-25T15:08:31.630146+00:00",
@@ -4301,7 +4266,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
   },
   "amz:B07W864798": {
    "posted": "2026-12-25T15:08:31.630146+00:00",
@@ -4319,7 +4284,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-25T16:10:30.585790+00:00"
+   "checked": "2026-12-25T16:44:13.262641+00:00"
+  },
+  "amz:B0H9XM6LRM": {
+   "posted": "2026-12-25T16:44:13.262641+00:00",
+   "origin": "api",
+   "asin": "B0H9XM6LRM",
+   "price": 399.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31KwE9tL5LL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 319,
+     "kind": "photo",
+     "text": "Questo merita\n🛁 <b>ECOVACS T90 MAX PRO OMNI Robot Aspirapolvere Lavapavimenti 40000 Pa</b>\n\n💶 Scende a <b>399,00 €</b> (era <s>599,00 €</s>)\n🤑 <b>-33%</b>, risparmi 200,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0H9XM6LRM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo rilevato il 25/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4332,7 +4314,6 @@
  },
  "last_price_refresh": "2026-12-25T12:11:00.449730+00:00",
  "kw_recent": [
-  "piatto ventosa bambini",
   "bosch professional avvitatore",
   "zaino scuola bambini",
   "columbia giacca",
@@ -4371,13 +4352,10 @@
   "set chiavi a bussola",
   "biberon anticolica",
   "aerosol bambini",
-  "sacco nanna"
+  "sacco nanna",
+  "lavapavimenti"
  ],
  "hub_kw_recent": [
-  "orologio casio",
-  "piumino donna",
-  "asciugacapelli dyson",
-  "macchina caffè lavazza",
   "fire tv stick",
   "auricolari noise cancelling",
   "pulitore vapore",
@@ -4413,7 +4391,11 @@
   "crema anticellulite",
   "silicone",
   "marsupio neonato",
-  "metro a nastro"
+  "metro a nastro",
+  "monitor curvo",
+  "casseruola",
+  "drone con fotocamera",
+  "valigetta attrezzi"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4473,12 +4455,12 @@
    "@theoffersclub_persona": 6,
    "@TheOffersClub_Tech": 6,
    "@theoffersclub_moda": 7,
-   "@theoffersclub_casa": 5,
+   "@theoffersclub_casa": 6,
    "@theoffersclub_Utensili": 2,
    "@theoffersclub_bimbi": 2
   },
-  "expired": 15,
-  "errors": 11,
+  "expired": 16,
+  "errors": 12,
   "sent": false
  }
 }
