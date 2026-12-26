@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0GWJYLKPK": "2026-12-16T07:51:35.103712+00:00",
   "amz:B0CDLT9J6L": "2026-12-16T08:11:35.673625+00:00",
   "amz:B0CMS4SSN8": "2026-12-16T08:11:35.673625+00:00",
   "amz:B0FTMMW63K": "2026-12-16T08:35:06.951160+00:00",
@@ -4331,7 +4330,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T07:42:44.468612+00:00"
+   "checked": "2026-12-26T08:08:15.249098+00:00"
   }
  },
  "pins": {
@@ -4344,12 +4343,6 @@
  },
  "last_price_refresh": "2026-12-26T06:07:31.949480+00:00",
  "kw_recent": [
-  "mini pc",
-  "smerigliatrice angolare",
-  "hard disk esterno",
-  "saldatrice inverter",
-  "calvin klein boxer",
-  "cofanetto profumo",
   "ammorbidente",
   "smart tv 65 pollici",
   "lampada notturna bambini",
@@ -4383,13 +4376,15 @@
   "set cacciaviti",
   "piatto ventosa bambini",
   "ugg stivali",
-  "avviatore emergenza auto"
+  "avviatore emergenza auto",
+  "aspiratore solidi liquidi",
+  "spazzolino elettrico",
+  "chiave a impulsi",
+  "mascara",
+  "seghetto alternativo",
+  "maschera viso"
  ],
  "hub_kw_recent": [
-  "orologio citizen",
-  "borraccia termica",
-  "deumidificatore de'longhi",
-  "capsule lavastoviglie",
   "ugg stivali",
   "cofanetto regalo uomo",
   "controller ps5",
@@ -4425,7 +4420,11 @@
   "avviatore emergenza auto",
   "kit cura barba",
   "cappotto uomo",
-  "smart tv 4k"
+  "smart tv 4k",
+  "occhiali da sole ray-ban",
+  "ssd esterno",
+  "stufa elettrica",
+  "idropulitrice"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
