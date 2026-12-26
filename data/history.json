@@ -1382,15 +1382,16 @@
   "title": "Calvin Klein Donna Sneakers con Suola Alta Lace Up in Pelle, Nero (CK Black), 38",
   "url": "https://www.amazon.it/dp/B0F4RBKRXM?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31HnF8VYAWL._SL500_.jpg",
-  "price": 35.96,
-  "old_price": 129.9,
-  "discount": 72,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Calvin Klein",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0F4RBKRXM?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "25/12",
-  "seen": "2026-12-25T07:41:01.660904+00:00"
+  "seen": "2026-12-25T07:41:01.660904+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HJQFXPVD",
