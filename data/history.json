@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0HNSKKXD1",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0HNSKKXD1",
+  "niche": "casa",
+  "title": "Tosima Robot Lavavetri, Lavavetri Elettrico per Finestre con Spruzzo Bidirezionale, 6400 Pa Aspirazione Adattiva, Navigazione Intelligente, Rilevamento Bordi, Sistema Anti-Caduta, Nero",
+  "url": "https://www.amazon.it/dp/B0HNSKKXD1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41Ymhm4FouL._SL500_.jpg",
+  "price": 119.69,
+  "old_price": 189.99,
+  "discount": 37,
+  "note": "",
+  "brand": "Tosima",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0HNSKKXD1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "26/12",
+  "seen": "2026-12-26T15:08:13.646774+00:00"
+ },
+ {
   "key": "amz:B0DFRYR9Z6",
   "source": "amazon",
   "origin": "api",
@@ -7679,26 +7698,6 @@
   "preview_url": "https://www.amazon.it/dp/B0FP5BX1WZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "20/12",
   "seen": "2026-12-20T14:09:57.755421+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0D9KKV93X",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0D9KKV93X",
-  "niche": "casa",
-  "title": "ION8 Borraccia in acciaio isolata sottovuoto, Unicorni Lilla | Anti-perdita, Facile da aprire, Chiusura sicura, Lavabile in lavastoviglie, Adatta ai portabicchieri, Manico, Acciaio inox",
-  "url": "https://www.amazon.it/dp/B0D9KKV93X?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/31yEF6+iT-L._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Ion8",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0D9KKV93X?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "20/12",
-  "seen": "2026-12-20T12:40:58.586761+00:00",
   "price_expired": true
  },
  {
