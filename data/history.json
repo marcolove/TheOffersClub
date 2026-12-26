@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0FGD44KBH",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0FGD44KBH",
+  "niche": "moda",
+  "title": "Ekouaer T-Shirt Termica a Maniche Lunghe e Collo Alto Thermal Maglia Termica Donna Maglietta Manica Lunga",
+  "url": "https://www.amazon.it/dp/B0FGD44KBH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41lsyK4tNOL._SL500_.jpg",
+  "price": 17.99,
+  "old_price": 39.99,
+  "discount": 55,
+  "note": "Prezzo e sconto possono variare in base a taglia e colore",
+  "brand": "Ekouaer",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0FGD44KBH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "26/12",
+  "seen": "2026-12-26T10:44:42.654672+00:00"
+ },
+ {
   "key": "amz:B096G2761H",
   "source": "amazon",
   "origin": "api",
@@ -5709,26 +5728,6 @@
   "preview_url": "https://www.amazon.it/dp/B0G2MJWYPV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "22/12",
   "seen": "2026-12-22T12:12:25.722355+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0FDGZZ7ZQ",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0FDGZZ7ZQ",
-  "niche": "moda",
-  "title": "Tommy Hilfiger Uomo Borsa Tote Bag Summer Canvas con Manico, Blu (Space Blue), Taglia Unica",
-  "url": "https://www.amazon.it/dp/B0FDGZZ7ZQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/31ho3UVgAOL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "Prezzo e sconto possono variare in base a taglia e colore",
-  "brand": "Tommy Hilfiger",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0FDGZZ7ZQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "22/12",
-  "seen": "2026-12-22T11:41:37.792139+00:00",
   "price_expired": true
  },
  {

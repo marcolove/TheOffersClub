@@ -1,10 +1,5 @@
 {
  "posted": {
-  "amz:B0CCYNPK3L": "2026-12-16T10:09:31.490778+00:00",
-  "amz:B0H2S7T2K7": "2026-12-16T10:09:31.490778+00:00",
-  "amz:B08KRJHNN5": "2026-12-16T10:41:26.356768+00:00",
-  "amz:B0G58R516F": "2026-12-16T10:41:26.356768+00:00",
-  "amz:B0F396FZXG": "2026-12-16T10:41:26.356768+00:00",
   "amz:B0H36FMKS7": "2026-12-16T11:07:50.297680+00:00",
   "amz:B0D26HVR8J": "2026-12-16T11:07:50.297680+00:00",
   "amz:B0151NW9EA": "2026-12-16T11:07:50.297680+00:00",
@@ -856,7 +851,8 @@
   "amz:B0HSCM26ZF": "2026-12-26T09:10:45.722031+00:00",
   "amz:B0FKGYKX4F": "2026-12-26T09:10:45.722031+00:00",
   "amz:B0BLCJLKH8": "2026-12-26T09:43:06.223728+00:00",
-  "amz:B096G2761H": "2026-12-26T09:43:06.223728+00:00"
+  "amz:B096G2761H": "2026-12-26T09:43:06.223728+00:00",
+  "amz:B0FGD44KBH": "2026-12-26T10:44:42.654672+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4206,7 +4202,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T10:08:28.972401+00:00"
+   "checked": "2026-12-26T10:44:42.654672+00:00"
   },
   "amz:B0BSWXX6YJ": {
    "posted": "2026-12-26T08:43:23.497647+00:00",
@@ -4224,7 +4220,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T10:08:28.972401+00:00"
+   "checked": "2026-12-26T10:44:42.654672+00:00"
   },
   "amz:B08SXZC5K3": {
    "posted": "2026-12-26T08:43:23.497647+00:00",
@@ -4242,7 +4238,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T10:08:28.972401+00:00"
+   "checked": "2026-12-26T10:44:42.654672+00:00"
   },
   "amz:B0HSCM26ZF": {
    "posted": "2026-12-26T09:10:45.722031+00:00",
@@ -4260,7 +4256,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T10:08:28.972401+00:00"
+   "checked": "2026-12-26T10:44:42.654672+00:00"
   },
   "amz:B0FKGYKX4F": {
    "posted": "2026-12-26T09:10:45.722031+00:00",
@@ -4278,7 +4274,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T10:08:28.972401+00:00"
+   "checked": "2026-12-26T10:44:42.654672+00:00"
   },
   "amz:B0BLCJLKH8": {
    "posted": "2026-12-26T09:43:06.223728+00:00",
@@ -4296,7 +4292,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T10:08:28.972401+00:00"
+   "checked": "2026-12-26T10:44:42.654672+00:00"
   },
   "amz:B096G2761H": {
    "posted": "2026-12-26T09:43:06.223728+00:00",
@@ -4314,7 +4310,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T10:08:28.972401+00:00"
+   "checked": "2026-12-26T10:44:42.654672+00:00"
+  },
+  "amz:B0FGD44KBH": {
+   "posted": "2026-12-26T10:44:42.654672+00:00",
+   "origin": "api",
+   "asin": "B0FGD44KBH",
+   "price": 17.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41lsyK4tNOL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 457,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n😱 <b>Ekouaer T-Shirt Termica a Maniche Lunghe e Collo Alto Thermal Maglia</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>17,99 €</b> anziché <s>39,99 €</s>\n🤑 <b>-55%</b>, risparmi 22,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FGD44KBH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 26/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4369,9 +4382,6 @@
   "adidas superstar"
  ],
  "hub_kw_recent": [
-  "monitor curvo",
-  "casseruola",
-  "drone con fotocamera",
   "valigetta attrezzi",
   "detergente viso cerave",
   "profumo donna",
@@ -4408,7 +4418,10 @@
   "cuffie wireless",
   "crocs",
   "aspiratore solidi liquidi",
-  "cuffie over ear"
+  "cuffie over ear",
+  "pentola lagostina",
+  "deumidificatore de'longhi",
+  "intimo termico"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4464,13 +4477,13 @@
  "report": {
   "day": "2026-12-26",
   "posts": {
-   "@theoffersclub_hub": 4,
+   "@theoffersclub_hub": 5,
    "@theoffersclub_persona": 1,
    "@TheOffersClub_Tech": 1,
    "@theoffersclub_moda": 1
   },
   "expired": 8,
-  "errors": 4,
+  "errors": 5,
   "sent": false
  }
 }
