@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0CXZDD9BC": "2026-12-16T07:08:59.398153+00:00",
   "amz:B0GWJYLKPK": "2026-12-16T07:51:35.103712+00:00",
   "amz:B0CDLT9J6L": "2026-12-16T08:11:35.673625+00:00",
   "amz:B0CMS4SSN8": "2026-12-16T08:11:35.673625+00:00",
@@ -855,28 +854,11 @@
   "amz:B07GS6ZB7T": "2026-12-25T20:44:04.370355+00:00",
   "amz:B083DQS9PL": "2026-12-25T20:44:04.370355+00:00",
   "amz:B073X2DVC5": "2026-12-25T20:44:04.370355+00:00",
-  "amz:B0GFGHD8VT": "2026-12-25T20:44:04.370355+00:00"
+  "amz:B0GFGHD8VT": "2026-12-25T20:44:04.370355+00:00",
+  "amz:B0GWN73B9J": "2026-12-26T07:11:23.203918+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HT3T6NDR": {
-   "posted": "2026-12-23T07:09:49.843273+00:00",
-   "origin": "api",
-   "asin": "B0HT3T6NDR",
-   "price": 29.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41xf2ga7OTL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 416,
-     "kind": "photo",
-     "text": "💣 <b>KIUVKAS Smartwatch Uomo Donna,1.95\" Orologio Smartwatch con</b>\n\n💶 Ora a <b>29,99 €</b>, prima <s>129,99 €</s>\n🔻 Sconto <b>77%</b> · 100,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HT3T6NDR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 23/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-26T06:07:31.949480+00:00"
-  },
   "amz:B09BZWZS6S": {
    "posted": "2026-12-23T08:10:21.819703+00:00",
    "origin": "api",
@@ -4332,6 +4314,23 @@
     }
    ],
    "checked": "2026-12-26T06:07:31.949480+00:00"
+  },
+  "amz:B0GWN73B9J": {
+   "posted": "2026-12-26T07:11:23.203918+00:00",
+   "origin": "api",
+   "asin": "B0GWN73B9J",
+   "price": 1439.1,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51Pia1QdCzL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 453,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔥 <b>LG Mini RGB 75 Pollici, Serie MRGB87 2026 Smart TV 4K</b>\n\n💸 <b>1.439,10 €</b> anziché <s>2.899,00 €</s>\n📉 Risparmi 1.459,90 € (<b>-50%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0GWN73B9J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 26/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4386,7 +4385,6 @@
   "avviatore emergenza auto"
  ],
  "hub_kw_recent": [
-  "detersivo lavatrice",
   "orologio citizen",
   "borraccia termica",
   "deumidificatore de'longhi",
@@ -4425,7 +4423,8 @@
   "trapunta",
   "avviatore emergenza auto",
   "kit cura barba",
-  "cappotto uomo"
+  "cappotto uomo",
+  "smart tv 4k"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4480,9 +4479,11 @@
  "admin": {},
  "report": {
   "day": "2026-12-26",
-  "posts": {},
+  "posts": {
+   "@theoffersclub_hub": 1
+  },
   "expired": 7,
-  "errors": 0,
+  "errors": 1,
   "sent": false
  }
 }

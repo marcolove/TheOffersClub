@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0GWN73B9J",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0GWN73B9J",
+  "niche": "tech",
+  "title": "LG Mini RGB 75 Pollici, Serie MRGB87 2026 Smart TV 4K - 75MRGB87B6B | RGB Primary Color Pro, DualColor 100% DCI-P3/Adobe RGB, Dolby Vision & Atmos, WebOS con Gemini, Motion Booster 288",
+  "url": "https://www.amazon.it/dp/B0GWN73B9J?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/51Pia1QdCzL._SL500_.jpg",
+  "price": 1439.1,
+  "old_price": 2899.0,
+  "discount": 50,
+  "note": "",
+  "brand": "LG",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0GWN73B9J?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "26/12",
+  "seen": "2026-12-26T07:11:23.203918+00:00"
+ },
+ {
   "key": "amz:B0GFGHD8VT",
   "source": "amazon",
   "origin": "api",
@@ -7471,26 +7490,6 @@
   "preview_url": "https://www.amazon.it/dp/B0BL2BRX57?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "20/12",
   "seen": "2026-12-20T12:40:58.586761+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0GVQSJ2F7",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0GVQSJ2F7",
-  "niche": "tech",
-  "title": "EZVIZ CP8 Kit Video Campanello Wi-Fi con Telecamera 3K a Batteria 9600 mAh | 100% Senza Fili, Rilevamento Persone IA, Audio Bidirezionale, Visione Notturna, Chime Incluso, Compatibilità con Alexa/Google",
-  "url": "https://www.amazon.it/dp/B0GVQSJ2F7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41oMPJnM9qL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "EZVIZ",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0GVQSJ2F7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "20/12",
-  "seen": "2026-12-20T12:15:27.563539+00:00",
   "price_expired": true
  },
  {
