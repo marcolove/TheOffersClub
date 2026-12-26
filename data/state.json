@@ -826,7 +826,8 @@
   "amz:B0FGPNZLG8": "2026-12-26T20:07:34.411451+00:00",
   "amz:B0F4NX64N7": "2026-12-26T20:45:23.085478+00:00",
   "amz:B0D95GBSWT": "2026-12-26T20:45:23.085478+00:00",
-  "amz:B0F1CGGL2R": "2026-12-26T20:45:23.085478+00:00"
+  "amz:B0F1CGGL2R": "2026-12-26T20:45:23.085478+00:00",
+  "amz:B0F6V7M7XG": "2026-12-26T21:49:28.311555+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3204,7 +3205,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0FKGYKX4F": {
    "posted": "2026-12-26T09:10:45.722031+00:00",
@@ -3222,7 +3223,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0BLCJLKH8": {
    "posted": "2026-12-26T09:43:06.223728+00:00",
@@ -3240,7 +3241,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B096G2761H": {
    "posted": "2026-12-26T09:43:06.223728+00:00",
@@ -3258,7 +3259,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0FGD44KBH": {
    "posted": "2026-12-26T10:44:42.654672+00:00",
@@ -3492,7 +3493,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0HH424KLF": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -3510,7 +3511,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B07W6GVS5C": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -3528,7 +3529,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0DDC7FJZC": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -3546,7 +3547,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0BXFBJWZP": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -3564,7 +3565,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B079KGMSX2": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -3582,7 +3583,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0HW1D5Y18": {
    "posted": "2026-12-26T12:40:55.835713+00:00",
@@ -3600,7 +3601,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0BN74JSD8": {
    "posted": "2026-12-26T12:40:55.835713+00:00",
@@ -3618,7 +3619,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0BRKYR8HD": {
    "posted": "2026-12-26T12:40:55.835713+00:00",
@@ -3636,7 +3637,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0FW4WXD9M": {
    "posted": "2026-12-26T12:40:55.835713+00:00",
@@ -3654,7 +3655,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:11:00.499037+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B09GKR56PD": {
    "posted": "2026-12-26T13:01:21.352681+00:00",
@@ -3672,7 +3673,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T18:41:38.355734+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B08THNP59V": {
    "posted": "2026-12-26T13:11:09.409855+00:00",
@@ -3870,7 +3871,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0D6NBZFPZ": {
    "posted": "2026-12-26T17:43:58.089665+00:00",
@@ -3888,7 +3889,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B07W6G822T": {
    "posted": "2026-12-26T17:43:58.089665+00:00",
@@ -3906,7 +3907,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0FQNQJ8NX": {
    "posted": "2026-12-26T18:05:01.793004+00:00",
@@ -3924,7 +3925,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B09LM6MJNW": {
    "posted": "2026-12-26T18:05:01.793004+00:00",
@@ -3942,7 +3943,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0CK1971VB": {
    "posted": "2026-12-26T18:05:01.793004+00:00",
@@ -3960,7 +3961,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B09J22GZ35": {
    "posted": "2026-12-26T18:05:01.793004+00:00",
@@ -3978,7 +3979,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0FZPMNPCC": {
    "posted": "2026-12-26T18:11:00.499037+00:00",
@@ -3996,7 +3997,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B001BEE9JM": {
    "posted": "2026-12-26T18:11:00.499037+00:00",
@@ -4014,7 +4015,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0DVM1G1B3": {
    "posted": "2026-12-26T18:11:00.499037+00:00",
@@ -4032,7 +4033,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0DS5ZXH9G": {
    "posted": "2026-12-26T18:11:00.499037+00:00",
@@ -4050,7 +4051,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0HTF8748S": {
    "posted": "2026-12-26T18:11:00.499037+00:00",
@@ -4068,7 +4069,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0H3KC8PXN": {
    "posted": "2026-12-26T18:41:38.355734+00:00",
@@ -4086,7 +4087,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B01B1J95M2": {
    "posted": "2026-12-26T18:41:38.355734+00:00",
@@ -4104,7 +4105,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0DK31ZC9T": {
    "posted": "2026-12-26T18:41:38.355734+00:00",
@@ -4122,7 +4123,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B09HNYHTCL": {
    "posted": "2026-12-26T18:41:38.355734+00:00",
@@ -4140,7 +4141,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0CGFD2WXY": {
    "posted": "2026-12-26T18:41:38.355734+00:00",
@@ -4158,7 +4159,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0HLL5P7XY": {
    "posted": "2026-12-26T18:41:38.355734+00:00",
@@ -4176,7 +4177,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0F4NWGN8P": {
    "posted": "2026-12-26T19:08:03.988781+00:00",
@@ -4194,7 +4195,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B019D9P4GS": {
    "posted": "2026-12-26T19:08:03.988781+00:00",
@@ -4212,7 +4213,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B00JGF86CE": {
    "posted": "2026-12-26T19:08:03.988781+00:00",
@@ -4230,7 +4231,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0HD6R6KWY": {
    "posted": "2026-12-26T19:08:03.988781+00:00",
@@ -4248,7 +4249,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0B5Z2HZ44": {
    "posted": "2026-12-26T19:43:09.234812+00:00",
@@ -4266,7 +4267,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0CGHZNB9W": {
    "posted": "2026-12-26T19:43:09.234812+00:00",
@@ -4284,7 +4285,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0CRNYXL5Z": {
    "posted": "2026-12-26T19:43:09.234812+00:00",
@@ -4302,7 +4303,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0D8NFNPGB": {
    "posted": "2026-12-26T20:07:34.411451+00:00",
@@ -4320,7 +4321,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B07NWYSF9L": {
    "posted": "2026-12-26T20:07:34.411451+00:00",
@@ -4338,7 +4339,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0FRXYMMY9": {
    "posted": "2026-12-26T20:07:34.411451+00:00",
@@ -4356,7 +4357,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0D62NSX2G": {
    "posted": "2026-12-26T20:07:34.411451+00:00",
@@ -4374,7 +4375,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0FGPNZLG8": {
    "posted": "2026-12-26T20:07:34.411451+00:00",
@@ -4392,7 +4393,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T20:45:23.085478+00:00"
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0F4NX64N7": {
    "posted": "2026-12-26T20:45:23.085478+00:00",
@@ -4409,7 +4410,8 @@
      "text": "🤑 <b>Calvin Klein Donna Abito a Polo Woven Label Midi a Costine</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 27,74 €</b> invece di <s>129,90 €</s>\n🔻 Sconto <b>79%</b> · 102,16 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F4NX64N7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 26/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0D95GBSWT": {
    "posted": "2026-12-26T20:45:23.085478+00:00",
@@ -4426,7 +4428,8 @@
      "text": "🤑 <b>Caricatore Wireless per Samsung S26+</b>\n\n🏷️ Ora a <b>23,45 €</b>, prima <s>49,99 €</s>\n🔻 Sconto <b>53%</b> · 26,54 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D95GBSWT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 26/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-26T21:49:28.311555+00:00"
   },
   "amz:B0F1CGGL2R": {
    "posted": "2026-12-26T20:45:23.085478+00:00",
@@ -4441,6 +4444,24 @@
      "id": 306,
      "kind": "photo",
      "text": "😱 <b>Jessup Set pennelli viso Kabuki fondotinta per principianti T517</b>\n\n💰 <b>17,58 €</b> anziché <s>30,84 €</s>\n🔻 Sconto <b>43%</b> · 13,26 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0F1CGGL2R?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 26/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-26T21:49:28.311555+00:00"
+  },
+  "amz:B0F6V7M7XG": {
+   "posted": "2026-12-26T21:49:28.311555+00:00",
+   "origin": "api",
+   "asin": "B0F6V7M7XG",
+   "price": 76.7,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21U6B7tq7oL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 466,
+     "kind": "photo",
+     "text": "Questo vola via\n💣 <b>Mandarina Duck Mellow Leather Crossover, Donna, 27°</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>76,70 €</b> anziché <s>230,00 €</s>\n🤑 <b>-67%</b>, risparmi 153,30 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0F6V7M7XG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 26/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -4498,10 +4519,6 @@
   "seghetto alternativo"
  ],
  "hub_kw_recent": [
-  "smart tv 55 pollici",
-  "ventilatore da tavolo",
-  "caricatore usb c gan",
-  "cintura donna pelle",
   "chiavetta usb 256gb",
   "orologio fossil",
   "impastatrice",
@@ -4537,7 +4554,11 @@
   "pantaloni tuta adidas",
   "caricatore wireless magsafe",
   "tagliacapelli",
-  "occhiali da sole donna"
+  "occhiali da sole donna",
+  "macchina caffè de'longhi",
+  "mascara maybelline",
+  "action cam",
+  "borsa a tracolla donna"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4593,7 +4614,7 @@
  "report": {
   "day": "2026-12-26",
   "posts": {
-   "@theoffersclub_hub": 13,
+   "@theoffersclub_hub": 14,
    "@theoffersclub_persona": 11,
    "@TheOffersClub_Tech": 14,
    "@theoffersclub_moda": 15,
@@ -4602,7 +4623,7 @@
    "@theoffersclub_bimbi": 4
   },
   "expired": 12,
-  "errors": 26,
+  "errors": 27,
   "sent": false
  }
 }

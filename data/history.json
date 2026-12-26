@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0F6V7M7XG",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0F6V7M7XG",
+  "niche": "moda",
+  "title": "Mandarina Duck Mellow Leather Crossover, Donna, 27°",
+  "url": "https://www.amazon.it/dp/B0F6V7M7XG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/21U6B7tq7oL._SL500_.jpg",
+  "price": 76.7,
+  "old_price": 230.0,
+  "discount": 67,
+  "note": "Prezzo e sconto possono variare in base a taglia e colore",
+  "brand": "Mandarina Duck",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0F6V7M7XG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "26/12",
+  "seen": "2026-12-26T21:49:28.311555+00:00"
+ },
+ {
   "key": "amz:B0F1CGGL2R",
   "source": "amazon",
   "origin": "api",
@@ -5584,26 +5603,6 @@
   "preview_url": "https://www.amazon.it/dp/B0CHNHXVMR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
   "seen": "2026-12-23T11:42:11.104339+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0F6VC8X6D",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0F6VC8X6D",
-  "niche": "moda",
-  "title": "Mandarina Duck Hunter Hobo, Donna, 591 cm",
-  "url": "https://www.amazon.it/dp/B0F6VC8X6D?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/31h74WhC+ML._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "Prezzo e sconto possono variare in base a taglia e colore",
-  "brand": "Mandarina Duck",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0F6VC8X6D?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "23/12",
-  "seen": "2026-12-23T11:10:15.877832+00:00",
   "price_expired": true
  },
  {
