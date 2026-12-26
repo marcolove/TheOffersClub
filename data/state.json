@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0CDLT9J6L": "2026-12-16T08:11:35.673625+00:00",
-  "amz:B0CMS4SSN8": "2026-12-16T08:11:35.673625+00:00",
-  "amz:B0FTMMW63K": "2026-12-16T08:35:06.951160+00:00",
   "amz:B0HRK2F5VN": "2026-12-16T09:11:20.200915+00:00",
   "amz:B0CCYNPK3L": "2026-12-16T10:09:31.490778+00:00",
   "amz:B0H2S7T2K7": "2026-12-16T10:09:31.490778+00:00",
@@ -854,28 +851,12 @@
   "amz:B083DQS9PL": "2026-12-25T20:44:04.370355+00:00",
   "amz:B073X2DVC5": "2026-12-25T20:44:04.370355+00:00",
   "amz:B0GFGHD8VT": "2026-12-25T20:44:04.370355+00:00",
-  "amz:B0GWN73B9J": "2026-12-26T07:11:23.203918+00:00"
+  "amz:B0GWN73B9J": "2026-12-26T07:11:23.203918+00:00",
+  "amz:B0BSWXX6YJ": "2026-12-26T08:43:23.497647+00:00",
+  "amz:B08SXZC5K3": "2026-12-26T08:43:23.497647+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B09BZWZS6S": {
-   "posted": "2026-12-23T08:10:21.819703+00:00",
-   "origin": "api",
-   "asin": "B09BZWZS6S",
-   "price": 139.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31NhjAxevIL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 222,
-     "kind": "photo",
-     "text": "Non capita spesso\n⚡ <b>Amazon Fire TV Cube (ultimo modello)</b>\n\n💶 <b>A 139,99 €</b> invece di <s>229,99 €</s>\n🔻 Sconto <b>39%</b> · 90,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09BZWZS6S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 23/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-26T06:07:31.949480+00:00"
-  },
   "amz:B0FNY58KNK": {
    "posted": "2026-12-23T09:12:01.530544+00:00",
    "origin": "api",
@@ -4330,7 +4311,41 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T08:08:15.249098+00:00"
+   "checked": "2026-12-26T08:43:23.497647+00:00"
+  },
+  "amz:B0BSWXX6YJ": {
+   "posted": "2026-12-26T08:43:23.497647+00:00",
+   "origin": "api",
+   "asin": "B0BSWXX6YJ",
+   "price": 102.61,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31doPlSSFVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 296,
+     "kind": "photo",
+     "text": "💋 <b>Babyliss Pro 4artists FX3 Scheerapparaat Zwart FXX3SBE</b>\n\n🏷️ <b>102,61 €</b> anziché <s>149,00 €</s>\n🤑 <b>-31%</b>, risparmi 46,39 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BSWXX6YJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08SXZC5K3": {
+   "posted": "2026-12-26T08:43:23.497647+00:00",
+   "origin": "api",
+   "asin": "B08SXZC5K3",
+   "price": 49.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31n7y1Lz06L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 454,
+     "kind": "photo",
+     "text": "🔥 <b>Kipling SEOUL Zaino grande, Signature Emb (Nero)</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>49,95 €</b> <s>104,90 €</s>\n📉 <b>-52%</b> · risparmi 54,95 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08SXZC5K3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-zaini-per-tutti-i-giorni/\">I migliori zaini per tutti i giorni</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4343,7 +4358,6 @@
  },
  "last_price_refresh": "2026-12-26T06:07:31.949480+00:00",
  "kw_recent": [
-  "ammorbidente",
   "smart tv 65 pollici",
   "lampada notturna bambini",
   "cassetta attrezzi",
@@ -4382,12 +4396,10 @@
   "chiave a impulsi",
   "mascara",
   "seghetto alternativo",
-  "maschera viso"
+  "maschera viso",
+  "regolabarba"
  ],
  "hub_kw_recent": [
-  "ugg stivali",
-  "cofanetto regalo uomo",
-  "controller ps5",
   "crema anticellulite",
   "silicone",
   "marsupio neonato",
@@ -4424,7 +4436,10 @@
   "occhiali da sole ray-ban",
   "ssd esterno",
   "stufa elettrica",
-  "idropulitrice"
+  "idropulitrice",
+  "tagliaerba a batteria",
+  "makita avvitatore",
+  "zaino uomo"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4480,10 +4495,11 @@
  "report": {
   "day": "2026-12-26",
   "posts": {
-   "@theoffersclub_hub": 1
+   "@theoffersclub_hub": 2,
+   "@theoffersclub_persona": 1
   },
   "expired": 7,
-  "errors": 1,
+  "errors": 2,
   "sent": false
  }
 }
