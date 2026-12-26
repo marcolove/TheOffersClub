@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0HRK2F5VN": "2026-12-16T09:11:20.200915+00:00",
   "amz:B0CCYNPK3L": "2026-12-16T10:09:31.490778+00:00",
   "amz:B0H2S7T2K7": "2026-12-16T10:09:31.490778+00:00",
   "amz:B08KRJHNN5": "2026-12-16T10:41:26.356768+00:00",
@@ -855,82 +854,12 @@
   "amz:B0BSWXX6YJ": "2026-12-26T08:43:23.497647+00:00",
   "amz:B08SXZC5K3": "2026-12-26T08:43:23.497647+00:00",
   "amz:B0HSCM26ZF": "2026-12-26T09:10:45.722031+00:00",
-  "amz:B0FKGYKX4F": "2026-12-26T09:10:45.722031+00:00"
+  "amz:B0FKGYKX4F": "2026-12-26T09:10:45.722031+00:00",
+  "amz:B0BLCJLKH8": "2026-12-26T09:43:06.223728+00:00",
+  "amz:B096G2761H": "2026-12-26T09:43:06.223728+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0FNY58KNK": {
-   "posted": "2026-12-23T09:12:01.530544+00:00",
-   "origin": "api",
-   "asin": "B0FNY58KNK",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41YuSAJOQgL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 223,
-     "kind": "photo",
-     "text": "🖱️ <b>BATTLEFIELD 6 Standard Edition | Xbox Series X|S - Codice download</b>\n\n🏷️ <b>19,99 €</b> <s>79,99 €</s>\n🤑 <b>-75%</b>, risparmi 60,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FNY58KNK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 23/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-26T09:10:45.722031+00:00"
-  },
-  "amz:B0FDR4ZG93": {
-   "posted": "2026-12-23T09:12:01.530544+00:00",
-   "origin": "api",
-   "asin": "B0FDR4ZG93",
-   "price": 10.06,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/414KTEFCvGL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 181,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🚨 <b>Mondo Toys - MINNIE DISNEY HELMET Caschetto di protezione regolabile</b>\n\n💶 <b>A 10,06 €</b> invece di <s>19,90 €</s>\n📉 Risparmi 9,84 € (<b>-49%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FDR4ZG93?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 23/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-26T09:10:45.722031+00:00"
-  },
-  "amz:B08NT2SZK7": {
-   "posted": "2026-12-23T09:12:01.530544+00:00",
-   "origin": "api",
-   "asin": "B08NT2SZK7",
-   "price": 59.95,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31L8nSlbQbL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 117,
-     "kind": "photo",
-     "text": "Da tenere d'occhio\n🔨 <b>BLACK+DECKER SEGA A GATTUCCIO A FILO 750W Velocità variabile 0-2800</b>\n\n🏷️ <b>A 59,95 €</b> invece di <s>89,95 €</s>\n🤑 <b>-33%</b>, risparmi 30,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08NT2SZK7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 23/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-26T09:10:45.722031+00:00"
-  },
-  "amz:B01BFCMB80": {
-   "posted": "2026-12-23T09:12:01.530544+00:00",
-   "origin": "api",
-   "asin": "B01BFCMB80",
-   "price": 55.6,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41ZEL+HcKiL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 417,
-     "kind": "photo",
-     "text": "⚡ <b>BERING Unisex Analogico Quarzo Classic Orologio con Cinturino in</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>55,60 €</b> (era <s>139,00 €</s>)\n🔻 Sconto <b>60%</b> · 83,40 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B01BFCMB80?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 23/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-26T09:10:45.722031+00:00"
-  },
   "amz:B0015Q7D80": {
    "posted": "2026-12-23T09:44:04.174715+00:00",
    "origin": "api",
@@ -4295,7 +4224,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T09:10:45.722031+00:00"
+   "checked": "2026-12-26T09:43:06.223728+00:00"
   },
   "amz:B0BSWXX6YJ": {
    "posted": "2026-12-26T08:43:23.497647+00:00",
@@ -4313,7 +4242,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T09:10:45.722031+00:00"
+   "checked": "2026-12-26T09:43:06.223728+00:00"
   },
   "amz:B08SXZC5K3": {
    "posted": "2026-12-26T08:43:23.497647+00:00",
@@ -4331,7 +4260,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T09:10:45.722031+00:00"
+   "checked": "2026-12-26T09:43:06.223728+00:00"
   },
   "amz:B0HSCM26ZF": {
    "posted": "2026-12-26T09:10:45.722031+00:00",
@@ -4348,7 +4277,8 @@
      "text": "Prezzo da non perdere\n⚡ <b>Computer portatile PC Notebook 15,6\", Laptop i5 6200U, 16 GB + 1 TB</b>\n\n💸 <b>559,99 €</b> anziché <s>1.770,68 €</s>\n🤑 <b>-68%</b>, risparmi 1.210,69 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HSCM26ZF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 26/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-26T09:43:06.223728+00:00"
   },
   "amz:B0FKGYKX4F": {
    "posted": "2026-12-26T09:10:45.722031+00:00",
@@ -4365,6 +4295,41 @@
      "text": "🕹️ <b>Ltinist Cuffie Bluetooth 5.4 Sport</b>\n\n💶 Scende a <b>22,99 €</b> (era <s>89,99 €</s>)\n📉 Risparmi 67,00 € (<b>-74%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FKGYKX4F?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-auricolari-wireless-sotto-100-euro/\">I migliori auricolari true wireless sotto i 100 euro</a>\n\n<i>Prezzo rilevato il 26/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-26T09:43:06.223728+00:00"
+  },
+  "amz:B0BLCJLKH8": {
+   "posted": "2026-12-26T09:43:06.223728+00:00",
+   "origin": "api",
+   "asin": "B0BLCJLKH8",
+   "price": 35.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21QgvOi5+QL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 293,
+     "kind": "photo",
+     "text": "🔥 <b>PUMA Unisex Caven 2.0 Scarpe da ginnastica, Puma White Puma Silver</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>35,00 €</b> <s>64,95 €</s>\n🤑 <b>-46%</b>, risparmi 29,95 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0BLCJLKH8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B096G2761H": {
+   "posted": "2026-12-26T09:43:06.223728+00:00",
+   "origin": "api",
+   "asin": "B096G2761H",
+   "price": 49.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31sYiqsM8PL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 456,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🤑 <b>JBL Quantum 350, Cuffie Gaming Over-Ear Wireless, Nero</b>\n\n💸 Ora a <b>49,99 €</b>, prima <s>119,00 €</s>\n📉 Risparmi 69,01 € (<b>-58%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B096G2761H?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-cuffie-noise-cancelling/\">Le migliori cuffie Bluetooth con cancellazione del rumore</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4378,7 +4343,6 @@
  },
  "last_price_refresh": "2026-12-26T06:07:31.949480+00:00",
  "kw_recent": [
-  "lampada notturna bambini",
   "cassetta attrezzi",
   "macchina caffè automatica",
   "caricatore usb c gan",
@@ -4417,12 +4381,10 @@
   "seghetto alternativo",
   "maschera viso",
   "regolabarba",
-  "notebook"
+  "notebook",
+  "adidas superstar"
  ],
  "hub_kw_recent": [
-  "silicone",
-  "marsupio neonato",
-  "metro a nastro",
   "monitor curvo",
   "casseruola",
   "drone con fotocamera",
@@ -4459,7 +4421,10 @@
   "tagliaerba a batteria",
   "makita avvitatore",
   "zaino uomo",
-  "cuffie wireless"
+  "cuffie wireless",
+  "crocs",
+  "aspiratore solidi liquidi",
+  "cuffie over ear"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4515,12 +4480,13 @@
  "report": {
   "day": "2026-12-26",
   "posts": {
-   "@theoffersclub_hub": 3,
+   "@theoffersclub_hub": 4,
    "@theoffersclub_persona": 1,
-   "@TheOffersClub_Tech": 1
+   "@TheOffersClub_Tech": 1,
+   "@theoffersclub_moda": 1
   },
   "expired": 8,
-  "errors": 3,
+  "errors": 4,
   "sent": false
  }
 }
