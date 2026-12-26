@@ -1,9 +1,5 @@
 {
  "posted": {
-  "amz:B092SDF2R2": "2026-12-16T17:12:09.317427+00:00",
-  "amz:B0FB3KGDST": "2026-12-16T17:12:09.317427+00:00",
-  "amz:B0F9X78DHC": "2026-12-16T17:13:59.603037+00:00",
-  "amz:B0F13B3G6R": "2026-12-16T17:40:49.482438+00:00",
   "amz:B0DNN3NW4Y": "2026-12-16T18:10:08.161081+00:00",
   "amz:B0F9XC969K": "2026-12-16T18:10:08.161081+00:00",
   "amz:B084KH1W8G": "2026-12-16T18:10:08.161081+00:00",
@@ -841,7 +837,9 @@
   "amz:B081G2BR89": "2026-12-26T14:41:52.014021+00:00",
   "amz:B0DFRYR9Z6": "2026-12-26T14:41:52.014021+00:00",
   "amz:B0HNSKKXD1": "2026-12-26T15:08:13.646774+00:00",
-  "amz:B0G452SKXQ": "2026-12-26T16:07:33.302254+00:00"
+  "amz:B0G452SKXQ": "2026-12-26T16:07:33.302254+00:00",
+  "amz:B0D6NBZFPZ": "2026-12-26T17:43:58.089665+00:00",
+  "amz:B07W6G822T": "2026-12-26T17:43:58.089665+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3741,7 +3739,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T14:41:52.014021+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B08SXZC5K3": {
    "posted": "2026-12-26T08:43:23.497647+00:00",
@@ -3759,7 +3757,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T14:41:52.014021+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0HSCM26ZF": {
    "posted": "2026-12-26T09:10:45.722031+00:00",
@@ -3939,7 +3937,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0F5PR7S2B": {
    "posted": "2026-12-26T11:44:33.038523+00:00",
@@ -3957,7 +3955,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0DT4975N8": {
    "posted": "2026-12-26T11:44:33.038523+00:00",
@@ -3975,7 +3973,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B07MYL71K5": {
    "posted": "2026-12-26T11:44:33.038523+00:00",
@@ -3993,7 +3991,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0DPXGDC8C": {
    "posted": "2026-12-26T11:44:33.038523+00:00",
@@ -4011,7 +4009,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0F7LZ75C1": {
    "posted": "2026-12-26T11:44:33.038523+00:00",
@@ -4029,7 +4027,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0CTKXQNPX": {
    "posted": "2026-12-26T11:44:33.038523+00:00",
@@ -4047,7 +4045,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0HBWV89PX": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -4065,7 +4063,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0HH424KLF": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -4083,7 +4081,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B07W6GVS5C": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -4101,7 +4099,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0DDC7FJZC": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -4119,7 +4117,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0BXFBJWZP": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -4137,7 +4135,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B079KGMSX2": {
    "posted": "2026-12-26T12:11:04.993191+00:00",
@@ -4155,7 +4153,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0HW1D5Y18": {
    "posted": "2026-12-26T12:40:55.835713+00:00",
@@ -4173,7 +4171,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0BN74JSD8": {
    "posted": "2026-12-26T12:40:55.835713+00:00",
@@ -4191,7 +4189,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0BRKYR8HD": {
    "posted": "2026-12-26T12:40:55.835713+00:00",
@@ -4209,7 +4207,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0FW4WXD9M": {
    "posted": "2026-12-26T12:40:55.835713+00:00",
@@ -4227,7 +4225,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B09GKR56PD": {
    "posted": "2026-12-26T13:01:21.352681+00:00",
@@ -4245,7 +4243,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B08THNP59V": {
    "posted": "2026-12-26T13:11:09.409855+00:00",
@@ -4263,7 +4261,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B01NCYYMPL": {
    "posted": "2026-12-26T13:11:09.409855+00:00",
@@ -4281,7 +4279,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0DVZM81SF": {
    "posted": "2026-12-26T13:11:09.409855+00:00",
@@ -4299,7 +4297,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0B9C3ZVHR": {
    "posted": "2026-12-26T13:11:09.409855+00:00",
@@ -4317,7 +4315,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0B1N5RL1Q": {
    "posted": "2026-12-26T13:11:09.409855+00:00",
@@ -4335,7 +4333,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0HLKHBFCZ": {
    "posted": "2026-12-26T14:10:50.006267+00:00",
@@ -4353,7 +4351,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0FGJ67GYH": {
    "posted": "2026-12-26T14:41:52.014021+00:00",
@@ -4371,7 +4369,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B081G2BR89": {
    "posted": "2026-12-26T14:41:52.014021+00:00",
@@ -4389,7 +4387,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0DFRYR9Z6": {
    "posted": "2026-12-26T14:41:52.014021+00:00",
@@ -4407,7 +4405,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0HNSKKXD1": {
    "posted": "2026-12-26T15:08:13.646774+00:00",
@@ -4425,7 +4423,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
   },
   "amz:B0G452SKXQ": {
    "posted": "2026-12-26T16:07:33.302254+00:00",
@@ -4443,7 +4441,41 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-26T17:11:08.269634+00:00"
+   "checked": "2026-12-26T17:43:58.089665+00:00"
+  },
+  "amz:B0D6NBZFPZ": {
+   "posted": "2026-12-26T17:43:58.089665+00:00",
+   "origin": "api",
+   "asin": "B0D6NBZFPZ",
+   "price": 55.75,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31d6KZK11FL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 300,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🤑 <b>Geox D Jaysen E, Scarpe da Ginnastica Donna, White/Lt Gold, 39 EU</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>55,75 €</b> (era <s>109,90 €</s>)\n📉 <b>-49%</b> · risparmi 54,15 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D6NBZFPZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo del 26/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07W6G822T": {
+   "posted": "2026-12-26T17:43:58.089665+00:00",
+   "origin": "api",
+   "asin": "B07W6G822T",
+   "price": 26.2,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31aXYAH5j2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 268,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🚨 <b>Logitech Signature M650 Mouse wireless</b>\n\n💸 Scende a <b>26,20 €</b> (era <s>44,99 €</s>)\n📉 <b>-42%</b> · risparmi 18,79 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07W6G822T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 26/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4456,8 +4488,6 @@
  },
  "last_price_refresh": "2026-12-26T12:11:04.993191+00:00",
  "kw_recent": [
-  "crema anticellulite",
-  "ssd esterno",
   "compressore auto",
   "tastiera meccanica",
   "felpa champion",
@@ -4495,13 +4525,11 @@
   "proteine whey",
   "morsa da banco",
   "valigetta attrezzi",
-  "makita avvitatore"
+  "makita avvitatore",
+  "new balance 574",
+  "mouse wireless"
  ],
  "hub_kw_recent": [
-  "macchina del pane",
-  "nike air force 1",
-  "trapunta",
-  "avviatore emergenza auto",
   "kit cura barba",
   "cappotto uomo",
   "smart tv 4k",
@@ -4537,7 +4565,11 @@
   "impastatrice",
   "telecamera blink",
   "einhell power x-change kit",
-  "asics gel"
+  "asics gel",
+  "ventilatore a colonna",
+  "lampadina smart",
+  "spazzolino philips sonicare",
+  "ring video doorbell"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4595,14 +4627,14 @@
   "posts": {
    "@theoffersclub_hub": 10,
    "@theoffersclub_persona": 4,
-   "@TheOffersClub_Tech": 7,
-   "@theoffersclub_moda": 7,
+   "@TheOffersClub_Tech": 8,
+   "@theoffersclub_moda": 8,
    "@theoffersclub_casa": 8,
    "@theoffersclub_Utensili": 2,
    "@theoffersclub_bimbi": 3
   },
   "expired": 12,
-  "errors": 18,
+  "errors": 19,
   "sent": false
  }
 }
