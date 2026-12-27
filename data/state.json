@@ -1,10 +1,5 @@
 {
  "posted": {
-  "amz:B073BTZGVZ": "2026-12-17T11:08:28.371362+00:00",
-  "amz:B01LYU0W2H": "2026-12-17T11:08:28.371362+00:00",
-  "amz:B0GQY4ZJN6": "2026-12-17T11:08:28.371362+00:00",
-  "amz:B0D5H5JPF9": "2026-12-17T11:08:28.371362+00:00",
-  "amz:B0DQW917GK": "2026-12-17T11:08:28.371362+00:00",
   "amz:B08NPPLG26": "2026-12-17T11:43:28.022596+00:00",
   "amz:B0DPMDNY8C": "2026-12-17T11:43:28.022596+00:00",
   "amz:B0DJ1DGY6J": "2026-12-17T11:43:28.022596+00:00",
@@ -828,7 +823,12 @@
   "amz:B0GNRS1ZVN": "2026-12-27T08:10:13.552780+00:00",
   "amz:B0HGMWG5N1": "2026-12-27T08:10:13.552780+00:00",
   "amz:B0043VUCGO": "2026-12-27T08:41:07.996311+00:00",
-  "amz:B0G8D7TNX7": "2026-12-27T09:10:00.858114+00:00"
+  "amz:B0G8D7TNX7": "2026-12-27T09:10:00.858114+00:00",
+  "amz:B0BCGQ6HFG": "2026-12-27T11:09:04.836480+00:00",
+  "amz:B0BWFVW6ZL": "2026-12-27T11:09:04.836480+00:00",
+  "amz:B0GQDSSGNB": "2026-12-27T11:09:04.836480+00:00",
+  "amz:B007HMSUGU": "2026-12-27T11:09:04.836480+00:00",
+  "amz:B0DCH5B1QR": "2026-12-27T11:09:04.836480+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4070,7 +4070,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:45:14.758301+00:00"
+   "checked": "2026-12-27T11:09:04.836480+00:00"
   },
   "amz:B0BXWTL2Y2": {
    "posted": "2026-12-27T07:07:47.756876+00:00",
@@ -4088,7 +4088,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:45:14.758301+00:00"
+   "checked": "2026-12-27T11:09:04.836480+00:00"
   },
   "amz:B0CS4GQWG4": {
    "posted": "2026-12-27T07:42:15.345896+00:00",
@@ -4106,7 +4106,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:45:14.758301+00:00"
+   "checked": "2026-12-27T11:09:04.836480+00:00"
   },
   "amz:B0F7M3P45B": {
    "posted": "2026-12-27T07:42:15.345896+00:00",
@@ -4124,7 +4124,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:45:14.758301+00:00"
+   "checked": "2026-12-27T11:09:04.836480+00:00"
   },
   "amz:B0HFS1X996": {
    "posted": "2026-12-27T08:10:13.552780+00:00",
@@ -4142,7 +4142,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:45:14.758301+00:00"
+   "checked": "2026-12-27T11:09:04.836480+00:00"
   },
   "amz:B0GNRS1ZVN": {
    "posted": "2026-12-27T08:10:13.552780+00:00",
@@ -4160,7 +4160,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:45:14.758301+00:00"
+   "checked": "2026-12-27T11:09:04.836480+00:00"
   },
   "amz:B0HGMWG5N1": {
    "posted": "2026-12-27T08:10:13.552780+00:00",
@@ -4178,7 +4178,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:45:14.758301+00:00"
+   "checked": "2026-12-27T11:09:04.836480+00:00"
   },
   "amz:B0043VUCGO": {
    "posted": "2026-12-27T08:41:07.996311+00:00",
@@ -4196,7 +4196,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:45:14.758301+00:00"
+   "checked": "2026-12-27T11:09:04.836480+00:00"
   },
   "amz:B0G8D7TNX7": {
    "posted": "2026-12-27T09:10:00.858114+00:00",
@@ -4214,7 +4214,92 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:45:14.758301+00:00"
+   "checked": "2026-12-27T11:09:04.836480+00:00"
+  },
+  "amz:B0BCGQ6HFG": {
+   "posted": "2026-12-27T11:09:04.836480+00:00",
+   "origin": "api",
+   "asin": "B0BCGQ6HFG",
+   "price": 35.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41nJXbakbZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 309,
+     "kind": "photo",
+     "text": "Ribasso forte!\n💣 <b>Converse Chuck Taylor all Star Eva Lift Leather Piattaforma</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>35,00 €</b> (era <s>65,00 €</s>)\n📉 <b>-46%</b> · risparmi 30,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0BCGQ6HFG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BWFVW6ZL": {
+   "posted": "2026-12-27T11:09:04.836480+00:00",
+   "origin": "api",
+   "asin": "B0BWFVW6ZL",
+   "price": 14.44,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51tmIBel6XL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 308,
+     "kind": "photo",
+     "text": "Ribasso forte!\n⚡ <b>Dove Men+Care Deodorante Spray Advanced Care Sport Fresh</b>\n\n🏷️ <b>14,44 €</b> anziché <s>23,82 €</s>\n📉 Risparmi 9,38 € (<b>-39%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BWFVW6ZL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GQDSSGNB": {
+   "posted": "2026-12-27T11:09:04.836480+00:00",
+   "origin": "api",
+   "asin": "B0GQDSSGNB",
+   "price": 499.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41nD6YPy8aL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 275,
+     "kind": "photo",
+     "text": "📱 <b>Hisense 50E8S Smart TV 50\" ULED MiniLED Ultra HD 4K 144Hz HDR Dolby</b>\n\n🏷️ <b>499,00 €</b> <s>749,00 €</s>\n📉 Risparmi 250,00 € (<b>-33%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GQDSSGNB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B007HMSUGU": {
+   "posted": "2026-12-27T11:09:04.836480+00:00",
+   "origin": "api",
+   "asin": "B007HMSUGU",
+   "price": 19.06,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/419eSMcEozL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 341,
+     "kind": "photo",
+     "text": "Segnalazione del giorno\n🏠 <b>SEVERIN Ferro da Stiro a Vapore Portatile, 1000W</b>\n\n🏷️ <b>19,06 €</b> anziché <s>27,99 €</s>\n🤑 <b>-32%</b>, risparmi 8,93 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B007HMSUGU?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DCH5B1QR": {
+   "posted": "2026-12-27T11:09:04.836480+00:00",
+   "origin": "api",
+   "asin": "B0DCH5B1QR",
+   "price": 83.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41OreUcE2LL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 469,
+     "kind": "photo",
+     "text": "🔥 <b>GLORIOUS GMMK 3 Pro 65% Barebones Kit Custom (Nero)</b>\n\n💸 <b>83,99 €</b> <s>209,99 €</s>\n🤑 <b>-60%</b>, risparmi 126,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DCH5B1QR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4227,18 +4312,6 @@
  },
  "last_price_refresh": "2026-12-27T06:11:53.465260+00:00",
  "kw_recent": [
-  "cambio pannolino portatile",
-  "trapano avvitatore",
-  "ssd nvme 1tb",
-  "sgabello bagno bambini",
-  "bosch professional avvitatore",
-  "cuffie gaming",
-  "kit sbiancamento denti",
-  "vestito donna",
-  "lavapavimenti",
-  "caricatore wireless",
-  "passeggino leggero",
-  "chiave a impulsi",
   "set pennelli trucco",
   "macchina caffè automatica",
   "seggiolone pappa",
@@ -4266,10 +4339,21 @@
   "aspiratore nasale elettrico",
   "pistola termica",
   "idropulitrice",
-  "metabo avvitatore"
+  "metabo avvitatore",
+  "set cacciaviti",
+  "drone",
+  "converse chuck taylor",
+  "stiratore verticale",
+  "deodorante uomo",
+  "pannolini pampers",
+  "pistola colla a caldo",
+  "powerbank",
+  "robot cucina neonato",
+  "stazione saldante",
+  "smart tv 55 pollici",
+  "tiralatte elettrico"
  ],
  "hub_kw_recent": [
-  "impastatrice",
   "telecamera blink",
   "einhell power x-change kit",
   "asics gel",
@@ -4308,7 +4392,8 @@
   "action cam",
   "borsa a tracolla donna",
   "lampada smart",
-  "lenor"
+  "lenor",
+  "tastiera meccanica"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4364,15 +4449,16 @@
  "report": {
   "day": "2026-12-27",
   "posts": {
-   "@theoffersclub_casa": 2,
-   "@theoffersclub_hub": 2,
+   "@theoffersclub_casa": 3,
+   "@theoffersclub_hub": 3,
    "@theoffersclub_bimbi": 1,
-   "@theoffersclub_persona": 1,
-   "@theoffersclub_moda": 1,
-   "@theoffersclub_Utensili": 2
+   "@theoffersclub_persona": 2,
+   "@theoffersclub_moda": 2,
+   "@theoffersclub_Utensili": 2,
+   "@TheOffersClub_Tech": 1
   },
   "expired": 16,
-  "errors": 5,
+  "errors": 6,
   "sent": false
  }
 }
