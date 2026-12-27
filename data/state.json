@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0BVG7R8K3": "2026-12-17T14:44:51.512535+00:00",
   "amz:B0CJ2LXM6N": "2026-12-17T15:12:03.907132+00:00",
   "amz:B0D9YN1QY9": "2026-12-17T15:45:19.496792+00:00",
   "amz:B0FX3FYZF6": "2026-12-17T15:45:19.496792+00:00",
@@ -827,28 +826,12 @@
   "amz:B07N1JP56L": "2026-12-27T14:10:19.791959+00:00",
   "amz:B0FC2VSX1R": "2026-12-27T14:10:19.791959+00:00",
   "amz:B0DNNY1XBR": "2026-12-27T14:44:02.856199+00:00",
-  "amz:B07D1KF73V": "2026-12-27T14:44:02.856199+00:00"
+  "amz:B07D1KF73V": "2026-12-27T14:44:02.856199+00:00",
+  "amz:B08B4BYZB7": "2026-12-27T15:11:41.769888+00:00",
+  "amz:B07L1CP99B": "2026-12-27T15:11:41.769888+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0B4YJL5JS": {
-   "posted": "2026-12-24T15:08:40.592397+00:00",
-   "origin": "api",
-   "asin": "B0B4YJL5JS",
-   "price": 131.27,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/315voiyRQaL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 269,
-     "kind": "photo",
-     "text": "🔥 <b>Helly Hansen Donna Snowplay Jacket, Blu, M</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>131,27 €</b>, prima <s>280,00 €</s>\n🔻 Sconto <b>53%</b> · 148,73 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0B4YJL5JS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T13:11:01.059399+00:00"
-  },
   "amz:B0DJGCX6Q2": {
    "posted": "2026-12-24T16:07:51.618360+00:00",
    "origin": "api",
@@ -3871,7 +3854,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0BWFVW6ZL": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3889,7 +3872,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0GQDSSGNB": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3907,7 +3890,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B007HMSUGU": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3925,7 +3908,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0DCH5B1QR": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3943,7 +3926,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0BN68NLWZ": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3961,7 +3944,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0HL8JT74D": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3979,7 +3962,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0H3KHJRPQ": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3997,7 +3980,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0BVRB5GWV": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -4015,7 +3998,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B09TFJJY3W": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -4033,7 +4016,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0GGBJ4C13": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4051,7 +4034,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0FK587ZZ6": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4069,7 +4052,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0CKRRP23R": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4087,7 +4070,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0CVNDJV6N": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4105,7 +4088,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0HTZYQYB1": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4123,7 +4106,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0GYJ9B4WS": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4141,7 +4124,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0F4DDTJXF": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4159,7 +4142,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0DT1KQ988": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4177,7 +4160,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0F4QM3252": {
    "posted": "2026-12-27T13:11:01.059399+00:00",
@@ -4195,7 +4178,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0H8BJLD9R": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4213,7 +4196,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B01IU9KWQE": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4231,7 +4214,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0H2S7T2K7": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4249,7 +4232,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B07N1JP56L": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4267,7 +4250,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0FC2VSX1R": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4285,7 +4268,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B0DNNY1XBR": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4302,7 +4285,8 @@
      "text": "👜 <b>Levi's Jeans da Donna Ribcage Bells, Sits Well Together, 29W x 32L</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 70,99 €</b> invece di <s>130,00 €</s>\n📉 Risparmi 59,01 € (<b>-45%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DNNY1XBR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-27T15:11:41.769888+00:00"
   },
   "amz:B07D1KF73V": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4317,6 +4301,41 @@
      "id": 280,
      "kind": "photo",
      "text": "Offerta top di oggi\n🤑 <b>SAMSUNG BAR PLUS TITAN GRAY 256GB</b>\n\n💸 Scende a <b>75,90 €</b> (era <s>127,99 €</s>)\n🔻 Sconto <b>41%</b> · 52,09 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07D1KF73V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-27T15:11:41.769888+00:00"
+  },
+  "amz:B08B4BYZB7": {
+   "posted": "2026-12-27T15:11:41.769888+00:00",
+   "origin": "api",
+   "asin": "B08B4BYZB7",
+   "price": 41.6,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31+4PdB4IjL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 203,
+     "kind": "photo",
+     "text": "🔥 <b>Beurer BY 110 Babyphone Video Wi-Fi con Funzione di Visione Notturna…</b>\n\n💸 <b>A 41,60 €</b> invece di <s>153,99 €</s>\n🤑 <b>-73%</b>, risparmi 112,39 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08B4BYZB7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-baby-monitor/\">I migliori baby monitor</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07L1CP99B": {
+   "posted": "2026-12-27T15:11:41.769888+00:00",
+   "origin": "api",
+   "asin": "B07L1CP99B",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ncA8Gu3PL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 343,
+     "kind": "photo",
+     "text": "🪴 <b>SEVERIN Bollitore Elettrico, 1 Litro, 2200W</b>\n\n🏷️ <b>19,99 €</b> anziché <s>32,99 €</s>\n🔻 Sconto <b>39%</b> · 13,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07L1CP99B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -4381,7 +4400,10 @@
   "tiralatte elettrico",
   "fire tv stick",
   "materasso lettino",
-  "ssd esterno samsung"
+  "ssd esterno samsung",
+  "plaid",
+  "baby monitor",
+  "coperta elettrica"
  ],
  "hub_kw_recent": [
   "smartphone",
@@ -4482,16 +4504,16 @@
  "report": {
   "day": "2026-12-27",
   "posts": {
-   "@theoffersclub_casa": 4,
+   "@theoffersclub_casa": 5,
    "@theoffersclub_hub": 8,
-   "@theoffersclub_bimbi": 3,
+   "@theoffersclub_bimbi": 4,
    "@theoffersclub_persona": 6,
    "@theoffersclub_moda": 6,
    "@theoffersclub_Utensili": 2,
    "@TheOffersClub_Tech": 6
   },
   "expired": 19,
-  "errors": 13,
+  "errors": 14,
   "sent": false
  },
  "recent_posts": [
@@ -4524,6 +4546,18 @@
    "type": "",
    "title": "SAMSUNG BAR PLUS TITAN GRAY 256GB",
    "at": "2026-12-27T14:44:02.856199+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "",
+   "title": "Beurer BY 110 Babyphone Video Wi-Fi con Funzione di Visione Notturna a Infrarossi e Modalita ECO, Grigio",
+   "at": "2026-12-27T15:11:41.769888+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "SEVERIN Bollitore Elettrico, 1 Litro, 2200W, Sistema Central Cordless, con Filtro Anticalcare Removibile, Spegnimento Automatico, 22,0 x 15,5 x 21,0 c",
+   "at": "2026-12-27T15:11:41.769888+00:00"
   }
  ]
 }
