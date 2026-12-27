@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0G8D7TNX7",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0G8D7TNX7",
+  "niche": "utensili",
+  "title": "Supstable 4 in 1 Motosega Telescopica a Batteria & Forbice Potatura | 6 Pollici Mini Motosega, Kit Potatura a Batteria con Asta Telescopica, on 8000 mAh Batterie, Asta Telescopica 4,8 m",
+  "url": "https://www.amazon.it/dp/B0G8D7TNX7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41Jkq9DZ1FL._SL500_.jpg",
+  "price": 132.39,
+  "old_price": 199.99,
+  "discount": 34,
+  "note": "",
+  "brand": "Supstable",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0G8D7TNX7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "27/12",
+  "seen": "2026-12-27T09:10:00.858114+00:00"
+ },
+ {
   "key": "amz:B0043VUCGO",
   "source": "amazon",
   "origin": "api",
@@ -1512,15 +1531,16 @@
   "title": "Kipling SEOUL Zaino grande, Signature Emb (Nero)",
   "url": "https://www.amazon.it/dp/B08SXZC5K3?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31n7y1Lz06L._SL500_.jpg",
-  "price": 49.95,
-  "old_price": 104.9,
-  "discount": 52,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Kipling",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B08SXZC5K3?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "26/12",
-  "seen": "2026-12-26T08:43:23.497647+00:00"
+  "seen": "2026-12-26T08:43:23.497647+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0BSWXX6YJ",
@@ -1531,15 +1551,16 @@
   "title": "Babyliss Pro 4artists FX3 Scheerapparaat Zwart FXX3SBE",
   "url": "https://www.amazon.it/dp/B0BSWXX6YJ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31doPlSSFVL._SL500_.jpg",
-  "price": 102.61,
-  "old_price": 149.0,
-  "discount": 31,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "BaBylissPRO",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0BSWXX6YJ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "26/12",
-  "seen": "2026-12-26T08:43:23.497647+00:00"
+  "seen": "2026-12-26T08:43:23.497647+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0GWN73B9J",
@@ -9499,26 +9520,6 @@
   "preview_url": "https://www.amazon.it/dp/B01DYN4M8K?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "14/12",
   "seen": "2026-12-14T18:53:07.938314+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0DZ4HLK43",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0DZ4HLK43",
-  "niche": "utensili",
-  "title": "WORKPRO Mini Compressore Portatile 140 PSI | Pompa ad aria ricaricabile 140 PSI (9,78 bar) – Gonfiatore portatile per moto, bicicletta, palloni, torcia e power bank",
-  "url": "https://www.amazon.it/dp/B0DZ4HLK43?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41JNLhNhaTL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "WORKPRO",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0DZ4HLK43?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "14/12",
-  "seen": "2026-12-14T18:11:04.334931+00:00",
   "price_expired": true
  }
 ]
