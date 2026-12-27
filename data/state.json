@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0FV8VT8RW": "2026-12-17T10:42:41.742984+00:00",
   "amz:B073BTZGVZ": "2026-12-17T11:08:28.371362+00:00",
   "amz:B01LYU0W2H": "2026-12-17T11:08:28.371362+00:00",
   "amz:B0GQY4ZJN6": "2026-12-17T11:08:28.371362+00:00",
@@ -833,42 +832,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HMHLTBWH": {
-   "posted": "2026-12-24T10:12:32.347139+00:00",
-   "origin": "api",
-   "asin": "B0HMHLTBWH",
-   "price": 199.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41-jryYwBPL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 429,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n💣 <b>Lefant M210 Omni Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa</b>\n\n💸 <b>A 199,99 €</b> invece di <s>499,99 €</s>\n📉 Risparmi 300,00 € (<b>-60%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HMHLTBWH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T09:42:51.806746+00:00"
-  },
-  "amz:B0CL9625YG": {
-   "posted": "2026-12-24T10:44:11.240980+00:00",
-   "origin": "api",
-   "asin": "B0CL9625YG",
-   "price": 23.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31ubBuqZppL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 430,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n📱 <b>2027 Cuffie Bluetooth 5.4, Cuffie in Ear 60 Ore di Riproduzione</b>\n\n💶 Ora a <b>23,99 €</b>, prima <s>89,99 €</s>\n🔻 Sconto <b>73%</b> · 66,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CL9625YG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-auricolari-wireless-sotto-100-euro/\">I migliori auricolari true wireless sotto i 100 euro</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T09:42:51.806746+00:00"
-  },
   "amz:B0H94XJ1YY": {
    "posted": "2026-12-24T11:10:32.835220+00:00",
    "origin": "api",
@@ -4107,7 +4070,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:10:27.739927+00:00"
+   "checked": "2026-12-27T10:45:14.758301+00:00"
   },
   "amz:B0BXWTL2Y2": {
    "posted": "2026-12-27T07:07:47.756876+00:00",
@@ -4125,7 +4088,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:10:27.739927+00:00"
+   "checked": "2026-12-27T10:45:14.758301+00:00"
   },
   "amz:B0CS4GQWG4": {
    "posted": "2026-12-27T07:42:15.345896+00:00",
@@ -4143,7 +4106,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:10:27.739927+00:00"
+   "checked": "2026-12-27T10:45:14.758301+00:00"
   },
   "amz:B0F7M3P45B": {
    "posted": "2026-12-27T07:42:15.345896+00:00",
@@ -4161,7 +4124,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:10:27.739927+00:00"
+   "checked": "2026-12-27T10:45:14.758301+00:00"
   },
   "amz:B0HFS1X996": {
    "posted": "2026-12-27T08:10:13.552780+00:00",
@@ -4179,7 +4142,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:10:27.739927+00:00"
+   "checked": "2026-12-27T10:45:14.758301+00:00"
   },
   "amz:B0GNRS1ZVN": {
    "posted": "2026-12-27T08:10:13.552780+00:00",
@@ -4197,7 +4160,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:10:27.739927+00:00"
+   "checked": "2026-12-27T10:45:14.758301+00:00"
   },
   "amz:B0HGMWG5N1": {
    "posted": "2026-12-27T08:10:13.552780+00:00",
@@ -4215,7 +4178,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:10:27.739927+00:00"
+   "checked": "2026-12-27T10:45:14.758301+00:00"
   },
   "amz:B0043VUCGO": {
    "posted": "2026-12-27T08:41:07.996311+00:00",
@@ -4233,7 +4196,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:10:27.739927+00:00"
+   "checked": "2026-12-27T10:45:14.758301+00:00"
   },
   "amz:B0G8D7TNX7": {
    "posted": "2026-12-27T09:10:00.858114+00:00",
@@ -4251,7 +4214,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T10:10:27.739927+00:00"
+   "checked": "2026-12-27T10:45:14.758301+00:00"
   }
  },
  "pins": {
@@ -4264,9 +4227,6 @@
  },
  "last_price_refresh": "2026-12-27T06:11:53.465260+00:00",
  "kw_recent": [
-  "seggiolino auto gruppo 2 3",
-  "levigatrice orbitale",
-  "monitor gaming 144hz",
   "cambio pannolino portatile",
   "trapano avvitatore",
   "ssd nvme 1tb",
@@ -4303,7 +4263,10 @@
   "potatore telescopico",
   "cancelletto sicurezza",
   "libri tattili neonato",
-  "aspiratore nasale elettrico"
+  "aspiratore nasale elettrico",
+  "pistola termica",
+  "idropulitrice",
+  "metabo avvitatore"
  ],
  "hub_kw_recent": [
   "impastatrice",
