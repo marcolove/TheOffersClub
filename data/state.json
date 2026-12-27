@@ -822,46 +822,13 @@
   "amz:B0DT1KQ988": "2026-12-27T12:42:40.525605+00:00",
   "amz:B0F4QM3252": "2026-12-27T13:11:01.059399+00:00",
   "amz:B0H8BJLD9R": "2026-12-27T13:15:20.956088+00:00",
-  "amz:B01IU9KWQE": "2026-12-27T13:15:20.956088+00:00"
+  "amz:B01IU9KWQE": "2026-12-27T13:15:20.956088+00:00",
+  "amz:B0H2S7T2K7": "2026-12-27T14:10:19.791959+00:00",
+  "amz:B07N1JP56L": "2026-12-27T14:10:19.791959+00:00",
+  "amz:B0FC2VSX1R": "2026-12-27T14:10:19.791959+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B091CV6XMC": {
-   "posted": "2026-12-24T13:44:56.669141+00:00",
-   "origin": "api",
-   "asin": "B091CV6XMC",
-   "price": 12.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21WjzcFcNJS._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 238,
-     "kind": "photo",
-     "text": "Questo vola via\n📱 <b>Belkin BoostCharge Caricabatteria da parete da 25 W con PPS</b>\n\n🏷️ <b>12,99 €</b> anziché <s>19,99 €</s>\n🔻 Sconto <b>35%</b> · 7,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B091CV6XMC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T13:11:01.059399+00:00"
-  },
-  "amz:B0HV3ZNBLT": {
-   "posted": "2026-12-24T13:44:56.669141+00:00",
-   "origin": "api",
-   "asin": "B0HV3ZNBLT",
-   "price": 1228.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/415dcFAw7aL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 433,
-     "kind": "photo",
-     "text": "Questo vola via\n🕹️ <b>AFERIY P280 Power Station con Pannello Solare 400W</b>\n\n💶 <b>A 1.228,00 €</b> invece di <s>2.999,00 €</s>\n📉 <b>-59%</b> · risparmi 1.771,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HV3ZNBLT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T13:11:01.059399+00:00"
-  },
   "amz:B0DZ136X3N": {
    "posted": "2026-12-24T14:43:45.914035+00:00",
    "origin": "api",
@@ -3884,7 +3851,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0G8D7TNX7": {
    "posted": "2026-12-27T09:10:00.858114+00:00",
@@ -3902,7 +3869,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0BCGQ6HFG": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3920,7 +3887,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0BWFVW6ZL": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3938,7 +3905,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0GQDSSGNB": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3956,7 +3923,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B007HMSUGU": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3974,7 +3941,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0DCH5B1QR": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3992,7 +3959,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0BN68NLWZ": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -4010,7 +3977,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0HL8JT74D": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -4028,7 +3995,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0H3KHJRPQ": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -4046,7 +4013,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0BVRB5GWV": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -4064,7 +4031,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B09TFJJY3W": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -4082,7 +4049,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0GGBJ4C13": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4100,7 +4067,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0FK587ZZ6": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4118,7 +4085,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0CKRRP23R": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4136,7 +4103,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0CVNDJV6N": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4154,7 +4121,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0HTZYQYB1": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4172,7 +4139,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0GYJ9B4WS": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4190,7 +4157,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0F4DDTJXF": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4208,7 +4175,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0DT1KQ988": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4226,7 +4193,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0F4QM3252": {
    "posted": "2026-12-27T13:11:01.059399+00:00",
@@ -4244,7 +4211,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B0H8BJLD9R": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4262,7 +4229,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
   },
   "amz:B01IU9KWQE": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4280,7 +4247,58 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T13:42:39.085911+00:00"
+   "checked": "2026-12-27T14:10:19.791959+00:00"
+  },
+  "amz:B0H2S7T2K7": {
+   "posted": "2026-12-27T14:10:19.791959+00:00",
+   "origin": "api",
+   "asin": "B0H2S7T2K7",
+   "price": 229.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41bT8JZfJRL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 312,
+     "kind": "photo",
+     "text": "💆 <b>Braun Serie 9 Sport Rasoio Elettrico Barba, Custodia, 9100si Nero</b>\n\n💶 Ora a <b>229,99 €</b>, prima <s>539,99 €</s>\n📉 Risparmi 310,00 € (<b>-57%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0H2S7T2K7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07N1JP56L": {
+   "posted": "2026-12-27T14:10:19.791959+00:00",
+   "origin": "api",
+   "asin": "B07N1JP56L",
+   "price": 31.89,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41qqlKkeZiL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 202,
+     "kind": "photo",
+     "text": "Questo vola via\n🛁 <b>Fisher-Price Peluche, Lontra Coccolosa</b>\n\n💰 Ora a <b>31,89 €</b>, prima <s>49,99 €</s>\n📉 <b>-36%</b> · risparmi 18,10 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07N1JP56L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FC2VSX1R": {
+   "posted": "2026-12-27T14:10:19.791959+00:00",
+   "origin": "api",
+   "asin": "B0FC2VSX1R",
+   "price": 549.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41K6BS-f04L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 474,
+     "kind": "photo",
+     "text": "🧽 <b>roborock Saros 10R Set Robot Aspirapolvere Lavapavimenti 22.000Pa</b>\n\n💰 <b>549,99 €</b> <s>1.499,99 €</s>\n📉 Risparmi 950,00 € (<b>-63%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FC2VSX1R?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4332,7 +4350,10 @@
   "vaschetta bagnetto",
   "robot tagliaerba",
   "capsule lavastoviglie",
-  "xbox series"
+  "xbox series",
+  "shampoo anticaduta",
+  "palestrina neonato",
+  "rasoio elettrico braun"
  ],
  "hub_kw_recent": [
   "smartphone",
@@ -4374,7 +4395,10 @@
   "scopa elettrica",
   "cintura donna pelle",
   "trapunta",
-  "scarponcini uomo"
+  "scarponcini uomo",
+  "regina carta",
+  "cuffie sony",
+  "robot aspirapolvere lavapavimenti roborock"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4431,16 +4455,35 @@
   "day": "2026-12-27",
   "posts": {
    "@theoffersclub_casa": 4,
-   "@theoffersclub_hub": 7,
-   "@theoffersclub_bimbi": 2,
-   "@theoffersclub_persona": 5,
+   "@theoffersclub_hub": 8,
+   "@theoffersclub_bimbi": 3,
+   "@theoffersclub_persona": 6,
    "@theoffersclub_moda": 5,
    "@theoffersclub_Utensili": 2,
    "@TheOffersClub_Tech": 5
   },
   "expired": 19,
-  "errors": 11,
+  "errors": 12,
   "sent": false
  },
- "recent_posts": []
+ "recent_posts": [
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "rasoio",
+   "title": "Braun Serie 9 Sport Rasoio Elettrico Barba, Custodia, 9100si Nero | Regolabarba Uomo Impermeabile, Ricaricabile, Testina 4+1 e Rifinitore, Custodia, S",
+   "at": "2026-12-27T14:10:19.791959+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "",
+   "title": "Fisher-Price Peluche, Lontra Coccolosa | Generatore di Suoni Portatile, Movimento respiratorio, Fino a 30 Minuti di Musica e luci, Neonati 0+ Mesi, FX",
+   "at": "2026-12-27T14:10:19.791959+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "robot aspirapolvere",
+   "title": "roborock Saros 10R Set Robot Aspirapolvere Lavapavimenti 22.000Pa, 7,98 cm | Antigroviglio, Telaio AdaptiLift, Rimozione Automatica dei Moci, Pulizia ",
+   "at": "2026-12-27T14:10:19.791959+00:00"
+  }
+ ]
 }
