@@ -832,7 +832,11 @@
   "amz:B0H7CJNBRD": "2026-12-27T16:44:50.182288+00:00",
   "amz:B08W1H1LB7": "2026-12-27T16:44:50.182288+00:00",
   "amz:B0FL2G5132": "2026-12-27T17:41:37.697293+00:00",
-  "amz:B0FK7CJTMN": "2026-12-27T17:41:37.697293+00:00"
+  "amz:B0FK7CJTMN": "2026-12-27T17:41:37.697293+00:00",
+  "amz:B0GGZSZ16Q": "2026-12-27T18:11:02.516399+00:00",
+  "amz:B0CSDRNXTN": "2026-12-27T18:11:02.516399+00:00",
+  "amz:B092SDF2R2": "2026-12-27T18:11:02.516399+00:00",
+  "amz:B0HHHCVV6T": "2026-12-27T18:11:02.516399+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3714,7 +3718,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T14:44:02.856199+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0BCGQ6HFG": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3966,7 +3970,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0HTZYQYB1": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -3984,7 +3988,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0GYJ9B4WS": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4002,7 +4006,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0F4DDTJXF": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4020,7 +4024,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0DT1KQ988": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4038,7 +4042,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0F4QM3252": {
    "posted": "2026-12-27T13:11:01.059399+00:00",
@@ -4056,7 +4060,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0H8BJLD9R": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4074,7 +4078,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B01IU9KWQE": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4092,7 +4096,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0H2S7T2K7": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4110,7 +4114,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B07N1JP56L": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4128,7 +4132,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0FC2VSX1R": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4146,7 +4150,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0DNNY1XBR": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4164,7 +4168,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B07D1KF73V": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4182,25 +4186,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
-  },
-  "amz:B08B4BYZB7": {
-   "posted": "2026-12-27T15:11:41.769888+00:00",
-   "origin": "api",
-   "asin": "B08B4BYZB7",
-   "price": 41.6,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31+4PdB4IjL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 203,
-     "kind": "photo",
-     "text": "🔥 <b>Beurer BY 110 Babyphone Video Wi-Fi con Funzione di Visione Notturna…</b>\n\n💸 <b>A 41,60 €</b> invece di <s>153,99 €</s>\n🤑 <b>-73%</b>, risparmi 112,39 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08B4BYZB7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-baby-monitor/\">I migliori baby monitor</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B07L1CP99B": {
    "posted": "2026-12-27T15:11:41.769888+00:00",
@@ -4218,7 +4204,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0BGPK7SHL": {
    "posted": "2026-12-27T15:43:59.796243+00:00",
@@ -4236,7 +4222,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0HV3SLBQW": {
    "posted": "2026-12-27T16:09:54.003067+00:00",
@@ -4254,7 +4240,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0GW4KYJZ2": {
    "posted": "2026-12-27T16:09:54.003067+00:00",
@@ -4272,7 +4258,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0HV1323P7": {
    "posted": "2026-12-27T16:09:54.003067+00:00",
@@ -4290,7 +4276,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B078216SC1": {
    "posted": "2026-12-27T16:44:50.182288+00:00",
@@ -4308,7 +4294,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0H7CJNBRD": {
    "posted": "2026-12-27T16:44:50.182288+00:00",
@@ -4326,7 +4312,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B08W1H1LB7": {
    "posted": "2026-12-27T16:44:50.182288+00:00",
@@ -4344,7 +4330,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:41:37.697293+00:00"
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0FL2G5132": {
    "posted": "2026-12-27T17:41:37.697293+00:00",
@@ -4361,7 +4347,8 @@
      "text": "🍽️ <b>Porta Scottex da Cucina Moderno</b>\n\n💰 <b>19,99 €</b> anziché <s>29,99 €</s>\n🔻 Sconto <b>33%</b> · 10,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FL2G5132?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-27T18:11:02.516399+00:00"
   },
   "amz:B0FK7CJTMN": {
    "posted": "2026-12-27T17:41:37.697293+00:00",
@@ -4378,6 +4365,75 @@
      "text": "Nuovo arrivo nel club\n💪 <b>Demetra Gocce Multiattive Viso</b>\n\n💰 <b>14,51 €</b> <s>21,50 €</s>\n📉 <b>-33%</b> · risparmi 6,99 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FK7CJTMN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-27T18:11:02.516399+00:00"
+  },
+  "amz:B0GGZSZ16Q": {
+   "posted": "2026-12-27T18:11:02.516399+00:00",
+   "origin": "api",
+   "asin": "B0GGZSZ16Q",
+   "price": 62.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41SrTGFTISL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 316,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🔥 <b>Braun Silk-Épil 7 Epilatore Elettrico Donna, Accessori, 7-030</b>\n\n💶 Scende a <b>62,00 €</b> (era <s>129,99 €</s>)\n🤑 <b>-52%</b>, risparmi 67,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GGZSZ16Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CSDRNXTN": {
+   "posted": "2026-12-27T18:11:02.516399+00:00",
+   "origin": "api",
+   "asin": "B0CSDRNXTN",
+   "price": 47.42,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41rnrqGC-AL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 314,
+     "kind": "photo",
+     "text": "🔥 <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Slim Fit con…</b>\n📌 Prezzo per la taglia L: altre taglie e colori possono costare di più\n\n💶 <b>A 47,42 €</b> invece di <s>79,90 €</s>\n🤑 <b>-41%</b>, risparmi 32,48 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CSDRNXTN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B092SDF2R2": {
+   "posted": "2026-12-27T18:11:02.516399+00:00",
+   "origin": "api",
+   "asin": "B092SDF2R2",
+   "price": 31.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31tPKNYffQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 205,
+     "kind": "photo",
+     "text": "Non capita spesso\n🚨 <b>Chicco Scaldabiberon Portatile da Viaggio e Scalda Pappa con 3…</b>\n\n💰 <b>A 31,90 €</b> invece di <s>49,90 €</s>\n📉 Risparmi 18,00 € (<b>-36%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B092SDF2R2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HHHCVV6T": {
+   "posted": "2026-12-27T18:11:02.516399+00:00",
+   "origin": "api",
+   "asin": "B0HHHCVV6T",
+   "price": 27.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41m815Sbu0L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 282,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n🖱️ <b>MoKo Cover Girevole per 7\" Kindle Paperwhite 13a Gen/Colorsoft 2026</b>\n\n💶 <b>A 27,99 €</b> invece di <s>39,99 €</s>\n📉 Risparmi 12,00 € (<b>-30%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HHHCVV6T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4391,20 +4447,6 @@
  },
  "last_price_refresh": "2026-12-27T12:42:40.525605+00:00",
  "kw_recent": [
-  "caffè in grani",
-  "saldatrice a filo continuo",
-  "avvitatore a batteria",
-  "vasino",
-  "eyeliner",
-  "ferro con caldaia",
-  "maglione donna",
-  "alimentatore pc",
-  "cassetta attrezzi",
-  "umidificatore cameretta",
-  "kit cura barba",
-  "condizionatore portatile",
-  "einhell power x-change kit",
-  "termometro infrarossi bambini",
   "umidificatore",
   "piatto ventosa bambini",
   "trapano avvitatore",
@@ -4447,7 +4489,21 @@
   "lego duplo",
   "ferro da stiro con caldaia",
   "siero vitamina c",
-  "rotoli carta cucina scottex"
+  "rotoli carta cucina scottex",
+  "smerigliatrice angolare",
+  "capsule lavastoviglie finish",
+  "tommy hilfiger polo",
+  "vitamina d",
+  "spazzolino elettrico bambini",
+  "google pixel",
+  "milwaukee avvitatore",
+  "robot aspirapolvere roborock",
+  "epilatore braun",
+  "scaldabiberon",
+  "smart tv 55 pollici",
+  "decespugliatore",
+  "pentola a pressione",
+  "kindle"
  ],
  "hub_kw_recent": [
   "smartphone",
@@ -4496,7 +4552,11 @@
   "spazzola asciugacapelli rowenta",
   "crema viso antirughe",
   "stivali timberland",
-  "arricciacapelli babyliss"
+  "arricciacapelli babyliss",
+  "mouse logitech",
+  "irrigatore gardena",
+  "ugg stivali",
+  "google pixel"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4554,14 +4614,14 @@
   "posts": {
    "@theoffersclub_casa": 8,
    "@theoffersclub_hub": 8,
-   "@theoffersclub_bimbi": 5,
-   "@theoffersclub_persona": 9,
-   "@theoffersclub_moda": 6,
+   "@theoffersclub_bimbi": 6,
+   "@theoffersclub_persona": 10,
+   "@theoffersclub_moda": 7,
    "@theoffersclub_Utensili": 3,
-   "@TheOffersClub_Tech": 7
+   "@TheOffersClub_Tech": 8
   },
-  "expired": 21,
-  "errors": 18,
+  "expired": 22,
+  "errors": 19,
   "sent": false
  },
  "recent_posts": [
@@ -4660,6 +4720,30 @@
    "type": "",
    "title": "Demetra Gocce Multiattive Viso – Siero Booster Concentrato con Bava di Lumaca 98% e Vitamine Liposomiali A-E-F-C – Trattamento Antiage Illuminante – 1",
    "at": "2026-12-27T17:41:37.697293+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "Braun Silk-Épil 7 Epilatore Elettrico Donna, Accessori, 7-030, Argento | Depilatore Corpo Donna Impermeabile, Testina Ampia per Facile Rimozione Peli,",
+   "at": "2026-12-27T18:11:02.516399+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Slim Fit con Chiusura con Bottoni, Blu (Aegean Sea), L",
+   "at": "2026-12-27T18:11:02.516399+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "",
+   "title": "Chicco Scaldabiberon Portatile da Viaggio e Scalda Pappa con 3 Programmi e Spegnimento Automatico, Scalda in Modo Graduale, Anche per Vasetti e Latte ",
+   "at": "2026-12-27T18:11:02.516399+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "",
+   "title": "MoKo Cover Girevole per 7\" Kindle Paperwhite 13a Gen/Colorsoft 2026 | Supporto magnetico rimovibile, con copertura regolabile, guscio posteriore trasp",
+   "at": "2026-12-27T18:11:02.516399+00:00"
   }
  ]
 }
