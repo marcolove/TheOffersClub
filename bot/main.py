@@ -24,6 +24,7 @@ HISTORY = os.path.join(ROOT, "data", "history.json")
 ROME = ZoneInfo("Europe/Rome")
 EXTRA = None                       # storico prezzi, link classifiche, report (vedi bot/extras.py)
 _REJECT_LOGGED = set()             # offerte scartate per qualità: una riga di log per prodotto
+VARIETY = None                     # ultimi post per canale: niente tipi ripetuti o prodotti quasi uguali
 # Valori da config.py (con un valore predefinito se la riga manca)
 MIN_HOUR = getattr(config, "MIN_HOUR", 8)
 MAX_HOUR = getattr(config, "MAX_HOUR", 22)
@@ -129,6 +130,30 @@ def good_enough(o):
     if EXTRA and EXTRA.is_inflated(o):              # sconto gonfiato secondo lo storico del bot
         return False
     return True
+def varied(chat, o):
+    """True se il post non ripete un tipo di prodotto o un prodotto quasi uguale già usciti di
+    recente in quel canale (vedi quality.Variety)."""
+    if not VARIETY:
+        return True
+    why = VARIETY.why_not(chat, o)
+    if why:
+        k = ("v", chat, o.get("key"))
+        if k not in _REJECT_LOGGED:
+            _REJECT_LOGGED.add(k)
+            print(f"[varietà] {chat}: salto {o.get('asin') or o.get('key')} ({why})")
+        return False
+    return True
+def niche_chat(o):
+    return config.NICHES.get(o.get("niche"), {}).get("channel", "")
+def block_keywords(state, key, words):
+    """Le parole chiave di tipi appena pubblicati finiscono tra quelle "usate di recente", così in
+    questo giro non si sprecano ricerche Amazon su prodotti che verrebbero comunque scartati."""
+    before = state.get(key, [])
+    inject = [w for w in dict.fromkeys(words) if w not in before]
+    state[key] = list(before) + inject
+    return set(inject)
+def unblock_keywords(state, key, inject):
+    state[key] = [k for k in state.get(key, []) if k not in inject]
 def add_note(o, niche):
     """Nota del post: per la moda la taglia a cui vale il prezzo, altrimenti la nota del canale."""
     if not o.get("note"):
@@ -271,21 +296,29 @@ def post_hub(tg, state, history, tag, now, h, seen_now):
         print("[hub] giro di pausa")
         return
     hub_min = config.HUB_MIN_DISCOUNT
+    chat = config.HUB["channel"]
     accept = lambda o: ((o.get("discount") or 0) >= hub_min and good_enough(o) and is_real_product(o)
-                        and not quality.extreme_size(o))
+                        and not quality.extreme_size(o) and varied(chat, o))
+    blocked = VARIETY.blocked_types(chat) if VARIETY else set()
+    words = [kw for ni in config.NICHES.values() for kw in ni["keywords"]]
+    words += [kw for lst in (getattr(config, "HUB_KEYWORDS", {}) or {}).values() for kw in lst]
+    inject = block_keywords(state, "hub_kw_recent", [w for w in words if quality.type_of_text(w) in blocked])
     found = sources.from_amazon_hub(tag, n, set(state["posted"]) | seen_now, accept, state)
+    unblock_keywords(state, "hub_kw_recent", inject)
     found.sort(key=lambda o: o.get("discount") or 0, reverse=True)
     done = 0
     for o in found:
         if done >= n:
             break
-        if o["key"] in state["posted"] or o["key"] in seen_now:
+        if o["key"] in state["posted"] or o["key"] in seen_now or not varied(chat, o):
             continue
         niche = config.NICHES[o["niche"]]
         add_note(o, niche)
         res, text, mk = send(tg, config.HUB["channel"], o, niche, tag, for_hub=True)
         if not res:
             continue
+        if VARIETY:
+            VARIETY.add(chat, o)
         track(state, o, res, config.HUB["channel"], text, mk, now, new=True)
         seen_now.add(o["key"])
         state["posted"][o["key"]] = now.isoformat()   # non uscirà nei canali tematici per N giorni
@@ -296,7 +329,7 @@ def post_hub(tg, state, history, tag, now, h, seen_now):
         EXTRA.observe_offers(found)                  # dopo la pubblicazione: storico prezzi
     print(f"[hub] pubblicate: {done}")
 def main():
-    global EXTRA
+    global EXTRA, VARIETY
     dry = "--dry-run" in sys.argv
     site_only = "--site-only" in sys.argv
     tag = os.getenv("AMAZON_TAG", "").strip()
@@ -308,6 +341,7 @@ def main():
     state.setdefault("live", {})
     history = load(HISTORY, [])
     now = datetime.now(timezone.utc)
+    VARIETY = quality.Variety(state, now)
     if not site_only:
         EXTRA = Extras(state, site_url, now, dry=dry or not token)
     if not token and not dry:
@@ -331,10 +365,16 @@ def main():
                     print(f"Ora italiana {h}: giro di pausa (fuori punta), niente post")
                     found = []                           # nessuna ricerca: si risparmiano richieste API
                 else:
+                    words = [kw for nid, ni in config.NICHES.items() if limit.get(nid)
+                             for kw in ni["keywords"]
+                             if quality.type_of_text(kw) in VARIETY.blocked_types(ni["channel"])]
+                    inject = block_keywords(state, "kw_recent", words)
                     found = sources.collect_all(
                         tag, wanted={n: k for n, k in limit.items() if k},
                         skip_keys=set(state["posted"]),
-                        accept=lambda o: good_enough(o) and is_real_product(o), state=state)
+                        accept=lambda o: good_enough(o) and is_real_product(o) and varied(niche_chat(o), o),
+                        state=state)
+                    unblock_keywords(state, "kw_recent", inject)
                 offers = [o for o in found if good_enough(o) and is_real_product(o)]
                 skipped = len([o for o in found if good_enough(o)]) - len(offers)
                 if skipped:
@@ -351,11 +391,14 @@ def main():
                     if count[nid] >= limit[nid]:
                         continue
                     niche = config.NICHES[nid]
+                    if not varied(niche["channel"], o):        # stesso tipo o prodotto quasi uguale
+                        continue
                     add_note(o, niche)                   # es. Moda: taglia del prezzo
                     res, text, mk = send(tg, niche["channel"], o, niche, tag)
                     if not res:
                         continue
                     track(state, o, res, niche["channel"], text, mk, now, new=True)
+                    VARIETY.add(niche["channel"], o)
                     seen_now.add(o["key"])
                     count[nid] += 1
                     state["posted"][o["key"]] = now.isoformat()

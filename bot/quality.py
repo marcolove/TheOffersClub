@@ -6,11 +6,17 @@ i prodotti messi a mano nel CSV non vengono filtrati).
  - prodotti tecnologici datati (processori e memorie di molte generazioni fa);
  - moda: taglia letta dal titolo Amazon (es. "..., Blu, XXS"). Le taglie estreme non vanno nel
    General né negli "Sconti top" del sito; nel canale Moda il post dice per quale taglia vale il prezzo;
- - titoli accorciati sull'ultima parola intera, con "…".
+ - titoli accorciati sull'ultima parola intera, con "…";
+ - varietà: tipo di prodotto (cuffie, smartwatch, avviatore...) letto dal titolo. Nei tipi pieni di
+   prodotti generici (BRAND_REQUIRED_TYPES) passano solo i marchi noti; in ogni canale lo stesso
+   tipo non esce più di una volta ogni SAME_TYPE_HOURS ore e i prodotti quasi identici a uno già
+   pubblicato negli ultimi SIMILAR_DAYS giorni vengono scartati.
 Valori modificabili da config.py (facoltativi): KNOWN_BRANDS (marchi da aggiungere all'elenco),
-UNKNOWN_BRAND_MAX_DISCOUNT, MAX_DISCOUNT, OLD_TECH_WORDS, EXTREME_SIZES.
+UNKNOWN_BRAND_MAX_DISCOUNT, MAX_DISCOUNT, OLD_TECH_WORDS, EXTREME_SIZES, BRAND_REQUIRED_TYPES,
+SAME_TYPE_HOURS, SIMILAR_DAYS, SIMILAR_THRESHOLD.
 """
 import re
+from datetime import timedelta
 import config
 UNKNOWN_BRAND_MAX_DISCOUNT = getattr(config, "UNKNOWN_BRAND_MAX_DISCOUNT", 60)
 MAX_DISCOUNT = getattr(config, "MAX_DISCOUNT", 85)
@@ -47,7 +53,8 @@ versace, paco rabanne, yves saint laurent, gillette, myprotein, prozis, esn, opt
 omron, beurer, withings, theragun,
 chicco, philips avent, avent, medela, mam, tommee tippee, nuk, cybex, joie, peg perego, inglesina,
 britax, lego, playmobil, mattel, hasbro, fisher-price, vtech, clementoni, ravensburger, brevi,
-foppapedretti, bebe confort, maxi-cosi, nuna, babybjörn, ergobaby, nanit, owlet
+foppapedretti, bebe confort, maxi-cosi, nuna, babybjörn, ergobaby, nanit, owlet,
+amazfit, polar, suunto, coros, edifier, skullcandy, shokz, jlab, nothing, ctek, xtar, nitecore
 """
 KNOWN = {b.strip().lower() for b in BRANDS.replace("\n", " ").split(",") if b.strip()}
 KNOWN |= {b.strip().lower() for b in getattr(config, "KNOWN_BRANDS", []) if b and b.strip()}
@@ -80,6 +87,9 @@ def why_rejected(o):
         return f"marchio poco noto ({_brand_text(o)[:30]}) con sconto del {d}%"
     if OLD_TECH_RX.search(o.get("title") or ""):
         return "prodotto tecnologico datato"
+    t = type_of(o)
+    if t in BRAND_REQUIRED_TYPES and not brand_known(o):
+        return f"{t} di marca poco nota ({_brand_text(o)[:30]})"
     return ""
 def size_of(o):
     """Taglia scritta in fondo al titolo Amazon (es. "..., Bianco (Bianco), 3XL"), "" se non c'è."""
@@ -114,3 +124,90 @@ def clip(t, n):
     if " " in cut:
         cut = cut[:cut.rfind(" ")]
     return cut.rstrip(" ,;:-–|/(") + "…"
+# ------------------------------------------------------------------ varietà dei post
+# Tipi di prodotto: (nome, parole che lo riconoscono nel titolo o nella parola chiave).
+# Vince il primo che corrisponde, quindi i più specifici vanno prima.
+PRODUCT_TYPES = [
+    ("robot aspirapolvere", ["robot aspirapolvere", "robot lavapavimenti", "robot vacuum"]),
+    ("robot tagliaerba", ["robot tagliaerba", "robot rasaerba"]),
+    ("avviatore", ["avviatore", "jump starter", "booster batteria", "avviamento di emergenza"]),
+    ("compressore", ["compressore", "gonfiatore"]),
+    ("smartwatch", ["smartwatch", "smart watch", "smartband", "fitness tracker", "orologio fitness",
+                    "orologio intelligente", "activity tracker"]),
+    ("cuffie", ["cuffie", "auricolari", "earbuds", "headphones", "headset", "cuffiette"]),
+    ("cassa bluetooth", ["cassa bluetooth", "speaker bluetooth", "altoparlante bluetooth", "soundbar"]),
+    ("powerbank", ["power bank", "powerbank", "batteria esterna", "batteria portatile"]),
+    ("caricatore", ["caricatore", "alimentatore usb", "stazione di ricarica"]),
+    ("videocamera", ["telecamera", "videocamera sorveglianza", "videocamera wifi", "ip camera",
+                     "baby monitor"]),
+    ("lampadina smart", ["lampadina smart", "lampadina wifi", "striscia led", "luci led"]),
+    ("torcia", ["torcia", "lampada frontale", "lampada da lavoro"]),
+    ("mouse", ["mouse"]), ("tastiera", ["tastiera"]), ("monitor", ["monitor"]),
+    ("ssd", ["ssd", "hard disk", "chiavetta usb", "microsd"]),
+    ("notebook", ["notebook", "laptop", "portatile pc", "chromebook"]),
+    ("tablet", ["tablet"]), ("smartphone", ["smartphone", "cellulare"]),
+    ("friggitrice", ["friggitrice"]), ("macchina caffè", ["macchina caffè", "macchina da caffè", "macchina per caffè"]),
+    ("aspirapolvere", ["aspirapolvere", "scopa elettrica", "aspirabriciole"]),
+    ("trapano", ["trapano", "avvitatore", "tassellatore"]),
+    ("smerigliatrice", ["smerigliatrice"]), ("idropulitrice", ["idropulitrice"]),
+    ("spazzolino", ["spazzolino", "idropulsore"]), ("rasoio", ["rasoio", "regolabarba", "tagliacapelli"]),
+    ("piastra capelli", ["piastra", "arricciacapelli", "spazzola lisciante"]),
+    ("asciugacapelli", ["asciugacapelli", "phon"]),
+    ("profumo", ["eau de parfum", "eau de toilette", "profumo"]),
+    ("sneakers", ["sneakers", "scarpe da ginnastica", "scarpe running"]),
+    ("orologio", ["orologio"]), ("zaino", ["zaino"]), ("valigia", ["valigia", "trolley"]),
+    ("piumino", ["piumino", "giacca", "parka", "cappotto"]),
+]
+_TYPE_RX = [(name, re.compile(r"(?<![\w])(" + "|".join(re.escape(w) for w in words) + r")", re.I))
+            for name, words in PRODUCT_TYPES]
+BRAND_REQUIRED_TYPES = set(getattr(config, "BRAND_REQUIRED_TYPES", ["cuffie", "smartwatch", "powerbank"]))
+SAME_TYPE_HOURS = getattr(config, "SAME_TYPE_HOURS", 12)
+SIMILAR_DAYS = getattr(config, "SIMILAR_DAYS", 7)
+SIMILAR_THRESHOLD = getattr(config, "SIMILAR_THRESHOLD", 0.5)
+_STOP = {"di", "da", "con", "per", "e", "il", "la", "le", "lo", "gli", "i", "in", "a", "the", "and", "with",
+         "for", "uomo", "donna", "nero", "bianco", "blu", "grigio", "rosso", "colore", "pezzi", "pz", "set"}
+def type_of_text(text):
+    """Tipo di prodotto di un titolo o di una parola chiave ("" se non riconosciuto)."""
+    head = (text or "")[:90]                         # il tipo è all'inizio del titolo, non negli accessori
+    for name, rx in _TYPE_RX:
+        if rx.search(head):
+            return name
+    return ""
+def type_of(o):
+    return type_of_text(o.get("title") or "")
+def _tokens(title):
+    words = re.findall(r"[a-zà-ÿ0-9]+", (title or "").lower())
+    return {w for w in words if len(w) > 2 and w not in _STOP and not w.isdigit()}
+def similarity(a, b):
+    """Somiglianza tra due titoli (0-1): parole in comune / parole del titolo più corto."""
+    ta, tb = _tokens(a), _tokens(b)
+    if not ta or not tb:
+        return 0.0
+    return len(ta & tb) / min(len(ta), len(tb))
+class Variety:
+    """Ricorda gli ultimi post di ogni canale (state["recent_posts"]) per evitare ripetizioni."""
+    def __init__(self, state, now):
+        self.now = now
+        limit = (now - timedelta(days=max(SIMILAR_DAYS, 1))).isoformat()
+        self.posts = [p for p in state.get("recent_posts", []) if p.get("at", "") > limit][-1500:]
+        state["recent_posts"] = self.posts
+    def why_not(self, chat, o):
+        """Motivo per cui il post ripeterebbe qualcosa di recente nel canale ("" = va bene)."""
+        if o.get("origin") == "csv":
+            return ""
+        t = type_of(o)
+        type_limit = (self.now - timedelta(hours=SAME_TYPE_HOURS)).isoformat()
+        for p in self.posts:
+            if p["chat"] != chat:
+                continue
+            if t and p.get("type") == t and p["at"] > type_limit:
+                return f"tipo '{t}' già pubblicato nelle ultime {SAME_TYPE_HOURS} ore"
+            if similarity(o.get("title"), p.get("title")) >= SIMILAR_THRESHOLD:
+                return "quasi identico a un post recente"
+        return ""
+    def blocked_types(self, chat):
+        type_limit = (self.now - timedelta(hours=SAME_TYPE_HOURS)).isoformat()
+        return {p["type"] for p in self.posts if p["chat"] == chat and p.get("type") and p["at"] > type_limit}
+    def add(self, chat, o):
+        self.posts.append({"chat": chat, "type": type_of(o), "title": (o.get("title") or "")[:150],
+                           "at": self.now.isoformat()})
