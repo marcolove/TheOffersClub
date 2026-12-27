@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0CJ2LXM6N": "2026-12-17T15:12:03.907132+00:00",
   "amz:B0D9YN1QY9": "2026-12-17T15:45:19.496792+00:00",
   "amz:B0FX3FYZF6": "2026-12-17T15:45:19.496792+00:00",
   "amz:B0FJRD5CCX": "2026-12-17T16:09:53.377496+00:00",
@@ -828,7 +827,8 @@
   "amz:B0DNNY1XBR": "2026-12-27T14:44:02.856199+00:00",
   "amz:B07D1KF73V": "2026-12-27T14:44:02.856199+00:00",
   "amz:B08B4BYZB7": "2026-12-27T15:11:41.769888+00:00",
-  "amz:B07L1CP99B": "2026-12-27T15:11:41.769888+00:00"
+  "amz:B07L1CP99B": "2026-12-27T15:11:41.769888+00:00",
+  "amz:B0BGPK7SHL": "2026-12-27T15:43:59.796243+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3692,25 +3692,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T12:42:40.525605+00:00"
-  },
-  "amz:B0BXWTL2Y2": {
-   "posted": "2026-12-27T07:07:47.756876+00:00",
-   "origin": "api",
-   "asin": "B0BXWTL2Y2",
-   "price": 88.07,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41DHqzKnvjL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 467,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🎧 <b>Kare Design Lampada da tavolo Feather Palm, oro/bianco, abat jour</b>\n\n🏷️ <b>88,07 €</b> <s>269,00 €</s>\n📉 <b>-67%</b> · risparmi 180,93 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BXWTL2Y2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T12:42:40.525605+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0CS4GQWG4": {
    "posted": "2026-12-27T07:42:15.345896+00:00",
@@ -3854,7 +3836,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0BWFVW6ZL": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3872,7 +3854,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0GQDSSGNB": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3890,7 +3872,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B007HMSUGU": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3908,7 +3890,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0DCH5B1QR": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3926,7 +3908,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0BN68NLWZ": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3944,7 +3926,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0HL8JT74D": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3962,7 +3944,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0H3KHJRPQ": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3980,7 +3962,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0BVRB5GWV": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3998,7 +3980,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B09TFJJY3W": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -4016,7 +3998,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0GGBJ4C13": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4034,7 +4016,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0FK587ZZ6": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4052,7 +4034,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0CKRRP23R": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4070,7 +4052,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0CVNDJV6N": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4088,7 +4070,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0HTZYQYB1": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4106,7 +4088,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0GYJ9B4WS": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4124,7 +4106,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0F4DDTJXF": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4142,7 +4124,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0DT1KQ988": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4160,7 +4142,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0F4QM3252": {
    "posted": "2026-12-27T13:11:01.059399+00:00",
@@ -4178,7 +4160,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0H8BJLD9R": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4196,7 +4178,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B01IU9KWQE": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4214,7 +4196,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0H2S7T2K7": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4232,7 +4214,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B07N1JP56L": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4250,7 +4232,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0FC2VSX1R": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4268,7 +4250,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B0DNNY1XBR": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4286,7 +4268,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B07D1KF73V": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4304,7 +4286,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:11:41.769888+00:00"
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B08B4BYZB7": {
    "posted": "2026-12-27T15:11:41.769888+00:00",
@@ -4321,7 +4303,8 @@
      "text": "🔥 <b>Beurer BY 110 Babyphone Video Wi-Fi con Funzione di Visione Notturna…</b>\n\n💸 <b>A 41,60 €</b> invece di <s>153,99 €</s>\n🤑 <b>-73%</b>, risparmi 112,39 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08B4BYZB7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-baby-monitor/\">I migliori baby monitor</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-27T15:43:59.796243+00:00"
   },
   "amz:B07L1CP99B": {
    "posted": "2026-12-27T15:11:41.769888+00:00",
@@ -4336,6 +4319,24 @@
      "id": 343,
      "kind": "photo",
      "text": "🪴 <b>SEVERIN Bollitore Elettrico, 1 Litro, 2200W</b>\n\n🏷️ <b>19,99 €</b> anziché <s>32,99 €</s>\n🔻 Sconto <b>39%</b> · 13,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07L1CP99B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-27T15:43:59.796243+00:00"
+  },
+  "amz:B0BGPK7SHL": {
+   "posted": "2026-12-27T15:43:59.796243+00:00",
+   "origin": "api",
+   "asin": "B0BGPK7SHL",
+   "price": 33.12,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31nMJaF+LnL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 313,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔥 <b>COCUNAT Metodo Curly, Kit Capelli Ricci con Curl Booster 250 ml e…</b>\n\n💰 <b>33,12 €</b> <s>50,95 €</s>\n📉 <b>-35%</b> · risparmi 17,83 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BGPK7SHL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -4403,7 +4404,11 @@
   "ssd esterno samsung",
   "plaid",
   "baby monitor",
-  "coperta elettrica"
+  "coperta elettrica",
+  "olaplex",
+  "metro laser",
+  "idropulitrice kärcher",
+  "lucidatrice auto"
  ],
  "hub_kw_recent": [
   "smartphone",
@@ -4507,13 +4512,13 @@
    "@theoffersclub_casa": 5,
    "@theoffersclub_hub": 8,
    "@theoffersclub_bimbi": 4,
-   "@theoffersclub_persona": 6,
+   "@theoffersclub_persona": 7,
    "@theoffersclub_moda": 6,
    "@theoffersclub_Utensili": 2,
    "@TheOffersClub_Tech": 6
   },
-  "expired": 19,
-  "errors": 14,
+  "expired": 20,
+  "errors": 15,
   "sent": false
  },
  "recent_posts": [
@@ -4558,6 +4563,12 @@
    "type": "",
    "title": "SEVERIN Bollitore Elettrico, 1 Litro, 2200W, Sistema Central Cordless, con Filtro Anticalcare Removibile, Spegnimento Automatico, 22,0 x 15,5 x 21,0 c",
    "at": "2026-12-27T15:11:41.769888+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "COCUNAT Metodo Curly, Kit Capelli Ricci con Curl Booster 250 ml e Curl Moisturizer Leave-in 150 ml",
+   "at": "2026-12-27T15:43:59.796243+00:00"
   }
  ]
 }
