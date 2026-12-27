@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0043VUCGO",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0043VUCGO",
+  "niche": "utensili",
+  "title": "KWB 7784-00 Supporto Per Trapano, Mandrino 43 mm | Regolazione continua della profondità | fori da 90° a 45° | per superfici piane e pezzi rotondi",
+  "url": "https://www.amazon.it/dp/B0043VUCGO?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41bUz-nYGvL._SL500_.jpg",
+  "price": 22.27,
+  "old_price": 31.99,
+  "discount": 30,
+  "note": "",
+  "brand": "kwb",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0043VUCGO?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "27/12",
+  "seen": "2026-12-27T08:41:07.996311+00:00"
+ },
+ {
   "key": "amz:B0HGMWG5N1",
   "source": "amazon",
   "origin": "api",
@@ -9500,26 +9519,6 @@
   "preview_url": "https://www.amazon.it/dp/B0DZ4HLK43?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "14/12",
   "seen": "2026-12-14T18:11:04.334931+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B09PHTWN6B",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B09PHTWN6B",
-  "niche": "utensili",
-  "title": "Amazon Basics by SKIL avvitatore elettrico da 3,6V (4V max), include set da 10 punte e cavo USB, nero",
-  "url": "https://www.amazon.it/dp/B09PHTWN6B?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41TsC9UwfpL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Amazon Basics",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B09PHTWN6B?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "14/12",
-  "seen": "2026-12-14T17:55:44.427099+00:00",
   "price_expired": true
  }
 ]
