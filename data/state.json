@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0814Y71RD": "2026-12-17T07:44:58.105201+00:00",
-  "amz:B0CKBTJ5QX": "2026-12-17T08:09:16.887084+00:00",
-  "amz:B0F4X54K57": "2026-12-17T08:09:16.887084+00:00",
   "amz:B0DYPFXNYJ": "2026-12-17T08:42:25.062124+00:00",
   "amz:B07YJDFPX3": "2026-12-17T09:09:57.514390+00:00",
   "amz:B0FV8VT8RW": "2026-12-17T10:42:41.742984+00:00",
@@ -829,46 +826,13 @@
   "amz:B075YGXV4Y": "2026-12-27T07:07:47.756876+00:00",
   "amz:B0BXWTL2Y2": "2026-12-27T07:07:47.756876+00:00",
   "amz:B0CS4GQWG4": "2026-12-27T07:42:15.345896+00:00",
-  "amz:B0F7M3P45B": "2026-12-27T07:42:15.345896+00:00"
+  "amz:B0F7M3P45B": "2026-12-27T07:42:15.345896+00:00",
+  "amz:B0HFS1X996": "2026-12-27T08:10:13.552780+00:00",
+  "amz:B0GNRS1ZVN": "2026-12-27T08:10:13.552780+00:00",
+  "amz:B0HGMWG5N1": "2026-12-27T08:10:13.552780+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B079MH3V55": {
-   "posted": "2026-12-24T07:44:57.470728+00:00",
-   "origin": "api",
-   "asin": "B079MH3V55",
-   "price": 15.23,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21PCm5c0qxL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 271,
-     "kind": "photo",
-     "text": "🚨 <b>Il deodorante Deo Pure offre protezione contro gli odori e la</b>\n\n💰 Scende a <b>15,23 €</b> (era <s>29,00 €</s>)\n📉 <b>-47%</b> · risparmi 13,77 €\n\n👉 <a href=\"https://www.amazon.it/dp/B079MH3V55?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T06:11:53.465260+00:00"
-  },
-  "amz:B07DP764GY": {
-   "posted": "2026-12-24T08:08:26.580053+00:00",
-   "origin": "api",
-   "asin": "B07DP764GY",
-   "price": 114.6,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31v3Bf6Ps4S._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 264,
-     "kind": "photo",
-     "text": "🧣 <b>Eastpak Tranverz M Valigia 78L Media Morbida con Ruote Bagaglio da</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>114,60 €</b>, prima <s>185,00 €</s>\n🤑 <b>-38%</b>, risparmi 70,40 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07DP764GY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T06:11:53.465260+00:00"
-  },
   "amz:B0FY366C5D": {
    "posted": "2026-12-24T08:43:13.977420+00:00",
    "origin": "api",
@@ -4215,7 +4179,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T07:42:15.345896+00:00"
+   "checked": "2026-12-27T08:10:13.552780+00:00"
   },
   "amz:B0BXWTL2Y2": {
    "posted": "2026-12-27T07:07:47.756876+00:00",
@@ -4233,7 +4197,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T07:42:15.345896+00:00"
+   "checked": "2026-12-27T08:10:13.552780+00:00"
   },
   "amz:B0CS4GQWG4": {
    "posted": "2026-12-27T07:42:15.345896+00:00",
@@ -4250,7 +4214,8 @@
      "text": "😱 <b>Marsupio Stokke Limas Flex, Terracotta (OCS)</b>\n\n💰 Scende a <b>69,95 €</b> (era <s>149,00 €</s>)\n📉 Risparmi 79,05 € (<b>-53%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0CS4GQWG4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-27T08:10:13.552780+00:00"
   },
   "amz:B0F7M3P45B": {
    "posted": "2026-12-27T07:42:15.345896+00:00",
@@ -4267,6 +4232,58 @@
      "text": "🏠 <b>Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 88 Caps</b>\n\n🏷️ Scende a <b>19,99 €</b> (era <s>43,99 €</s>)\n📉 Risparmi 24,00 € (<b>-55%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F7M3P45B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-27T08:10:13.552780+00:00"
+  },
+  "amz:B0HFS1X996": {
+   "posted": "2026-12-27T08:10:13.552780+00:00",
+   "origin": "api",
+   "asin": "B0HFS1X996",
+   "price": 47.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31wgoeyl7ZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 307,
+     "kind": "photo",
+     "text": "🤑 <b>Haokoo Piastra a Vapore per Capelli, Liscio Rapido e Morbido</b>\n\n🏷️ <b>A 47,49 €</b> invece di <s>83,99 €</s>\n📉 <b>-43%</b> · risparmi 36,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HFS1X996?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GNRS1ZVN": {
+   "posted": "2026-12-27T08:10:13.552780+00:00",
+   "origin": "api",
+   "asin": "B0GNRS1ZVN",
+   "price": 115.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21qjfwdCALL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 308,
+     "kind": "photo",
+     "text": "🕶️ <b>Guess Donna AMORETTE 2 IN 1 TOTETOTEMIDNIGHTT/U</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 115,50 €</b> invece di <s>165,00 €</s>\n📉 <b>-30%</b> · risparmi 49,50 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GNRS1ZVN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HGMWG5N1": {
+   "posted": "2026-12-27T08:10:13.552780+00:00",
+   "origin": "api",
+   "asin": "B0HGMWG5N1",
+   "price": 32.81,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41M+W0+84uL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 340,
+     "kind": "photo",
+     "text": "Questo merita\n☕ <b>Domemit Cestino Auto, Mini Pattumiera Auto con Coperchio e Clip</b>\n\n💶 <b>A 32,81 €</b> invece di <s>46,87 €</s>\n🤑 <b>-30%</b>, risparmi 14,06 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HGMWG5N1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4280,11 +4297,6 @@
  },
  "last_price_refresh": "2026-12-27T06:11:53.465260+00:00",
  "kw_recent": [
-  "pile alcaline",
-  "presa smart",
-  "einhell power x-change kit",
-  "pannolini pampers",
-  "capsule caffè",
   "xbox series",
   "pistola per verniciare",
   "dr martens stivali",
@@ -4319,7 +4331,12 @@
   "chiave dinamometrica",
   "salviette umidificate bambini",
   "metro laser",
-  "marsupio neonato"
+  "marsupio neonato",
+  "reggiseno sportivo",
+  "piastra capelli",
+  "smacchiatore bucato",
+  "guess borsa",
+  "sacchetti spazzatura"
  ],
  "hub_kw_recent": [
   "impastatrice",
@@ -4417,12 +4434,14 @@
  "report": {
   "day": "2026-12-27",
   "posts": {
-   "@theoffersclub_casa": 1,
+   "@theoffersclub_casa": 2,
    "@theoffersclub_hub": 2,
-   "@theoffersclub_bimbi": 1
+   "@theoffersclub_bimbi": 1,
+   "@theoffersclub_persona": 1,
+   "@theoffersclub_moda": 1
   },
   "expired": 15,
-  "errors": 2,
+  "errors": 3,
   "sent": false
  }
 }
