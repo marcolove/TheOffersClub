@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B0G7X5KZGL": "2026-12-17T07:11:18.043507+00:00",
-  "amz:B0CP5GHKHH": "2026-12-17T07:11:18.043507+00:00",
   "amz:B0814Y71RD": "2026-12-17T07:44:58.105201+00:00",
   "amz:B0CKBTJ5QX": "2026-12-17T08:09:16.887084+00:00",
   "amz:B0F4X54K57": "2026-12-17T08:09:16.887084+00:00",
@@ -829,7 +827,9 @@
   "amz:B0F1CGGL2R": "2026-12-26T20:45:23.085478+00:00",
   "amz:B0F6V7M7XG": "2026-12-26T21:49:28.311555+00:00",
   "amz:B075YGXV4Y": "2026-12-27T07:07:47.756876+00:00",
-  "amz:B0BXWTL2Y2": "2026-12-27T07:07:47.756876+00:00"
+  "amz:B0BXWTL2Y2": "2026-12-27T07:07:47.756876+00:00",
+  "amz:B0CS4GQWG4": "2026-12-27T07:42:15.345896+00:00",
+  "amz:B0F7M3P45B": "2026-12-27T07:42:15.345896+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4214,7 +4214,8 @@
      "text": "Non capita spesso\n🤑 <b>SEVERIN Bollitore in vetro</b>\n\n💰 <b>A 28,99 €</b> invece di <s>49,99 €</s>\n📉 <b>-42%</b> · risparmi 21,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B075YGXV4Y?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-27T07:42:15.345896+00:00"
   },
   "amz:B0BXWTL2Y2": {
    "posted": "2026-12-27T07:07:47.756876+00:00",
@@ -4231,6 +4232,41 @@
      "text": "Offerta top di oggi\n🎧 <b>Kare Design Lampada da tavolo Feather Palm, oro/bianco, abat jour</b>\n\n🏷️ <b>88,07 €</b> <s>269,00 €</s>\n📉 <b>-67%</b> · risparmi 180,93 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BXWTL2Y2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-27T07:42:15.345896+00:00"
+  },
+  "amz:B0CS4GQWG4": {
+   "posted": "2026-12-27T07:42:15.345896+00:00",
+   "origin": "api",
+   "asin": "B0CS4GQWG4",
+   "price": 69.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31x+0BmNedL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 200,
+     "kind": "photo",
+     "text": "😱 <b>Marsupio Stokke Limas Flex, Terracotta (OCS)</b>\n\n💰 Scende a <b>69,95 €</b> (era <s>149,00 €</s>)\n📉 Risparmi 79,05 € (<b>-53%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0CS4GQWG4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F7M3P45B": {
+   "posted": "2026-12-27T07:42:15.345896+00:00",
+   "origin": "api",
+   "asin": "B0F7M3P45B",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51aR0++0f6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 468,
+     "kind": "photo",
+     "text": "🏠 <b>Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 88 Caps</b>\n\n🏷️ Scende a <b>19,99 €</b> (era <s>43,99 €</s>)\n📉 Risparmi 24,00 € (<b>-55%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F7M3P45B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4244,12 +4280,6 @@
  },
  "last_price_refresh": "2026-12-27T06:11:53.465260+00:00",
  "kw_recent": [
-  "ralph lauren polo",
-  "sgrassatore",
-  "spazzolino elettrico",
-  "nintendo switch",
-  "trapano a percussione",
-  "cancelletto sicurezza",
   "pile alcaline",
   "presa smart",
   "einhell power x-change kit",
@@ -4283,10 +4313,15 @@
   "giochi da tavolo",
   "seghetto alternativo",
   "set coltelli cucina",
-  "bollitore elettrico"
+  "bollitore elettrico",
+  "compressore",
+  "lego duplo",
+  "chiave dinamometrica",
+  "salviette umidificate bambini",
+  "metro laser",
+  "marsupio neonato"
  ],
  "hub_kw_recent": [
-  "orologio fossil",
   "impastatrice",
   "telecamera blink",
   "einhell power x-change kit",
@@ -4325,7 +4360,8 @@
   "mascara maybelline",
   "action cam",
   "borsa a tracolla donna",
-  "lampada smart"
+  "lampada smart",
+  "lenor"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4382,10 +4418,11 @@
   "day": "2026-12-27",
   "posts": {
    "@theoffersclub_casa": 1,
-   "@theoffersclub_hub": 1
+   "@theoffersclub_hub": 2,
+   "@theoffersclub_bimbi": 1
   },
   "expired": 15,
-  "errors": 1,
+  "errors": 2,
   "sent": false
  }
 }
