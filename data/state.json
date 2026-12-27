@@ -830,7 +830,9 @@
   "amz:B0HV1323P7": "2026-12-27T16:09:54.003067+00:00",
   "amz:B078216SC1": "2026-12-27T16:44:50.182288+00:00",
   "amz:B0H7CJNBRD": "2026-12-27T16:44:50.182288+00:00",
-  "amz:B08W1H1LB7": "2026-12-27T16:44:50.182288+00:00"
+  "amz:B08W1H1LB7": "2026-12-27T16:44:50.182288+00:00",
+  "amz:B0FL2G5132": "2026-12-27T17:41:37.697293+00:00",
+  "amz:B0FK7CJTMN": "2026-12-27T17:41:37.697293+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3820,7 +3822,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0HL8JT74D": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3838,7 +3840,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0H3KHJRPQ": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3856,7 +3858,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0BVRB5GWV": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3874,7 +3876,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B09TFJJY3W": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3892,7 +3894,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0GGBJ4C13": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -3910,7 +3912,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0FK587ZZ6": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -3928,7 +3930,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0CKRRP23R": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -3946,7 +3948,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0CVNDJV6N": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -3964,7 +3966,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0HTZYQYB1": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -3982,7 +3984,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0GYJ9B4WS": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4000,7 +4002,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0F4DDTJXF": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4018,7 +4020,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0DT1KQ988": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4036,7 +4038,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0F4QM3252": {
    "posted": "2026-12-27T13:11:01.059399+00:00",
@@ -4054,7 +4056,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0H8BJLD9R": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4072,7 +4074,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B01IU9KWQE": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4090,7 +4092,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0H2S7T2K7": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4108,7 +4110,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B07N1JP56L": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4126,7 +4128,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0FC2VSX1R": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4144,7 +4146,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0DNNY1XBR": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4162,7 +4164,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B07D1KF73V": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4180,7 +4182,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B08B4BYZB7": {
    "posted": "2026-12-27T15:11:41.769888+00:00",
@@ -4198,7 +4200,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B07L1CP99B": {
    "posted": "2026-12-27T15:11:41.769888+00:00",
@@ -4216,7 +4218,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0BGPK7SHL": {
    "posted": "2026-12-27T15:43:59.796243+00:00",
@@ -4234,7 +4236,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0HV3SLBQW": {
    "posted": "2026-12-27T16:09:54.003067+00:00",
@@ -4252,7 +4254,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0GW4KYJZ2": {
    "posted": "2026-12-27T16:09:54.003067+00:00",
@@ -4270,7 +4272,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0HV1323P7": {
    "posted": "2026-12-27T16:09:54.003067+00:00",
@@ -4288,7 +4290,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B078216SC1": {
    "posted": "2026-12-27T16:44:50.182288+00:00",
@@ -4306,7 +4308,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B0H7CJNBRD": {
    "posted": "2026-12-27T16:44:50.182288+00:00",
@@ -4324,7 +4326,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
   },
   "amz:B08W1H1LB7": {
    "posted": "2026-12-27T16:44:50.182288+00:00",
@@ -4342,7 +4344,41 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T17:12:40.585658+00:00"
+   "checked": "2026-12-27T17:41:37.697293+00:00"
+  },
+  "amz:B0FL2G5132": {
+   "posted": "2026-12-27T17:41:37.697293+00:00",
+   "origin": "api",
+   "asin": "B0FL2G5132",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31vJPAtct0L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 346,
+     "kind": "photo",
+     "text": "🍽️ <b>Porta Scottex da Cucina Moderno</b>\n\n💰 <b>19,99 €</b> anziché <s>29,99 €</s>\n🔻 Sconto <b>33%</b> · 10,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FL2G5132?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FK7CJTMN": {
+   "posted": "2026-12-27T17:41:37.697293+00:00",
+   "origin": "api",
+   "asin": "B0FK7CJTMN",
+   "price": 14.51,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31adAbnVtJL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 315,
+     "kind": "photo",
+     "text": "Nuovo arrivo nel club\n💪 <b>Demetra Gocce Multiattive Viso</b>\n\n💰 <b>14,51 €</b> <s>21,50 €</s>\n📉 <b>-33%</b> · risparmi 6,99 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FK7CJTMN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4355,11 +4391,6 @@
  },
  "last_price_refresh": "2026-12-27T12:42:40.525605+00:00",
  "kw_recent": [
-  "pannolini taglia 4",
-  "carta igienica",
-  "avvitatore a impulsi",
-  "proiettore",
-  "lego",
   "caffè in grani",
   "saldatrice a filo continuo",
   "avvitatore a batteria",
@@ -4414,7 +4445,9 @@
   "luce pulsata philips lumea",
   "smartphone xiaomi",
   "lego duplo",
-  "ferro da stiro con caldaia"
+  "ferro da stiro con caldaia",
+  "siero vitamina c",
+  "rotoli carta cucina scottex"
  ],
  "hub_kw_recent": [
   "smartphone",
@@ -4519,16 +4552,16 @@
  "report": {
   "day": "2026-12-27",
   "posts": {
-   "@theoffersclub_casa": 7,
+   "@theoffersclub_casa": 8,
    "@theoffersclub_hub": 8,
    "@theoffersclub_bimbi": 5,
-   "@theoffersclub_persona": 8,
+   "@theoffersclub_persona": 9,
    "@theoffersclub_moda": 6,
    "@theoffersclub_Utensili": 3,
    "@TheOffersClub_Tech": 7
   },
   "expired": 21,
-  "errors": 17,
+  "errors": 18,
   "sent": false
  },
  "recent_posts": [
@@ -4615,6 +4648,18 @@
    "type": "",
    "title": "Clementoni Baby Cagnolino Cercacoccole, Gioco Interattivo Musicale per Bambini 12+ Mesi, Centro attività Prima Infanzia, Cane da Accarezzare per Ripro",
    "at": "2026-12-27T16:44:50.182288+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "Porta Scottex da Cucina Moderno | Portarotolo in Legno con Coniglio Turchese | Porta Rotolo da Tavolo, Idea Regalo Pasqua",
+   "at": "2026-12-27T17:41:37.697293+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "Demetra Gocce Multiattive Viso – Siero Booster Concentrato con Bava di Lumaca 98% e Vitamine Liposomiali A-E-F-C – Trattamento Antiage Illuminante – 1",
+   "at": "2026-12-27T17:41:37.697293+00:00"
   }
  ]
 }
