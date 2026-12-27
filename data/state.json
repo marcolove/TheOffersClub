@@ -827,7 +827,9 @@
   "amz:B0F4NX64N7": "2026-12-26T20:45:23.085478+00:00",
   "amz:B0D95GBSWT": "2026-12-26T20:45:23.085478+00:00",
   "amz:B0F1CGGL2R": "2026-12-26T20:45:23.085478+00:00",
-  "amz:B0F6V7M7XG": "2026-12-26T21:49:28.311555+00:00"
+  "amz:B0F6V7M7XG": "2026-12-26T21:49:28.311555+00:00",
+  "amz:B075YGXV4Y": "2026-12-27T07:07:47.756876+00:00",
+  "amz:B0BXWTL2Y2": "2026-12-27T07:07:47.756876+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4196,6 +4198,40 @@
     }
    ],
    "checked": "2026-12-27T06:11:53.465260+00:00"
+  },
+  "amz:B075YGXV4Y": {
+   "posted": "2026-12-27T07:07:47.756876+00:00",
+   "origin": "api",
+   "asin": "B075YGXV4Y",
+   "price": 28.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41p7zIbFRFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 339,
+     "kind": "photo",
+     "text": "Non capita spesso\n🤑 <b>SEVERIN Bollitore in vetro</b>\n\n💰 <b>A 28,99 €</b> invece di <s>49,99 €</s>\n📉 <b>-42%</b> · risparmi 21,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B075YGXV4Y?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BXWTL2Y2": {
+   "posted": "2026-12-27T07:07:47.756876+00:00",
+   "origin": "api",
+   "asin": "B0BXWTL2Y2",
+   "price": 88.07,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41DHqzKnvjL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 467,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🎧 <b>Kare Design Lampada da tavolo Feather Palm, oro/bianco, abat jour</b>\n\n🏷️ <b>88,07 €</b> <s>269,00 €</s>\n📉 <b>-67%</b> · risparmi 180,93 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BXWTL2Y2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4208,8 +4244,6 @@
  },
  "last_price_refresh": "2026-12-27T06:11:53.465260+00:00",
  "kw_recent": [
-  "tassellatore",
-  "paraspigoli",
   "ralph lauren polo",
   "sgrassatore",
   "spazzolino elettrico",
@@ -4247,10 +4281,11 @@
   "makita trapano",
   "bilancia da cucina",
   "giochi da tavolo",
-  "seghetto alternativo"
+  "seghetto alternativo",
+  "set coltelli cucina",
+  "bollitore elettrico"
  ],
  "hub_kw_recent": [
-  "chiavetta usb 256gb",
   "orologio fossil",
   "impastatrice",
   "telecamera blink",
@@ -4289,7 +4324,8 @@
   "macchina caffè de'longhi",
   "mascara maybelline",
   "action cam",
-  "borsa a tracolla donna"
+  "borsa a tracolla donna",
+  "lampada smart"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4344,9 +4380,12 @@
  "admin": {},
  "report": {
   "day": "2026-12-27",
-  "posts": {},
+  "posts": {
+   "@theoffersclub_casa": 1,
+   "@theoffersclub_hub": 1
+  },
   "expired": 15,
-  "errors": 0,
+  "errors": 1,
   "sent": false
  }
 }
