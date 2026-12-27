@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0D9YN1QY9": "2026-12-17T15:45:19.496792+00:00",
-  "amz:B0FX3FYZF6": "2026-12-17T15:45:19.496792+00:00",
-  "amz:B0FJRD5CCX": "2026-12-17T16:09:53.377496+00:00",
   "amz:B079YB7DP6": "2026-12-17T17:10:56.327924+00:00",
   "amz:B0F4QKNJF6": "2026-12-17T18:12:14.747023+00:00",
   "amz:B077RXM292": "2026-12-17T18:12:14.747023+00:00",
@@ -828,46 +825,13 @@
   "amz:B07D1KF73V": "2026-12-27T14:44:02.856199+00:00",
   "amz:B08B4BYZB7": "2026-12-27T15:11:41.769888+00:00",
   "amz:B07L1CP99B": "2026-12-27T15:11:41.769888+00:00",
-  "amz:B0BGPK7SHL": "2026-12-27T15:43:59.796243+00:00"
+  "amz:B0BGPK7SHL": "2026-12-27T15:43:59.796243+00:00",
+  "amz:B0HV3SLBQW": "2026-12-27T16:09:54.003067+00:00",
+  "amz:B0GW4KYJZ2": "2026-12-27T16:09:54.003067+00:00",
+  "amz:B0HV1323P7": "2026-12-27T16:09:54.003067+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DJGCX6Q2": {
-   "posted": "2026-12-24T16:07:51.618360+00:00",
-   "origin": "api",
-   "asin": "B0DJGCX6Q2",
-   "price": 25.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 240,
-     "kind": "photo",
-     "text": "🚨 <b>Amazon Fire TV Stick HD (ultimo modello)</b>\n\n💸 <b>A 25,99 €</b> invece di <s>64,99 €</s>\n📉 <b>-60%</b> · risparmi 39,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DJGCX6Q2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 24/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T13:11:01.059399+00:00"
-  },
-  "amz:B0GF9PRNTM": {
-   "posted": "2026-12-24T16:07:51.618360+00:00",
-   "origin": "api",
-   "asin": "B0GF9PRNTM",
-   "price": 37.02,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31aTt8nbELL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 434,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n💣 <b>Tommy Hilfiger Maglione da Donna in Jersey Slim MK-nk Swt Ww0ww51383</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>37,02 €</b>, prima <s>99,90 €</s>\n🤑 <b>-63%</b>, risparmi 62,88 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GF9PRNTM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T13:11:01.059399+00:00"
-  },
   "amz:B0HPT1P5Y7": {
    "posted": "2026-12-24T16:41:39.252755+00:00",
    "origin": "api",
@@ -3836,7 +3800,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0BWFVW6ZL": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3854,7 +3818,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0GQDSSGNB": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3872,7 +3836,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B007HMSUGU": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3890,7 +3854,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0DCH5B1QR": {
    "posted": "2026-12-27T11:09:04.836480+00:00",
@@ -3908,7 +3872,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0BN68NLWZ": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3926,7 +3890,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0HL8JT74D": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3944,7 +3908,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0H3KHJRPQ": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3962,7 +3926,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0BVRB5GWV": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3980,7 +3944,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B09TFJJY3W": {
    "posted": "2026-12-27T11:42:42.317943+00:00",
@@ -3998,7 +3962,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0GGBJ4C13": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4016,7 +3980,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0FK587ZZ6": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4034,7 +3998,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0CKRRP23R": {
    "posted": "2026-12-27T12:08:56.308157+00:00",
@@ -4052,7 +4016,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0CVNDJV6N": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4070,7 +4034,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0HTZYQYB1": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4088,7 +4052,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0GYJ9B4WS": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4106,7 +4070,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0F4DDTJXF": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4124,7 +4088,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0DT1KQ988": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4142,7 +4106,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0F4QM3252": {
    "posted": "2026-12-27T13:11:01.059399+00:00",
@@ -4160,7 +4124,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0H8BJLD9R": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4178,7 +4142,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B01IU9KWQE": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4196,7 +4160,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0H2S7T2K7": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4214,7 +4178,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B07N1JP56L": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4232,7 +4196,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0FC2VSX1R": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4250,7 +4214,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0DNNY1XBR": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4268,7 +4232,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B07D1KF73V": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4286,7 +4250,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B08B4BYZB7": {
    "posted": "2026-12-27T15:11:41.769888+00:00",
@@ -4304,7 +4268,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B07L1CP99B": {
    "posted": "2026-12-27T15:11:41.769888+00:00",
@@ -4322,7 +4286,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T15:43:59.796243+00:00"
+   "checked": "2026-12-27T16:09:54.003067+00:00"
   },
   "amz:B0BGPK7SHL": {
    "posted": "2026-12-27T15:43:59.796243+00:00",
@@ -4339,6 +4303,58 @@
      "text": "Offerta top di oggi\n🔥 <b>COCUNAT Metodo Curly, Kit Capelli Ricci con Curl Booster 250 ml e…</b>\n\n💰 <b>33,12 €</b> <s>50,95 €</s>\n📉 <b>-35%</b> · risparmi 17,83 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BGPK7SHL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-27T16:09:54.003067+00:00"
+  },
+  "amz:B0HV3SLBQW": {
+   "posted": "2026-12-27T16:09:54.003067+00:00",
+   "origin": "api",
+   "asin": "B0HV3SLBQW",
+   "price": 911.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41cALtdc7sL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 137,
+     "kind": "photo",
+     "text": "Non capita spesso\n🪜 <b>AFERIY P210 Power Station Con Pannello Solare 200W</b>\n\n💸 <b>911,00 €</b> anziché <s>2.299,00 €</s>\n📉 <b>-60%</b> · risparmi 1.388,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HV3SLBQW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GW4KYJZ2": {
+   "posted": "2026-12-27T16:09:54.003067+00:00",
+   "origin": "api",
+   "asin": "B0GW4KYJZ2",
+   "price": 35.73,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51kcLlaWRQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 344,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🔥 <b>Dash Detersivo Lavatrice In Polvere, 168 Lavaggi (4x42)</b>\n\n🏷️ <b>35,73 €</b> <s>69,99 €</s>\n🤑 <b>-49%</b>, risparmi 34,26 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GW4KYJZ2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HV1323P7": {
+   "posted": "2026-12-27T16:09:54.003067+00:00",
+   "origin": "api",
+   "asin": "B0HV1323P7",
+   "price": 109.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/416+Qv5HJ5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 314,
+     "kind": "photo",
+     "text": "⚡ <b>Haarlosy Epilatore Luce Pulsata IPL con Finestra 5cm² Bianco</b>\n\n💸 Ora a <b>109,99 €</b>, prima <s>199,99 €</s>\n🔻 Sconto <b>45%</b> · 90,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HV1323P7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4352,12 +4368,6 @@
  },
  "last_price_refresh": "2026-12-27T12:42:40.525605+00:00",
  "kw_recent": [
-  "dr martens stivali",
-  "dispositivo antiabbandono",
-  "friggitrice ad aria",
-  "detergente viso",
-  "aspirapolvere auto",
-  "ssd esterno",
   "pannolini taglia 4",
   "carta igienica",
   "avvitatore a impulsi",
@@ -4408,7 +4418,13 @@
   "olaplex",
   "metro laser",
   "idropulitrice kärcher",
-  "lucidatrice auto"
+  "lucidatrice auto",
+  "trapano avvitatore bosch",
+  "termometro digitale",
+  "detersivo lavatrice dash",
+  "generatore inverter",
+  "tappetino yoga",
+  "luce pulsata philips lumea"
  ],
  "hub_kw_recent": [
   "smartphone",
@@ -4453,7 +4469,11 @@
   "scarponcini uomo",
   "regina carta",
   "cuffie sony",
-  "robot aspirapolvere lavapavimenti roborock"
+  "robot aspirapolvere lavapavimenti roborock",
+  "spazzola asciugacapelli rowenta",
+  "crema viso antirughe",
+  "stivali timberland",
+  "arricciacapelli babyliss"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4509,16 +4529,16 @@
  "report": {
   "day": "2026-12-27",
   "posts": {
-   "@theoffersclub_casa": 5,
+   "@theoffersclub_casa": 6,
    "@theoffersclub_hub": 8,
    "@theoffersclub_bimbi": 4,
-   "@theoffersclub_persona": 7,
+   "@theoffersclub_persona": 8,
    "@theoffersclub_moda": 6,
-   "@theoffersclub_Utensili": 2,
+   "@theoffersclub_Utensili": 3,
    "@TheOffersClub_Tech": 6
   },
   "expired": 20,
-  "errors": 15,
+  "errors": 16,
   "sent": false
  },
  "recent_posts": [
@@ -4569,6 +4589,24 @@
    "type": "",
    "title": "COCUNAT Metodo Curly, Kit Capelli Ricci con Curl Booster 250 ml e Curl Moisturizer Leave-in 150 ml",
    "at": "2026-12-27T15:43:59.796243+00:00"
+  },
+  {
+   "chat": "@theoffersclub_Utensili",
+   "type": "",
+   "title": "AFERIY P210 Power Station Con Pannello Solare 200W, 2400W Centrale Elettrica Portatile Picco 4800W 2048Wh Ricarica Rapida Accumulatore Generatore Batt",
+   "at": "2026-12-27T16:09:54.003067+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "Dash Detersivo Lavatrice In Polvere, 168 Lavaggi (4x42), Tecnologia Anti Residui, Rimuove le macchie, efficace anche a freddo e in cicli brevi",
+   "at": "2026-12-27T16:09:54.003067+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "Haarlosy Epilatore Luce Pulsata IPL con Finestra 5cm² Bianco | 3 Funzioni HR/SC/RA, Modalità Automatica e Manuale, 9 Livelli di Energia, per Donna e U",
+   "at": "2026-12-27T16:09:54.003067+00:00"
   }
  ]
 }
