@@ -23,6 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       deploy: ${{ steps.gate.outputs.deploy }}
+      indexnow: ${{ steps.gate.outputs.indexnow }}
     steps:
       # Attesa casuale 0-5 min solo sui giri automatici da cron-job.org
       - name: Attesa casuale
@@ -59,28 +60,42 @@ jobs:
           else
             python -m bot.main
           fi
+      # Deploy del sito: sempre su push e avvio manuale; sui giri automatici quando l'ultimo
+      # deploy ha più di 3 ore (prima dipendeva dall'orario esatto del giro e poteva saltare per giorni).
+      # IndexNow: solo al primo deploy della giornata (Bing non vuole invii ripetuti delle stesse pagine).
+      - name: Decide se rifare il deploy del sito
+        id: gate
+        run: |
+          NOW=$(date -u +%s)
+          LAST=$(cat data/last_deploy.txt 2>/dev/null | tr -dc '0-9')
+          LAST=${LAST:-0}
+          AUTO="${{ github.event.inputs.auto }}"
+          DEPLOY=false
+          if [ "${{ github.event_name }}" = "push" ] || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "$AUTO" != "true" ]; }; then
+            DEPLOY=true
+          elif [ $((NOW - LAST)) -ge 10800 ]; then
+            DEPLOY=true
+          fi
+          INDEXNOW=false
+          if [ "$DEPLOY" = "true" ] && [ "$(date -u -d @$LAST +%F)" != "$(date -u +%F)" ]; then
+            INDEXNOW=true
+          fi
+          if [ "$DEPLOY" = "true" ]; then
+            echo "$NOW" > data/last_deploy.txt
+          fi
+          echo "deploy=$DEPLOY" >> "$GITHUB_OUTPUT"
+          echo "indexnow=$INDEXNOW" >> "$GITHUB_OUTPUT"
+          echo "Deploy: $DEPLOY (ultimo: $(date -u -d @$LAST '+%F %H:%M') UTC) - IndexNow: $INDEXNOW"
       - name: Salva lo stato (evita doppioni, classifiche, prezzi)
         if: always()             # salva lo stato anche se il giro è andato in errore
         run: |
           git config user.name "offerte-bot"
           git config user.email "bot@users.noreply.github.com"
           git add data/*.json
+          git add data/last_deploy.txt 2>/dev/null || true
           git diff --staged --quiet || git commit -m "aggiornamento offerte [skip ci]"
           git pull --rebase -q || true
           git push || true
-      # Deploy del sito: sempre su push e avvio manuale, solo ~4 volte al giorno sui giri automatici
-      - name: Decide se rifare il deploy del sito
-        id: gate
-        run: |
-          H=$(date -u +%H); M=$(date -u +%M)
-          AUTO="${{ github.event.inputs.auto }}"
-          if [ "${{ github.event_name }}" = "push" ] || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "$AUTO" != "true" ]; }; then
-            echo "deploy=true" >> "$GITHUB_OUTPUT"
-          elif [ $((10#$H % 4)) -eq 3 ] && [ $((10#$M)) -lt 30 ]; then
-            echo "deploy=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "deploy=false" >> "$GITHUB_OUTPUT"
-          fi
       - uses: actions/configure-pages@v5
         if: steps.gate.outputs.deploy == 'true'
       - uses: actions/upload-pages-artifact@v3
@@ -99,14 +114,18 @@ jobs:
         uses: actions/deploy-pages@v4
       # IndexNow: avvisa Bing e gli altri motori dopo la pubblicazione (un errore qui non fa fallire il deploy)
       - uses: actions/checkout@v4
+        if: needs.run.outputs.indexnow == 'true'
         with:
           ref: main
       - uses: actions/setup-python@v5
+        if: needs.run.outputs.indexnow == 'true'
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+        if: needs.run.outputs.indexnow == 'true'
       - name: IndexNow
+        if: needs.run.outputs.indexnow == 'true'
         continue-on-error: true
         env:
           SITE_URL: ${{ vars.SITE_URL }}
