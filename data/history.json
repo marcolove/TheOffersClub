@@ -179,15 +179,16 @@
   "title": "KASANOVA Casseruola 20 cm antiaderente 0 grassi con coperchio marrone Cottura",
   "url": "https://www.amazon.it/dp/B0CRNYXL5Z?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31597nCRR0L._SL500_.jpg",
-  "price": 21.9,
-  "old_price": 54.9,
-  "discount": 60,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "KASANOVA",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CRNYXL5Z?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "26/12",
-  "seen": "2026-12-26T19:43:09.234812+00:00"
+  "seen": "2026-12-26T19:43:09.234812+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0CGHZNB9W",
@@ -331,15 +332,16 @@
   "title": "Revlon Rossetto Super Lustrous™ | Rosa Candied 4,2 g | Rossetto idratante cremoso con 80% ingredienti curativi. I pigmenti microfini producono colori ricchi con una sensazione",
   "url": "https://www.amazon.it/dp/B0CGFD2WXY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31wHzBWn7XL._SL500_.jpg",
-  "price": 11.1,
-  "old_price": 16.18,
-  "discount": 31,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "REVLON",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CGFD2WXY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "26/12",
-  "seen": "2026-12-26T18:41:38.355734+00:00"
+  "seen": "2026-12-26T18:41:38.355734+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B09HNYHTCL",
@@ -806,15 +808,16 @@
   "title": "Huggies Little Movers Mutandina, 68 Pannolini Mutandina, Taglia 5, 12-17 Kg | Pannolini mutandina Taglia 5, Doppie Fasce Laterali, Per Protezione Extra, Dermatologicamente testati",
   "url": "https://www.amazon.it/dp/B01NCYYMPL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/51nZmHluOPL._SL500_.jpg",
-  "price": 21.49,
-  "old_price": 33.59,
-  "discount": 36,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Huggies",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B01NCYYMPL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "26/12",
-  "seen": "2026-12-26T13:11:09.409855+00:00"
+  "seen": "2026-12-26T13:11:09.409855+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B08THNP59V",
