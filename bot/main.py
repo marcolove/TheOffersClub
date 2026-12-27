@@ -14,7 +14,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 import config
-from bot import rankings, site, sources
+from bot import quality, rankings, site, sources
 from bot.extras import Extras
 from bot.telegram import (Telegram, build_markup, expired_text, format_hub_pinned, format_niche_pinned,
                           format_offer)
@@ -23,6 +23,7 @@ STATE = os.path.join(ROOT, "data", "state.json")
 HISTORY = os.path.join(ROOT, "data", "history.json")
 ROME = ZoneInfo("Europe/Rome")
 EXTRA = None                       # storico prezzi, link classifiche, report (vedi bot/extras.py)
+_REJECT_LOGGED = set()             # offerte scartate per qualità: una riga di log per prodotto
 # Valori da config.py (con un valore predefinito se la riga manca)
 MIN_HOUR = getattr(config, "MIN_HOUR", 8)
 MAX_HOUR = getattr(config, "MAX_HOUR", 22)
@@ -119,9 +120,19 @@ def good_enough(o):
         old = o.get("old_price") or 0
         if old - o["price"] < min_saving:           # es. da 10 € a 9 €: non vale un post
             return False
+    why = quality.why_rejected(o)                   # sconto non credibile o prodotto datato
+    if why:
+        if o.get("key") not in _REJECT_LOGGED:
+            _REJECT_LOGGED.add(o.get("key"))
+            print(f"[qualità] scartato {o.get('asin') or o.get('key')}: {why}")
+        return False
     if EXTRA and EXTRA.is_inflated(o):              # sconto gonfiato secondo lo storico del bot
         return False
     return True
+def add_note(o, niche):
+    """Nota del post: per la moda la taglia a cui vale il prezzo, altrimenti la nota del canale."""
+    if not o.get("note"):
+        o["note"] = quality.size_note(o) or niche.get("post_note", "")
 def expire_prices(history, now):
     """I prezzi non vanno mostrati sul sito oltre PRICE_MAX_AGE_HOURS."""
     limit = (now - timedelta(hours=PRICE_MAX_AGE_HOURS)).isoformat()
@@ -253,13 +264,15 @@ def hub_limit(h):
     return getattr(config, "HUB_POSTS_PER_RUN", 1)
 def post_hub(tg, state, history, tag, now, h, seen_now):
     """General: ricerca propria, solo sconti >= HUB_MIN_DISCOUNT, nessun prodotto già uscito
-    (in un canale tematico o nel General) negli ultimi REPOST_AFTER_DAYS giorni."""
+    (in un canale tematico o nel General) negli ultimi REPOST_AFTER_DAYS giorni.
+    Niente taglie estreme della moda: lo sconto vale per pochi."""
     n = hub_limit(h)
     if not n:
         print("[hub] giro di pausa")
         return
     hub_min = config.HUB_MIN_DISCOUNT
-    accept = lambda o: ((o.get("discount") or 0) >= hub_min and good_enough(o) and is_real_product(o))
+    accept = lambda o: ((o.get("discount") or 0) >= hub_min and good_enough(o) and is_real_product(o)
+                        and not quality.extreme_size(o))
     found = sources.from_amazon_hub(tag, n, set(state["posted"]) | seen_now, accept, state)
     found.sort(key=lambda o: o.get("discount") or 0, reverse=True)
     done = 0
@@ -269,8 +282,7 @@ def post_hub(tg, state, history, tag, now, h, seen_now):
         if o["key"] in state["posted"] or o["key"] in seen_now:
             continue
         niche = config.NICHES[o["niche"]]
-        if niche.get("post_note") and not o.get("note"):
-            o["note"] = niche["post_note"]
+        add_note(o, niche)
         res, text, mk = send(tg, config.HUB["channel"], o, niche, tag, for_hub=True)
         if not res:
             continue
@@ -339,8 +351,7 @@ def main():
                     if count[nid] >= limit[nid]:
                         continue
                     niche = config.NICHES[nid]
-                    if niche.get("post_note") and not o.get("note"):     # es. Moda: taglia e colore
-                        o["note"] = niche["post_note"]
+                    add_note(o, niche)                   # es. Moda: taglia del prezzo
                     res, text, mk = send(tg, niche["channel"], o, niche, tag)
                     if not res:
                         continue

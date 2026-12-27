@@ -24,8 +24,6 @@ I file .md possono avere un'intestazione tra due righe "---":
   bozza: si                             (facoltativo: pagina non pubblicata)
   prodotti:                             (facoltativo: classifica scritta a mano)
   - ASIN | Nome prodotto | Perché è in classifica
-Nel testo, la sezione "## Domande frequenti" (con le domande come "### Domanda?" e la risposta
-sotto) viene tolta dal testo e mostrata in fondo alla pagina come FAQ, anche per Google (FAQPage).
 """
 import html
 import json
@@ -35,6 +33,7 @@ import shutil
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 import config
+from bot import quality
 ROOT = os.path.dirname(os.path.dirname(__file__))
 OUT = os.path.join(ROOT, "public")
 CONTENT = os.path.join(ROOT, "content")
@@ -46,6 +45,14 @@ MIN_WORDS_INDEX = 250          # pagine editoriali più corte (e senza prodotti)
 # Correzioni automatiche dei testi delle classifiche già scritte: la Creators API non fornisce
 # il numero di recensioni, quindi non lo citiamo tra i criteri.
 TEXT_FIXES = [(", al numero di recensioni", "")]
+# Rete di sicurezza: se il sito non viene ripubblicato (workflow fermo), il browser nasconde da
+# solo i prezzi rilevati da più di PRICE_MAX_AGE_HOURS ore (regola Amazon sui prezzi).
+STALE_JS = ("<script>(function(){var L=%d;document.querySelectorAll('[data-at]').forEach(function(el){"
+            "var t=+el.getAttribute('data-at');if(!t||Date.now()-t<=L)return;"
+            "el.querySelectorAll('.badge,.t').forEach(function(x){x.remove()});"
+            "var p=el.querySelector('.pr');if(p)p.innerHTML='<span class=\"p muted\">Prezzo aggiornato su Amazon</span>';"
+            "var b=el.querySelector('a.btn');if(b)b.textContent='Vedi prezzo';});})();</script>"
+            % (getattr(config, "PRICE_MAX_AGE_HOURS", 24) * 3600 * 1000))
 # ------------------------------------------------------------------ utilità
 def eur(x):
     return f"{x:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
@@ -85,6 +92,12 @@ def fmt_when(iso):
     try:
         return datetime.fromisoformat(iso).astimezone(ROME).strftime("%d/%m alle %H:%M")
     except (TypeError, ValueError):
+        return ""
+def at_attr(pr):
+    """Attributo data-at (millisecondi) per nascondere il prezzo quando diventa vecchio."""
+    try:
+        return f' data-at="{int(datetime.fromisoformat(pr["at"]).timestamp() * 1000)}"' if pr else ""
+    except (KeyError, TypeError, ValueError):
         return ""
 def stars_txt():
     r = getattr(config, "MIN_RATING", 0) or 0
@@ -163,30 +176,6 @@ def md_to_html(md, tag=""):
     if in_list:
         out.append("</ul>")
     return "\n".join(out)
-def split_faq(body):
-    """Toglie dal testo la sezione "## Domande frequenti" e restituisce (testo_senza_faq, [(domanda, risposta)]).
-    Le domande sono i titoli "### ...", la risposta è il testo sotto."""
-    lines = body.splitlines()
-    out, faq, i, n = [], [], 0, len(lines)
-    while i < n:
-        if re.match(r"^##\s+domande frequenti\s*$", lines[i].strip(), re.I):
-            i += 1
-            q, ans = None, []
-            while i < n and not lines[i].strip().startswith("## "):
-                s = lines[i].strip()
-                if s.startswith("### "):
-                    if q and ans:
-                        faq.append((q, " ".join(ans)))
-                    q, ans = s[4:].strip(), []
-                elif s and q:
-                    ans.append(s)
-                i += 1
-            if q and ans:
-                faq.append((q, " ".join(ans)))
-            continue
-        out.append(lines[i])
-        i += 1
-    return "\n".join(out), faq
 def md_title(md, fallback):
     for l in md.splitlines():
         s = l.strip()
@@ -218,13 +207,11 @@ def load_articles(kind, tag=""):
         meta, body = parse_md(raw)
         if meta.get("bozza", "").lower() in ("si", "sì", "true", "1"):
             continue
-        body, faq = split_faq(body)
         slug = fn[:-3]
         title = meta.get("titolo") or md_title(body, slug.replace("-", " ").capitalize())
         niche = meta.get("canale", "")
-        faq_words = len(re.findall(r"\w+", " ".join(q + " " + r for q, r in faq)))
         items.append({
-            "kind": kind, "slug": slug, "title": title, "body": body, "faq": faq,
+            "kind": kind, "slug": slug, "title": title, "body": body,
             "desc": (meta.get("descrizione") or first_paragraph(body))[:158],
             "niche": niche if niche in config.NICHES else "",
             "search": _words(meta.get("cerca")),
@@ -234,7 +221,7 @@ def load_articles(kind, tag=""):
             "min_price": _num(meta.get("prezzo_min", "")),
             "max_price": _num(meta.get("prezzo_max", "")),
             "products": meta["prodotti"],
-            "words": len(re.findall(r"\w+", body)) + faq_words,
+            "words": len(re.findall(r"\w+", body)),
             "mtime": datetime.fromtimestamp(os.path.getmtime(os.path.join(folder, fn)), timezone.utc),
         })
     return items
@@ -261,7 +248,7 @@ def site_base(site_url):
     return (site_url or "").rstrip("/")
 def plain(t, n=None):
     t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t or "")).strip()
-    return t[:n].rsplit(" ", 1)[0] + "…" if n and len(t) > n else t
+    return quality.clip(t, n) if n else t
 def short_name(title, n=70):
     """Nome prodotto leggibile dai titoli Amazon (lunghissimi)."""
     t = (title or "").strip()
@@ -355,14 +342,14 @@ class Site:
 <link rel="stylesheet" href="{self.abs('style.css')}">{ld_html}
 </head><body style="--accent:{color}">
 <header class="top"><div class="wrap top-in">
-<a class="brand" href="{self.abs('')}"><img src="{self.abs(img(hub['logo']))}" alt="{e(config.BRAND)}" width="42" height="42">
+<a class="brand" href="{self.abs('')}" aria-label="{e(config.BRAND)}"><img src="{self.abs(img(hub['logo']))}" alt="{e(config.BRAND)}" width="42" height="42">
 <span>The<b>Offers</b>Club</span></a>
 <a class="btn btn-tg small" href="{tg_link(hub['channel'])}">Telegram</a>
 </div><nav class="wrap nav">{self.head_nav(active)}</nav></header>
 <main><div class="intro"><div class="wrap">{bc}{intro}</div></div>{light}</main>
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
-<div><a class="brand" href="{self.abs('')}"><img src="{self.abs(img(hub['logo']))}" alt="" width="40" height="40"><span>The<b>Offers</b>Club</span></a>
+<div><a class="brand" href="{self.abs('')}" aria-label="{e(config.BRAND)}"><img src="{self.abs(img(hub['logo']))}" alt="" width="40" height="40"><span>The<b>Offers</b>Club</span></a>
 <p>{e(config.SITE_TAGLINE)}</p></div>
 <div><h4>Canali</h4>{''.join(f'<a href="{self.abs(n["slug"] + "/")}">{e(n["name"])}</a>' for n in config.NICHES.values())}</div>
 <div><h4>Approfondimenti</h4><a href="{self.abs('classifiche/')}">Classifiche</a><a href="{self.abs('guide/')}">Guide all'acquisto</a>
@@ -372,7 +359,7 @@ class Site:
 </div>
 <p class="disc">{e(config.DISCLOSURE)}</p>
 <p class="copy">© {datetime.now().year} {e(config.BRAND)}</p>
-</div></footer></body></html>"""
+</div></footer>{STALE_JS}</body></html>"""
     # -------------------------------------------------------------- componenti
     def price_html(self, pr):
         """(badge, riga prezzo, riga data) per un prezzo valido, oppure il ripiego senza prezzo."""
@@ -390,18 +377,19 @@ class Site:
     def picture(self, src, alt, logo):
         src = (src or "").strip()
         if src.startswith("http"):
-            return f'<img loading="lazy" src="{e(src)}" alt="{e(alt[:90])}" onerror="this.style.display=\'none\'">'
+            return f'<img loading="lazy" src="{e(src)}" alt="{e(quality.clip(alt, 90))}" onerror="this.style.display=\'none\'">'
         return f'<img loading="lazy" class="ph" src="{self.abs(img(logo))}" alt="">'
     def card(self, o):
         n = config.NICHES[o["niche"]]
         pr = self.prices.get(o.get("asin"), o)
         badge, price, stamp = self.price_html(pr)
-        note = f'<p class="n">{e(o["note"])}</p>' if o.get("note") else ""
+        note_txt = quality.size_note(o) or o.get("note")       # moda: per quale taglia vale il prezzo
+        note = f'<p class="n">{e(note_txt)}</p>' if note_txt else ""
         label = "Vedi offerta" if pr else "Vedi prezzo"
-        return (f'<article class="card" style="--c:{n["color"]}"><div class="pic">'
+        return (f'<article class="card" style="--c:{n["color"]}"{at_attr(pr)}><div class="pic">'
                 f'{self.picture(o.get("image"), o["title"], n["logo"])}{badge}</div>'
                 f'<div class="body"><span class="tag">{n["emoji"]} {e(n["name"])}</span>'
-                f'<h3>{e(o["title"][:110])}</h3>{note}<p class="pr">{price}</p>{stamp}'
+                f'<h3 title="{e(o["title"])}">{e(quality.clip(o["title"], 110))}</h3>{note}<p class="pr">{price}</p>{stamp}'
                 f'<a class="btn" rel="sponsored nofollow noopener" target="_blank" href="{e(o["url"])}">{label}</a>'
                 f'</div></article>')
     def grid(self, offers, empty="Nuove offerte in arrivo: iscriviti al canale per riceverle subito."):
@@ -468,88 +456,42 @@ def seo_title(a):
     if a["kind"] == "classifiche" and a.get("auto_items") and not re.search(r"20\d\d", t):
         t = f"{t} ({month_year(_dt(a.get('auto_updated')))})"
     return f"{t} | {config.BRAND}"
-def _pick(a, options):
-    """Sceglie una variante di frase in modo stabile (dipende dallo slug della pagina): pagine diverse
-    usano formulazioni diverse, ma la stessa pagina resta uguale a ogni build."""
-    return options[sum(ord(c) for c in a["slug"]) % len(options)]
-def _subject(title):
-    """'I migliori zaini per tutti i giorni' -> 'gli zaini per tutti i giorni'."""
-    m = re.match(r"^(i|le|gli)\s+migliori\s+", title, flags=re.I)
-    subject = title[m.end():].strip() if m else title
-    art = m.group(1).lower() if m else ""
-    if art == "i" and re.match(r"(?i)[aeiouàèéìòù]|z|gn|ps|x|y|s[^aeiouàèéìòù\W]", subject):
-        art = "gli"                                      # "gli zaini", "gli SSD", "gli auricolari"
-    return f"{art} {subject}" if art else subject
 def rank_summary(s, a, P, stars):
-    """Riquadro "In breve" e FAQ. Le domande scritte a mano nel .md ("## Domande frequenti") valgono
-    per ogni pagina; per le classifiche automatiche si aggiungono domande generate dai dati reali
-    (primi tre prodotti, criteri, prezzi), con formulazioni che cambiano da pagina a pagina.
-    Restituisce (html_in_breve, html_faq, schema_faq)."""
-    qa = list(a.get("faq") or [])
+    """Riquadro "In breve" (risposta diretta, utile a Google e agli assistenti AI) e FAQ generate
+    SOLO dai dati reali della classifica. Restituisce (html_in_breve, html_faq, schema_faq)."""
     items = a.get("auto_items") or []
-    box = ""
-    if a["kind"] == "classifiche" and items:
-        upd = _dt(a.get("auto_updated")) or a["mtime"]
-        when = f"{upd.astimezone(ROME):%d/%m/%Y}"
-        subject = _subject(a["title"])                    # "le friggitrici ad aria"
-        top = items[:3]
-        prices = [(P.get(p["asin"]) or {}).get("price") or p.get("price") for p in items]
-        prices = [x for x in prices if x]
-        rng = f"da {eur(min(prices))} a {eur(max(prices))}" if prices else ""
-        crit = (f"valutazione media di almeno {stars}, " if stars else "") + \
-            "valutazioni dei clienti e vendite su Amazon" + \
-            (f", fascia di prezzo {eur(a['min_price'])}–{eur(a['max_price'])}" if a["min_price"] and a["max_price"] else "")
-        lis = "".join(f'<li><a href="#p{i}">{e(short_name(p["title"]))}</a></li>' for i, p in enumerate(top, 1))
-        intro = _pick(a, [f"Classifica aggiornata il {when}. Ai primi posti tra {subject}:",
-                          f"Situazione al {when}: i modelli in testa tra {subject}.",
-                          f"Aggiornata il {when}, ecco chi guida la classifica tra {subject}:"])
-        price_line = _pick(a, [
-            f"Prezzi dei {len(items)} prodotti in classifica: {rng} (rilevati su Amazon, possono cambiare).",
-            f"I {len(items)} prodotti in classifica costano {rng}, secondo l'ultimo controllo su Amazon: i prezzi possono variare.",
-            f"Per i {len(items)} prodotti scelti servono {rng} (ultima rilevazione su Amazon, prezzi variabili)."]) if rng else ""
-        box = (f'<aside class="tldr"><strong>In breve</strong><p>{e(intro)}</p><ol>{lis}</ol>'
-               + (f'<p>{e(price_line)}</p>' if price_line else "")
-               + f'<p class="muted small">Criteri: {e(crit)}. Niente ricambi o accessori, massimo due prodotti per marchio.</p></aside>')
-        names = [short_name(top[0]["title"], 90)] + [short_name(p["title"], 70) for p in top[1:]]
-        tail = (f" Seguono {names[1]}" if len(names) > 1 else "") + (f" e {names[2]}." if len(names) > 2 else ".")
-        qa.append(_pick(a, [
-            (f"Qual è il prodotto migliore tra {subject}?",
-             f"Al primo posto della nostra classifica, aggiornata il {when}, c'è {names[0]}.{tail}"),
-            (f"Quale modello è al primo posto tra {subject}?",
-             f"Oggi, secondo la nostra classifica del {when}, guida {names[0]}.{tail}"),
-            (f"Cosa conviene comprare tra {subject}?",
-             f"Tra i prodotti che abbiamo selezionato il {when} il più apprezzato è {names[0]}.{tail} "
-             "Prima di scegliere confronta le caratteristiche con le tue esigenze."),
-        ]))
-        days = getattr(config, "RANK_REFRESH_DAYS", 7)
-        qa.append(_pick(a, [
-            ("Come è stata fatta questa classifica?",
-             f"I prodotti sono scelti in automatico tra quelli disponibili su Amazon.it in base a: {crit}. "
-             f"Sono esclusi ricambi e accessori e ci sono al massimo due prodotti dello stesso marchio. "
-             f"La classifica si aggiorna ogni {days} giorni."),
-            ("Con quali criteri scegliete i prodotti?",
-             f"Partiamo dalle ricerche su Amazon.it e teniamo conto di {crit}. Escludiamo ricambi e accessori "
-             f"e non mettiamo più di due prodotti per marchio. Ogni {days} giorni la classifica viene ricalcolata."),
-            ("Ogni quanto si aggiorna la classifica?",
-             f"Ogni {days} giorni circa. I prodotti vengono ricalcolati in base a {crit}, "
-             "senza ricambi né accessori e con al massimo due articoli per marchio."),
-        ]))
-        if rng:
-            qa.append(_pick(a, [
-                (f"Quanto costano {subject}?",
-                 f"Nella nostra classifica i prezzi vanno {rng}, secondo l'ultimo controllo su Amazon. "
-                 "Gli sconti attivi compaiono nella sezione delle offerte collegate."),
-                (f"Quanto bisogna spendere per {subject}?",
-                 f"I prodotti selezionati oggi costano {rng}. I prezzi cambiano spesso: "
-                 "controlla sempre quello aggiornato sulla pagina del prodotto."),
-                (f"Che prezzi hanno {subject}?",
-                 f"Al momento si va {rng}, secondo l'ultima rilevazione su Amazon. "
-                 "Le offerte attive sono elencate più sotto."),
-            ]))
-    if not qa:
+    if a["kind"] != "classifiche" or not items:
         return "", "", None
-    title = _pick(a, ["Domande frequenti", "Dubbi e domande comuni", "Le risposte alle domande più frequenti"])
-    faq_html = (f'<section class="faq"><h2>{e(title)}</h2>'
+    upd = _dt(a.get("auto_updated")) or a["mtime"]
+    when = f"{upd.astimezone(ROME):%d/%m/%Y}"
+    m = re.match(r"^(i|le|gli)\s+migliori\s+", a["title"], flags=re.I)
+    subject = a["title"][m.end():].strip() if m else a["title"]
+    subject = f"{m.group(1).lower()} {subject}" if m else subject       # "le friggitrici ad aria"
+    top = items[:3]
+    prices = [(P.get(p["asin"]) or {}).get("price") or p.get("price") for p in items]
+    prices = [x for x in prices if x]
+    rng = f"da {eur(min(prices))} a {eur(max(prices))}" if prices else ""
+    crit = (f"valutazione media di almeno {stars}, " if stars else "") + \
+        "valutazioni dei clienti e vendite su Amazon" + \
+        (f", fascia di prezzo {eur(a['min_price'])}–{eur(a['max_price'])}" if a["min_price"] and a["max_price"] else "")
+    lis = "".join(f'<li><a href="#p{i}">{e(short_name(p["title"]))}</a></li>' for i, p in enumerate(top, 1))
+    box = (f'<aside class="tldr"><strong>In breve</strong>'
+           f'<p>Classifica aggiornata il {when}. Ai primi posti tra {e(subject)}:</p><ol>{lis}</ol>'
+           + (f'<p>Prezzi dei {len(items)} prodotti in classifica: {rng} (rilevati su Amazon, possono cambiare).</p>' if rng else "")
+           + f'<p class="muted small">Criteri: {e(crit)}. Niente ricambi o accessori, massimo due prodotti per marchio.</p></aside>')
+    qa = [(f"Qual è il prodotto migliore tra {subject}?",
+           f"Al primo posto della nostra classifica, aggiornata il {when}, c'è {short_name(top[0]['title'], 90)}. "
+           + (f"Seguono {short_name(top[1]['title'], 70)}" if len(top) > 1 else "")
+           + (f" e {short_name(top[2]['title'], 70)}." if len(top) > 2 else ".")),
+          ("Come è stata fatta questa classifica?",
+           f"I prodotti sono scelti in automatico tra quelli disponibili su Amazon.it in base a: {crit}. "
+           "Sono esclusi ricambi e accessori e ci sono al massimo due prodotti dello stesso marchio. "
+           f"La classifica si aggiorna ogni {getattr(config, 'RANK_REFRESH_DAYS', 7)} giorni.")]
+    if rng:
+        qa.append((f"Quanto costano {subject}?",
+                   f"Nella nostra classifica i prezzi vanno {rng}, secondo l'ultimo controllo su Amazon. "
+                   "Gli sconti attivi compaiono nella sezione delle offerte collegate."))
+    faq_html = ('<section class="faq"><h2>Domande frequenti</h2>'
                 + "".join(f"<details><summary>{e(q)}</summary><p>{e(r)}</p></details>" for q, r in qa)
                 + "</section>")
     faq_ld = {"@type": "FAQPage", "mainEntity": [
@@ -557,7 +499,8 @@ def rank_summary(s, a, P, stars):
     return box, faq_html, faq_ld
 def recent(history, prices):
     """Sul sito solo offerte degli ultimi SITE_MAX_AGE_DAYS giorni e ancora attive:
-    via le terminate o tornate sotto lo sconto minimo (i prodotti del CSV restano)."""
+    via le terminate, quelle tornate sotto lo sconto minimo e quelle con sconto non credibile
+    o prodotto datato (vedi bot/quality.py). I prodotti del CSV restano."""
     days = getattr(config, "SITE_MAX_AGE_DAYS", 3)
     limit = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()
     out = []
@@ -568,6 +511,8 @@ def recent(history, prices):
             pr = prices.get(o.get("asin"), o)
             if not pr or (pr.get("discount") or 0) < config.MIN_DISCOUNT:
                 continue
+            if quality.why_rejected(dict(o, discount=pr.get("discount"))):
+                continue
         out.append(o)
     return out
 # ------------------------------------------------------------------ pagine
@@ -575,7 +520,7 @@ def build(history, site_url, tag=""):
     s = Site(site_url, tag)
     n_all = len(unique(history))
     history = recent(unique(history), s.prices)
-    print(f"[sito] offerte mostrate: {len(history)} (scartate {n_all - len(history)} vecchie o terminate)")
+    print(f"[sito] offerte mostrate: {len(history)} (scartate {n_all - len(history)} vecchie, terminate o non credibili)")
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT)
@@ -595,12 +540,13 @@ def build(history, site_url, tag=""):
     P = s.prices
     def disc(o):
         return (P.get(o.get("asin"), o) or {}).get("discount") or 0
-    # ---------------- Home
-    top = sorted([o for o in history if disc(o) >= config.HUB_MIN_DISCOUNT], key=disc, reverse=True)[:8]
+    # ---------------- Home (negli "Sconti top" niente taglie estreme: valgono per pochi)
+    top = sorted([o for o in history if disc(o) >= config.HUB_MIN_DISCOUNT and not quality.extreme_size(o)],
+                 key=disc, reverse=True)[:8]
     tiles = "".join(
         f'<a class="tile" style="--c:{n["color"]}" href="{s.abs(n["slug"] + "/")}">'
         f'<img src="{s.abs(img(n["logo"], 400))}" alt="{e(n["name"])}" width="150" height="150">'
-        f'<strong>{e(n["name"])}</strong><span>{e(n["pinned_desc"][:90].rsplit(" ", 1)[0])}…</span></a>'
+        f'<strong>{e(n["name"])}</strong><span>{e(quality.clip(n["pinned_desc"], 92))}</span></a>'
         for n in config.NICHES.values()) + s.hub_tile()
     latest = ""
     for nid, n in config.NICHES.items():
@@ -676,8 +622,8 @@ def build(history, site_url, tag=""):
                 pr = P.get(p["asin"])
                 badge, price, stamp = s.price_html(pr)
                 btn = "Vedi offerta" if pr and pr.get("discount") else "Vedi su Amazon"
-                rows.append(f'<li id="p{i}"><span class="num">{i}</span><div class="rpic">{s.picture(p.get("image"), p["title"], logo)}{badge}</div>'
-                            f'<div class="rtxt"><h3>{e(p["title"][:120])}</h3><p class="pr">{price}</p>{stamp}</div>'
+                rows.append(f'<li id="p{i}"{at_attr(pr)}><span class="num">{i}</span><div class="rpic">{s.picture(p.get("image"), p["title"], logo)}{badge}</div>'
+                            f'<div class="rtxt"><h3 title="{e(p["title"])}">{e(quality.clip(p["title"], 120))}</h3><p class="pr">{price}</p>{stamp}</div>'
                             f'<a class="btn" rel="sponsored nofollow noopener" target="_blank" href="{e(p["url"])}">{btn}</a></li>')
                 li = {"@type": "ListItem", "position": i, "name": short_name(p["title"], 110),
                       "url": s.abs(path) + f"#p{i}"}
@@ -693,31 +639,25 @@ def build(history, site_url, tag=""):
                 url = o["url"] if o else amazon_link(asin, tag)
                 why_html = f'<p class="n">{e(why)}</p>' if why else ""
                 btn = "Vedi offerta" if pr else "Vedi su Amazon"
-                rows.append(f'<li id="p{i}"><span class="num">{i}</span><div class="rpic">{s.picture(o.get("image") if o else "", name, logo)}{badge}</div>'
+                rows.append(f'<li id="p{i}"{at_attr(pr)}><span class="num">{i}</span><div class="rpic">{s.picture(o.get("image") if o else "", name, logo)}{badge}</div>'
                             f'<div class="rtxt"><h3>{e(name or asin)}</h3>{why_html}<p class="pr">{price}</p>{stamp}</div>'
                             f'<a class="btn" rel="sponsored nofollow noopener" target="_blank" href="{e(url)}">{btn}</a></li>')
                 items_ld.append({"@type": "ListItem", "position": i, "name": name or asin,
                                  "url": s.abs(path) + f"#p{i}"})
         plist = ""
-        subject = _subject(a["title"])
         if rows:
             upd = fmt_when(a.get("auto_updated")) if a.get("auto_items") else ""
             crit = f"prodotti da {stars} in su, " if stars else ""
             note = (f'<p class="muted small">Classifica aggiornata il {upd}: {crit}ordinati per valutazioni '
                     f'dei clienti e vendite su Amazon, nella fascia di prezzo indicata.</p>') if upd else ""
-            rank_h = _pick(a, [f"🏆 I {len(rows)} migliori secondo noi",
-                               f"🏆 La classifica: {len(rows)} prodotti scelti per te",
-                               f"🏆 Top {len(rows)} tra {subject}"])
-            plist = (f'<section class="rank-box" id="classifica"><h2>{e(rank_h)}</h2>{note}'
+            plist = (f'<section class="rank-box" id="classifica"><h2>🏆 I {len(rows)} migliori secondo noi</h2>{note}'
                      f'<ol class="rank">{"".join(rows)}</ol></section>')
         elif a["kind"] == "classifiche":
             plist = ('<section class="soon"><h2>🏆 La classifica</h2><p>I prodotti della classifica vengono '
                      'selezionati e aggiornati in automatico: saranno qui a breve. Nel frattempo trovi qui sopra '
                      'i criteri per scegliere e, qui sotto, le offerte attive quando ci sono.</p></section>')
         live = matching_offers(history, a, P)
-        live_h = _pick(a, ["🔥 Offerte attive collegate", "🔥 Offerte in corso su prodotti simili",
-                           "🔥 Sconti attivi su questi prodotti"])
-        live_html = (f'<section class="live-box"><h2>{live_h}</h2>'
+        live_html = (f'<section class="live-box"><h2>🔥 Offerte attive collegate</h2>'
                      "<p class=\"muted\">Compaiono solo quando c'è uno sconto reale.</p>"
                      f'{s.grid(live)}</section>') if live else ""
         related = [x for x in arts if x is not a and x["niche"] == a["niche"]][:4]
@@ -728,11 +668,8 @@ def build(history, site_url, tag=""):
                  f'<span class="k">{kind_label}</span>'
                  f'<h1>{e(a["title"])}</h1><p class="lead">{e(a["desc"])}</p>'
                  f'<p class="upd">Aggiornato il {upd_dt.astimezone(ROME):%d/%m/%Y}</p></header>')
-        # i link interni scritti nei .md come "/pagina/" diventano assoluti (dominio definitivo)
-        prose = md_to_html(a["body"], tag).replace('href="/', f'href="{s.url}/')
         body = (f'<article class="post" style="--c:{color}">'
-                + summary
-                + f'<div class="prose">{prose}</div>'
+                + f'<div class="prose">{md_to_html(a["body"], tag)}</div>'
                 + plist + live_html + faq_html
                 + "</article>" + s.join(n) + s.art_links(related, "Leggi anche"))
         art_ld = {"@type": "Article", "headline": a["title"][:110], "description": a["desc"],
@@ -778,6 +715,8 @@ def build(history, site_url, tag=""):
 <li>Nei canali tematici pubblichiamo solo offerte con almeno il <strong>{config.MIN_DISCOUNT}% di sconto</strong>; nel canale generale solo quelle dal <strong>{config.HUB_MIN_DISCOUNT}%</strong> in su.</li>
 {rating_li}
 <li>Scartiamo ricambi, accessori generici e prodotti sotto una soglia minima di prezzo e di risparmio.</li>
+<li>Scartiamo gli sconti poco credibili: oltre il {quality.UNKNOWN_BRAND_MAX_DISCOUNT}% per i marchi poco noti, oltre il {quality.MAX_DISCOUNT}% per tutti, e i prezzi "scontati" che il nostro storico mostra come prezzo abituale. Escludiamo anche i prodotti tecnologici datati.</li>
+<li>Nella moda indichiamo la taglia a cui si riferisce il prezzo, quando Amazon la riporta.</li>
 <li>Lo stesso prodotto non viene ripubblicato prima di {config.REPOST_AFTER_DAYS} giorni.</li>
 <li>Sul sito un prezzo compare solo se è stato rilevato nelle ultime {config.PRICE_MAX_AGE_HOURS} ore, con data e ora del controllo.</li>
 <li>Quando un'offerta finisce, lo segnaliamo sul post.</li></ul>
