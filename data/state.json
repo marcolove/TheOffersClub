@@ -1,19 +1,5 @@
 {
  "posted": {
-  "amz:B0F4QKNJF6": "2026-12-17T18:12:14.747023+00:00",
-  "amz:B077RXM292": "2026-12-17T18:12:14.747023+00:00",
-  "amz:B0C1Z137KK": "2026-12-17T18:12:14.747023+00:00",
-  "amz:B012ZZP0QG": "2026-12-17T18:12:14.747023+00:00",
-  "amz:B07HP4YZ8N": "2026-12-17T18:12:14.747023+00:00",
-  "amz:B0FBY1S21P": "2026-12-17T18:12:14.747023+00:00",
-  "amz:B0D5YWFBND": "2026-12-17T18:12:14.747023+00:00",
-  "amz:B0HNK2X8S1": "2026-12-17T18:26:16.576978+00:00",
-  "amz:B09KV34NJ3": "2026-12-17T18:26:16.576978+00:00",
-  "amz:B0GCZSWVNG": "2026-12-17T18:26:16.576978+00:00",
-  "amz:B0H29944VP": "2026-12-17T18:26:16.576978+00:00",
-  "amz:B0CS4NQGNN": "2026-12-17T18:26:16.576978+00:00",
-  "amz:B0CSS5W3JP": "2026-12-17T18:26:16.576978+00:00",
-  "amz:B0HDZ42SXN": "2026-12-17T18:26:16.576978+00:00",
   "amz:B0F6YBL6N4": "2026-12-17T18:43:18.079667+00:00",
   "amz:B0CB6TQ7YG": "2026-12-17T18:43:18.079667+00:00",
   "amz:B08PF73MF8": "2026-12-17T18:43:18.079667+00:00",
@@ -836,82 +822,15 @@
   "amz:B0GGZSZ16Q": "2026-12-27T18:11:02.516399+00:00",
   "amz:B0CSDRNXTN": "2026-12-27T18:11:02.516399+00:00",
   "amz:B092SDF2R2": "2026-12-27T18:11:02.516399+00:00",
-  "amz:B0HHHCVV6T": "2026-12-27T18:11:02.516399+00:00"
+  "amz:B0HHHCVV6T": "2026-12-27T18:11:02.516399+00:00",
+  "amz:B0DFD4QHD5": "2026-12-27T18:29:50.009047+00:00",
+  "amz:B07W863RWR": "2026-12-27T18:29:50.009047+00:00",
+  "amz:B0FVP5M2Q6": "2026-12-27T18:29:50.009047+00:00",
+  "amz:B0D9M8WCWY": "2026-12-27T18:29:50.009047+00:00",
+  "amz:B0CNJZNQMX": "2026-12-27T18:29:50.009047+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0GPDKPDTM": {
-   "posted": "2026-12-24T18:11:42.332766+00:00",
-   "origin": "api",
-   "asin": "B0GPDKPDTM",
-   "price": 82.5,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41VPNtBHt0L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 307,
-     "kind": "photo",
-     "text": "Questo vola via\n🚨 <b>Kenwood Multi Tasker Impastatrice Planetaria, Ciotola 4,3L, Bianca</b>\n\n💰 <b>A 82,50 €</b> invece di <s>179,90 €</s>\n📉 <b>-54%</b> · risparmi 97,40 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GPDKPDTM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T16:44:50.182288+00:00"
-  },
-  "amz:B08F7V27DX": {
-   "posted": "2026-12-24T18:11:42.332766+00:00",
-   "origin": "api",
-   "asin": "B08F7V27DX",
-   "price": 329.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51c4hV4ZfhL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 278,
-     "kind": "photo",
-     "text": "Questo vola via\n💋 <b>Braun Serie 9 Pro + Rasoio Elettrico Barba Nero</b>\n\n💰 <b>A 329,99 €</b> invece di <s>679,99 €</s>\n📉 <b>-51%</b> · risparmi 350,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08F7V27DX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T16:44:50.182288+00:00"
-  },
-  "amz:B08ZK3SLN8": {
-   "posted": "2026-12-24T18:11:42.332766+00:00",
-   "origin": "api",
-   "asin": "B08ZK3SLN8",
-   "price": 179.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21BVL17dC7L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 242,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n😱 <b>Amazon eero 6+ Router, Confezione da 3</b>\n\n💶 <b>179,99 €</b> <s>329,99 €</s>\n🔻 Sconto <b>45%</b> · 150,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B08ZK3SLN8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 24/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T16:44:50.182288+00:00"
-  },
-  "amz:B0FWMKZY6S": {
-   "posted": "2026-12-24T18:11:42.332766+00:00",
-   "origin": "api",
-   "asin": "B0FWMKZY6S",
-   "price": 28.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31xyjl+E-IL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 271,
-     "kind": "photo",
-     "text": "Da tenere d'occhio\n👜 <b>PUMA McLaren F1 Cappellino con Logo - Arancione</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 28,00 €</b> invece di <s>40,00 €</s>\n📉 Risparmi 12,00 € (<b>-30%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FWMKZY6S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 24/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-27T16:44:50.182288+00:00"
-  },
   "amz:B0HJZ77YYP": {
    "posted": "2026-12-24T18:43:11.570146+00:00",
    "origin": "api",
@@ -3970,7 +3889,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0HTZYQYB1": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -3988,7 +3907,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0GYJ9B4WS": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4006,7 +3925,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0F4DDTJXF": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4024,7 +3943,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0DT1KQ988": {
    "posted": "2026-12-27T12:42:40.525605+00:00",
@@ -4042,7 +3961,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0F4QM3252": {
    "posted": "2026-12-27T13:11:01.059399+00:00",
@@ -4060,7 +3979,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0H8BJLD9R": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4078,7 +3997,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B01IU9KWQE": {
    "posted": "2026-12-27T13:15:20.956088+00:00",
@@ -4096,7 +4015,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0H2S7T2K7": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4114,7 +4033,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B07N1JP56L": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4132,7 +4051,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0FC2VSX1R": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
@@ -4150,7 +4069,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0DNNY1XBR": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4168,7 +4087,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B07D1KF73V": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
@@ -4186,7 +4105,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B07L1CP99B": {
    "posted": "2026-12-27T15:11:41.769888+00:00",
@@ -4204,7 +4123,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0BGPK7SHL": {
    "posted": "2026-12-27T15:43:59.796243+00:00",
@@ -4222,7 +4141,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0HV3SLBQW": {
    "posted": "2026-12-27T16:09:54.003067+00:00",
@@ -4240,7 +4159,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0GW4KYJZ2": {
    "posted": "2026-12-27T16:09:54.003067+00:00",
@@ -4258,7 +4177,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0HV1323P7": {
    "posted": "2026-12-27T16:09:54.003067+00:00",
@@ -4276,7 +4195,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B078216SC1": {
    "posted": "2026-12-27T16:44:50.182288+00:00",
@@ -4294,7 +4213,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0H7CJNBRD": {
    "posted": "2026-12-27T16:44:50.182288+00:00",
@@ -4312,7 +4231,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B08W1H1LB7": {
    "posted": "2026-12-27T16:44:50.182288+00:00",
@@ -4330,7 +4249,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0FL2G5132": {
    "posted": "2026-12-27T17:41:37.697293+00:00",
@@ -4348,7 +4267,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0FK7CJTMN": {
    "posted": "2026-12-27T17:41:37.697293+00:00",
@@ -4366,7 +4285,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-27T18:11:02.516399+00:00"
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0GGZSZ16Q": {
    "posted": "2026-12-27T18:11:02.516399+00:00",
@@ -4383,7 +4302,8 @@
      "text": "Ribasso forte!\n🔥 <b>Braun Silk-Épil 7 Epilatore Elettrico Donna, Accessori, 7-030</b>\n\n💶 Scende a <b>62,00 €</b> (era <s>129,99 €</s>)\n🤑 <b>-52%</b>, risparmi 67,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GGZSZ16Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0CSDRNXTN": {
    "posted": "2026-12-27T18:11:02.516399+00:00",
@@ -4400,7 +4320,8 @@
      "text": "🔥 <b>Tommy Hilfiger Uomo Maglietta Polo Maniche Corte Slim Fit con…</b>\n📌 Prezzo per la taglia L: altre taglie e colori possono costare di più\n\n💶 <b>A 47,42 €</b> invece di <s>79,90 €</s>\n🤑 <b>-41%</b>, risparmi 32,48 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CSDRNXTN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B092SDF2R2": {
    "posted": "2026-12-27T18:11:02.516399+00:00",
@@ -4417,7 +4338,8 @@
      "text": "Non capita spesso\n🚨 <b>Chicco Scaldabiberon Portatile da Viaggio e Scalda Pappa con 3…</b>\n\n💰 <b>A 31,90 €</b> invece di <s>49,90 €</s>\n📉 Risparmi 18,00 € (<b>-36%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B092SDF2R2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-27T18:29:50.009047+00:00"
   },
   "amz:B0HHHCVV6T": {
    "posted": "2026-12-27T18:11:02.516399+00:00",
@@ -4434,6 +4356,92 @@
      "text": "Nuovo arrivo nel club\n🖱️ <b>MoKo Cover Girevole per 7\" Kindle Paperwhite 13a Gen/Colorsoft 2026</b>\n\n💶 <b>A 27,99 €</b> invece di <s>39,99 €</s>\n📉 Risparmi 12,00 € (<b>-30%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HHHCVV6T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-27T18:29:50.009047+00:00"
+  },
+  "amz:B0DFD4QHD5": {
+   "posted": "2026-12-27T18:29:50.009047+00:00",
+   "origin": "api",
+   "asin": "B0DFD4QHD5",
+   "price": 18.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21bmRz3CtwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 347,
+     "kind": "photo",
+     "text": "🚨 <b>Tognana Japan Collection, Caffettiera 3 tazze, alluminio, verde acqua</b>\n\n🏷️ <b>18,90 €</b> <s>35,10 €</s>\n🔻 Sconto <b>46%</b> · 16,20 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0DFD4QHD5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07W863RWR": {
+   "posted": "2026-12-27T18:29:50.009047+00:00",
+   "origin": "api",
+   "asin": "B07W863RWR",
+   "price": 49.08,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31FIgKubxVL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 317,
+     "kind": "photo",
+     "text": "🤑 <b>BaByliss Smooth Pro Wide Piastra Capelli – Stiro Per Capelli Lunghi</b>\n\n💰 Ora a <b>49,08 €</b>, prima <s>79,90 €</s>\n📉 Risparmi 30,82 € (<b>-39%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07W863RWR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-piastre-per-capelli/\">Le migliori piastre per capelli</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FVP5M2Q6": {
+   "posted": "2026-12-27T18:29:50.009047+00:00",
+   "origin": "api",
+   "asin": "B0FVP5M2Q6",
+   "price": 47.42,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Fkm5Lk6ZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 315,
+     "kind": "photo",
+     "text": "🎒 <b>Tommy Jeans Donna Pullover Crew Neck Scollo Rotondo</b>\n💡 Prezzo per la taglia L: altre taglie e colori possono costare di più\n\n💶 <b>47,42 €</b> <s>69,90 €</s>\n🤑 <b>-32%</b>, risparmi 22,48 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FVP5M2Q6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0D9M8WCWY": {
+   "posted": "2026-12-27T18:29:50.009047+00:00",
+   "origin": "api",
+   "asin": "B0D9M8WCWY",
+   "price": 75.57,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41P8dkRPuRL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 138,
+     "kind": "photo",
+     "text": "🏗️ <b>OLIGHT Perun 3 Torcia Frontale LED Ricaricabile 3000 Lumen 20 Giorni…</b>\n\n🏷️ Scende a <b>75,57 €</b> (era <s>107,95 €</s>)\n📉 Risparmi 32,38 € (<b>-30%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0D9M8WCWY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CNJZNQMX": {
+   "posted": "2026-12-27T18:29:50.009047+00:00",
+   "origin": "api",
+   "asin": "B0CNJZNQMX",
+   "price": 44.91,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31vXR2fOzkL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 475,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🧢 <b>Levi's 501 Crop, Jeans Donna, Wow Me Over, 26W / 28L</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>44,91 €</b>, prima <s>110,00 €</s>\n📉 <b>-59%</b> · risparmi 65,09 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CNJZNQMX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4447,18 +4455,6 @@
  },
  "last_price_refresh": "2026-12-27T12:42:40.525605+00:00",
  "kw_recent": [
-  "umidificatore",
-  "piatto ventosa bambini",
-  "trapano avvitatore",
-  "profumo uomo",
-  "sgrassatore",
-  "caricatore usb c gan",
-  "cintura uomo pelle",
-  "trio passeggino",
-  "livella laser",
-  "maschera viso",
-  "detersivo lavatrice",
-  "vaschetta bagnetto",
   "robot tagliaerba",
   "capsule lavastoviglie",
   "xbox series",
@@ -4503,7 +4499,19 @@
   "smart tv 55 pollici",
   "decespugliatore",
   "pentola a pressione",
-  "kindle"
+  "kindle",
+  "maglione donna",
+  "lampada frontale",
+  "cassa bluetooth marshall",
+  "cuscino memory",
+  "lego",
+  "piastra capelli ghd",
+  "echo dot",
+  "macchina caffè automatica",
+  "salviette umidificate pampers",
+  "console nintendo switch",
+  "moka bialetti",
+  "sterilizzatore biberon philips avent"
  ],
  "hub_kw_recent": [
   "smartphone",
@@ -4556,7 +4564,11 @@
   "mouse logitech",
   "irrigatore gardena",
   "ugg stivali",
-  "google pixel"
+  "google pixel",
+  "new balance 574",
+  "friggitrice ad aria ninja",
+  "proiettore 4k",
+  "levi's 501"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4612,16 +4624,16 @@
  "report": {
   "day": "2026-12-27",
   "posts": {
-   "@theoffersclub_casa": 8,
-   "@theoffersclub_hub": 8,
+   "@theoffersclub_casa": 9,
+   "@theoffersclub_hub": 9,
    "@theoffersclub_bimbi": 6,
-   "@theoffersclub_persona": 10,
-   "@theoffersclub_moda": 7,
-   "@theoffersclub_Utensili": 3,
+   "@theoffersclub_persona": 11,
+   "@theoffersclub_moda": 8,
+   "@theoffersclub_Utensili": 4,
    "@TheOffersClub_Tech": 8
   },
   "expired": 22,
-  "errors": 19,
+  "errors": 20,
   "sent": false
  },
  "recent_posts": [
@@ -4744,6 +4756,36 @@
    "type": "",
    "title": "MoKo Cover Girevole per 7\" Kindle Paperwhite 13a Gen/Colorsoft 2026 | Supporto magnetico rimovibile, con copertura regolabile, guscio posteriore trasp",
    "at": "2026-12-27T18:11:02.516399+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "Tognana Japan Collection, Caffettiera 3 tazze, alluminio, verde acqua",
+   "at": "2026-12-27T18:29:50.009047+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "piastra capelli",
+   "title": "BaByliss Smooth Pro Wide Piastra Capelli – Stiro Per Capelli Lunghi | Lastre Ceramiche Larghe 35mm, Pettini di Levigatura Rimovibili, Riscaldamento Ra",
+   "at": "2026-12-27T18:29:50.009047+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Tommy Jeans Donna Pullover Crew Neck Scollo Rotondo, Grigio (Ice Grey Heather), L",
+   "at": "2026-12-27T18:29:50.009047+00:00"
+  },
+  {
+   "chat": "@theoffersclub_Utensili",
+   "type": "torcia",
+   "title": "OLIGHT Perun 3 Torcia Frontale LED Ricaricabile 3000 Lumen 20 Giorni Max | 7 Modalità LED Bianche&Rosse Dimmerabile,Lampada Frontale Impermeabile IP68",
+   "at": "2026-12-27T18:29:50.009047+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Levi's 501 Crop, Jeans Donna, Wow Me Over, 26W / 28L",
+   "at": "2026-12-27T18:29:50.009047+00:00"
   }
  ]
 }
