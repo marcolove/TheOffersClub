@@ -36,8 +36,9 @@ PEAK_HOURS = [12, 13, 19, 20, 21]            # pranzo e sera
 PEAK_MAX_POSTS = 1                           # post massimi per canale a giro nelle ore di punta
 OFFPEAK_POST_CHANCE = 0.4                    # fuori punta: probabilità di pubblicare a ogni giro
 # ------------------------------------------------------------------ Parole chiave prioritarie
-# Le parole in "top_keywords" di ogni nicchia vengono cercate TOP_KEYWORD_WEIGHT volte più spesso
-# (prodotti che vendono di più: consumabili, marchi noti). Non cambiano l'equilibrio tra canali.
+# Le parole in "top_keywords" di ogni nicchia vengono cercate TOP_KEYWORD_WEIGHT volte più spesso.
+# Sono scelte per tipo di prodotto diverso (un solo "top" per tipo) e quasi sempre con il marchio:
+# così le ricerche frequenti non riportano sempre gli stessi prodotti generici.
 TOP_KEYWORD_WEIGHT = 3
 # ------------------------------------------------------------------ Quantità e filtri
 # Con un giro ogni 30 minuti (cron-job.org) e 0-1 post per canale a giro:
@@ -51,94 +52,96 @@ HUB_MIN_DISCOUNT = 50                        # sconto minimo % delle offerte del
 HUB_POSTS_PER_RUN = 1                        # post massimi del General a giro (fuori punta)
 HUB_PEAK_POSTS = 1                           # post massimi del General a giro nelle ore di punta
 HUB_SEARCHES_PER_ROUND = 6                   # ricerche massime a giro per il General
+# ------------------------------------------------------------------ Qualità e varietà (bot/quality.py)
+UNKNOWN_BRAND_MAX_DISCOUNT = 60              # oltre questo sconto passano solo i marchi noti
+MAX_DISCOUNT = 85                            # oltre questo sconto: scartato sempre (non credibile)
+BRAND_REQUIRED_TYPES = ["cuffie", "smartwatch", "powerbank"]   # tipi dove passano solo i marchi noti
+SAME_TYPE_HOURS = 12                         # lo stesso tipo di prodotto non riesce nello stesso canale per N ore
+SIMILAR_DAYS = 7                             # niente prodotti quasi identici a un post degli ultimi N giorni
+SIMILAR_THRESHOLD = 0.5                      # quanto devono somigliare i titoli (0-1) per essere "quasi identici"
+# Marchi noti in aggiunta all'elenco di bot/quality.py
+KNOWN_BRANDS = ["cosori", "instant pot", "salomon", "hoka", "on running", "merrell", "caleffi",
+                "bormioli rocco", "villeroy & boch", "meta", "philips hue", "tado", "netatmo",
+                "bticino", "aqara", "sonos", "amazon basics", "intenso", "verbatim", "seagate",
+                "elgato", "trust", "silvercrest", "dremel", "tineco", "ledlenser", "petzl", "ecoflow", "colmar", "rothenberger", "ingco",
+                "foreo", "the ordinary", "rilastil", "somatoline", "uriage",
+                "cosrx", "erborian", "clarins", "shiseido", "lancaster", "mustela",
+                "suavinex", "pigeon", "baby jogger", "graco", "kinderkraft"]
 # Peso delle nicchie nella ricerca del General (più alto = cercata più spesso).
 # 25+25+25+11+11+3 = 100: moda, tech e casa alla pari; persona e utensili dopo; bimbi pochissimo.
 HUB_NICHE_WEIGHTS = {"moda": 25, "tech": 25, "casa": 25, "persona": 11, "utensili": 11, "bimbi": 3}
-# Parole chiave EXTRA del General, in aggiunta a quelle della nicchia: categorie ampie e
-# prodotti/marchi di fascia medio-alta, dove i -50% e oltre sono più frequenti e credibili.
+# Parole chiave EXTRA del General, in aggiunta a quelle della nicchia: prodotti e marchi di fascia
+# medio-alta, dove i -50% e oltre sono più frequenti e credibili (niente categorie generiche).
 HUB_KEYWORDS = {
     "moda": [
-        "orologio uomo", "orologio donna", "orologio cronografo", "orologio automatico",
         "orologio fossil", "orologio michael kors", "orologio emporio armani", "orologio tissot",
-        "orologio seiko", "orologio citizen", "orologio casio edifice", "bracciale donna argento",
-        "collana donna", "orecchini donna", "gioielli pandora", "gioielli swarovski",
-        "borsa donna pelle", "borsa a mano donna", "zaino uomo", "zaino porta pc",
-        "portafoglio donna", "portafoglio uomo", "cintura uomo", "cintura donna pelle",
-        "occhiali da sole uomo", "occhiali da sole donna", "valigia bagaglio a mano",
-        "borsone da viaggio", "sciarpa cashmere", "guanti pelle",
-        "giacca uomo invernale", "piumino leggero", "parka donna", "cappotto uomo",
-        "maglione uomo lana", "cardigan donna", "felpa con cappuccio", "camicia donna",
-        "jeans uomo", "jeans donna", "tuta sportiva", "abbigliamento running",
-        "giacca softshell", "pile uomo",
-        "sneakers uomo", "sneakers donna", "stivali donna", "scarpe eleganti uomo",
-        "scarponcini uomo", "scarpe trekking", "pantofole donna", "scarpe tommy hilfiger",
-        "scarpe puma", "scarpe reebok", "scarpe adidas", "scarpe nike",
+        "orologio seiko", "orologio citizen", "orologio casio edifice", "orologio guess",
+        "bracciale pandora", "orecchini pandora", "collana swarovski", "gioielli swarovski",
+        "borsa guess", "borsa michael kors", "borsa calvin klein", "zaino the north face",
+        "zaino porta pc samsonite", "portafoglio tommy hilfiger", "cintura calvin klein",
+        "occhiali da sole ray-ban", "occhiali da sole oakley", "valigia samsonite",
+        "borsone da viaggio eastpak", "giacca the north face", "piumino colmar", "parka napapijri",
+        "giacca k-way", "felpa nike", "felpa adidas", "felpa tommy hilfiger", "maglione ralph lauren",
+        "camicia ralph lauren", "polo lacoste", "jeans levi's", "tuta adidas", "pile columbia",
+        "sneakers nike", "sneakers adidas", "sneakers new balance", "sneakers puma",
+        "scarpe trekking salomon", "scarpe running asics", "stivali timberland", "pantofole ugg",
     ],
     "tech": [
-        "cuffie wireless", "cuffie over ear", "auricolari noise cancelling", "auricolari sport",
-        "speaker bluetooth portatile", "soundbar con subwoofer", "giradischi", "smart tv 4k",
-        "tv oled", "proiettore 4k", "videocamera sorveglianza", "telecamera blink",
-        "campanello smart", "ring video doorbell",
-        "caricatore gan", "caricatore belkin", "caricatore anker", "power bank anker",
-        "caricatore wireless magsafe", "caricatore auto usb c", "hub usb c", "stazione di ricarica",
-        "notebook ultrabook", "chromebook", "monitor 4k", "monitor curvo", "ssd samsung",
-        "ssd crucial", "hard disk portatile", "chiavetta usb 256gb", "scheda microsd",
-        "mouse logitech", "tastiera logitech", "stampante hp", "stampante laser",
-        "ventole pc rgb", "dissipatore cpu", "router tp-link",
-        "kindle", "echo show", "fire tv", "tablet samsung", "ipad", "apple watch",
-        "smartwatch garmin", "fitbit", "smartphone samsung", "smartphone xiaomi",
-        "drone con fotocamera", "action camera", "gimbal smartphone", "luce led video",
-        "lampada smart", "controller ps5", "gioco ps5", "gioco nintendo switch",
+        "cuffie sony", "cuffie bose", "auricolari jbl", "auricolari samsung galaxy buds",
+        "cassa bluetooth jbl", "soundbar con subwoofer samsung", "giradischi audio-technica",
+        "smart tv 4k samsung", "smart tv lg", "tv oled", "proiettore 4k", "telecamera tapo",
+        "telecamera blink", "videocitofono ring", "caricatore anker", "caricatore ugreen",
+        "power bank anker", "caricatore wireless belkin", "hub usb c anker", "notebook asus",
+        "notebook lenovo", "chromebook", "monitor 4k", "monitor curvo samsung", "ssd samsung",
+        "ssd crucial", "hard disk portatile seagate", "chiavetta usb sandisk", "scheda microsd samsung",
+        "mouse logitech", "tastiera logitech", "stampante hp", "stampante laser brother",
+        "router tp-link", "kindle", "echo show", "fire tv stick 4k", "tablet samsung galaxy tab",
+        "ipad", "apple watch", "smartwatch garmin", "smartphone samsung galaxy", "smartphone xiaomi",
+        "drone dji", "action cam gopro", "controller ps5", "giochi ps5", "giochi nintendo switch",
     ],
     "casa": [
-        "robot aspirapolvere lavapavimenti", "aspirapolvere roborock", "aspirapolvere dreame",
-        "aspirapolvere dyson", "aspirapolvere hoover", "lavapavimenti senza fili",
-        "scopa elettrica", "aspirabriciole", "pulitore vapore",
-        "pentola lagostina", "padella tefal", "set pentole acciaio", "casseruola",
-        "pentola a pressione", "set coltelli", "tagliere", "macchina caffè de'longhi",
-        "macchina caffè lavazza", "nespresso", "friggitrice ad aria ninja",
-        "friggitrice ad aria philips", "robot da cucina moulinex", "impastatrice",
-        "forno microonde", "frullatore ad alta potenza", "macchina del pane", "gelatiera",
-        "bistecchiera elettrica", "piastra per waffle", "spremiagrumi elettrico",
-        "bicchieri cristallo", "servizio piatti", "tazze caffè",
-        "coperta elettrica", "scaldasonno", "termoventilatore", "stufa elettrica",
-        "radiatore a olio", "ventilatore da tavolo", "deumidificatore de'longhi",
-        "purificatore aria xiaomi", "lampada da tavolo", "lampada da terra",
-        "plaid", "trapunta", "asciugamani cotone", "accappatoio",
-        "detersivo dash", "fairy platinum", "finish quantum", "dixan", "lenor",
-        "scottex", "regina carta", "swiffer", "vileda",
+        "robot aspirapolvere lavapavimenti roborock", "robot aspirapolvere dreame",
+        "aspirapolvere dyson", "aspirapolvere hoover", "lavapavimenti senza fili tineco",
+        "scopa elettrica rowenta", "aspirabriciole black+decker", "pulitore a vapore polti",
+        "pentola lagostina", "padella tefal", "set pentole wmf", "pentola a pressione lagostina",
+        "set coltelli zwilling", "macchina caffè de'longhi", "macchina caffè lavazza",
+        "macchina caffè nespresso", "friggitrice ad aria ninja", "friggitrice ad aria philips",
+        "robot da cucina moulinex", "planetaria kenwood", "forno microonde samsung",
+        "frullatore ad alta potenza", "macchina del pane", "gelatiera de'longhi",
+        "spremiagrumi braun", "bicchieri bormioli rocco", "servizio piatti villeroy & boch",
+        "coperta elettrica imetec", "termoventilatore de'longhi", "radiatore a olio de'longhi",
+        "deumidificatore de'longhi", "purificatore aria xiaomi", "trapunta caleffi",
+        "asciugamani caleffi", "detersivo dash", "fairy platinum", "finish quantum", "dixan",
+        "lenor", "scottex", "regina carta", "swiffer", "vileda",
     ],
     "persona": [
         "regolabarba braun", "rasoio philips", "rasoio braun serie 9", "epilatore braun",
-        "spazzolino oral-b", "spazzolino philips sonicare", "idropulsore waterpik",
-        "asciugacapelli dyson", "piastra ghd", "piastra capelli ceramica",
-        "spazzola lisciante", "arricciacapelli automatico",
-        "mascara maybelline", "rossetto l'oréal", "fondotinta estée lauder",
-        "crema viso clinique", "crema la roche posay", "siero viso vichy",
-        "detergente viso cerave", "skincare coreana", "profumo uomo eau de toilette",
-        "profumo donna eau de parfum", "cofanetto regalo donna", "cofanetto regalo uomo",
-        "gel doccia", "crema mani", "integratore multivitaminico", "vitamina d",
-        "omega 3", "magnesio potassio", "bilancia smart", "massaggiatore cervicale",
-        "termometro digitale", "fascia elastica fitness", "tappetino yoga",
+        "luce pulsata philips lumea", "spazzolino oral-b", "spazzolino philips sonicare",
+        "idropulsore waterpik", "asciugacapelli dyson", "piastra ghd", "piastra babyliss",
+        "arricciacapelli babyliss", "spazzola asciugacapelli rowenta", "mascara maybelline",
+        "rossetto l'oréal", "fondotinta estée lauder", "crema viso clinique",
+        "crema la roche posay", "siero viso vichy", "detergente viso cerave",
+        "profumo uomo eau de toilette", "profumo donna eau de parfum", "cofanetto regalo donna",
+        "cofanetto regalo uomo", "gel doccia nivea", "crema mani neutrogena",
+        "integratore multivitaminico", "proteine whey myprotein", "bilancia smart withings",
+        "massaggiatore beurer", "misuratore di pressione omron", "termometro braun",
     ],
     "utensili": [
-        "trapano bosch", "avvitatore makita", "avvitatore dewalt", "kit utensili a batteria",
-        "smerigliatrice bosch", "set inserti avvitatore", "set punte trapano",
-        "cassetta attrezzi completa", "set chiavi combinate", "set cacciaviti precisione",
-        "pinze", "metro a nastro", "livella laser bosch", "rilevatore",
-        "wd-40", "nastro americano", "colla", "silicone",
-        "torcia led ricaricabile", "lampada da lavoro led", "lampada frontale",
-        "generatore portatile", "stazione di alimentazione portatile", "pannello solare portatile",
-        "prolunga elettrica", "multipresa", "scaletta", "carrello pieghevole",
-        "idropulitrice kärcher", "aspiratore kärcher", "tubo da giardino", "irrigatore",
-        "luci solari giardino", "barbecue", "gazebo",
+        "trapano bosch", "avvitatore makita", "avvitatore dewalt", "kit utensili a batteria einhell",
+        "smerigliatrice bosch", "set inserti avvitatore wera", "set punte trapano bosch",
+        "cassetta attrezzi completa", "set chiavi combinate beta", "set cacciaviti wera",
+        "pinze knipex", "metro stanley", "livella laser bosch", "rilevatore bosch",
+        "wd-40", "colla loctite", "torcia led ledlenser", "lampada frontale petzl",
+        "stazione di alimentazione portatile ecoflow", "pannello solare portatile",
+        "idropulitrice kärcher", "aspiratore kärcher", "tubo da giardino gardena",
+        "irrigatore gardena", "tagliasiepi bosch", "decespugliatore a batteria",
+        "dremel multiutensile", "scala in alluminio",
     ],
     "bimbi": [
-        "seggiolone evolutivo", "passeggino chicco", "seggiolino auto chicco",
+        "seggiolone evolutivo", "passeggino chicco", "seggiolino auto chicco", "seggiolino auto cybex",
         "baby monitor philips avent", "tiralatte medela", "biberon philips avent",
-        "cuffie per bambini", "lego technic", "lego city", "playmobil",
-        "gioco da tavolo famiglia", "monopattino elettrico ragazzi", "zaino scuola invicta",
-        "tablet per bambini", "orologio bambini",
+        "lego technic", "lego city", "playmobil", "gioco da tavolo famiglia",
+        "zaino scuola invicta", "tablet per bambini", "orologio gps bambini",
     ],
 }
 MIN_RATING = 4.0                             # valutazione minima Amazon (offerte automatiche)
@@ -149,7 +152,7 @@ TRACK_DAYS = 3                               # giorni in cui il bot ricontrolla 
 AMAZON_MAX_SEARCHES_PER_ROUND = 30            # tetto di ricerche per giro (solo canali che devono pubblicare)
 AMAZON_TRIES_PER_NICHE = 3                   # se una ricerca non dà offerte utili, riprova con un'altra parola
 AMAZON_MAX_PAGE = 5                          # pagina dei risultati scelta a caso tra 1 e N (prodotti sempre diversi)
-AMAZON_KEYWORD_MEMORY = 40                   # non ripete le ultime N parole chiave cercate
+AMAZON_KEYWORD_MEMORY = 60                   # non ripete le ultime N parole chiave cercate
 PRIME_BUTTON = True                          # bottone "Prova Prime gratis" (solo con POST_STYLE = "bottoni")
 SITE_OFFERS_PER_PAGE = 60                    # offerte per pagina del sito
 # ------------------------------------------------------------------ Classifiche automatiche (con API)
@@ -169,8 +172,9 @@ PRICE_REFRESH_MAX_ASINS = 300                # 10 ASIN per richiesta: 300 = 30 r
 # per ogni nicchia "min_price" = prezzo minimo in euro, "exclude_words" = parole che, se
 # compaiono nel titolo, fanno scartare il prodotto (ricambi, accessori). L'elenco generale
 # (ricambio, compatibile con, adatto per, cover per, pellicola, usato...) è già nel bot.
-# Ogni nicchia ha lo STESSO numero di parole chiave (60) e di top_keywords (12): il bot sceglie
-# le ricerche a caso tra tutte, quindi così ogni canale viene cercato con la stessa frequenza.
+# Parole chiave: per ogni tipo di prodotto al massimo 2-3 ricerche, quasi sempre con il marchio
+# (es. "cuffie sony", non "cuffie bluetooth"): le ricerche generiche riportano soprattutto prodotti
+# senza marca, tutti uguali. Ogni nicchia ha 12 top_keywords, ognuna di un tipo diverso.
 # "post_note" (facoltativo) = riga aggiunta ai post del canale quando il prodotto non ha già una nota.
 HUB = {
     "channel": "@theoffersclub_hub",         # canale General (offerte dal 50% in su)
@@ -198,42 +202,47 @@ NICHES = {
         "seo_title": "Offerte tecnologia e gaming di oggi",
         "seo_intro": "Le migliori offerte del giorno su PC, monitor, SSD, cuffie, smartphone, smart home e console, aggiornate più volte al giorno.",
         "amazon_search_index": "All",
-        "min_price": 10,
+        "min_price": 15,
         "min_saving": 5,                          # risparmio minimo in euro
-        "top_keywords": ["cuffie bluetooth", "auricolari true wireless", "ssd esterno", "powerbank",
-                         "echo dot", "fire tv stick", "smartwatch", "mouse wireless", "tablet",
-                         "smartphone", "caricatore usb c gan", "presa smart"],
+        "top_keywords": ["ssd esterno samsung", "auricolari soundcore", "tablet samsung galaxy tab", "echo dot",
+                         "fire tv stick", "kindle", "mouse logitech", "smart tv 55 pollici",
+                         "monitor 27 pollici", "powerbank anker", "smartphone samsung galaxy",
+                         "console nintendo switch"],
         "exclude_words": ["cavo usb", "cavo hdmi", "cavo di ricarica", "cavi usb", "custodia",
-                          "supporto per", "adattatore", "protezione schermo"],
+                          "supporto per", "adattatore", "protezione schermo", "cinturino",
+                          "cinturini", "copertura per", "sticker", "gommini", "ricambio cuscinetti"],
         "keywords": [
-            # PC e componenti
-            "notebook", "laptop gaming", "mini pc", "pc desktop", "monitor 27 pollici",
-            "monitor gaming 144hz", "ssd nvme 1tb", "ssd esterno", "hard disk esterno",
-            "memoria ram ddr5", "scheda video", "alimentatore pc",
-            # Periferiche
-            "mouse gaming", "mouse wireless", "tastiera meccanica", "tastiera wireless",
-            "webcam", "microfono usb", "docking station usb c", "stampante multifunzione",
-            "stampante 3d",
-            # Audio
-            "cuffie bluetooth", "cuffie noise cancelling", "auricolari true wireless",
-            "cuffie gaming", "soundbar", "cassa bluetooth",
-            # Smartphone e tablet
-            "smartphone", "tablet", "ebook reader", "caricatore usb c gan", "powerbank",
-            "caricatore wireless",
-            # Smart home e rete
-            "router wifi 6", "mesh wifi", "ripetitore wifi", "videocamera sorveglianza wifi",
-            "videocitofono smart", "lampadina smart", "presa smart", "termostato smart",
-            "echo dot", "fire tv stick",
-            # Wearable e foto
-            "smartwatch", "smartband", "action cam", "fotocamera mirrorless", "drone",
-            # Gaming
-            "console", "controller wireless", "nintendo switch", "ps5", "xbox series",
-            "sedia gaming", "visore vr",
-            # TV
-            "smart tv 55 pollici", "smart tv 65 pollici", "proiettore", "supporto tv da parete",
-            "chromecast",
+            # PC e componenti (18)
+            "notebook lenovo", "notebook asus", "notebook hp", "macbook air", "laptop gaming",
+            "mini pc", "monitor 27 pollici", "monitor gaming 144hz", "monitor samsung", "monitor lg",
+            "ssd nvme samsung", "ssd nvme crucial", "ssd esterno samsung", "hard disk esterno western digital",
+            "memoria ram ddr5", "scheda video", "chiavetta usb sandisk", "scheda microsd sandisk",
+            # Periferiche (10)
+            "mouse logitech", "mouse gaming razer", "tastiera logitech", "tastiera meccanica",
+            "webcam logitech", "microfono usb", "docking station usb c", "stampante multifunzione hp",
+            "stampante laser brother", "tavoletta grafica",
+            # Audio (9)
+            "cuffie sony", "cuffie bose", "auricolari soundcore", "auricolari samsung galaxy buds",
+            "airpods", "radio dab", "soundbar samsung", "cassa bluetooth jbl",
+            "cassa bluetooth marshall",
+            # Smartphone, tablet e ricarica (10)
+            "smartphone samsung galaxy", "smartphone xiaomi", "iphone", "google pixel",
+            "tablet samsung galaxy tab", "ipad", "kindle", "powerbank anker", "caricatore anker",
+            "caricatore wireless belkin",
+            # Smart home e rete (11)
+            "router wifi 6", "sistema mesh wifi", "ripetitore wifi tp-link", "telecamera wifi tapo",
+            "videocitofono ring", "lampadina smart philips hue", "presa smart", "termostato smart",
+            "echo dot", "echo show", "fire tv stick",
+            # Wearable e foto (7)
+            "smartwatch garmin", "smartwatch samsung galaxy watch", "apple watch", "smartband xiaomi",
+            "action cam gopro", "fotocamera mirrorless", "drone dji",
+            # Gaming (7)
+            "console nintendo switch", "ps5", "controller ps5", "xbox series", "giochi ps5",
+            "sedia gaming", "visore vr meta quest",
+            # TV (5)
+            "smart tv 55 pollici", "smart tv 65 pollici", "tv oled", "proiettore", "chromecast",
         ],
-        "ebay_queries": ["ssd nvme", "monitor 27", "cuffie bluetooth", "smartwatch",
+        "ebay_queries": ["ssd nvme", "monitor 27", "cuffie sony", "smartwatch garmin",
                          "notebook", "router wifi"],
     },
     "casa": {
@@ -249,38 +258,42 @@ NICHES = {
         "amazon_search_index": "All",
         "min_price": 10,
         "min_saving": 3,                          # risparmio minimo in euro
-        "top_keywords": ["capsule lavastoviglie", "detersivo lavatrice", "capsule lavatrice",
-                         "ammorbidente", "carta igienica", "capsule caffè", "cialde caffè",
-                         "friggitrice ad aria", "robot aspirapolvere", "aspirapolvere senza fili",
-                         "pile alcaline", "sacchetti spazzatura"],
-        "exclude_words": ["sacchetti per", "spazzole", "panni", "mop di ricambio", "testine"],
+        "top_keywords": ["capsule lavastoviglie finish", "detersivo lavatrice dash", "carta igienica",
+                         "capsule caffè", "caffè in grani", "friggitrice ad aria ninja",
+                         "robot aspirapolvere roborock", "macchina caffè de'longhi",
+                         "aspirapolvere senza fili dyson", "pile duracell", "padella tefal",
+                         "borraccia termica"],
+        "exclude_words": ["sacchetti per", "spazzole", "panni", "mop di ricambio", "testine",
+                          "kit accessori", "accessori per", "ricambi per", "spazzola laterale",
+                          "guarnizione per"],
         "keywords": [
-            # Piccoli elettrodomestici cucina
-            "friggitrice ad aria", "macchina caffè espresso", "macchina caffè capsule",
-            "macchina caffè automatica", "montalatte", "bollitore elettrico", "tostapane",
-            "frullatore", "frullatore a immersione", "robot da cucina", "planetaria",
-            "estrattore di succo", "macchina sottovuoto", "forno microonde", "fornetto elettrico",
-            "multicooker", "macinacaffè",
-            # Pentole e accessori
-            "set pentole antiaderenti", "padella antiaderente", "set coltelli cucina",
-            "contenitori ermetici", "bilancia da cucina", "borraccia termica",
-            # Pulizia
-            "robot aspirapolvere", "aspirapolvere senza fili", "lavapavimenti",
-            "pulitore a vapore", "lavavetri elettrico",
-            # Clima e aria
-            "deumidificatore", "purificatore d'aria", "condizionatore portatile",
-            "ventilatore a colonna", "stufetta elettrica", "umidificatore",
-            # Bucato e stiro
-            "ferro da stiro a vapore", "ferro con caldaia", "stiratore verticale",
-            # Arredo e comfort
-            "materasso memory", "cuscino memory", "set lenzuola", "piumone",
-            "luci led striscia",
-            # Consumabili (si vendono molto)
-            "detersivo lavatrice", "capsule lavatrice", "ammorbidente", "smacchiatore bucato",
-            "capsule lavastoviglie", "brillantante lavastoviglie", "detersivo piatti",
-            "detergente pavimenti", "sgrassatore", "carta igienica", "rotoli carta cucina",
-            "sacchetti spazzatura", "capsule caffè", "cialde caffè", "caffè in grani",
-            "capsule nespresso compatibili", "filtri caraffa", "pile alcaline",
+            # Piccoli elettrodomestici cucina (18)
+            "friggitrice ad aria ninja", "friggitrice ad aria philips", "friggitrice ad aria cosori",
+            "macchina caffè de'longhi", "macchina caffè automatica", "macchina caffè nespresso",
+            "macchina caffè lavazza a modo mio", "montalatte", "bollitore elettrico", "tostapane",
+            "frullatore a immersione braun", "robot da cucina", "planetaria kenwood",
+            "estrattore di succo", "macchina sottovuoto", "forno microonde", "multicooker",
+            "macinacaffè",
+            # Pentole e accessori (8)
+            "padella tefal", "set pentole lagostina", "pentola a pressione", "set coltelli cucina",
+            "contenitori ermetici", "bilancia da cucina", "borraccia termica", "moka bialetti",
+            # Pulizia (7)
+            "robot aspirapolvere roborock", "robot aspirapolvere dreame", "aspirapolvere senza fili dyson",
+            "scopa elettrica rowenta", "lavapavimenti", "pulitore a vapore polti", "lavavetri kärcher",
+            # Clima e aria (7)
+            "deumidificatore", "purificatore d'aria", "stufetta elettrica", "termoventilatore",
+            "radiatore a olio", "umidificatore", "coperta elettrica",
+            # Bucato e stiro (4)
+            "ferro da stiro con caldaia", "ferro da stiro a vapore", "stiratore verticale",
+            "stendibiancheria",
+            # Arredo e comfort (6)
+            "materasso memory", "cuscino memory", "set lenzuola", "piumone", "plaid", "lampada da terra",
+            # Consumabili, si vendono molto (16)
+            "capsule lavastoviglie finish", "detersivo lavatrice dash", "capsule lavatrice",
+            "ammorbidente lenor", "smacchiatore", "detersivo piatti fairy", "sgrassatore",
+            "carta igienica", "rotoli carta cucina scottex", "sacchetti spazzatura", "capsule caffè",
+            "cialde caffè borbone", "caffè in grani", "capsule nespresso compatibili",
+            "filtri caraffa brita", "pile duracell",
         ],
         "ebay_queries": ["friggitrice ad aria", "robot aspirapolvere", "macchina caffè",
                          "aspirapolvere senza fili", "set pentole"],
@@ -298,41 +311,47 @@ NICHES = {
         "amazon_search_index": "All",
         "min_price": 15,
         "min_saving": 5,                          # risparmio minimo in euro
-        "top_keywords": ["avvitatore a batteria", "trapano avvitatore", "bosch professional avvitatore",
-                         "makita avvitatore", "einhell power x-change kit", "set chiavi a bussola",
-                         "valigetta attrezzi", "idropulitrice", "compressore auto",
-                         "avviatore emergenza auto", "livella laser", "tagliaerba a batteria"],
+        "top_keywords": ["trapano avvitatore bosch", "saldatrice inverter", "einhell power x-change kit",
+                         "set chiavi a bussola", "valigetta attrezzi", "idropulitrice kärcher",
+                         "livella laser bosch", "tagliaerba a batteria", "smerigliatrice angolare",
+                         "wd-40", "torcia led ricaricabile", "multimetro digitale"],
         "exclude_words": ["set di dischi", "set dischi", "dischi da taglio", "dischi abrasivi",
                           "set di punte", "set punte", "inserti", "lame di ricambio",
-                          "spazzole carbone"],
+                          "spazzole carbone", "batteria di ricambio", "batteria per avvitatore",
+                          "batteria per trapano", "batterie per", "lama per", "lame per",
+                          "disco per", "dischi per", "filo per decespugliatore", "testina per"],
         "keywords": [
-            # Elettroutensili
-            "avvitatore a batteria", "trapano avvitatore", "trapano a percussione",
-            "tassellatore", "avvitatore a impulsi", "chiave a impulsi",
-            "smerigliatrice angolare", "levigatrice orbitale", "multiutensile oscillante",
-            "sega circolare", "seghetto alternativo", "sega a gattuccio", "troncatrice",
-            "pistola termica", "pistola colla a caldo", "pistola per verniciare",
-            # Saldatura
+            # Elettroutensili (18)
+            "trapano avvitatore bosch", "avvitatore makita", "trapano avvitatore dewalt",
+            "einhell power x-change kit", "trapano a percussione", "tassellatore bosch",
+            "avvitatore a impulsi", "smerigliatrice angolare", "levigatrice orbitale",
+            "multiutensile oscillante", "sega circolare", "seghetto alternativo", "troncatrice",
+            "pistola termica", "pistola colla a caldo", "ryobi one+ kit", "milwaukee avvitatore",
+            "parkside kit",
+            # Saldatura (4)
             "saldatrice inverter", "saldatrice a filo continuo", "saldatore a stagno",
-            "stazione saldante", "maschera per saldatura",
-            # Compressori, idropulitrici, aspiratori
-            "compressore", "compressore portatile", "idropulitrice", "aspiratore solidi liquidi",
-            # Misura e laser
-            "livella laser", "metro laser", "multimetro digitale",
-            # Attrezzi manuali
-            "set cacciaviti", "set chiavi a bussola", "chiave dinamometrica",
-            "cassetta attrezzi", "carrello porta attrezzi", "valigetta attrezzi", "morsa da banco",
-            # Giardino
-            "tagliaerba a batteria", "decespugliatore", "tagliasiepi", "motosega a batteria",
-            "soffiatore foglie", "robot tagliaerba", "potatore telescopico",
-            # Auto e officina
-            "avviatore emergenza auto", "caricabatterie auto", "compressore auto",
-            "cric idraulico", "lucidatrice auto", "aspirapolvere auto",
-            # Kit e marchi (sempre abbinati a un prodotto, per evitare i ricambi)
-            "kit batteria caricatore", "bosch professional trapano", "bosch professional avvitatore",
-            "makita trapano", "makita avvitatore", "dewalt trapano", "dewalt avvitatore",
-            "einhell power x-change kit", "ryobi one+ kit", "milwaukee avvitatore",
-            "metabo avvitatore", "parkside kit",
+            "maschera per saldatura automatica",
+            # Compressori, idropulitrici, aspiratori (4)
+            "compressore", "idropulitrice kärcher", "idropulitrice bosch", "aspiratore solidi liquidi",
+            # Misura e laser (4)
+            "livella laser bosch", "metro laser", "multimetro digitale", "rilevatore bosch",
+            # Attrezzi manuali (9)
+            "set cacciaviti wera", "set chiavi a bussola", "chiave dinamometrica",
+            "cassetta attrezzi completa", "valigetta attrezzi", "pinze knipex", "metro a nastro stanley",
+            "morsa da banco", "carrello porta attrezzi",
+            # Fai da te e casa (6)
+            "wd-40", "nastro americano", "silicone sigillante", "colla loctite", "scala in alluminio",
+            "prolunga avvolgicavo",
+            # Luce ed energia (5)
+            "torcia led ricaricabile", "lampada da lavoro led", "lampada frontale",
+            "stazione di alimentazione portatile", "generatore inverter",
+            # Giardino (10)
+            "tagliaerba a batteria", "robot tagliaerba", "decespugliatore", "tagliasiepi",
+            "motosega a batteria", "soffiatore foglie", "potatore telescopico", "forbici da potatura",
+            "tubo da giardino", "irrigatore",
+            # Auto e officina (6)
+            "avviatore emergenza auto", "compressore auto portatile", "caricabatterie auto ctek",
+            "lucidatrice auto", "aspirapolvere auto", "cric idraulico",
         ],
         "ebay_queries": ["avvitatore batteria", "saldatrice inverter", "set attrezzi",
                          "smerigliatrice", "idropulitrice", "tagliaerba batteria"],
@@ -351,37 +370,40 @@ NICHES = {
         "amazon_search_index": "All",
         "min_price": 6,
         "min_saving": 2,                          # risparmio minimo in euro
-        "top_keywords": ["spazzolino elettrico", "rasoio elettrico", "regolabarba", "asciugacapelli",
-                         "piastra capelli", "profumo donna", "profumo uomo", "mascara",
-                         "crema viso antirughe", "shampoo professionale",
-                         "kerastase", "proteine whey"],
+        "top_keywords": ["spazzolino elettrico oral-b", "rasoio elettrico braun", "luce pulsata philips lumea",
+                         "asciugacapelli dyson", "piastra capelli ghd", "profumo donna", "siero vitamina c",
+                         "mascara maybelline", "crema viso antirughe", "shampoo kerastase",
+                         "proteine whey", "detergente viso cerave"],
         "exclude_words": ["testine", "lame di ricambio", "beccucci", "campione", "tester",
-                          "flacone vuoto", "flaconi vuoti", "dispenser vuoto"],
+                          "flacone vuoto", "flaconi vuoti", "dispenser vuoto", "ricarica per",
+                          "pettine di ricambio", "testina di ricambio"],
         "keywords": [
-            # Rasatura, depilazione e styling (10)
-            "rasoio elettrico", "regolabarba", "tagliacapelli", "epilatore", "luce pulsata",
-            "asciugacapelli", "piastra capelli", "arricciacapelli", "spazzola asciugacapelli",
-            "styler multifunzione capelli",
-            # Haircare, anche fascia alta (10)
-            "shampoo", "balsamo capelli", "maschera capelli", "olio per capelli",
-            "shampoo professionale", "kerastase", "olaplex", "davines", "shampoo anticaduta",
-            "tinta capelli",
+            # Rasatura, depilazione e styling (12)
+            "rasoio elettrico braun", "rasoio elettrico philips", "regolabarba philips", "tagliacapelli",
+            "epilatore braun", "luce pulsata philips lumea", "asciugacapelli dyson", "asciugacapelli",
+            "piastra capelli ghd", "piastra capelli", "arricciacapelli", "spazzola asciugacapelli",
+            # Haircare (8)
+            "shampoo kerastase", "olaplex", "davines", "maschera capelli", "olio per capelli",
+            "shampoo anticaduta", "balsamo capelli", "tinta capelli",
             # Skincare viso (10)
-            "crema viso antirughe", "siero viso", "siero vitamina c", "retinolo",
-            "contorno occhi", "maschera viso", "detergente viso", "acqua micellare",
-            "crema solare viso spf 50", "la roche posay",
-            # Trucco e unghie (12)
-            "fondotinta", "correttore", "cipria", "palette ombretti", "mascara", "eyeliner",
-            "rossetto", "matita sopracciglia", "set pennelli trucco", "kit trucco",
-            "smalto semipermanente", "lampada uv unghie",
+            "crema viso antirughe", "siero viso", "siero vitamina c", "retinolo", "contorno occhi",
+            "detergente viso cerave", "acqua micellare", "crema solare viso spf 50", "la roche posay",
+            "skincare coreana",
+            # Trucco e unghie (10)
+            "fondotinta", "correttore", "mascara maybelline", "palette ombretti", "eyeliner",
+            "rossetto", "matita sopracciglia", "set pennelli trucco", "smalto semipermanente",
+            "lampada uv unghie",
             # Corpo e profumi (8)
-            "crema corpo", "crema anticellulite", "deodorante donna", "deodorante uomo",
-            "profumo donna", "profumo uomo", "cofanetto profumo", "kit cura barba",
-            # Igiene orale (3)
-            "spazzolino elettrico", "idropulsore dentale", "kit sbiancamento denti",
-            # Salute e integratori (7)
-            "misuratore di pressione", "bilancia pesapersone smart", "pistola massaggiante",
-            "proteine whey", "creatina", "integratore magnesio", "collagene",
+            "crema corpo", "deodorante", "gel doccia", "profumo donna", "profumo uomo",
+            "cofanetto profumo", "kit cura barba", "crema mani",
+            # Igiene orale (4)
+            "spazzolino elettrico oral-b", "spazzolino philips sonicare", "idropulsore dentale",
+            "dentifricio",
+            # Salute e fitness (14)
+            "misuratore di pressione omron", "bilancia pesapersone smart", "pistola massaggiante",
+            "massaggiatore cervicale", "termometro digitale", "proteine whey", "creatina",
+            "integratore magnesio", "collagene", "vitamina d", "omega 3", "multivitaminico",
+            "tappetino yoga", "manubri regolabili",
         ],
         "ebay_queries": ["rasoio elettrico", "spazzolino elettrico", "asciugacapelli",
                          "profumo donna", "piastra capelli", "palette trucco"],
@@ -402,32 +424,34 @@ NICHES = {
         "min_saving": 5,                          # risparmio minimo in euro
         # Su moda lo sconto spesso vale solo per alcune taglie/colori: lo diciamo nel post
         "post_note": "Prezzo e sconto possono variare in base a taglia e colore",
-        "top_keywords": ["nike air force 1", "adidas superstar", "new balance 574", "levi's 501",
-                         "calvin klein boxer", "tommy hilfiger polo", "the north face giacca",
-                         "piumino donna", "crocs", "ugg stivali", "orologio casio",
-                         "occhiali da sole ray-ban"],
+        "top_keywords": ["nike air force 1", "levi's 501", "calvin klein boxer", "tommy hilfiger polo",
+                         "the north face giacca", "crocs", "ugg stivali", "orologio casio",
+                         "occhiali da sole ray-ban", "zaino eastpak", "bracciale pandora", "felpa nike"],
         "exclude_words": ["lacci", "solette", "plantari", "gruccia", "grucce", "appendiabiti",
-                          "custodia", "spazzola per scarpe", "lucido per scarpe", "cinturino di ricambio"],
+                          "custodia", "spazzola per scarpe", "lucido per scarpe", "cinturino di ricambio",
+                          "kit pulizia scarpe", "scatola porta"],
         "keywords": [
-            # Sneakers e scarpe (18)
-            "nike air force 1", "nike air max", "adidas superstar", "adidas stan smith",
-            "new balance 574", "puma sneakers", "converse chuck taylor", "vans old skool",
-            "skechers donna", "geox uomo", "timberland scarponcini", "dr martens stivali",
-            "crocs", "birkenstock", "scarpe running uomo", "scarpe running donna", "asics gel",
-            "ugg stivali",
-            # Uomo (14)
+            # Sneakers e scarpe (24)
+            "nike air force 1", "nike air max", "nike dunk", "adidas superstar", "adidas stan smith",
+            "adidas samba", "adidas gazelle", "new balance 574", "new balance 530", "puma sneakers",
+            "converse chuck taylor", "vans old skool", "skechers donna", "geox uomo",
+            "timberland scarponcini", "dr martens stivali", "crocs", "birkenstock",
+            "scarpe running asics", "scarpe running hoka", "scarpe trekking salomon", "scarponi trekking",
+            "ugg stivali", "scarpe running donna",
+            # Uomo (16)
             "levi's 501", "levi's jeans uomo", "tommy hilfiger polo", "ralph lauren polo",
             "lacoste polo", "calvin klein boxer", "calvin klein t-shirt", "the north face giacca",
-            "columbia giacca", "piumino uomo", "felpa nike", "felpa champion",
-            "pantaloni tuta adidas", "camicia uomo",
+            "columbia giacca", "superdry giacca", "k-way giacca", "piumino uomo", "felpa nike",
+            "felpa napapijri", "pantaloni tuta adidas", "camicia uomo",
             # Donna (11)
             "levi's jeans donna", "piumino donna", "cappotto donna", "vestito donna",
             "leggings sportivi donna", "reggiseno sportivo", "pigiama donna", "maglione donna",
             "guess borsa", "michael kors borsa", "borsa a tracolla donna",
-            # Accessori (10)
+            # Accessori e gioielli (14)
             "zaino eastpak", "zaino the north face", "orologio casio", "orologio fossil",
-            "occhiali da sole ray-ban", "portafoglio uomo pelle", "cintura uomo pelle",
-            "cappello new era", "sciarpa", "guanti invernali",
+            "orologio guess", "occhiali da sole ray-ban", "occhiali da sole oakley",
+            "portafoglio uomo pelle", "cintura uomo pelle", "cappello new era", "bracciale pandora",
+            "collana swarovski", "sciarpa", "guanti invernali",
             # Altro (7)
             "calzini sportivi", "intimo termico", "giacca a vento", "costume da bagno",
             "valigia trolley", "samsonite trolley", "pigiama uomo",
@@ -449,28 +473,31 @@ NICHES = {
         "amazon_search_index": "All",
         "min_price": 8,
         "min_saving": 2,                          # risparmio minimo in euro
-        "top_keywords": ["pannolini pampers", "salviette umidificate bambini", "tiralatte elettrico",
-                         "sterilizzatore biberon", "seggiolone pappa", "seggiolino auto isofix",
-                         "passeggino leggero", "baby monitor", "termometro infrarossi bambini",
-                         "aspiratore nasale elettrico", "marsupio neonato", "cancelletto sicurezza"],
+        "top_keywords": ["pannolini pampers", "salviette umidificate pampers", "tiralatte medela",
+                         "sterilizzatore biberon philips avent", "seggiolone pappa",
+                         "seggiolino auto isofix", "passeggino leggero", "baby monitor",
+                         "termometro infrarossi bambini", "aspiratore nasale elettrico",
+                         "marsupio neonato", "cancelletto sicurezza"],
         "exclude_words": ["tettarelle", "adesivi per", "copertura per", "fodera per",
-                          "zanzariera per", "parasole per", "beccucci", "filtri di ricambio"],
+                          "zanzariera per", "parasole per", "beccucci", "filtri di ricambio",
+                          "parapioggia per", "coprigambe per", "ricambio per"],
         "keywords": [
             # Pannolini e igiene (10)
             "pannolini pampers", "pannolini huggies", "pannolini taglia 4", "mutandine pannolino",
-            "salviette umidificate bambini", "crema cambio pannolino", "bagnoschiuma bambini",
+            "salviette umidificate pampers", "crema cambio pannolino", "bagnoschiuma bambini",
             "fasciatoio", "vaschetta bagnetto", "cambio pannolino portatile",
             # Salute (6)
             "termometro infrarossi bambini", "aspiratore nasale elettrico", "umidificatore cameretta",
             "aerosol bambini", "spazzolino elettrico bambini", "riduttore wc",
-            # Pappa e allattamento (10)
-            "tiralatte elettrico", "biberon anticolica", "scaldabiberon", "sterilizzatore biberon",
-            "cuscino allattamento", "seggiolone pappa", "robot cucina neonato",
-            "piatto ventosa bambini", "bavaglini silicone", "borraccia bambini",
-            # Passeggio e auto (9)
-            "passeggino leggero", "trio passeggino", "seggiolino auto isofix",
-            "seggiolino auto gruppo 2 3", "marsupio neonato", "fascia porta bebè",
-            "borsa fasciatoio zaino", "dispositivo antiabbandono", "specchietto auto neonato",
+            # Pappa e allattamento (11)
+            "tiralatte medela", "tiralatte elettrico", "biberon philips avent", "scaldabiberon",
+            "sterilizzatore biberon philips avent", "cuscino allattamento", "seggiolone pappa",
+            "robot cucina neonato", "piatto ventosa bambini", "bavaglini silicone", "borraccia bambini",
+            # Passeggio e auto (11)
+            "passeggino leggero", "passeggino cybex", "trio passeggino", "seggiolino auto isofix",
+            "seggiolino auto cybex", "seggiolino auto gruppo 2 3", "marsupio neonato",
+            "fascia porta bebè", "borsa fasciatoio zaino", "dispositivo antiabbandono",
+            "specchietto auto neonato",
             # Nanna (8)
             "baby monitor", "baby monitor video", "culla neonato", "lettino co-sleeping",
             "sacco nanna", "lampada notturna bambini", "lettino da viaggio", "materasso lettino",
