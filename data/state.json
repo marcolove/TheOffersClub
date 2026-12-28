@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0D7N16F5W": "2026-12-18T17:11:58.965807+00:00",
-  "amz:B0GK7M7FN2": "2026-12-18T17:41:23.508246+00:00",
-  "amz:B0C1T2DBQ6": "2026-12-18T17:41:23.508246+00:00",
   "amz:B07W8W4M5B": "2026-12-18T18:08:33.626850+00:00",
   "amz:B0CL17GBK2": "2026-12-18T18:08:33.626850+00:00",
   "amz:B0CW3KL247": "2026-12-18T18:08:33.626850+00:00",
@@ -777,42 +774,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0B4JQS1Y9": {
-   "posted": "2026-12-25T17:43:04.046957+00:00",
-   "origin": "api",
-   "asin": "B0B4JQS1Y9",
-   "price": 38.89,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21w-ANjtgVL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 289,
-     "kind": "photo",
-     "text": "Non capita spesso\n💅 <b>Elie Saab Girl of Now Lovely 30 ml, Eau de Parfum per Donna</b>\n\n💰 <b>38,89 €</b> <s>69,00 €</s>\n📉 Risparmi 30,11 € (<b>-44%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0B4JQS1Y9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
-  },
-  "amz:B0GZYYKS41": {
-   "posted": "2026-12-25T17:43:04.046957+00:00",
-   "origin": "api",
-   "asin": "B0GZYYKS41",
-   "price": 52.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31N7CXfduTL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 255,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n💻 <b>Soundcore di Anker P42i Cuffie Bluetooth ANC adattiva</b>\n\n💶 <b>52,99 €</b> <s>79,99 €</s>\n🔻 Sconto <b>34%</b> · 27,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GZYYKS41?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-cuffie-noise-cancelling/\">Le migliori cuffie Bluetooth con cancellazione del rumore</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
-  },
   "amz:B0F5BMZYNH": {
    "posted": "2026-12-25T18:09:39.616414+00:00",
    "origin": "api",
@@ -4033,7 +3994,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0GCDB6DR8": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4051,7 +4012,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B07W5JKFQC": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4069,7 +4030,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0FKTKHZYD": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4087,7 +4048,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0GZP29Q4V": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4105,7 +4066,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0DJ974CHT": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4123,7 +4084,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B07PJVCWC2": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4141,7 +4102,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0GYJ21RN4": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4159,7 +4120,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0D5QTQTV1": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4177,7 +4138,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0DMFFVNZH": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4195,7 +4156,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B07S8PYN6W": {
    "posted": "2026-12-28T13:12:21.918613+00:00",
@@ -4213,7 +4174,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0GM1NNY7D": {
    "posted": "2026-12-28T13:45:27.432451+00:00",
@@ -4231,7 +4192,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0FJ9SM388": {
    "posted": "2026-12-28T14:08:46.968066+00:00",
@@ -4249,7 +4210,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0FNWDB7BL": {
    "posted": "2026-12-28T14:08:46.968066+00:00",
@@ -4267,7 +4228,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0DFNWC8PW": {
    "posted": "2026-12-28T14:43:40.271969+00:00",
@@ -4285,7 +4246,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0FDGRT4RH": {
    "posted": "2026-12-28T15:08:33.375574+00:00",
@@ -4303,7 +4264,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0GLG2X1VG": {
    "posted": "2026-12-28T15:43:56.186781+00:00",
@@ -4321,7 +4282,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0CXGT593P": {
    "posted": "2026-12-28T16:08:54.108407+00:00",
@@ -4339,7 +4300,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B0B5T76WQ6": {
    "posted": "2026-12-28T16:08:54.108407+00:00",
@@ -4357,7 +4318,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   },
   "amz:B091DKV77Q": {
    "posted": "2026-12-28T16:44:46.081576+00:00",
@@ -4375,7 +4336,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T17:10:29.105865+00:00"
+   "checked": "2026-12-28T17:45:13.387151+00:00"
   }
  },
  "pins": {
