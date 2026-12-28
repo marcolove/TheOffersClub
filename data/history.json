@@ -141,15 +141,16 @@
   "title": "WORFCI Forbici da Giardino/Tagliasiepi con Batteria da 12V 2000mAh, 2-IN-1 Cesoie da Giardinaggio, Arbusti Lunghezza Lama 12cm, Prato Larghezza Lama 9,5cm",
   "url": "https://www.amazon.it/dp/B0GCZSWVNG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41STRL5sWgL._SL500_.jpg",
-  "price": 19.99,
-  "old_price": 35.99,
-  "discount": 44,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "WORFCI",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0GCZSWVNG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "27/12",
-  "seen": "2026-12-27T20:09:51.440407+00:00"
+  "seen": "2026-12-27T20:09:51.440407+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HK3523GZ",
