@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0DQWLT6HY": "2026-12-18T08:08:34.249079+00:00",
-  "amz:B0CHS6CFH9": "2026-12-18T08:08:34.249079+00:00",
-  "amz:B01MU2LWLV": "2026-12-18T08:08:34.249079+00:00",
   "amz:B0GK1SSJ4J": "2026-12-18T08:44:40.358796+00:00",
   "amz:B08BLQZBJ7": "2026-12-18T08:44:40.358796+00:00",
   "amz:B0GD75FQ94": "2026-12-18T08:44:40.358796+00:00",
@@ -814,64 +811,11 @@
   "amz:B0HTTPWMYZ": "2026-12-28T07:42:26.056587+00:00",
   "amz:B01ENLI66G": "2026-12-28T08:07:52.490138+00:00",
   "amz:B0FZK1QYYP": "2026-12-28T08:07:52.490138+00:00",
-  "amz:B0C2RSK776": "2026-12-28T08:07:52.490138+00:00"
+  "amz:B0C2RSK776": "2026-12-28T08:07:52.490138+00:00",
+  "amz:B0DD2HYX6L": "2026-12-28T08:42:50.064139+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B01LN1R8CM": {
-   "posted": "2026-12-25T08:10:43.892170+00:00",
-   "origin": "api",
-   "asin": "B01LN1R8CM",
-   "price": 8.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21ausbHl5aL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 283,
-     "kind": "photo",
-     "text": "Ribasso forte!\n💆 <b>Aveeno Daily Moisturising Spray Corpo Dopo-Doccia, Idratazione 48h</b>\n\n🏷️ Scende a <b>8,00 €</b> (era <s>12,50 €</s>)\n📉 Risparmi 4,50 € (<b>-36%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B01LN1R8CM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 25/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T06:12:24.910439+00:00"
-  },
-  "amz:B0DFNT93NY": {
-   "posted": "2026-12-25T08:42:16.330606+00:00",
-   "origin": "api",
-   "asin": "B0DFNT93NY",
-   "price": 249.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31ZtAP+BXFL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 249,
-     "kind": "photo",
-     "text": "🔥 <b>Amazon Ember serie 4 da 43\" con Fire TV (ultimo modello)</b>\n\n🏷️ <b>249,99 €</b> anziché <s>499,99 €</s>\n📉 Risparmi 250,00 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DFNT93NY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T06:12:24.910439+00:00"
-  },
-  "amz:B0FDGVKGPW": {
-   "posted": "2026-12-25T08:42:16.330606+00:00",
-   "origin": "api",
-   "asin": "B0FDGVKGPW",
-   "price": 96.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41JDNCF0VnL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 278,
-     "kind": "photo",
-     "text": "👕 <b>Tommy Hilfiger Donna Borsa a Tracolla Daily Mono con Tracolla</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>96,99 €</b> anziché <s>159,90 €</s>\n🤑 <b>-39%</b>, risparmi 62,91 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FDGVKGPW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T06:12:24.910439+00:00"
-  },
   "amz:B0HSBSJ2M4": {
    "posted": "2026-12-25T11:11:47.682799+00:00",
    "origin": "api",
@@ -4218,7 +4162,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T08:07:52.490138+00:00"
+   "checked": "2026-12-28T08:42:50.064139+00:00"
   },
   "amz:B0HTTPWMYZ": {
    "posted": "2026-12-28T07:42:26.056587+00:00",
@@ -4236,7 +4180,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T08:07:52.490138+00:00"
+   "checked": "2026-12-28T08:42:50.064139+00:00"
   },
   "amz:B01ENLI66G": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4253,7 +4197,8 @@
      "text": "Ribasso forte!\n🔥 <b>La Roche Posay - La Roche Posay Cicaplast Baume B5 SPF50 40ml</b>\n\n💶 <b>A 6,10 €</b> invece di <s>11,50 €</s>\n🤑 <b>-47%</b>, risparmi 5,40 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B01ENLI66G?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-28T08:42:50.064139+00:00"
   },
   "amz:B0FZK1QYYP": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4270,7 +4215,8 @@
      "text": "Nuovo arrivo nel club\n🧩 <b>Fisher-Price Palestrina Scalcia e Dondola 3 in 1</b>\n\n💶 <b>46,49 €</b> <s>69,99 €</s>\n📉 <b>-34%</b> · risparmi 23,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FZK1QYYP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-28T08:42:50.064139+00:00"
   },
   "amz:B0C2RSK776": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4285,6 +4231,24 @@
      "id": 479,
      "kind": "photo",
      "text": "Sconto pazzesco!\n💻 <b>Amazon Echo Spot, Bianco | Sveglia intelligente, Audio di qualità</b>\n\n💰 Scende a <b>44,99 €</b> (era <s>119,99 €</s>)\n🔻 Sconto <b>63%</b> · 75,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0C2RSK776?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-28T08:42:50.064139+00:00"
+  },
+  "amz:B0DD2HYX6L": {
+   "posted": "2026-12-28T08:42:50.064139+00:00",
+   "origin": "api",
+   "asin": "B0DD2HYX6L",
+   "price": 399.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31JiQ1mfqiL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 286,
+     "kind": "photo",
+     "text": "Non capita spesso\n💻 <b>Amazon Ember serie QLED da 50\" con Fire TV (ultimo modello)</b>\n\n💰 <b>399,99 €</b> <s>699,99 €</s>\n📉 <b>-43%</b> · risparmi 300,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DD2HYX6L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -4339,7 +4303,15 @@
   "la roche posay",
   "lego duplo",
   "pannolini pampers",
-  "palestrina neonato"
+  "palestrina neonato",
+  "milwaukee avvitatore",
+  "apple watch",
+  "zaino scuola bambini",
+  "troncatrice",
+  "smart tv 55 pollici",
+  "sterilizzatore biberon philips avent",
+  "trapano a percussione",
+  "termometro infrarossi bambini"
  ],
  "hub_kw_recent": [
   "occhiali da sole donna",
@@ -4452,10 +4424,11 @@
    "@theoffersclub_Utensili": 1,
    "@theoffersclub_hub": 2,
    "@theoffersclub_persona": 1,
-   "@theoffersclub_bimbi": 1
+   "@theoffersclub_bimbi": 1,
+   "@TheOffersClub_Tech": 1
   },
   "expired": 6,
-  "errors": 2,
+  "errors": 3,
   "sent": false
  },
  "recent_posts": [
@@ -4758,6 +4731,12 @@
    "type": "",
    "title": "Amazon Echo Spot, Bianco | Sveglia intelligente, Audio di qualità, Con accesso anticipato ad Alexa+",
    "at": "2026-12-28T08:07:52.490138+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "",
+   "title": "Amazon Ember serie QLED da 50\" con Fire TV (ultimo modello), Smart TV 4K | Ultra HD, HDR10+, Dolby Vision, Processore quad-core, Controllo vocale con ",
+   "at": "2026-12-28T08:42:50.064139+00:00"
   }
  ]
 }
