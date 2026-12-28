@@ -1,14 +1,5 @@
 {
  "posted": {
-  "amz:B0H4L89RBY": "2026-12-18T11:12:16.338882+00:00",
-  "amz:B002SNA890": "2026-12-18T11:12:16.338882+00:00",
-  "amz:B07H13WDYL": "2026-12-18T11:12:16.338882+00:00",
-  "amz:B0987W5VK6": "2026-12-18T11:12:16.338882+00:00",
-  "amz:B0D2NT478P": "2026-12-18T11:12:16.338882+00:00",
-  "amz:B0HCV1WBGT": "2026-12-18T11:12:16.338882+00:00",
-  "amz:B07W5JKP66": "2026-12-18T11:12:16.338882+00:00",
-  "amz:B0FRLZRQ7Z": "2026-12-18T11:12:16.338882+00:00",
-  "amz:B0CB6T49TF": "2026-12-18T11:12:16.338882+00:00",
   "amz:B0B179GK5Z": "2026-12-18T11:42:23.092858+00:00",
   "amz:B0BVKG8877": "2026-12-18T11:42:23.092858+00:00",
   "amz:B0B75LJ9DB": "2026-12-18T11:42:23.092858+00:00",
@@ -801,46 +792,14 @@
   "amz:B08D9V8CJ1": "2026-12-28T10:42:06.976271+00:00",
   "amz:B0000YVP00": "2026-12-28T11:11:27.375911+00:00",
   "amz:B0BXYK15H2": "2026-12-28T11:11:27.375911+00:00",
-  "amz:B0GJTBKGDV": "2026-12-28T11:11:27.375911+00:00"
+  "amz:B0GJTBKGDV": "2026-12-28T11:11:27.375911+00:00",
+  "amz:B0030BEIL8": "2026-12-28T11:42:09.400644+00:00",
+  "amz:B0CJ9MYD68": "2026-12-28T11:42:09.400644+00:00",
+  "amz:B0BTMY82L4": "2026-12-28T11:42:09.400644+00:00",
+  "amz:B082DJNJK9": "2026-12-28T11:42:09.400644+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HSBSJ2M4": {
-   "posted": "2026-12-25T11:11:47.682799+00:00",
-   "origin": "api",
-   "asin": "B0HSBSJ2M4",
-   "price": 149.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41Y2r-d657L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 314,
-     "kind": "photo",
-     "text": "Prezzo da non perdere\n🍽️ <b>VONKO Robot Aspirapolvere Lavapavimenti con Stazione, 15000Pa</b>\n\n💰 <b>149,99 €</b> anziché <s>299,99 €</s>\n📉 <b>-50%</b> · risparmi 150,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HSBSJ2M4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo del 25/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T09:41:15.563518+00:00"
-  },
-  "amz:B0D5HQHTZX": {
-   "posted": "2026-12-25T11:11:47.682799+00:00",
-   "origin": "api",
-   "asin": "B0D5HQHTZX",
-   "price": 64.36,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/311IpD4MbTL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 279,
-     "kind": "photo",
-     "text": "Questo vola via\n💣 <b>Levi's Pantaloni da Donna 501 Originali Lightweight Cropped</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>64,36 €</b> (era <s>120,00 €</s>)\n🔻 Sconto <b>46%</b> · 55,64 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D5HQHTZX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T09:41:15.563518+00:00"
-  },
   "amz:B0FJY1CCQW": {
    "posted": "2026-12-25T11:45:38.691036+00:00",
    "origin": "api",
@@ -4097,7 +4056,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0HTTPWMYZ": {
    "posted": "2026-12-28T07:42:26.056587+00:00",
@@ -4115,7 +4074,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B01ENLI66G": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4133,7 +4092,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0FZK1QYYP": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4151,7 +4110,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0C2RSK776": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4169,7 +4128,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0DD2HYX6L": {
    "posted": "2026-12-28T08:42:50.064139+00:00",
@@ -4187,7 +4146,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0GRZLJL6M": {
    "posted": "2026-12-28T09:10:44.327813+00:00",
@@ -4205,7 +4164,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0CX1XM4Y1": {
    "posted": "2026-12-28T09:10:44.327813+00:00",
@@ -4223,7 +4182,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0DJ9Q3PJB": {
    "posted": "2026-12-28T09:41:15.563518+00:00",
@@ -4241,7 +4200,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0FLB2LRM3": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -4259,7 +4218,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0HPP6LF5J": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -4277,7 +4236,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B08D9V8CJ1": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -4295,7 +4254,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:11:27.375911+00:00"
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0000YVP00": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -4312,7 +4271,8 @@
      "text": "Non capita spesso\n🛁 <b>Motorola Nursery AM24 Baby Monitor Audio Digitale Bambini</b>\n\n🏷️ Scende a <b>27,92 €</b> (era <s>49,99 €</s>)\n🔻 Sconto <b>44%</b> · 22,07 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0000YVP00?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-baby-monitor/\">I migliori baby monitor</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0BXYK15H2": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -4329,7 +4289,8 @@
      "text": "Questo vola via\n⚡ <b>Nespresso MACCHINA INISSIA E 100 CAPSULE</b>\n\n🏷️ Ora a <b>94,90 €</b>, prima <s>146,90 €</s>\n🤑 <b>-35%</b>, risparmi 52,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BXYK15H2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-macchine-caffe-espresso/\">Le migliori macchine da caffè espresso per casa</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-28T11:42:09.400644+00:00"
   },
   "amz:B0GJTBKGDV": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -4346,6 +4307,75 @@
      "text": "💻 <b>Epson EcoTank ET-2955 Stampante con Serbatoi D’inchiostro</b>\n\n💶 Scende a <b>259,99 €</b> (era <s>371,99 €</s>)\n📉 Risparmi 112,00 € (<b>-30%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0GJTBKGDV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-28T11:42:09.400644+00:00"
+  },
+  "amz:B0030BEIL8": {
+   "posted": "2026-12-28T11:42:09.400644+00:00",
+   "origin": "api",
+   "asin": "B0030BEIL8",
+   "price": 26.38,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31EPiemzs7L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 141,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🏗️ <b>Gardena Forbici a cricchetto SmartCut Comfort</b>\n\n💰 Scende a <b>26,38 €</b> (era <s>55,99 €</s>)\n📉 Risparmi 29,61 € (<b>-53%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0030BEIL8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CJ9MYD68": {
+   "posted": "2026-12-28T11:42:09.400644+00:00",
+   "origin": "api",
+   "asin": "B0CJ9MYD68",
+   "price": 25.96,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41KwkUxVTqL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 289,
+     "kind": "photo",
+     "text": "🎧 <b>Final Fantasy VII Rebirth</b>\n\n💶 <b>25,96 €</b> anziché <s>52,02 €</s>\n🔻 Sconto <b>50%</b> · 26,06 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CJ9MYD68?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BTMY82L4": {
+   "posted": "2026-12-28T11:42:09.400644+00:00",
+   "origin": "api",
+   "asin": "B0BTMY82L4",
+   "price": 14.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41e+nwIfoWL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 324,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n⚡ <b>VERSACE Dylan Purple Bath&amp;Shower Gel 200Ml per la beauty routine…</b>\n\n💶 Ora a <b>14,50 €</b>, prima <s>26,23 €</s>\n🔻 Sconto <b>45%</b> · 11,73 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BTMY82L4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B082DJNJK9": {
+   "posted": "2026-12-28T11:42:09.400644+00:00",
+   "origin": "api",
+   "asin": "B082DJNJK9",
+   "price": 23.95,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41jgYFd79cL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 321,
+     "kind": "photo",
+     "text": "🎒 <b>DANISH ENDURANCE Reggiseno in Cotone Biologico, Pacco da 1 o 3</b>\n✅ Prezzo per la taglia S: altre taglie e colori possono costare di più\n\n💰 Ora a <b>23,95 €</b>, prima <s>41,95 €</s>\n🔻 Sconto <b>43%</b> · 18,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B082DJNJK9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4359,24 +4389,6 @@
  },
  "last_price_refresh": "2026-12-28T06:12:24.910439+00:00",
  "kw_recent": [
-  "docking station usb c",
-  "eyeliner",
-  "mutandine pannolino",
-  "the north face giacca",
-  "pulitore a vapore polti",
-  "tagliaerba a batteria",
-  "ssd nvme samsung",
-  "tappetino yoga",
-  "sacco nanna",
-  "geox uomo",
-  "crema mani",
-  "pistola colla a caldo",
-  "monitor samsung",
-  "padella tefal",
-  "termometro digitale",
-  "biberon philips avent",
-  "cappello new era",
-  "carrello porta attrezzi",
   "tablet samsung galaxy tab",
   "rossetto",
   "seggiolone pappa",
@@ -4416,13 +4428,23 @@
   "tagliacapelli",
   "sciarpa",
   "baby monitor",
-  "soffiatore foglie"
+  "soffiatore foglie",
+  "giochi ps5",
+  "dentifricio",
+  "aerosol bambini",
+  "irrigatore",
+  "robot aspirapolvere roborock",
+  "reggiseno sportivo",
+  "creatina",
+  "materasso lettino",
+  "livella laser bosch",
+  "bilancia da cucina",
+  "gel doccia",
+  "passeggino leggero",
+  "forbici da potatura",
+  "multicooker"
  ],
  "hub_kw_recent": [
-  "action cam",
-  "borsa a tracolla donna",
-  "lampada smart",
-  "lenor",
   "tastiera meccanica",
   "parka donna",
   "cuffie wireless",
@@ -4475,7 +4497,11 @@
   "occhiali da sole oakley",
   "drone dji",
   "orologio michael kors",
-  "chiavetta usb sandisk"
+  "chiavetta usb sandisk",
+  "power bank anker",
+  "zaino porta pc samsonite",
+  "proteine whey myprotein",
+  "smart tv 4k samsung"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4531,15 +4557,16 @@
  "report": {
   "day": "2026-12-28",
   "posts": {
-   "@theoffersclub_Utensili": 1,
+   "@theoffersclub_Utensili": 2,
    "@theoffersclub_hub": 5,
-   "@theoffersclub_persona": 2,
+   "@theoffersclub_persona": 3,
    "@theoffersclub_bimbi": 2,
-   "@TheOffersClub_Tech": 3,
-   "@theoffersclub_casa": 2
+   "@TheOffersClub_Tech": 4,
+   "@theoffersclub_casa": 2,
+   "@theoffersclub_moda": 1
   },
   "expired": 9,
-  "errors": 7,
+  "errors": 8,
   "sent": false
  },
  "recent_posts": [
@@ -4902,6 +4929,30 @@
    "type": "",
    "title": "Epson EcoTank ET-2955 Stampante con Serbatoi D’inchiostro | Stampa a Casa Alti Volumi | Wi-Fi | A4 | Stampa, Copia, Scansione | Display LCD 3.7 cm | S",
    "at": "2026-12-28T11:11:27.375911+00:00"
+  },
+  {
+   "chat": "@theoffersclub_Utensili",
+   "type": "",
+   "title": "Gardena Forbici a cricchetto SmartCut Comfort | Compatibile Smart Home, Tagli precisi, Meccanismo a cricchetto, Taglio a incudine",
+   "at": "2026-12-28T11:42:09.400644+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "",
+   "title": "Final Fantasy VII Rebirth",
+   "at": "2026-12-28T11:42:09.400644+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "VERSACE Dylan Purple Bath&Shower Gel 200Ml per la beauty routine quotidiana, per benessere e cura quotidiana, 200ml",
+   "at": "2026-12-28T11:42:09.400644+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "DANISH ENDURANCE Reggiseno in Cotone Biologico, Pacco da 1 o 3, 3 X Multicolore (1 X Nero, 1 X Grigio, 1 X Blu), S",
+   "at": "2026-12-28T11:42:09.400644+00:00"
   }
  ]
 }
