@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0FDGRT4RH",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0FDGRT4RH",
+  "niche": "moda",
+  "title": "Calvin Klein Donna Abito a T-Shirt Monologo Mini, Nero (Black), XL",
+  "url": "https://www.amazon.it/dp/B0FDGRT4RH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31sZ2THDSIL._SL500_.jpg",
+  "price": 27.6,
+  "old_price": 69.9,
+  "discount": 61,
+  "note": "Prezzo per la taglia XL: altre taglie e colori possono costare di più",
+  "brand": "Calvin Klein",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0FDGRT4RH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "28/12",
+  "seen": "2026-12-28T15:08:33.375574+00:00"
+ },
+ {
   "key": "amz:B0DFNWC8PW",
   "source": "amazon",
   "origin": "api",
@@ -1438,15 +1457,16 @@
   "title": "SAMSUNG BAR PLUS TITAN GRAY 256GB",
   "url": "https://www.amazon.it/dp/B07D1KF73V?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/21nQu9TwoSL._SL500_.jpg",
-  "price": 75.9,
-  "old_price": 127.99,
-  "discount": 41,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Samsung",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B07D1KF73V?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "27/12",
-  "seen": "2026-12-27T14:44:02.856199+00:00"
+  "seen": "2026-12-27T14:44:02.856199+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DNNY1XBR",
@@ -1457,15 +1477,16 @@
   "title": "Levi's Jeans da Donna Ribcage Bells, Sits Well Together, 29W x 32L",
   "url": "https://www.amazon.it/dp/B0DNNY1XBR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31z8LrJ6tQL._SL500_.jpg",
-  "price": 70.99,
-  "old_price": 130.0,
-  "discount": 45,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Levi's",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DNNY1XBR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "27/12",
-  "seen": "2026-12-27T14:44:02.856199+00:00"
+  "seen": "2026-12-27T14:44:02.856199+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FC2VSX1R",
@@ -6025,26 +6046,6 @@
   "preview_url": "https://www.amazon.it/dp/B0H3BQHMN2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
   "seen": "2026-12-24T13:08:49.001346+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0FVXV1R7Q",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0FVXV1R7Q",
-  "niche": "moda",
-  "title": "Tommy Hilfiger Piumino da donna Lw Down Packable WW0WW51094 Puffer, beige (cammello), S",
-  "url": "https://www.amazon.it/dp/B0FVXV1R7Q?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41S0JsbsYvL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "Prezzo e sconto possono variare in base a taglia e colore",
-  "brand": "Tommy Hilfiger",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0FVXV1R7Q?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "24/12",
-  "seen": "2026-12-24T12:45:23.846345+00:00",
   "price_expired": true
  },
  {
