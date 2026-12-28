@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0GLG2X1VG",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0GLG2X1VG",
+  "niche": "persona",
+  "title": "Epilatore Luce Pulsata con Funzione di Raffreddamento a Ghiaccio, Schermo LCD Touch,Modalità di Scorrimento Automatico, Epilatore a Luce Pulsata per Donne e Uomini,Viso, Ascelle, Bikini,Corpo",
+  "url": "https://www.amazon.it/dp/B0GLG2X1VG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41nOIzFADLL._SL500_.jpg",
+  "price": 69.34,
+  "old_price": 105.59,
+  "discount": 34,
+  "note": "",
+  "brand": "Deplite",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0GLG2X1VG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "28/12",
+  "seen": "2026-12-28T15:43:56.186781+00:00"
+ },
+ {
   "key": "amz:B0FDGRT4RH",
   "source": "amazon",
   "origin": "api",
@@ -1418,15 +1437,16 @@
   "title": "SEVERIN Bollitore Elettrico, 1 Litro, 2200W, Sistema Central Cordless, con Filtro Anticalcare Removibile, Spegnimento Automatico, 22,0 x 15,5 x 21,0 cm, Nero - WK 3410",
   "url": "https://www.amazon.it/dp/B07L1CP99B?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41ncA8Gu3PL._SL500_.jpg",
-  "price": 19.99,
-  "old_price": 32.99,
-  "discount": 39,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Severin",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B07L1CP99B?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "27/12",
-  "seen": "2026-12-27T15:11:41.769888+00:00"
+  "seen": "2026-12-27T15:11:41.769888+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B08B4BYZB7",
@@ -7606,26 +7626,6 @@
   "preview_url": "https://www.amazon.it/dp/B0GTZL11BW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "22/12",
   "seen": "2026-12-22T18:10:47.524839+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0DTV7BS5K",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0DTV7BS5K",
-  "niche": "persona",
-  "title": "Rilastil Difesa Make Up, Cipria Opacizzante e Uniformante, Finish Trasparente, per Pelle Sensibile, 9 gr",
-  "url": "https://www.amazon.it/dp/B0DTV7BS5K?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/31YwWXAv4wL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Rilastil",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0DTV7BS5K?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "22/12",
-  "seen": "2026-12-22T17:42:37.475404+00:00",
   "price_expired": true
  },
  {
