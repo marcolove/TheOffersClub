@@ -1362,15 +1362,16 @@
   "title": "Clementoni Baby Cagnolino Cercacoccole, Gioco Interattivo Musicale per Bambini 12+ Mesi, Centro attività Prima Infanzia, Cane da Accarezzare per Riprodurre Canzoni e Filastrocche, 17450",
   "url": "https://www.amazon.it/dp/B08W1H1LB7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41cyHLc0HnL._SL500_.jpg",
-  "price": 11.9,
-  "old_price": 16.9,
-  "discount": 30,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Clementoni",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B08W1H1LB7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "27/12",
-  "seen": "2026-12-27T16:44:50.182288+00:00"
+  "seen": "2026-12-27T16:44:50.182288+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0H7CJNBRD",
@@ -1381,15 +1382,16 @@
   "title": "HONOR MAGIC V6 16+512GB GOLD",
   "url": "https://www.amazon.it/dp/B0H7CJNBRD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/413k63oj5OL._SL500_.jpg",
-  "price": 1517.0,
-  "old_price": 2299.9,
-  "discount": 34,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "HONOR",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0H7CJNBRD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "27/12",
-  "seen": "2026-12-27T16:44:50.182288+00:00"
+  "seen": "2026-12-27T16:44:50.182288+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B078216SC1",
@@ -1400,15 +1402,16 @@
   "title": "Polti La Vaporella XT100C, Ferro da Stiro a Vapore con Caldaia | Pressione 7,5 Bar, Potenza 2350 W, Autonomia Illimitata, Serbatoio 1,4 L, 6 Programmi, Vapore Intermittente 500 g",
   "url": "https://www.amazon.it/dp/B078216SC1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31nsvM68ifL._SL500_.jpg",
-  "price": 208.99,
-  "old_price": 369.0,
-  "discount": 43,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Polti",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B078216SC1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "27/12",
-  "seen": "2026-12-27T16:44:50.182288+00:00"
+  "seen": "2026-12-27T16:44:50.182288+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HV1323P7",
