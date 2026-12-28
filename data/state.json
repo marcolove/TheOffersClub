@@ -771,7 +771,9 @@
   "amz:B0FNWDB7BL": "2026-12-28T14:08:46.968066+00:00",
   "amz:B0DFNWC8PW": "2026-12-28T14:43:40.271969+00:00",
   "amz:B0FDGRT4RH": "2026-12-28T15:08:33.375574+00:00",
-  "amz:B0GLG2X1VG": "2026-12-28T15:43:56.186781+00:00"
+  "amz:B0GLG2X1VG": "2026-12-28T15:43:56.186781+00:00",
+  "amz:B0CXGT593P": "2026-12-28T16:08:54.108407+00:00",
+  "amz:B0B5T76WQ6": "2026-12-28T16:08:54.108407+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3905,7 +3907,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0HPP6LF5J": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -3923,7 +3925,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B08D9V8CJ1": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -3941,7 +3943,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0000YVP00": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -3959,7 +3961,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0BXYK15H2": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -3977,7 +3979,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0GJTBKGDV": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -3995,7 +3997,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0030BEIL8": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4013,7 +4015,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0CJ9MYD68": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4031,7 +4033,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0BTMY82L4": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4049,7 +4051,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B082DJNJK9": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4067,7 +4069,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B01N3OYA33": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4085,7 +4087,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0GCDB6DR8": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4103,7 +4105,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B07W5JKFQC": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4121,7 +4123,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0FKTKHZYD": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4139,7 +4141,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0GZP29Q4V": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4157,7 +4159,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0DJ974CHT": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4175,7 +4177,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B07PJVCWC2": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4193,7 +4195,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0GYJ21RN4": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4211,7 +4213,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0D5QTQTV1": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4229,7 +4231,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0DMFFVNZH": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4247,7 +4249,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B07S8PYN6W": {
    "posted": "2026-12-28T13:12:21.918613+00:00",
@@ -4265,25 +4267,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
-  },
-  "amz:B0F6LR89LS": {
-   "posted": "2026-12-28T13:45:27.432451+00:00",
-   "origin": "api",
-   "asin": "B0F6LR89LS",
-   "price": 15.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/5195mjAYW5L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 327,
-     "kind": "photo",
-     "text": "Ribasso forte!\n😱 <b>JODSONE UV lampe für gelnägel da 120 W a due mani</b>\n\n💰 Ora a <b>15,99 €</b>, prima <s>29,99 €</s>\n🤑 <b>-47%</b>, risparmi 14,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F6LR89LS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0GM1NNY7D": {
    "posted": "2026-12-28T13:45:27.432451+00:00",
@@ -4301,7 +4285,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0FJ9SM388": {
    "posted": "2026-12-28T14:08:46.968066+00:00",
@@ -4319,7 +4303,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0FNWDB7BL": {
    "posted": "2026-12-28T14:08:46.968066+00:00",
@@ -4337,7 +4321,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0DFNWC8PW": {
    "posted": "2026-12-28T14:43:40.271969+00:00",
@@ -4355,7 +4339,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0FDGRT4RH": {
    "posted": "2026-12-28T15:08:33.375574+00:00",
@@ -4373,7 +4357,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
+   "checked": "2026-12-28T16:08:54.108407+00:00"
   },
   "amz:B0GLG2X1VG": {
    "posted": "2026-12-28T15:43:56.186781+00:00",
@@ -4390,6 +4374,41 @@
      "text": "🧴 <b>Epilatore Luce Pulsata con Funzione di Raffreddamento a Ghiaccio</b>\n\n🏷️ <b>69,34 €</b> <s>105,59 €</s>\n📉 Risparmi 36,25 € (<b>-34%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GLG2X1VG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-28T16:08:54.108407+00:00"
+  },
+  "amz:B0CXGT593P": {
+   "posted": "2026-12-28T16:08:54.108407+00:00",
+   "origin": "api",
+   "asin": "B0CXGT593P",
+   "price": 34.94,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21LnDXIbrwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 325,
+     "kind": "photo",
+     "text": "😱 <b>adidas Donna VL Court Bold Shoes, Grey Two/off White/Core White</b>\n✅ Prezzo per la taglia EU 37 1/3: altre taglie e colori possono costare di più\n\n💸 <b>A 34,94 €</b> invece di <s>80,00 €</s>\n🤑 <b>-56%</b>, risparmi 45,06 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CXGT593P?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0B5T76WQ6": {
+   "posted": "2026-12-28T16:08:54.108407+00:00",
+   "origin": "api",
+   "asin": "B0B5T76WQ6",
+   "price": 22.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31RUiCZvlML._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 329,
+     "kind": "photo",
+     "text": "Questo vola via\n🚨 <b>Clinique Superdefense City Block - Protezione Solare Leggera SPF 50</b>\n\n💶 <b>22,90 €</b> anziché <s>47,50 €</s>\n📉 <b>-52%</b> · risparmi 24,60 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0B5T76WQ6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4403,14 +4422,6 @@
  },
  "last_price_refresh": "2026-12-28T12:43:43.611933+00:00",
  "kw_recent": [
-  "dentifricio",
-  "aerosol bambini",
-  "irrigatore",
-  "robot aspirapolvere roborock",
-  "reggiseno sportivo",
-  "creatina",
-  "materasso lettino",
-  "livella laser bosch",
   "bilancia da cucina",
   "gel doccia",
   "passeggino leggero",
@@ -4456,13 +4467,13 @@
   "umidificatore cameretta",
   "luce pulsata philips lumea",
   "piatto ventosa bambini",
-  "biberon philips avent"
+  "biberon philips avent",
+  "nike air max",
+  "mascara maybelline",
+  "smalto semipermanente",
+  "crema solare viso spf 50"
  ],
  "hub_kw_recent": [
-  "stivali timberland",
-  "arricciacapelli babyliss",
-  "mouse logitech",
-  "irrigatore gardena",
   "ugg stivali",
   "google pixel",
   "new balance 574",
@@ -4515,7 +4526,11 @@
   "pistola termica",
   "radiatore a olio de'longhi",
   "auricolari soundcore",
-  "vestito donna"
+  "vestito donna",
+  "scottex",
+  "auricolari samsung galaxy buds",
+  "aspirapolvere dyson",
+  "trapano avvitatore bosch"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4573,14 +4588,14 @@
   "posts": {
    "@theoffersclub_Utensili": 3,
    "@theoffersclub_hub": 6,
-   "@theoffersclub_persona": 7,
+   "@theoffersclub_persona": 8,
    "@theoffersclub_bimbi": 3,
    "@TheOffersClub_Tech": 9,
    "@theoffersclub_casa": 5,
-   "@theoffersclub_moda": 4
+   "@theoffersclub_moda": 5
   },
-  "expired": 12,
-  "errors": 16,
+  "expired": 13,
+  "errors": 17,
   "sent": false
  },
  "recent_posts": [
@@ -5075,6 +5090,18 @@
    "type": "",
    "title": "Epilatore Luce Pulsata con Funzione di Raffreddamento a Ghiaccio, Schermo LCD Touch,Modalità di Scorrimento Automatico, Epilatore a Luce Pulsata per D",
    "at": "2026-12-28T15:43:56.186781+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "adidas Donna VL Court Bold Shoes, Grey Two/off White/Core White, 37 1/3 EU",
+   "at": "2026-12-28T16:08:54.108407+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "Clinique Superdefense City Block - Protezione Solare Leggera SPF 50 - Crema Idratante Viso (40 ml)",
+   "at": "2026-12-28T16:08:54.108407+00:00"
   }
  ]
 }
