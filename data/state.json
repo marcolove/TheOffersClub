@@ -1,20 +1,5 @@
 {
  "posted": {
-  "amz:B0B179GK5Z": "2026-12-18T11:42:23.092858+00:00",
-  "amz:B0BVKG8877": "2026-12-18T11:42:23.092858+00:00",
-  "amz:B0B75LJ9DB": "2026-12-18T11:42:23.092858+00:00",
-  "amz:B0D9YGG9QY": "2026-12-18T11:42:23.092858+00:00",
-  "amz:B0821JMVXP": "2026-12-18T11:42:23.092858+00:00",
-  "amz:B0FCFRKLLM": "2026-12-18T11:42:23.092858+00:00",
-  "amz:B0D1TWWV4R": "2026-12-18T12:08:58.025614+00:00",
-  "amz:B0FLDM7CGL": "2026-12-18T12:08:58.025614+00:00",
-  "amz:B0BQR9DF4L": "2026-12-18T12:08:58.025614+00:00",
-  "amz:B0HNJZS6YB": "2026-12-18T12:08:58.025614+00:00",
-  "amz:B09NNWTVJG": "2026-12-18T12:08:58.025614+00:00",
-  "amz:B0CS3ZZW5R": "2026-12-18T12:08:58.025614+00:00",
-  "amz:B0HJZKB5RS": "2026-12-18T12:08:58.025614+00:00",
-  "amz:B0BHX8KW3X": "2026-12-18T12:08:58.025614+00:00",
-  "amz:B08562NYN6": "2026-12-18T12:08:58.025614+00:00",
   "amz:B07DGTHNTD": "2026-12-18T12:43:07.402613+00:00",
   "amz:B0B5T76WQ6": "2026-12-18T12:43:07.402613+00:00",
   "amz:B0FXGRS6KR": "2026-12-18T12:43:07.402613+00:00",
@@ -796,46 +781,15 @@
   "amz:B0030BEIL8": "2026-12-28T11:42:09.400644+00:00",
   "amz:B0CJ9MYD68": "2026-12-28T11:42:09.400644+00:00",
   "amz:B0BTMY82L4": "2026-12-28T11:42:09.400644+00:00",
-  "amz:B082DJNJK9": "2026-12-28T11:42:09.400644+00:00"
+  "amz:B082DJNJK9": "2026-12-28T11:42:09.400644+00:00",
+  "amz:B01N3OYA33": "2026-12-28T12:10:21.163540+00:00",
+  "amz:B0GCDB6DR8": "2026-12-28T12:10:21.163540+00:00",
+  "amz:B07W5JKFQC": "2026-12-28T12:10:21.163540+00:00",
+  "amz:B0FKTKHZYD": "2026-12-28T12:10:21.163540+00:00",
+  "amz:B0GZP29Q4V": "2026-12-28T12:10:21.163540+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0FJY1CCQW": {
-   "posted": "2026-12-25T11:45:38.691036+00:00",
-   "origin": "api",
-   "asin": "B0FJY1CCQW",
-   "price": 16.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51Y9LMfTHUL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 251,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n⚡ <b>Battlefield 6 Standard Edition XBOX Series X | Videogiochi | Italiano</b>\n\n🏷️ Scende a <b>16,99 €</b> (era <s>59,99 €</s>)\n📉 <b>-72%</b> · risparmi 43,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FJY1CCQW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T09:41:15.563518+00:00"
-  },
-  "amz:B08PDQZWCM": {
-   "posted": "2026-12-25T11:45:38.691036+00:00",
-   "origin": "api",
-   "asin": "B08PDQZWCM",
-   "price": 6.89,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31hVA096r1L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 284,
-     "kind": "photo",
-     "text": "🚨 <b>Rimmel London ScandalEyes Exaggerate Eye Definer</b>\n\n💰 <b>A 6,89 €</b> invece di <s>12,50 €</s>\n📉 <b>-45%</b> · risparmi 5,61 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B08PDQZWCM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T09:41:15.563518+00:00"
-  },
   "amz:B01LXFG7ZF": {
    "posted": "2026-12-25T12:11:00.449730+00:00",
    "origin": "api",
@@ -4056,7 +4010,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0HTTPWMYZ": {
    "posted": "2026-12-28T07:42:26.056587+00:00",
@@ -4074,7 +4028,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B01ENLI66G": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4092,7 +4046,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0FZK1QYYP": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4110,7 +4064,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0C2RSK776": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4128,7 +4082,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0DD2HYX6L": {
    "posted": "2026-12-28T08:42:50.064139+00:00",
@@ -4146,7 +4100,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0GRZLJL6M": {
    "posted": "2026-12-28T09:10:44.327813+00:00",
@@ -4164,7 +4118,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0CX1XM4Y1": {
    "posted": "2026-12-28T09:10:44.327813+00:00",
@@ -4182,7 +4136,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0DJ9Q3PJB": {
    "posted": "2026-12-28T09:41:15.563518+00:00",
@@ -4200,7 +4154,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0FLB2LRM3": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -4218,7 +4172,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0HPP6LF5J": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -4236,7 +4190,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B08D9V8CJ1": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -4254,7 +4208,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0000YVP00": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -4272,7 +4226,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0BXYK15H2": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -4290,7 +4244,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0GJTBKGDV": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -4308,7 +4262,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T11:42:09.400644+00:00"
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0030BEIL8": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4325,7 +4279,8 @@
      "text": "Ribasso forte!\n🏗️ <b>Gardena Forbici a cricchetto SmartCut Comfort</b>\n\n💰 Scende a <b>26,38 €</b> (era <s>55,99 €</s>)\n📉 Risparmi 29,61 € (<b>-53%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0030BEIL8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0CJ9MYD68": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4342,7 +4297,8 @@
      "text": "🎧 <b>Final Fantasy VII Rebirth</b>\n\n💶 <b>25,96 €</b> anziché <s>52,02 €</s>\n🔻 Sconto <b>50%</b> · 26,06 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CJ9MYD68?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B0BTMY82L4": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4359,7 +4315,8 @@
      "text": "Prezzo da non perdere\n⚡ <b>VERSACE Dylan Purple Bath&amp;Shower Gel 200Ml per la beauty routine…</b>\n\n💶 Ora a <b>14,50 €</b>, prima <s>26,23 €</s>\n🔻 Sconto <b>45%</b> · 11,73 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BTMY82L4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-28T12:10:21.163540+00:00"
   },
   "amz:B082DJNJK9": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4376,6 +4333,92 @@
      "text": "🎒 <b>DANISH ENDURANCE Reggiseno in Cotone Biologico, Pacco da 1 o 3</b>\n✅ Prezzo per la taglia S: altre taglie e colori possono costare di più\n\n💰 Ora a <b>23,95 €</b>, prima <s>41,95 €</s>\n🔻 Sconto <b>43%</b> · 18,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B082DJNJK9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-28T12:10:21.163540+00:00"
+  },
+  "amz:B01N3OYA33": {
+   "posted": "2026-12-28T12:10:21.163540+00:00",
+   "origin": "api",
+   "asin": "B01N3OYA33",
+   "price": 99.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41u1bqk1GuL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 322,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n👟 <b>Orologio BERING da donna con movimento al quarzo, Bianco &amp; Argento</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>99,50 €</b> <s>199,00 €</s>\n📉 <b>-50%</b> · risparmi 99,50 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B01N3OYA33?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-orologi-sotto-100-euro/\">I migliori orologi sotto i 100 euro</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GCDB6DR8": {
+   "posted": "2026-12-28T12:10:21.163540+00:00",
+   "origin": "api",
+   "asin": "B0GCDB6DR8",
+   "price": 15.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/419czbsoGEL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 142,
+     "kind": "photo",
+     "text": "🔨 <b>KidBloom Tagliaerba Giocattolo per Bambini con Effetti Sonori e…</b>\n\n💶 <b>15,99 €</b> anziché <s>29,99 €</s>\n📉 <b>-47%</b> · risparmi 14,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GCDB6DR8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07W5JKFQC": {
+   "posted": "2026-12-28T12:10:21.163540+00:00",
+   "origin": "api",
+   "asin": "B07W5JKFQC",
+   "price": 20.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Q4oU1le-L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 290,
+     "kind": "photo",
+     "text": "📱 <b>Logitech G G203 LIGHTSYNC Mouse Gaming con Illuminazione RGB</b>\n\n🏷️ <b>20,49 €</b> anziché <s>34,99 €</s>\n📉 Risparmi 14,50 € (<b>-41%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B07W5JKFQC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FKTKHZYD": {
+   "posted": "2026-12-28T12:10:21.163540+00:00",
+   "origin": "api",
+   "asin": "B0FKTKHZYD",
+   "price": 110.66,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41RyzAPYTjL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 354,
+     "kind": "photo",
+     "text": "😱 <b>Cecotec Friggitrice ad Aria e Forno</b>\n\n💰 <b>110,66 €</b> anziché <s>169,00 €</s>\n🔻 Sconto <b>35%</b> · 58,34 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0FKTKHZYD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-friggitrici-ad-aria/\">Le migliori friggitrici ad aria</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GZP29Q4V": {
+   "posted": "2026-12-28T12:10:21.163540+00:00",
+   "origin": "api",
+   "asin": "B0GZP29Q4V",
+   "price": 339.93,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51jiJFFf7LL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 325,
+     "kind": "photo",
+     "text": "💅 <b>Philips Sonicare Next-Generation DiamondClean 9900 Prestige…</b>\n\n🏷️ <b>A 339,93 €</b> invece di <s>493,01 €</s>\n📉 Risparmi 153,08 € (<b>-31%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GZP29Q4V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4389,15 +4432,6 @@
  },
  "last_price_refresh": "2026-12-28T06:12:24.910439+00:00",
  "kw_recent": [
-  "tablet samsung galaxy tab",
-  "rossetto",
-  "seggiolone pappa",
-  "smerigliatrice angolare",
-  "smartphone samsung galaxy",
-  "borsa fasciatoio zaino",
-  "saldatrice inverter",
-  "la roche posay",
-  "lego duplo",
   "pannolini pampers",
   "palestrina neonato",
   "milwaukee avvitatore",
@@ -4442,12 +4476,18 @@
   "gel doccia",
   "passeggino leggero",
   "forbici da potatura",
-  "multicooker"
+  "multicooker",
+  "spazzolino philips sonicare",
+  "tastiera logitech",
+  "dispositivo antiabbandono",
+  "tagliaerba a batteria",
+  "orologio fossil",
+  "friggitrice ad aria ninja",
+  "aspiratore nasale elettrico",
+  "friggitrice ad aria philips",
+  "libri tattili neonato"
  ],
  "hub_kw_recent": [
-  "tastiera meccanica",
-  "parka donna",
-  "cuffie wireless",
   "ripetitore wifi",
   "fire tv",
   "valigia bagaglio a mano",
@@ -4501,43 +4541,46 @@
   "power bank anker",
   "zaino porta pc samsonite",
   "proteine whey myprotein",
-  "smart tv 4k samsung"
+  "smart tv 4k samsung",
+  "detersivo piatti fairy",
+  "ssd nvme crucial",
+  "rossetto l'oréal"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
    "hash": "68e8157f20d09d62a0d2a24e7930d05ef041a41a",
    "id": 10,
-   "at": "2026-12-27T11:42:42.317943+00:00"
+   "at": "2026-12-28T12:10:21.163540+00:00"
   },
   "@TheOffersClub_Tech": {
    "hash": "2b0dda19c058eaa38c25e5256135ae02e6c67eca",
    "id": 7,
-   "at": "2026-12-27T11:42:42.317943+00:00"
+   "at": "2026-12-28T12:10:21.163540+00:00"
   },
   "@theoffersclub_casa": {
    "hash": "556b683b33e08c6c02cae26fedcc64b90912a987",
    "id": 57,
-   "at": "2026-12-27T11:42:42.317943+00:00"
+   "at": "2026-12-28T12:10:21.163540+00:00"
   },
   "@theoffersclub_Utensili": {
    "hash": "920474891c7b60ef7965c9cb69085458b09fbed0",
    "id": 7,
-   "at": "2026-12-27T11:42:42.317943+00:00"
+   "at": "2026-12-28T12:10:21.163540+00:00"
   },
   "@theoffersclub_persona": {
    "hash": "9d78d08e22da93f883e85fed5bfe969c83ad3162",
    "id": 6,
-   "at": "2026-12-27T11:42:42.317943+00:00"
+   "at": "2026-12-28T12:10:21.163540+00:00"
   },
   "@theoffersclub_moda": {
    "hash": "083dc66f8c2f4e5f9be3a52e6e1cd66002c97497",
    "id": 5,
-   "at": "2026-12-27T11:42:42.317943+00:00"
+   "at": "2026-12-28T12:10:21.163540+00:00"
   },
   "@theoffersclub_bimbi": {
    "hash": "61f4592119fad88b659a2f21b6f012b926c3c6cc",
    "id": 6,
-   "at": "2026-12-27T11:42:42.317943+00:00"
+   "at": "2026-12-28T12:10:21.163540+00:00"
   }
  },
  "stats": {
@@ -4557,16 +4600,16 @@
  "report": {
   "day": "2026-12-28",
   "posts": {
-   "@theoffersclub_Utensili": 2,
+   "@theoffersclub_Utensili": 3,
    "@theoffersclub_hub": 5,
-   "@theoffersclub_persona": 3,
+   "@theoffersclub_persona": 4,
    "@theoffersclub_bimbi": 2,
-   "@TheOffersClub_Tech": 4,
-   "@theoffersclub_casa": 2,
-   "@theoffersclub_moda": 1
+   "@TheOffersClub_Tech": 5,
+   "@theoffersclub_casa": 3,
+   "@theoffersclub_moda": 2
   },
   "expired": 9,
-  "errors": 8,
+  "errors": 9,
   "sent": false
  },
  "recent_posts": [
@@ -4953,6 +4996,36 @@
    "type": "",
    "title": "DANISH ENDURANCE Reggiseno in Cotone Biologico, Pacco da 1 o 3, 3 X Multicolore (1 X Nero, 1 X Grigio, 1 X Blu), S",
    "at": "2026-12-28T11:42:09.400644+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "orologio",
+   "title": "Orologio BERING da donna con movimento al quarzo, Bianco & Argento, Vetro zaffiro, 31 mm",
+   "at": "2026-12-28T12:10:21.163540+00:00"
+  },
+  {
+   "chat": "@theoffersclub_Utensili",
+   "type": "",
+   "title": "KidBloom Tagliaerba Giocattolo per Bambini con Effetti Sonori e Luminosi | Attrezzi da Lavoro Bambini con Design Regolabile, Giochi da Giardino per Ba",
+   "at": "2026-12-28T12:10:21.163540+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "mouse",
+   "title": "Logitech G G203 LIGHTSYNC Mouse Gaming con Illuminazione RGB - Nero | Personalizzabile, 6 Pulsanti Programmabili, Sensore per Gaming, Tracciamento a 8",
+   "at": "2026-12-28T12:10:21.163540+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "friggitrice",
+   "title": "Cecotec Friggitrice ad Aria e Forno, Air Fryer Cecofry FoodCourt 18000 4Pizza. 2700W, Forno 12\", Temp. Max 230ºC, 18L Parete Divisoria, 200ºC, Funzion",
+   "at": "2026-12-28T12:10:21.163540+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "spazzolino",
+   "title": "Philips Sonicare Next-Generation DiamondClean 9900 Prestige Spazzolino elettrico - con SenseIQ, Feedback di copertura totale, Feedback di pressione, 2",
+   "at": "2026-12-28T12:10:21.163540+00:00"
   }
  ]
 }
