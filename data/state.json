@@ -1,9 +1,5 @@
 {
  "posted": {
-  "amz:B0GK1SSJ4J": "2026-12-18T08:44:40.358796+00:00",
-  "amz:B08BLQZBJ7": "2026-12-18T08:44:40.358796+00:00",
-  "amz:B0GD75FQ94": "2026-12-18T08:44:40.358796+00:00",
-  "amz:B0HPSNYMLW": "2026-12-18T08:44:40.358796+00:00",
   "amz:B0DV5RJ6ZV": "2026-12-18T09:12:24.061966+00:00",
   "amz:B0713M7PSP": "2026-12-18T09:42:03.644571+00:00",
   "amz:B0FF3Z742L": "2026-12-18T09:42:03.644571+00:00",
@@ -812,7 +808,9 @@
   "amz:B01ENLI66G": "2026-12-28T08:07:52.490138+00:00",
   "amz:B0FZK1QYYP": "2026-12-28T08:07:52.490138+00:00",
   "amz:B0C2RSK776": "2026-12-28T08:07:52.490138+00:00",
-  "amz:B0DD2HYX6L": "2026-12-28T08:42:50.064139+00:00"
+  "amz:B0DD2HYX6L": "2026-12-28T08:42:50.064139+00:00",
+  "amz:B0GRZLJL6M": "2026-12-28T09:10:44.327813+00:00",
+  "amz:B0CX1XM4Y1": "2026-12-28T09:10:44.327813+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4162,7 +4160,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T08:42:50.064139+00:00"
+   "checked": "2026-12-28T09:10:44.327813+00:00"
   },
   "amz:B0HTTPWMYZ": {
    "posted": "2026-12-28T07:42:26.056587+00:00",
@@ -4180,7 +4178,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T08:42:50.064139+00:00"
+   "checked": "2026-12-28T09:10:44.327813+00:00"
   },
   "amz:B01ENLI66G": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4198,7 +4196,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T08:42:50.064139+00:00"
+   "checked": "2026-12-28T09:10:44.327813+00:00"
   },
   "amz:B0FZK1QYYP": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4216,7 +4214,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T08:42:50.064139+00:00"
+   "checked": "2026-12-28T09:10:44.327813+00:00"
   },
   "amz:B0C2RSK776": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4234,7 +4232,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T08:42:50.064139+00:00"
+   "checked": "2026-12-28T09:10:44.327813+00:00"
   },
   "amz:B0DD2HYX6L": {
    "posted": "2026-12-28T08:42:50.064139+00:00",
@@ -4249,6 +4247,41 @@
      "id": 286,
      "kind": "photo",
      "text": "Non capita spesso\n💻 <b>Amazon Ember serie QLED da 50\" con Fire TV (ultimo modello)</b>\n\n💰 <b>399,99 €</b> <s>699,99 €</s>\n📉 <b>-43%</b> · risparmi 300,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DD2HYX6L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-28T09:10:44.327813+00:00"
+  },
+  "amz:B0GRZLJL6M": {
+   "posted": "2026-12-28T09:10:44.327813+00:00",
+   "origin": "api",
+   "asin": "B0GRZLJL6M",
+   "price": 49.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41EVLviUE9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 323,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🚨 <b>Asciugacapelli, 110.000 giri/min ad alta velocità con Phon Capelli…</b>\n\n🏷️ <b>49,99 €</b> <s>82,99 €</s>\n📉 <b>-40%</b> · risparmi 33,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GRZLJL6M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-asciugacapelli/\">I migliori asciugacapelli</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CX1XM4Y1": {
+   "posted": "2026-12-28T09:10:44.327813+00:00",
+   "origin": "api",
+   "asin": "B0CX1XM4Y1",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31tldYPihIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 480,
+     "kind": "photo",
+     "text": "🖥️ <b>Sony ULT FIELD 1 Speaker Bluetooth portatile wireless</b>\n\n🏷️ <b>A 59,99 €</b> invece di <s>139,00 €</s>\n🤑 <b>-57%</b>, risparmi 79,01 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CX1XM4Y1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -4311,7 +4344,8 @@
   "smart tv 55 pollici",
   "sterilizzatore biberon philips avent",
   "trapano a percussione",
-  "termometro infrarossi bambini"
+  "termometro infrarossi bambini",
+  "asciugacapelli dyson"
  ],
  "hub_kw_recent": [
   "occhiali da sole donna",
@@ -4365,7 +4399,9 @@
   "pannello solare portatile",
   "borsa calvin klein",
   "set coltelli zwilling",
-  "echo show"
+  "echo show",
+  "bilancia da cucina",
+  "cassa bluetooth jbl"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4422,13 +4458,13 @@
   "day": "2026-12-28",
   "posts": {
    "@theoffersclub_Utensili": 1,
-   "@theoffersclub_hub": 2,
-   "@theoffersclub_persona": 1,
+   "@theoffersclub_hub": 3,
+   "@theoffersclub_persona": 2,
    "@theoffersclub_bimbi": 1,
    "@TheOffersClub_Tech": 1
   },
   "expired": 6,
-  "errors": 3,
+  "errors": 4,
   "sent": false
  },
  "recent_posts": [
@@ -4737,6 +4773,18 @@
    "type": "",
    "title": "Amazon Ember serie QLED da 50\" con Fire TV (ultimo modello), Smart TV 4K | Ultra HD, HDR10+, Dolby Vision, Processore quad-core, Controllo vocale con ",
    "at": "2026-12-28T08:42:50.064139+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "asciugacapelli",
+   "title": "Asciugacapelli, 110.000 giri/min ad alta velocità con Phon Capelli Ionico | Asciugacapelli Asciugatura Rapida Anticrespo, con Diffusore, Mini Phon da ",
+   "at": "2026-12-28T09:10:44.327813+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "cassa bluetooth",
+   "title": "Sony ULT FIELD 1 Speaker Bluetooth portatile wireless | Bass Boost, impermeabile IP67, resistente a polvere e urti, batteria 12 ore, outdoor e viaggi ",
+   "at": "2026-12-28T09:10:44.327813+00:00"
   }
  ]
 }
