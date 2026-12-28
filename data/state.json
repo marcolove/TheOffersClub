@@ -1,15 +1,5 @@
 {
  "posted": {
-  "amz:B0BL27BC6G": "2026-12-18T10:43:45.961217+00:00",
-  "amz:B08B5WL7VD": "2026-12-18T11:01:06.967904+00:00",
-  "amz:1472154665": "2026-12-18T11:01:06.967904+00:00",
-  "amz:1439819068": "2026-12-18T11:01:06.967904+00:00",
-  "amz:B07PKWCP3F": "2026-12-18T11:01:06.967904+00:00",
-  "amz:B0CGQ466W8": "2026-12-18T11:01:06.967904+00:00",
-  "amz:B07FCLBWD9": "2026-12-18T11:01:06.967904+00:00",
-  "amz:B0D19716WM": "2026-12-18T11:01:06.967904+00:00",
-  "amz:B0F6VLSQ5C": "2026-12-18T11:01:06.967904+00:00",
-  "amz:B07TZ15YMR": "2026-12-18T11:01:06.967904+00:00",
   "amz:B0H4L89RBY": "2026-12-18T11:12:16.338882+00:00",
   "amz:B002SNA890": "2026-12-18T11:12:16.338882+00:00",
   "amz:B07H13WDYL": "2026-12-18T11:12:16.338882+00:00",
@@ -808,7 +798,10 @@
   "amz:B0DJ9Q3PJB": "2026-12-28T09:41:15.563518+00:00",
   "amz:B0FLB2LRM3": "2026-12-28T10:42:06.976271+00:00",
   "amz:B0HPP6LF5J": "2026-12-28T10:42:06.976271+00:00",
-  "amz:B08D9V8CJ1": "2026-12-28T10:42:06.976271+00:00"
+  "amz:B08D9V8CJ1": "2026-12-28T10:42:06.976271+00:00",
+  "amz:B0000YVP00": "2026-12-28T11:11:27.375911+00:00",
+  "amz:B0BXYK15H2": "2026-12-28T11:11:27.375911+00:00",
+  "amz:B0GJTBKGDV": "2026-12-28T11:11:27.375911+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4104,7 +4097,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:42:06.976271+00:00"
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B0HTTPWMYZ": {
    "posted": "2026-12-28T07:42:26.056587+00:00",
@@ -4122,7 +4115,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:42:06.976271+00:00"
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B01ENLI66G": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4140,7 +4133,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:42:06.976271+00:00"
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B0FZK1QYYP": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4158,7 +4151,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:42:06.976271+00:00"
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B0C2RSK776": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4176,7 +4169,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:42:06.976271+00:00"
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B0DD2HYX6L": {
    "posted": "2026-12-28T08:42:50.064139+00:00",
@@ -4194,7 +4187,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:42:06.976271+00:00"
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B0GRZLJL6M": {
    "posted": "2026-12-28T09:10:44.327813+00:00",
@@ -4212,7 +4205,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:42:06.976271+00:00"
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B0CX1XM4Y1": {
    "posted": "2026-12-28T09:10:44.327813+00:00",
@@ -4230,7 +4223,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:42:06.976271+00:00"
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B0DJ9Q3PJB": {
    "posted": "2026-12-28T09:41:15.563518+00:00",
@@ -4248,7 +4241,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:42:06.976271+00:00"
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B0FLB2LRM3": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -4265,7 +4258,8 @@
      "text": "Sconto pazzesco!\n💻 <b>Amazon Alexa Tablet 8 (novità), 4 GB di RAM, 64 GB, Rosa Antico</b>\n\n💶 <b>A 114,00 €</b> invece di <s>229,99 €</s>\n🔻 Sconto <b>50%</b> · 115,99 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FLB2LRM3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B0HPP6LF5J": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -4282,7 +4276,8 @@
      "text": "🪴 <b>Nicky Thun Magia di Natale, 18 Rotoli di Carta Cucina a 2 Veli</b>\n\n💰 <b>17,49 €</b> <s>24,99 €</s>\n📉 Risparmi 7,50 € (<b>-30%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HPP6LF5J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-28T11:11:27.375911+00:00"
   },
   "amz:B08D9V8CJ1": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
@@ -4299,6 +4294,58 @@
      "text": "🎒 <b>Hawkers Occhiali da sole ONE X per uomini e donne</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>29,99 €</b>, prima <s>59,99 €</s>\n📉 Risparmi 30,00 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08D9V8CJ1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-28T11:11:27.375911+00:00"
+  },
+  "amz:B0000YVP00": {
+   "posted": "2026-12-28T11:11:27.375911+00:00",
+   "origin": "api",
+   "asin": "B0000YVP00",
+   "price": 27.92,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/313sgvhVlYL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 208,
+     "kind": "photo",
+     "text": "Non capita spesso\n🛁 <b>Motorola Nursery AM24 Baby Monitor Audio Digitale Bambini</b>\n\n🏷️ Scende a <b>27,92 €</b> (era <s>49,99 €</s>)\n🔻 Sconto <b>44%</b> · 22,07 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0000YVP00?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-baby-monitor/\">I migliori baby monitor</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BXYK15H2": {
+   "posted": "2026-12-28T11:11:27.375911+00:00",
+   "origin": "api",
+   "asin": "B0BXYK15H2",
+   "price": 94.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/5133gvFjWFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 353,
+     "kind": "photo",
+     "text": "Questo vola via\n⚡ <b>Nespresso MACCHINA INISSIA E 100 CAPSULE</b>\n\n🏷️ Ora a <b>94,90 €</b>, prima <s>146,90 €</s>\n🤑 <b>-35%</b>, risparmi 52,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BXYK15H2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-macchine-caffe-espresso/\">Le migliori macchine da caffè espresso per casa</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GJTBKGDV": {
+   "posted": "2026-12-28T11:11:27.375911+00:00",
+   "origin": "api",
+   "asin": "B0GJTBKGDV",
+   "price": 259.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41TMrCwM4JL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 288,
+     "kind": "photo",
+     "text": "💻 <b>Epson EcoTank ET-2955 Stampante con Serbatoi D’inchiostro</b>\n\n💶 Scende a <b>259,99 €</b> (era <s>371,99 €</s>)\n📉 Risparmi 112,00 € (<b>-30%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0GJTBKGDV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4312,17 +4359,6 @@
  },
  "last_price_refresh": "2026-12-28T06:12:24.910439+00:00",
  "kw_recent": [
-  "metro a nastro stanley",
-  "pigiama donna",
-  "tv oled",
-  "cuscino allattamento",
-  "set pentole lagostina",
-  "shampoo anticaduta",
-  "set chiavi a bussola",
-  "monitor gaming 144hz",
-  "passeggino leggero",
-  "luce pulsata philips lumea",
-  "scala in alluminio",
   "docking station usb c",
   "eyeliner",
   "mutandine pannolino",
@@ -4365,12 +4401,24 @@
   "macchina sottovuoto",
   "smartphone xiaomi",
   "rotoli carta cucina scottex",
-  "kindle"
+  "kindle",
+  "matita sopracciglia",
+  "nike air force 1",
+  "lettino da viaggio",
+  "einhell power x-change kit",
+  "ferro da stiro con caldaia",
+  "stampante multifunzione hp",
+  "balsamo capelli",
+  "k-way giacca",
+  "orologio gps bambini",
+  "valigetta attrezzi",
+  "macchina caffè de'longhi",
+  "tagliacapelli",
+  "sciarpa",
+  "baby monitor",
+  "soffiatore foglie"
  ],
  "hub_kw_recent": [
-  "occhiali da sole donna",
-  "macchina caffè de'longhi",
-  "mascara maybelline",
   "action cam",
   "borsa a tracolla donna",
   "lampada smart",
@@ -4424,7 +4472,10 @@
   "cassa bluetooth jbl",
   "sneakers puma",
   "smartwatch garmin",
-  "occhiali da sole oakley"
+  "occhiali da sole oakley",
+  "drone dji",
+  "orologio michael kors",
+  "chiavetta usb sandisk"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4483,12 +4534,12 @@
    "@theoffersclub_Utensili": 1,
    "@theoffersclub_hub": 5,
    "@theoffersclub_persona": 2,
-   "@theoffersclub_bimbi": 1,
-   "@TheOffersClub_Tech": 2,
-   "@theoffersclub_casa": 1
+   "@theoffersclub_bimbi": 2,
+   "@TheOffersClub_Tech": 3,
+   "@theoffersclub_casa": 2
   },
   "expired": 9,
-  "errors": 6,
+  "errors": 7,
   "sent": false
  },
  "recent_posts": [
@@ -4833,6 +4884,24 @@
    "type": "",
    "title": "Hawkers Occhiali da sole ONE X per uomini e donne",
    "at": "2026-12-28T10:42:06.976271+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "videocamera",
+   "title": "Motorola Nursery AM24 Baby Monitor Audio Digitale Bambini | DECT, Visualizzazione temperatura ambiente, Microfono con sensibilità, Funzione conversazi",
+   "at": "2026-12-28T11:11:27.375911+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "macchina caffè",
+   "title": "Nespresso MACCHINA INISSIA E 100 CAPSULE – Inissia EN80B Macchina Caffè di De’Longhi con 100 Capsule Caffè Selezione Ispirazione Italiana, Riciclabile",
+   "at": "2026-12-28T11:11:27.375911+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "",
+   "title": "Epson EcoTank ET-2955 Stampante con Serbatoi D’inchiostro | Stampa a Casa Alti Volumi | Wi-Fi | A4 | Stampa, Copia, Scansione | Display LCD 3.7 cm | S",
+   "at": "2026-12-28T11:11:27.375911+00:00"
   }
  ]
 }
