@@ -810,28 +810,12 @@
   "amz:B086QLM9BV": "2026-12-27T20:09:51.440407+00:00",
   "amz:B0BM9P4RWK": "2026-12-27T20:43:05.237664+00:00",
   "amz:B0D9225HPL": "2026-12-27T20:43:05.237664+00:00",
-  "amz:B081X1BHSC": "2026-12-27T20:43:05.237664+00:00"
+  "amz:B081X1BHSC": "2026-12-27T20:43:05.237664+00:00",
+  "amz:B0CP5GHKHH": "2026-12-28T07:42:26.056587+00:00",
+  "amz:B0HTTPWMYZ": "2026-12-28T07:42:26.056587+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0F4RBKRXM": {
-   "posted": "2026-12-25T07:41:01.660904+00:00",
-   "origin": "api",
-   "asin": "B0F4RBKRXM",
-   "price": 35.96,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31HnF8VYAWL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 442,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n⌚ <b>Calvin Klein Donna Sneakers con Suola Alta Lace Up in Pelle</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>35,96 €</b> anziché <s>129,90 €</s>\n🔻 Sconto <b>72%</b> · 93,94 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F4RBKRXM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo del 25/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T06:12:24.910439+00:00"
-  },
   "amz:B01LN1R8CM": {
    "posted": "2026-12-25T08:10:43.892170+00:00",
    "origin": "api",
@@ -4215,6 +4199,40 @@
     }
    ],
    "checked": "2026-12-28T06:12:24.910439+00:00"
+  },
+  "amz:B0CP5GHKHH": {
+   "posted": "2026-12-28T07:42:26.056587+00:00",
+   "origin": "api",
+   "asin": "B0CP5GHKHH",
+   "price": 119.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41L0VzKk3CL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 140,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🔩 <b>3 in 1 Saldatrice a Filo Continuo No Gas 130A, Saldatrice MIG/MMA</b>\n\n💰 <b>119,00 €</b> anziché <s>169,00 €</s>\n📉 <b>-30%</b> · risparmi 50,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CP5GHKHH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HTTPWMYZ": {
+   "posted": "2026-12-28T07:42:26.056587+00:00",
+   "origin": "api",
+   "asin": "B0HTTPWMYZ",
+   "price": 531.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41OShoIAJKL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 478,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n💣 <b>AFERIY P180 Power Station Con Pannello Solare 100W Centrale…</b>\n\n💸 <b>531,00 €</b> <s>1.199,00 €</s>\n🤑 <b>-56%</b>, risparmi 668,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HTTPWMYZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_Utensili\">Utensili &amp; Fai da te</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4261,10 +4279,10 @@
   "seggiolone pappa",
   "smerigliatrice angolare",
   "smartphone samsung galaxy",
-  "borsa fasciatoio zaino"
+  "borsa fasciatoio zaino",
+  "saldatrice inverter"
  ],
  "hub_kw_recent": [
-  "tagliacapelli",
   "occhiali da sole donna",
   "macchina caffè de'longhi",
   "mascara maybelline",
@@ -4310,7 +4328,10 @@
   "fire tv stick 4k",
   "trapano bosch",
   "zaino eastpak",
-  "pentola a pressione"
+  "pentola a pressione",
+  "leggings sportivi donna",
+  "lavapavimenti",
+  "pannello solare portatile"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4365,9 +4386,12 @@
  "admin": {},
  "report": {
   "day": "2026-12-28",
-  "posts": {},
+  "posts": {
+   "@theoffersclub_Utensili": 1,
+   "@theoffersclub_hub": 1
+  },
   "expired": 6,
-  "errors": 0,
+  "errors": 1,
   "sent": false
  },
  "recent_posts": [
@@ -4640,6 +4664,18 @@
    "type": "",
    "title": "Lagostina Ramata, Padella Antiaderente Ø 28 cm, Effetto Rame | In Alluminio con Rivestimento Titanium Easy, Thermo-Signal, Manico Ergonomico in Bakeli",
    "at": "2026-12-27T20:43:05.237664+00:00"
+  },
+  {
+   "chat": "@theoffersclub_Utensili",
+   "type": "",
+   "title": "3 in 1 Saldatrice a Filo Continuo No Gas 130A, Saldatrice MIG/MMA | Kit pronto all'uso con casco autoscurante, filo animato No Gas 1,0 mm, display LED",
+   "at": "2026-12-28T07:42:26.056587+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "AFERIY P180 Power Station Con Pannello Solare 100W Centrale Elettrica Portatile 1800W 1024Wh Batteria LiFePO4 Ricarica Rapida, UPS <10ms, 9 Uscite, Co",
+   "at": "2026-12-28T07:42:26.056587+00:00"
   }
  ]
 }
