@@ -805,7 +805,10 @@
   "amz:B0DD2HYX6L": "2026-12-28T08:42:50.064139+00:00",
   "amz:B0GRZLJL6M": "2026-12-28T09:10:44.327813+00:00",
   "amz:B0CX1XM4Y1": "2026-12-28T09:10:44.327813+00:00",
-  "amz:B0DJ9Q3PJB": "2026-12-28T09:41:15.563518+00:00"
+  "amz:B0DJ9Q3PJB": "2026-12-28T09:41:15.563518+00:00",
+  "amz:B0FLB2LRM3": "2026-12-28T10:42:06.976271+00:00",
+  "amz:B0HPP6LF5J": "2026-12-28T10:42:06.976271+00:00",
+  "amz:B08D9V8CJ1": "2026-12-28T10:42:06.976271+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -4101,7 +4104,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:11:35.934912+00:00"
+   "checked": "2026-12-28T10:42:06.976271+00:00"
   },
   "amz:B0HTTPWMYZ": {
    "posted": "2026-12-28T07:42:26.056587+00:00",
@@ -4119,7 +4122,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:11:35.934912+00:00"
+   "checked": "2026-12-28T10:42:06.976271+00:00"
   },
   "amz:B01ENLI66G": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4137,7 +4140,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:11:35.934912+00:00"
+   "checked": "2026-12-28T10:42:06.976271+00:00"
   },
   "amz:B0FZK1QYYP": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4155,7 +4158,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:11:35.934912+00:00"
+   "checked": "2026-12-28T10:42:06.976271+00:00"
   },
   "amz:B0C2RSK776": {
    "posted": "2026-12-28T08:07:52.490138+00:00",
@@ -4173,7 +4176,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:11:35.934912+00:00"
+   "checked": "2026-12-28T10:42:06.976271+00:00"
   },
   "amz:B0DD2HYX6L": {
    "posted": "2026-12-28T08:42:50.064139+00:00",
@@ -4191,7 +4194,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:11:35.934912+00:00"
+   "checked": "2026-12-28T10:42:06.976271+00:00"
   },
   "amz:B0GRZLJL6M": {
    "posted": "2026-12-28T09:10:44.327813+00:00",
@@ -4209,7 +4212,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:11:35.934912+00:00"
+   "checked": "2026-12-28T10:42:06.976271+00:00"
   },
   "amz:B0CX1XM4Y1": {
    "posted": "2026-12-28T09:10:44.327813+00:00",
@@ -4227,7 +4230,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:11:35.934912+00:00"
+   "checked": "2026-12-28T10:42:06.976271+00:00"
   },
   "amz:B0DJ9Q3PJB": {
    "posted": "2026-12-28T09:41:15.563518+00:00",
@@ -4245,7 +4248,58 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T10:11:35.934912+00:00"
+   "checked": "2026-12-28T10:42:06.976271+00:00"
+  },
+  "amz:B0FLB2LRM3": {
+   "posted": "2026-12-28T10:42:06.976271+00:00",
+   "origin": "api",
+   "asin": "B0FLB2LRM3",
+   "price": 114.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31yrCuPtccL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 287,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n💻 <b>Amazon Alexa Tablet 8 (novità), 4 GB di RAM, 64 GB, Rosa Antico</b>\n\n💶 <b>A 114,00 €</b> invece di <s>229,99 €</s>\n🔻 Sconto <b>50%</b> · 115,99 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FLB2LRM3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HPP6LF5J": {
+   "posted": "2026-12-28T10:42:06.976271+00:00",
+   "origin": "api",
+   "asin": "B0HPP6LF5J",
+   "price": 17.49,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51fOHfNTfGL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 352,
+     "kind": "photo",
+     "text": "🪴 <b>Nicky Thun Magia di Natale, 18 Rotoli di Carta Cucina a 2 Veli</b>\n\n💰 <b>17,49 €</b> <s>24,99 €</s>\n📉 Risparmi 7,50 € (<b>-30%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HPP6LF5J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B08D9V8CJ1": {
+   "posted": "2026-12-28T10:42:06.976271+00:00",
+   "origin": "api",
+   "asin": "B08D9V8CJ1",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21vagso-14L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 482,
+     "kind": "photo",
+     "text": "🎒 <b>Hawkers Occhiali da sole ONE X per uomini e donne</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>29,99 €</b>, prima <s>59,99 €</s>\n📉 Risparmi 30,00 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08D9V8CJ1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4306,7 +4360,12 @@
   "sterilizzatore biberon philips avent",
   "trapano a percussione",
   "termometro infrarossi bambini",
-  "asciugacapelli dyson"
+  "asciugacapelli dyson",
+  "smartwatch garmin",
+  "macchina sottovuoto",
+  "smartphone xiaomi",
+  "rotoli carta cucina scottex",
+  "kindle"
  ],
  "hub_kw_recent": [
   "occhiali da sole donna",
@@ -4363,7 +4422,9 @@
   "echo show",
   "bilancia da cucina",
   "cassa bluetooth jbl",
-  "sneakers puma"
+  "sneakers puma",
+  "smartwatch garmin",
+  "occhiali da sole oakley"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4420,13 +4481,14 @@
   "day": "2026-12-28",
   "posts": {
    "@theoffersclub_Utensili": 1,
-   "@theoffersclub_hub": 4,
+   "@theoffersclub_hub": 5,
    "@theoffersclub_persona": 2,
    "@theoffersclub_bimbi": 1,
-   "@TheOffersClub_Tech": 1
+   "@TheOffersClub_Tech": 2,
+   "@theoffersclub_casa": 1
   },
   "expired": 9,
-  "errors": 5,
+  "errors": 6,
   "sent": false
  },
  "recent_posts": [
@@ -4753,6 +4815,24 @@
    "type": "",
    "title": "Puma Sneaker Unisex Softride St Miler, Puma Nero Puma Bianco Forte Grigio, 36 EU",
    "at": "2026-12-28T09:41:15.563518+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "tablet",
+   "title": "Amazon Alexa Tablet 8 (novità), 4 GB di RAM, 64 GB, Rosa Antico | Tablet compatto da 8,7″, Display brillante, Batteria che dura tutto il giorno, Con G",
+   "at": "2026-12-28T10:42:06.976271+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "Nicky Thun Magia di Natale, 18 Rotoli di Carta Cucina a 2 Veli | 70 Strappi per Rotolo, Tre Differenti Decori Natalizi, Ideale per la Cucina e per la ",
+   "at": "2026-12-28T10:42:06.976271+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Hawkers Occhiali da sole ONE X per uomini e donne",
+   "at": "2026-12-28T10:42:06.976271+00:00"
   }
  ]
 }
