@@ -772,28 +772,11 @@
   "amz:B0FDGRT4RH": "2026-12-28T15:08:33.375574+00:00",
   "amz:B0GLG2X1VG": "2026-12-28T15:43:56.186781+00:00",
   "amz:B0CXGT593P": "2026-12-28T16:08:54.108407+00:00",
-  "amz:B0B5T76WQ6": "2026-12-28T16:08:54.108407+00:00"
+  "amz:B0B5T76WQ6": "2026-12-28T16:08:54.108407+00:00",
+  "amz:B091DKV77Q": "2026-12-28T16:44:46.081576+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0H9XM6LRM": {
-   "posted": "2026-12-25T16:44:13.262641+00:00",
-   "origin": "api",
-   "asin": "B0H9XM6LRM",
-   "price": 399.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31KwE9tL5LL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 319,
-     "kind": "photo",
-     "text": "Questo merita\n🛁 <b>ECOVACS T90 MAX PRO OMNI Robot Aspirapolvere Lavapavimenti 40000 Pa</b>\n\n💶 Scende a <b>399,00 €</b> (era <s>599,00 €</s>)\n🤑 <b>-33%</b>, risparmi 200,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0H9XM6LRM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo rilevato il 25/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-28T15:43:56.186781+00:00"
-  },
   "amz:B07BN1BPV7": {
    "posted": "2026-12-25T17:09:00.347186+00:00",
    "origin": "api",
@@ -3960,7 +3943,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0BXYK15H2": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -3978,7 +3961,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0GJTBKGDV": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
@@ -3996,7 +3979,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0030BEIL8": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4014,7 +3997,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0CJ9MYD68": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4032,7 +4015,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0BTMY82L4": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4050,7 +4033,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B082DJNJK9": {
    "posted": "2026-12-28T11:42:09.400644+00:00",
@@ -4068,7 +4051,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B01N3OYA33": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4086,7 +4069,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0GCDB6DR8": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4104,7 +4087,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B07W5JKFQC": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4122,7 +4105,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0FKTKHZYD": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4140,7 +4123,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0GZP29Q4V": {
    "posted": "2026-12-28T12:10:21.163540+00:00",
@@ -4158,7 +4141,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0DJ974CHT": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4176,7 +4159,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B07PJVCWC2": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4194,7 +4177,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0GYJ21RN4": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4212,7 +4195,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0D5QTQTV1": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4230,7 +4213,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0DMFFVNZH": {
    "posted": "2026-12-28T12:43:43.611933+00:00",
@@ -4248,7 +4231,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B07S8PYN6W": {
    "posted": "2026-12-28T13:12:21.918613+00:00",
@@ -4266,7 +4249,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0GM1NNY7D": {
    "posted": "2026-12-28T13:45:27.432451+00:00",
@@ -4284,7 +4267,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0FJ9SM388": {
    "posted": "2026-12-28T14:08:46.968066+00:00",
@@ -4302,7 +4285,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0FNWDB7BL": {
    "posted": "2026-12-28T14:08:46.968066+00:00",
@@ -4320,7 +4303,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0DFNWC8PW": {
    "posted": "2026-12-28T14:43:40.271969+00:00",
@@ -4338,7 +4321,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0FDGRT4RH": {
    "posted": "2026-12-28T15:08:33.375574+00:00",
@@ -4356,7 +4339,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0GLG2X1VG": {
    "posted": "2026-12-28T15:43:56.186781+00:00",
@@ -4374,7 +4357,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0CXGT593P": {
    "posted": "2026-12-28T16:08:54.108407+00:00",
@@ -4392,7 +4375,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
   },
   "amz:B0B5T76WQ6": {
    "posted": "2026-12-28T16:08:54.108407+00:00",
@@ -4410,7 +4393,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-28T16:38:26.612250+00:00"
+   "checked": "2026-12-28T16:44:46.081576+00:00"
+  },
+  "amz:B091DKV77Q": {
+   "posted": "2026-12-28T16:44:46.081576+00:00",
+   "origin": "api",
+   "asin": "B091DKV77Q",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41RSgImZT0L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 326,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n👖 <b>Geschallino Piumino Lungo da Donna Cappotto Parka con Inverno…</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 59,99 €</b> invece di <s>89,99 €</s>\n📉 Risparmi 30,00 € (<b>-33%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B091DKV77Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-piumini-invernali/\">I migliori piumini invernali da uomo e donna</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -4472,7 +4472,8 @@
   "nike air max",
   "mascara maybelline",
   "smalto semipermanente",
-  "crema solare viso spf 50"
+  "crema solare viso spf 50",
+  "cappotto donna"
  ],
  "hub_kw_recent": [
   "ugg stivali",
@@ -4593,10 +4594,10 @@
    "@theoffersclub_bimbi": 3,
    "@TheOffersClub_Tech": 9,
    "@theoffersclub_casa": 5,
-   "@theoffersclub_moda": 5
+   "@theoffersclub_moda": 6
   },
   "expired": 13,
-  "errors": 17,
+  "errors": 18,
   "sent": false
  },
  "recent_posts": [
@@ -5103,6 +5104,12 @@
    "type": "",
    "title": "Clinique Superdefense City Block - Protezione Solare Leggera SPF 50 - Crema Idratante Viso (40 ml)",
    "at": "2026-12-28T16:08:54.108407+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "piumino",
+   "title": "Geschallino Piumino Lungo da Donna Cappotto Parka con Inverno Imbottitura Bolle con Collo in Pelliccia Sintetica Rimovibile SS804 Marrone L",
+   "at": "2026-12-28T16:44:46.081576+00:00"
   }
  ]
 }
