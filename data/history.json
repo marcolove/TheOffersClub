@@ -104,15 +104,16 @@
   "title": "Levi's 501 Jeans for Women, Jeans, Donna, Hollow Days, 31W / 30L",
   "url": "https://www.amazon.it/dp/B0B2BH1FBW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31amgl05Q8L._SL500_.jpg",
-  "price": 56.23,
-  "old_price": 120.0,
-  "discount": 53,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Levi's",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0B2BH1FBW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "28/12",
-  "seen": "2026-12-28T20:11:22.674025+00:00"
+  "seen": "2026-12-28T20:11:22.674025+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HPK5Y5HM",
@@ -580,15 +581,16 @@
   "title": "Calvin Klein Donna Abito a T-Shirt Monologo Mini, Nero (Black), XL",
   "url": "https://www.amazon.it/dp/B0FDGRT4RH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31sZ2THDSIL._SL500_.jpg",
-  "price": 27.6,
-  "old_price": 69.9,
-  "discount": 61,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo per la taglia XL: altre taglie e colori possono costare di più",
   "brand": "Calvin Klein",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0FDGRT4RH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "28/12",
-  "seen": "2026-12-28T15:08:33.375574+00:00"
+  "seen": "2026-12-28T15:08:33.375574+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DFNWC8PW",
