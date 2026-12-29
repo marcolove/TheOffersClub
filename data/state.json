@@ -1,9 +1,5 @@
 {
  "posted": {
-  "amz:B0GMRRY447": "2026-12-19T16:45:09.830745+00:00",
-  "amz:B0F5BN2K5V": "2026-12-19T16:45:09.830745+00:00",
-  "amz:B07L6Z451S": "2026-12-19T17:04:13.879149+00:00",
-  "amz:B09GG7LYV6": "2026-12-19T17:04:13.879149+00:00",
   "amz:B09WY98WGF": "2026-12-19T17:12:04.064361+00:00",
   "amz:B08CVRGWHW": "2026-12-19T18:11:43.506373+00:00",
   "amz:B09P5HJMTD": "2026-12-19T18:11:43.506373+00:00",
@@ -758,7 +754,8 @@
   "amz:B0GWN6L3JG": "2026-12-29T16:09:03.828577+00:00",
   "amz:B07R3MSRWB": "2026-12-29T16:45:06.269899+00:00",
   "amz:B0CF4BXWTG": "2026-12-29T16:45:06.269899+00:00",
-  "amz:B0DZ2XMBJM": "2026-12-29T16:45:06.269899+00:00"
+  "amz:B0DZ2XMBJM": "2026-12-29T16:45:06.269899+00:00",
+  "amz:B0D6NDM7C9": "2026-12-29T17:11:10.505112+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3172,7 +3169,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0D471XHTL": {
    "posted": "2026-12-29T09:04:07.769202+00:00",
@@ -3280,7 +3277,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0H4VBRHCD": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3298,7 +3295,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0H37438Y1": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3316,7 +3313,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0HJYZZJMJ": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3334,7 +3331,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0DN2RTJW4": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3352,7 +3349,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B085D7MF2Z": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3370,7 +3367,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0CZPCY8WD": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3388,7 +3385,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0GXYKKTN6": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3406,7 +3403,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0FDH11XMG": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3424,7 +3421,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0BZ2B6X4D": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3442,7 +3439,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B075V1ZSLY": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3460,7 +3457,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0FDF6MGJ7": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3478,7 +3475,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0H5P5LG9R": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3496,7 +3493,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B071L86DCT": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3514,7 +3511,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0FDF5WDKP": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3532,7 +3529,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0DK448X5S": {
    "posted": "2026-12-29T13:12:32.763788+00:00",
@@ -3550,7 +3547,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0HC6S298J": {
    "posted": "2026-12-29T13:46:08.236460+00:00",
@@ -3568,7 +3565,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0D6NYS7L2": {
    "posted": "2026-12-29T14:10:56.927248+00:00",
@@ -3586,7 +3583,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0GYF78CNV": {
    "posted": "2026-12-29T14:10:56.927248+00:00",
@@ -3604,7 +3601,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0HKNQFPNY": {
    "posted": "2026-12-29T14:43:55.102300+00:00",
@@ -3622,7 +3619,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B079YB7DP6": {
    "posted": "2026-12-29T14:43:55.102300+00:00",
@@ -3640,7 +3637,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0D3GXH1C4": {
    "posted": "2026-12-29T14:59:48.178567+00:00",
@@ -3658,7 +3655,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0BZQ9GNYM": {
    "posted": "2026-12-29T14:59:48.178567+00:00",
@@ -3676,7 +3673,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0151NW9EA": {
    "posted": "2026-12-29T15:09:25.546641+00:00",
@@ -3694,7 +3691,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B07H3B5TBG": {
    "posted": "2026-12-29T15:09:25.546641+00:00",
@@ -3712,7 +3709,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0C3WQQRD2": {
    "posted": "2026-12-29T15:42:12.075644+00:00",
@@ -3730,7 +3727,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0GWN6L3JG": {
    "posted": "2026-12-29T16:09:03.828577+00:00",
@@ -3748,7 +3745,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T16:45:06.269899+00:00"
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B07R3MSRWB": {
    "posted": "2026-12-29T16:45:06.269899+00:00",
@@ -3765,7 +3762,8 @@
      "text": "Ribasso forte!\n💣 <b>Calvin Klein Uomo Cintura Formal Plaque Belt 3.5 cm Cintura in Pelle</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>32,58 €</b> anziché <s>54,90 €</s>\n📉 <b>-41%</b> · risparmi 22,32 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07R3MSRWB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0CF4BXWTG": {
    "posted": "2026-12-29T16:45:06.269899+00:00",
@@ -3782,7 +3780,8 @@
      "text": "Questo vola via\n⭐ <b>Twistshake Supporto pieghevole per vasca da bagno per bambini con…</b>\n\n🏷️ Scende a <b>50,55 €</b> (era <s>79,99 €</s>)\n📉 <b>-37%</b> · risparmi 29,44 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CF4BXWTG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-29T17:11:10.505112+00:00"
   },
   "amz:B0DZ2XMBJM": {
    "posted": "2026-12-29T16:45:06.269899+00:00",
@@ -3799,6 +3798,24 @@
      "text": "Nuovo arrivo nel club\n🧺 <b>Dash Power Detersivo Liquido Lavatrice, 100 Lavaggi (4x25), Classico</b>\n\n🏷️ <b>22,99 €</b> anziché <s>33,19 €</s>\n🔻 Sconto <b>31%</b> · 10,20 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DZ2XMBJM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-29T17:11:10.505112+00:00"
+  },
+  "amz:B0D6NDM7C9": {
+   "posted": "2026-12-29T17:11:10.505112+00:00",
+   "origin": "api",
+   "asin": "B0D6NDM7C9",
+   "price": 32.43,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31R6NaTyrHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 342,
+     "kind": "photo",
+     "text": "⌚ <b>Geox U ACTIVART B, Scarpe da Ginnastica Uomo, Sage, 40 EU</b>\n👉 Prezzo per la taglia EU 40: altre taglie e colori possono costare di più\n\n💶 Ora a <b>32,43 €</b>, prima <s>89,90 €</s>\n🔻 Sconto <b>64%</b> · 57,47 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0D6NDM7C9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3812,14 +3829,6 @@
  },
  "last_price_refresh": "2026-12-29T13:12:32.763788+00:00",
  "kw_recent": [
-  "sterilizzatore biberon philips avent",
-  "aspirapolvere senza fili dyson",
-  "tiralatte medela",
-  "crema mani",
-  "levi's jeans uomo",
-  "radio dab",
-  "pistola termica",
-  "lavavetri kärcher",
   "lettino co-sleeping",
   "zaino eastpak",
   "smartphone samsung galaxy",
@@ -3859,7 +3868,11 @@
   "caricatore wireless belkin",
   "vaschetta bagnetto",
   "detersivo lavatrice dash",
-  "cintura uomo pelle"
+  "cintura uomo pelle",
+  "smartband xiaomi",
+  "new balance 530",
+  "echo dot",
+  "cuffie sony"
  ],
  "hub_kw_recent": [
   "orologio casio edifice",
@@ -3976,12 +3989,12 @@
    "@TheOffersClub_Tech": 7,
    "@theoffersclub_bimbi": 5,
    "@theoffersclub_hub": 9,
-   "@theoffersclub_moda": 9,
+   "@theoffersclub_moda": 10,
    "@theoffersclub_persona": 6,
    "@theoffersclub_casa": 2
   },
   "expired": 37,
-  "errors": 22,
+  "errors": 23,
   "sent": false
  },
  "recent_posts": [
@@ -4878,6 +4891,12 @@
    "type": "",
    "title": "Dash Power Detersivo Liquido Lavatrice, 100 Lavaggi (4x25), Classico, Rimuove Le Macchie, Igienizza, Brillantezza Per I Capi",
    "at": "2026-12-29T16:45:06.269899+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "sneakers",
+   "title": "Geox U ACTIVART B, Scarpe da Ginnastica Uomo, Sage, 40 EU",
+   "at": "2026-12-29T17:11:10.505112+00:00"
   }
  ]
 }
