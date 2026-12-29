@@ -1,46 +1,20 @@
 {
  "migliori-asciugacapelli": {
-  "updated": "2026-12-22T08:10:04.644536+00:00",
-  "tried": "2026-12-22T08:10:04.644536+00:00",
+  "updated": "2026-12-29T09:04:07.769202+00:00",
+  "tried": "2026-12-29T09:04:07.769202+00:00",
   "items": [
    {
     "asin": "B0GL25CM9Y",
     "title": "Bopcal Asciugacapelli da Viaggio(100-240V),180.000RPM ZCY887-C 07 | Phon Capelli Professional Asciugatura Rapida, 800 Milioni Ionico Negativi, Anti-Crespo,Compatto&Ultraleggero con spine US/UK",
-    "position": 2,
+    "position": 3,
     "url": "https://www.amazon.it/dp/B0GL25CM9Y?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41wB5-afEoL._SL500_.jpg",
     "brand": "Bopcal",
-    "price": 65.99,
-    "old_price": 139.99,
-    "discount": 53,
-    "sales_rank": 14610.0,
-    "score": 1.1169
-   },
-   {
-    "asin": "B0H94LV5WL",
-    "title": "Asciugacapelli Professionale Ionico con Diffusore e Beccuccio Magnetici,Phon Capelli 160.000 RPM, Asciugatura Rapida, 4 Temperature 3 Velocità,Display LED, Termoregolazione intelligente, Basso Rumore",
-    "position": 5,
-    "url": "https://www.amazon.it/dp/B0H94LV5WL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41VbsyAecAL._SL500_.jpg",
-    "brand": "FAMOO",
-    "price": 59.99,
+    "price": 139.99,
     "old_price": null,
     "discount": null,
-    "sales_rank": 2663.0,
-    "score": 1.0908
-   },
-   {
-    "asin": "B0HBPDSQ47",
-    "title": "Asciugacapelli Professionale Ionico, Phon Capelli 160.000 giri/min, Asciugatura Rapida, Protegge il Cuoio Capelluto, Leggero e Silenzioso, con Diffusore e Beccuccio Magnetici",
-    "position": 8,
-    "url": "https://www.amazon.it/dp/B0HBPDSQ47?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/415a3CW5U6L._SL500_.jpg",
-    "brand": "aowoka",
-    "price": 56.99,
-    "old_price": 59.99,
-    "discount": 5,
-    "sales_rank": 415.0,
-    "score": 1.0715
+    "sales_rank": 14598.0,
+    "score": 1.0836
    },
    {
     "asin": "B0G4Z3D9RV",
@@ -49,76 +23,102 @@
     "url": "https://www.amazon.it/dp/B0G4Z3D9RV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/31310cnRgGL._SL500_.jpg",
     "brand": "Wahl",
-    "price": 89.89,
+    "price": 89.94,
     "old_price": null,
     "discount": null,
-    "sales_rank": 97473.0,
-    "score": 1.0678
+    "sales_rank": 99264.0,
+    "score": 1.067
    },
    {
-    "asin": "B0HCXTX5GN",
-    "title": "Dyson Airstrait™ Asciugacapelli e piastra per capelli da bagnati ad asciutti",
-    "position": 9,
-    "url": "https://www.amazon.it/dp/B0HCXTX5GN?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/21CPI2+cs0L._SL500_.jpg",
-    "brand": "Dyson",
-    "price": 299.0,
-    "old_price": 399.0,
-    "discount": 25,
-    "sales_rank": 1015.0,
-    "score": 0.9994
-   },
-   {
-    "asin": "B0HFZG6GD9",
-    "title": "OKWRAP Airstyler 5 in 1 Asciugacapelli 5 in 1 Hairstyler 5 in 1 | Multifunzione Phon Capelli,Spazzola Asciugacapelli Per Dare Volume Ai Capelli, Lisciare, Ioni Air Curler Brush per Capelli",
+    "asin": "B0H94LV5WL",
+    "title": "Asciugacapelli Professionale Ionico con Diffusore e Beccuccio Magnetici,Phon Capelli 160.000 RPM, Asciugatura Rapida, 4 Temperature 3 Velocità,Display LED, Termoregolazione intelligente, Basso Rumore",
     "position": 7,
-    "url": "https://www.amazon.it/dp/B0HFZG6GD9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/51BVcC-uRBL._SL500_.jpg",
-    "brand": "OKWRAP",
-    "price": 59.63,
+    "url": "https://www.amazon.it/dp/B0H94LV5WL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41VbsyAecAL._SL500_.jpg",
+    "brand": "FAMOO",
+    "price": 59.99,
     "old_price": null,
     "discount": null,
-    "sales_rank": 12581.0,
-    "score": 0.9567
-   },
-   {
-    "asin": "B09DX392JH",
-    "title": "ERKXD 6 confezioni di sacchetti per asciugacapelli con coulisse, contenitore per asciugacapelli per il bagno da viaggio (6 pezzi grigi)",
-    "position": 4,
-    "url": "https://www.amazon.it/dp/B09DX392JH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/51GDse-+xzL._SL500_.jpg",
-    "brand": "ERKXD",
-    "price": 44.59,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": 371773.0,
-    "score": 0.9096
-   },
-   {
-    "asin": "B07CNSXKZW",
-    "title": "Grande tappetino professionale in silicone resistente al calore, per tutti i tipi di ferri da stiro, arricciacapelli, piastra per capelli piatti, strumenti per capelli, asciugacapelli e parrucchieri,",
-    "position": 3,
-    "url": "https://www.amazon.it/dp/B07CNSXKZW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41HBxcTNrPL._SL500_.jpg",
-    "brand": "Milaya Beauty",
-    "price": 63.74,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": null,
-    "score": 0.9
+    "sales_rank": 12977.0,
+    "score": 0.9553
    },
    {
     "asin": "B07BPB687B",
     "title": "Parlux Alyon Asciugacapelli Professionale, Nero Opaco | Potente, Leggero e Silenzioso, Tecnologia agli Ioni Negativi, Asciugatura rapida, Capelli lucenti, Made in Italy",
-    "position": 14,
+    "position": 13,
     "url": "https://www.amazon.it/dp/B07BPB687B?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/31ePd-59-ML._SL500_.jpg",
     "brand": "Parlux",
-    "price": 129.55,
+    "price": 128.61,
     "old_price": null,
     "discount": null,
-    "sales_rank": 608.0,
-    "score": 0.8549
+    "sales_rank": 684.0,
+    "score": 0.8832
+   },
+   {
+    "asin": "B09DX392JH",
+    "title": "ERKXD 6 confezioni di sacchetti per asciugacapelli con coulisse, contenitore per asciugacapelli per il bagno da viaggio (6 pezzi grigi)",
+    "position": 5,
+    "url": "https://www.amazon.it/dp/B09DX392JH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51GDse-+xzL._SL500_.jpg",
+    "brand": "ERKXD",
+    "price": 44.53,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 372598.0,
+    "score": 0.8762
+   },
+   {
+    "asin": "B07CNSXKZW",
+    "title": "Grande tappetino professionale in silicone resistente al calore, per tutti i tipi di ferri da stiro, arricciacapelli, piastra per capelli piatti, strumenti per capelli, asciugacapelli e parrucchieri,",
+    "position": 4,
+    "url": "https://www.amazon.it/dp/B07CNSXKZW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41HBxcTNrPL._SL500_.jpg",
+    "brand": "Milaya Beauty",
+    "price": 58.53,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.8667
+   },
+   {
+    "asin": "B01KLXFBVI",
+    "title": "Remington Asciugacapelli Professionale 2400W - Teconologia OPTIheat per risultati di lunga durata - 3 accessori styling, cura ionica, Anti crespo, Motore di lunga durata - PROluxe AC9140",
+    "position": 12,
+    "url": "https://www.amazon.it/dp/B01KLXFBVI?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41g8k+W062L._SL500_.jpg",
+    "brand": "Remington",
+    "price": 28.59,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 4044.0,
+    "score": 0.8393
+   },
+   {
+    "asin": "B0C37GDHNZ",
+    "title": "ghd The Blow Dryer - Spazzola in ceramica (misura 2) - Diametro 35 mm | Capelli bagnati o asciutti, acconciare con asciugacapelli, volume, districare, asciugatura più rapida",
+    "position": 17,
+    "url": "https://www.amazon.it/dp/B0C37GDHNZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41rXiKOmOnL._SL500_.jpg",
+    "brand": "ghd",
+    "price": 22.9,
+    "old_price": 33.9,
+    "discount": 32,
+    "sales_rank": 275.0,
+    "score": 0.7894
+   },
+   {
+    "asin": "B0GRTJXTKM",
+    "title": "TechRise Asciugacapelli 160.000 giri/min, asciugacapelli agli ioni ad alta velocità, 500 milioni di ioni negativi, asciugatura rapida, 5 livelli di temperatura, 3 livelli di ventilazione",
+    "position": 9,
+    "url": "https://www.amazon.it/dp/B0GRTJXTKM?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41NlHfwunsL._SL500_.jpg",
+    "brand": "TechRise",
+    "price": 62.99,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 150378.0,
+    "score": 0.7823
    },
    {
     "asin": "B01N4UACMB",
@@ -130,14 +130,14 @@
     "price": 43.0,
     "old_price": null,
     "discount": null,
-    "sales_rank": 23637.0,
-    "score": 0.8293
+    "sales_rank": 73045.0,
+    "score": 0.7803
    }
   ]
  },
  "migliori-aspirapolvere-senza-fili": {
-  "updated": "2026-12-22T08:10:04.644536+00:00",
-  "tried": "2026-12-22T08:10:04.644536+00:00",
+  "updated": "2026-12-29T09:04:07.769202+00:00",
+  "tried": "2026-12-29T09:04:07.769202+00:00",
   "items": [
    {
     "asin": "B0D2XL585W",
@@ -146,28 +146,41 @@
     "url": "https://www.amazon.it/dp/B0D2XL585W?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/416TE6VHZ7L._SL500_.jpg",
     "brand": "coovy",
-    "price": 149.99,
-    "old_price": 159.99,
-    "discount": 6,
-    "sales_rank": 76.0,
-    "score": 1.3453
+    "price": 154.99,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 79.0,
+    "score": 1.3436
    },
    {
     "asin": "B09BC19WCY",
-    "title": "Aspirapolvere Senza Filo 70KPA 680W 80Mins,Scopa Elettrica Senza Fili | Aspirapolvere Senza Filo 1,8 L,Aspirapolvere Potente Antigroviglio/Display LED/8 Stadi Filtrat,Per Animali/Pavimenti/Tappeti",
+    "title": "Aspirapolvere Senza Fili 80Mins 680W 70KPA,Scopa Elettrica Senza Fili | Aspirapolvere Senza Fili 1,8 L,Aspirapolvere Potente Antigroviglio/Display LED/8 Stadi Filtrat,Per Animali/Pavimenti/Tappeti",
     "position": 3,
     "url": "https://www.amazon.it/dp/B09BC19WCY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41Wj0vvtozL._SL500_.jpg",
     "brand": "AIBIRTH",
-    "price": 159.99,
+    "price": 149.99,
     "old_price": 209.99,
-    "discount": 24,
-    "sales_rank": 626.0,
-    "score": 1.2203
+    "discount": 29,
+    "sales_rank": 292.0,
+    "score": 1.2535
+   },
+   {
+    "asin": "B0GHKWY3KT",
+    "title": "FAMIVAC FV2 Aspirapolvere con Filo, 65Kpa/600W Scopa Elettrica Potente con Spazzola per Materasso, 1,3KG Ultra-Leggero, Cavo 7M, 1,5L, Antigroviglio & Autoportante per Tappeti/Pavimenti/Peli Animali",
+    "position": 4,
+    "url": "https://www.amazon.it/dp/B0GHKWY3KT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41oHWSvfagL._SL500_.jpg",
+    "brand": "FAMIVAC",
+    "price": 99.59,
+    "old_price": 159.99,
+    "discount": 38,
+    "sales_rank": 392.0,
+    "score": 1.2073
    },
    {
     "asin": "B0FLHSBVQG",
-    "title": "Aspirapolvere senza Fili Potente 80Min 55KPa 600W per Tappeti, V16MAX | Scopa Elettrica Autoportante con Rilevamento Polvere, Display LED, Anti-Groviglio, Vacuum Cleaner per Peli Animali Pavimenti",
+    "title": "Aspirapolvere senza Fili Potente 80Min 68KPa 680W per Tappeti, V16MAX | Scopa Elettrica Autoportante con Rilevamento Polvere, Display LED, Anti-Groviglio, Vacuum Cleaner per Peli Animali Pavimenti",
     "position": 8,
     "url": "https://www.amazon.it/dp/B0FLHSBVQG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41C3vIdFCNL._SL500_.jpg",
@@ -175,8 +188,8 @@
     "price": 139.99,
     "old_price": 149.99,
     "discount": 7,
-    "sales_rank": 4594.0,
-    "score": 0.9671
+    "sales_rank": 6915.0,
+    "score": 0.9494
    },
    {
     "asin": "B0HQHK49F7",
@@ -185,24 +198,24 @@
     "url": "https://www.amazon.it/dp/B0HQHK49F7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41AemK1jpEL._SL500_.jpg",
     "brand": "SYAEIANO",
-    "price": 128.99,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": 113535.0,
-    "score": 0.8612
+    "price": 94.99,
+    "old_price": 128.99,
+    "discount": 26,
+    "sales_rank": 36246.0,
+    "score": 0.9107
    },
    {
     "asin": "B0HCW8ZZGZ",
     "title": "MONSGA Aspirapolvere Senza Fili 50kPa, 50 Min, Autoportante con LED | Scopa Elettrica Senza Fili Leggera (1,7kg) e Potente, Spazzola Anti-Groviglio per Peli Animali, Pavimenti e Tappeti",
-    "position": 14,
+    "position": 12,
     "url": "https://www.amazon.it/dp/B0HCW8ZZGZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41Qb+z34ITL._SL500_.jpg",
     "brand": "MONSGA",
-    "price": 95.6,
-    "old_price": 139.99,
-    "discount": 32,
-    "sales_rank": 651.0,
-    "score": 0.852
+    "price": 69.99,
+    "old_price": 74.99,
+    "discount": 7,
+    "sales_rank": 2840.0,
+    "score": 0.8547
    },
    {
     "asin": "B0GWQPCM9G",
@@ -214,26 +227,39 @@
     "price": 249.99,
     "old_price": null,
     "discount": null,
-    "sales_rank": 350257.0,
-    "score": 0.8456
+    "sales_rank": 504756.0,
+    "score": 0.8297
    },
    {
     "asin": "B0HF8167BN",
     "title": "Ultenic Aspirapolvere Senza Fili 55 kPa, 80 Min, Tubo Pieghevole | Filtrazione Multi-Cono, Spazzola Anti-Groviglio, Luce Verde, Display Smart, Batteria Rimovibile, Base di Ricarica",
-    "position": 17,
+    "position": 15,
     "url": "https://www.amazon.it/dp/B0HF8167BN?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41NL3M73k4L._SL500_.jpg",
     "brand": "Ultenic",
     "price": 159.99,
     "old_price": null,
     "discount": null,
-    "sales_rank": 3213.0,
-    "score": 0.6826
+    "sales_rank": 5161.0,
+    "score": 0.7287
+   },
+   {
+    "asin": "B0H71BPW28",
+    "title": "aonus Aspirapolvere senza Fili 75KPa/650W/80Min Scopa Elettrica Potente,Blu | Autoportante, Funzione Aroma, Touchscreen LED, Anti-Groviglio e 6 LED Verdi, Vacuum Cleaner, per Tappeti Pavimenti Duri",
+    "position": 16,
+    "url": "https://www.amazon.it/dp/B0H71BPW28?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41Fx6SX6FfL._SL500_.jpg",
+    "brand": "aonus",
+    "price": 129.99,
+    "old_price": 149.99,
+    "discount": 13,
+    "sales_rank": 2854.0,
+    "score": 0.7211
    },
    {
     "asin": "B0HCNMWTQK",
     "title": "Fieety Aspirapolvere senza fili, 650 W/55 kPa/70 min, pieghevole e flessibile",
-    "position": 10,
+    "position": 9,
     "url": "https://www.amazon.it/dp/B0HCNMWTQK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41bXPScAeRL._SL500_.jpg",
     "brand": "Fieety",
@@ -241,33 +267,7 @@
     "old_price": null,
     "discount": null,
     "sales_rank": null,
-    "score": 0.6667
-   },
-   {
-    "asin": "B0H71BPW28",
-    "title": "aonus Aspirapolvere senza Fili 75KPa/650W/80Min Scopa Elettrica Potente,Blu | Autoportante, Funzione Aroma, Touchscreen LED, Anti-Groviglio e 6 LED Verdi, Vacuum Cleaner, per Tappeti Pavimenti Duri",
-    "position": 18,
-    "url": "https://www.amazon.it/dp/B0H71BPW28?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41Fx6SX6FfL._SL500_.jpg",
-    "brand": "aonus",
-    "price": 149.99,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": 5883.0,
-    "score": 0.623
-   },
-   {
-    "asin": "B0HKG4GWRP",
-    "title": "350W/45KPA - Aspirapolvere senza fili, 55 minuti, per pavimenti duri (Blue) | Lavabile con 4 filtri, convertibile a mano, luce LED integrata, spazzola motorizzata, diversi accessori",
-    "position": 20,
-    "url": "https://www.amazon.it/dp/B0HKG4GWRP?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41iKcejDCeL._SL500_.jpg",
-    "brand": "Vortisys",
-    "price": 75.98,
-    "old_price": 79.99,
-    "discount": 5,
-    "sales_rank": 14879.0,
-    "score": 0.5161
+    "score": 0.7
    }
   ]
  },

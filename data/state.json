@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B009V6SXT4": "2026-12-19T08:44:14.438048+00:00",
-  "amz:B0834ZP1F8": "2026-12-19T08:44:14.438048+00:00",
   "amz:B08Y6RCQY2": "2026-12-19T10:45:15.835097+00:00",
   "amz:B08WX5NLKS": "2026-12-19T10:45:15.835097+00:00",
   "amz:B081K439WF": "2026-12-19T11:42:22.184044+00:00",
@@ -755,46 +753,11 @@
   "amz:B0CNN21QK8": "2026-12-28T20:42:00.398831+00:00",
   "amz:B0FL7BD3XQ": "2026-12-28T20:42:00.398831+00:00",
   "amz:B0CG2TB6H9": "2026-12-29T07:44:27.173639+00:00",
-  "amz:B0BYP63YCW": "2026-12-29T08:09:00.424851+00:00"
+  "amz:B0BYP63YCW": "2026-12-29T08:09:00.424851+00:00",
+  "amz:B0D471XHTL": "2026-12-29T09:04:07.769202+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0BSWXX6YJ": {
-   "posted": "2026-12-26T08:43:23.497647+00:00",
-   "origin": "api",
-   "asin": "B0BSWXX6YJ",
-   "price": 102.61,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31doPlSSFVL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 296,
-     "kind": "photo",
-     "text": "💋 <b>Babyliss Pro 4artists FX3 Scheerapparaat Zwart FXX3SBE</b>\n\n🏷️ <b>102,61 €</b> anziché <s>149,00 €</s>\n🤑 <b>-31%</b>, risparmi 46,39 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BSWXX6YJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T06:10:55.854801+00:00"
-  },
-  "amz:B08SXZC5K3": {
-   "posted": "2026-12-26T08:43:23.497647+00:00",
-   "origin": "api",
-   "asin": "B08SXZC5K3",
-   "price": 49.95,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31n7y1Lz06L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 454,
-     "kind": "photo",
-     "text": "🔥 <b>Kipling SEOUL Zaino grande, Signature Emb (Nero)</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>49,95 €</b> <s>104,90 €</s>\n📉 <b>-52%</b> · risparmi 54,95 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08SXZC5K3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-zaini-per-tutti-i-giorni/\">I migliori zaini per tutti i giorni</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T06:10:55.854801+00:00"
-  },
   "amz:B0FKGYKX4F": {
    "posted": "2026-12-26T09:10:45.722031+00:00",
    "origin": "api",
@@ -3942,6 +3905,24 @@
      "text": "Nuovo arrivo nel club\n⭐ <b>Kinderkraft COMFORT UP I-SIZE 76-150 cm Seggiolino auto 9-36 kg</b>\n\n💸 <b>55,70 €</b> anziché <s>79,90 €</s>\n📉 <b>-30%</b> · risparmi 24,20 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0BYP63YCW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-29T09:04:07.769202+00:00"
+  },
+  "amz:B0D471XHTL": {
+   "posted": "2026-12-29T09:04:07.769202+00:00",
+   "origin": "api",
+   "asin": "B0D471XHTL",
+   "price": 16.73,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41YDon9ME2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 487,
+     "kind": "photo",
+     "text": "📱 <b>Samsung FlipSuit Case Cover trasparente con Card Keith Haring per…</b>\n\n🏷️ <b>16,73 €</b> <s>54,90 €</s>\n🤑 <b>-70%</b>, risparmi 38,17 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D471XHTL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -4044,7 +4025,8 @@
   "aspirapolvere hoover",
   "kindle",
   "profumo uomo eau de toilette",
-  "pistola massaggiante"
+  "pistola massaggiante",
+  "tablet samsung galaxy tab"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4101,10 +4083,11 @@
   "day": "2026-12-29",
   "posts": {
    "@TheOffersClub_Tech": 1,
-   "@theoffersclub_bimbi": 1
+   "@theoffersclub_bimbi": 1,
+   "@theoffersclub_hub": 1
   },
   "expired": 21,
-  "errors": 2,
+  "errors": 3,
   "sent": false
  },
  "recent_posts": [
@@ -4785,6 +4768,12 @@
    "type": "",
    "title": "Kinderkraft COMFORT UP I-SIZE 76-150 cm Seggiolino auto 9-36 kg, Poggiatesta Regolabile di 11 livelli, Seduta spaziosa, Cinture di Sicurezza, Inserto ",
    "at": "2026-12-29T08:09:00.424851+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Samsung FlipSuit Case Cover trasparente con Card Keith Haring per Galaxy Z Flip6 | Z Flip7 FE, Bianco",
+   "at": "2026-12-29T09:04:07.769202+00:00"
   }
  ]
 }
