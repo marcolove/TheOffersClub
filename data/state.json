@@ -754,28 +754,12 @@
   "amz:B0HKNQFPNY": "2026-12-29T14:43:55.102300+00:00",
   "amz:B079YB7DP6": "2026-12-29T14:43:55.102300+00:00",
   "amz:B0D3GXH1C4": "2026-12-29T14:59:48.178567+00:00",
-  "amz:B0BZQ9GNYM": "2026-12-29T14:59:48.178567+00:00"
+  "amz:B0BZQ9GNYM": "2026-12-29T14:59:48.178567+00:00",
+  "amz:B0151NW9EA": "2026-12-29T15:09:25.546641+00:00",
+  "amz:B07H3B5TBG": "2026-12-29T15:09:25.546641+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HNSKKXD1": {
-   "posted": "2026-12-26T15:08:13.646774+00:00",
-   "origin": "api",
-   "asin": "B0HNSKKXD1",
-   "price": 119.69,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41Ymhm4FouL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 333,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n💣 <b>Tosima Robot Lavavetri, Lavavetri Elettrico per Finestre con Spruzzo</b>\n\n💰 <b>119,69 €</b> <s>189,99 €</s>\n📉 Risparmi 70,30 € (<b>-37%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0HNSKKXD1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
-  },
   "amz:B0G452SKXQ": {
    "posted": "2026-12-26T16:07:33.302254+00:00",
    "origin": "api",
@@ -3276,7 +3260,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0HRFJVTKV": {
    "posted": "2026-12-29T10:45:52.908649+00:00",
@@ -3294,7 +3278,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0H28J8BYM": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3312,7 +3296,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0H4VBRHCD": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3330,7 +3314,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0H37438Y1": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3348,7 +3332,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0HJYZZJMJ": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3366,7 +3350,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0DN2RTJW4": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3384,7 +3368,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B085D7MF2Z": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3402,7 +3386,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0CZPCY8WD": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3420,7 +3404,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0F7M3TM7P": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3438,7 +3422,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0GXYKKTN6": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3456,7 +3440,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0FDH11XMG": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3474,7 +3458,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0BZ2B6X4D": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3492,7 +3476,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B075V1ZSLY": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3510,7 +3494,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0FDF6MGJ7": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3528,7 +3512,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0H5P5LG9R": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3546,7 +3530,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B071L86DCT": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3564,7 +3548,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0FDF5WDKP": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3582,7 +3566,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0DK448X5S": {
    "posted": "2026-12-29T13:12:32.763788+00:00",
@@ -3600,7 +3584,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0HC6S298J": {
    "posted": "2026-12-29T13:46:08.236460+00:00",
@@ -3618,7 +3602,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0D6NYS7L2": {
    "posted": "2026-12-29T14:10:56.927248+00:00",
@@ -3636,7 +3620,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0GYF78CNV": {
    "posted": "2026-12-29T14:10:56.927248+00:00",
@@ -3654,7 +3638,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0HKNQFPNY": {
    "posted": "2026-12-29T14:43:55.102300+00:00",
@@ -3672,7 +3656,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B079YB7DP6": {
    "posted": "2026-12-29T14:43:55.102300+00:00",
@@ -3690,7 +3674,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:59:48.178567+00:00"
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0D3GXH1C4": {
    "posted": "2026-12-29T14:59:48.178567+00:00",
@@ -3707,7 +3691,8 @@
      "text": "Per chi lo cercava\n🎧 <b>Logitech G G309 - Maus - Gaming - optisch - 6</b>\n\n💰 <b>A 53,09 €</b> invece di <s>79,99 €</s>\n📉 <b>-34%</b> · risparmi 26,90 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D3GXH1C4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-29T15:09:25.546641+00:00"
   },
   "amz:B0BZQ9GNYM": {
    "posted": "2026-12-29T14:59:48.178567+00:00",
@@ -3724,6 +3709,41 @@
      "text": "💪 <b>COCUNAT - Pack Rich per capelli secchi - Shampoo e balsamo naturali</b>\n\n🏷️ Scende a <b>29,84 €</b> (era <s>44,90 €</s>)\n📉 Risparmi 15,06 € (<b>-34%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BZQ9GNYM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-29T15:09:25.546641+00:00"
+  },
+  "amz:B0151NW9EA": {
+   "posted": "2026-12-29T15:09:25.546641+00:00",
+   "origin": "api",
+   "asin": "B0151NW9EA",
+   "price": 6.75,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21Nk4yCDqpL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 340,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🦷 <b>Maybelline New York Mascara Ciglia Sensazionali, Volumizzante</b>\n\n💸 <b>6,75 €</b> <s>12,50 €</s>\n📉 Risparmi 5,75 € (<b>-46%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0151NW9EA?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07H3B5TBG": {
+   "posted": "2026-12-29T15:09:25.546641+00:00",
+   "origin": "api",
+   "asin": "B07H3B5TBG",
+   "price": 23.94,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/61X3C1jfKrL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 306,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n💣 <b>Brother LC3235XLM, Cartuccia InkJet Originale, Magenta, 5000 pag</b>\n\n💰 <b>23,94 €</b> <s>37,49 €</s>\n🔻 Sconto <b>36%</b> · 13,55 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B07H3B5TBG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3737,14 +3757,6 @@
  },
  "last_price_refresh": "2026-12-29T13:12:32.763788+00:00",
  "kw_recent": [
-  "sistema mesh wifi",
-  "compressore",
-  "pantaloni tuta adidas",
-  "ssd esterno samsung",
-  "irrigatore",
-  "tubo da giardino",
-  "pannolini pampers",
-  "macinacaffè",
   "tavoletta grafica",
   "vitamina d",
   "ralph lauren polo",
@@ -3786,7 +3798,14 @@
   "balsamo capelli",
   "mouse logitech",
   "padella tefal",
-  "caffè in grani"
+  "caffè in grani",
+  "stampante laser brother",
+  "olio per capelli",
+  "capsule caffè",
+  "cofanetto profumo",
+  "coperta elettrica",
+  "mascara maybelline",
+  "friggitrice ad aria ninja"
  ],
  "hub_kw_recent": [
   "trapano avvitatore bosch",
@@ -3900,15 +3919,15 @@
  "report": {
   "day": "2026-12-29",
   "posts": {
-   "@TheOffersClub_Tech": 6,
+   "@TheOffersClub_Tech": 7,
    "@theoffersclub_bimbi": 4,
    "@theoffersclub_hub": 8,
    "@theoffersclub_moda": 7,
-   "@theoffersclub_persona": 5,
+   "@theoffersclub_persona": 6,
    "@theoffersclub_casa": 1
   },
   "expired": 36,
-  "errors": 16,
+  "errors": 17,
   "sent": false
  },
  "recent_posts": [
@@ -4763,6 +4782,18 @@
    "type": "",
    "title": "COCUNAT - Pack Rich per capelli secchi - Shampoo e balsamo naturali - Capelli danneggiati o tinti - Idrata, nutre e ristruttura - Senza solfati e sili",
    "at": "2026-12-29T14:59:48.178567+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "Maybelline New York Mascara Ciglia Sensazionali, Volumizzante, Effetto Ventaglio sulle Ciglia, Intense Black, 9,5 ml",
+   "at": "2026-12-29T15:09:25.546641+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "",
+   "title": "Brother LC3235XLM, Cartuccia InkJet Originale, Magenta, 5000 pag | Alta Capacità. Per Stampanti DCPJ1100DW, MFCJ1300DW",
+   "at": "2026-12-29T15:09:25.546641+00:00"
   }
  ]
 }
