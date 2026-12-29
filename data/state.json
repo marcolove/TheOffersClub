@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B000C1UFPM": "2026-12-19T14:42:45.708682+00:00",
   "amz:B097NC27K7": "2026-12-19T15:43:07.219381+00:00",
   "amz:B07W7MQMDH": "2026-12-19T16:10:35.088024+00:00",
   "amz:B0D5CY7GT2": "2026-12-19T16:10:35.088024+00:00",
@@ -751,28 +750,12 @@
   "amz:B0DK448X5S": "2026-12-29T13:12:32.763788+00:00",
   "amz:B0HC6S298J": "2026-12-29T13:46:08.236460+00:00",
   "amz:B0D6NYS7L2": "2026-12-29T14:10:56.927248+00:00",
-  "amz:B0GYF78CNV": "2026-12-29T14:10:56.927248+00:00"
+  "amz:B0GYF78CNV": "2026-12-29T14:10:56.927248+00:00",
+  "amz:B0HKNQFPNY": "2026-12-29T14:43:55.102300+00:00",
+  "amz:B079YB7DP6": "2026-12-29T14:43:55.102300+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DFRYR9Z6": {
-   "posted": "2026-12-26T14:41:52.014021+00:00",
-   "origin": "api",
-   "asin": "B0DFRYR9Z6",
-   "price": 26.68,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41SAluJqFXL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 462,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🤑 <b>Skechers Hotshot-Perfect Choice</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>26,68 €</b> <s>69,95 €</s>\n📉 <b>-62%</b> · risparmi 43,27 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DFRYR9Z6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 26/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
-  },
   "amz:B0HNSKKXD1": {
    "posted": "2026-12-26T15:08:13.646774+00:00",
    "origin": "api",
@@ -3237,7 +3220,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B08LYH9RFT": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3255,7 +3238,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0FVX5THCF": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3273,7 +3256,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0G2MCVPR8": {
    "posted": "2026-12-29T10:12:26.485210+00:00",
@@ -3291,7 +3274,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0HRFJVTKV": {
    "posted": "2026-12-29T10:45:52.908649+00:00",
@@ -3309,7 +3292,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0H28J8BYM": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3327,7 +3310,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0H4VBRHCD": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3345,7 +3328,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0H37438Y1": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3363,7 +3346,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0HJYZZJMJ": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3381,7 +3364,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0DN2RTJW4": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3399,7 +3382,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B085D7MF2Z": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3417,7 +3400,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0CZPCY8WD": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3435,7 +3418,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0F7M3TM7P": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3453,7 +3436,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0GXYKKTN6": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3471,7 +3454,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0FDH11XMG": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3489,7 +3472,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0BZ2B6X4D": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3507,7 +3490,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B075V1ZSLY": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3525,7 +3508,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0FDF6MGJ7": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3543,7 +3526,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0H5P5LG9R": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3561,7 +3544,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B071L86DCT": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3579,7 +3562,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0FDF5WDKP": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3597,7 +3580,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0DK448X5S": {
    "posted": "2026-12-29T13:12:32.763788+00:00",
@@ -3615,7 +3598,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0HC6S298J": {
    "posted": "2026-12-29T13:46:08.236460+00:00",
@@ -3633,7 +3616,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:10:56.927248+00:00"
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0D6NYS7L2": {
    "posted": "2026-12-29T14:10:56.927248+00:00",
@@ -3650,7 +3633,8 @@
      "text": "🚨 <b>Metal Gear Solid Delta Snake Eater D1 Edition - PS5</b>\n\n💰 <b>45,81 €</b> anziché <s>79,99 €</s>\n🔻 Sconto <b>43%</b> · 34,18 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D6NYS7L2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-29T14:43:55.102300+00:00"
   },
   "amz:B0GYF78CNV": {
    "posted": "2026-12-29T14:10:56.927248+00:00",
@@ -3665,6 +3649,41 @@
      "id": 494,
      "kind": "photo",
      "text": "⌚ <b>MODO by Roncato LUMEN Trolley grande 76 cm - Blu Notte</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>79,99 €</b> <s>179,90 €</s>\n📉 <b>-56%</b> · risparmi 99,91 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GYF78CNV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-29T14:43:55.102300+00:00"
+  },
+  "amz:B0HKNQFPNY": {
+   "posted": "2026-12-29T14:43:55.102300+00:00",
+   "origin": "api",
+   "asin": "B0HKNQFPNY",
+   "price": 363.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41Qv-IPYuiL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 304,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🚨 <b>Proiettore 4K【Google TV 14.0 / Gemini AI/MEMC】4000 ANSI 44W Dolby…</b>\n\n💶 <b>363,99 €</b> <s>599,99 €</s>\n📉 <b>-39%</b> · risparmi 236,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HKNQFPNY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B079YB7DP6": {
+   "posted": "2026-12-29T14:43:55.102300+00:00",
+   "origin": "api",
+   "asin": "B079YB7DP6",
+   "price": 27.6,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31qMoEfHfOL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 216,
+     "kind": "photo",
+     "text": "🧴 <b>Foppapedretti Buggy Coprigambe, Nero</b>\n\n💸 Ora a <b>27,60 €</b>, prima <s>39,90 €</s>\n🤑 <b>-31%</b>, risparmi 12,30 €\n\n👉 <a href=\"https://www.amazon.it/dp/B079YB7DP6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
@@ -3727,7 +3746,14 @@
   "bracciale pandora",
   "guess borsa",
   "controller ps5",
-  "ps5"
+  "ps5",
+  "monitor 27 pollici",
+  "tagliasiepi",
+  "sgabello bagno bambini",
+  "proiettore",
+  "lucidatrice auto",
+  "passeggino cybex",
+  "maschera per saldatura automatica"
  ],
  "hub_kw_recent": [
   "radiatore a olio de'longhi",
@@ -3843,15 +3869,15 @@
  "report": {
   "day": "2026-12-29",
   "posts": {
-   "@TheOffersClub_Tech": 4,
-   "@theoffersclub_bimbi": 3,
+   "@TheOffersClub_Tech": 5,
+   "@theoffersclub_bimbi": 4,
    "@theoffersclub_hub": 8,
    "@theoffersclub_moda": 7,
    "@theoffersclub_persona": 4,
    "@theoffersclub_casa": 1
   },
   "expired": 36,
-  "errors": 14,
+  "errors": 15,
   "sent": false
  },
  "recent_posts": [
@@ -4682,6 +4708,18 @@
    "type": "valigia",
    "title": "MODO by Roncato LUMEN Trolley grande 76 cm - Blu Notte",
    "at": "2026-12-29T14:10:56.927248+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "",
+   "title": "Proiettore 4K【Google TV 14.0 / Gemini AI/MEMC】4000 ANSI 44W Dolby Proiettore 4K Smart TV 2+32GB Videoproiettore AutoFocus 6DKeystone Wimius Projector ",
+   "at": "2026-12-29T14:43:55.102300+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "",
+   "title": "Foppapedretti Buggy Coprigambe, Nero",
+   "at": "2026-12-29T14:43:55.102300+00:00"
   }
  ]
 }

@@ -3181,8 +3181,8 @@
   "tried": "2026-12-28T15:43:56.186781+00:00"
  },
  "migliori-ssd-esterni-portatili": {
-  "updated": "2026-12-22T13:08:40.539073+00:00",
-  "tried": "2026-12-22T13:08:40.539073+00:00",
+  "updated": "2026-12-29T14:43:55.102300+00:00",
+  "tried": "2026-12-29T14:43:55.102300+00:00",
   "items": [
    {
     "asin": "B087DFLF9S",
@@ -3191,11 +3191,11 @@
     "url": "https://www.amazon.it/dp/B087DFLF9S?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/31GEY-L018L._SL500_.jpg",
     "brand": "Samsung",
-    "price": 233.11,
+    "price": 241.6,
     "old_price": 299.9,
-    "discount": 22,
-    "sales_rank": 160.0,
-    "score": 1.3129
+    "discount": 19,
+    "sales_rank": 135.0,
+    "score": 1.3203
    },
    {
     "asin": "B087DF38J9",
@@ -3207,21 +3207,34 @@
     "price": 382.02,
     "old_price": null,
     "discount": null,
-    "sales_rank": 160.0,
-    "score": 1.0129
+    "sales_rank": 135.0,
+    "score": 1.0203
    },
    {
-    "asin": "B08GTYFC37",
-    "title": "SanDisk 1TB Extreme SSD portatile, Unità a stato solido NVMe esterna, fino a 1050 MB/s, USB-C, USB 3.2 Gen 2x2, Indice di protezione IP65 per la resistenza ad acqua e polvere, Nero",
-    "position": 21,
-    "url": "https://www.amazon.it/dp/B08GTYFC37?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41zwkV8VfPL._SL500_.jpg",
-    "brand": "SANDISK",
-    "price": 159.71,
+    "asin": "B0GHZH22NQ",
+    "title": "Integral USSD 512 GB Turbo-C USB 3.2 Gen 2 × 2 USB in metallo con SSD portatile ultra veloce, lettura fino a 2.000 MB/s e scrittura fino a 1.700 MB/s - Design robusto in lega di zinco",
+    "position": 17,
+    "url": "https://www.amazon.it/dp/B0GHZH22NQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/21F8mBDUSiL._SL500_.jpg",
+    "brand": "Integral",
+    "price": 149.52,
     "old_price": null,
     "discount": null,
-    "sales_rank": 2194.0,
-    "score": 0.5659
+    "sales_rank": 98642.0,
+    "score": 0.5339
+   },
+   {
+    "asin": "B0GHZ8XCBK",
+    "title": "Integral USSD 256 GB Turbo-C USB 3.2 Gen 2 × 2 USB in metallo con SSD portatile ultra veloce, lettura fino a 2.000 MB/s e scrittura fino a 1.300 MB/s - Design robusto in lega di zinco",
+    "position": 18,
+    "url": "https://www.amazon.it/dp/B0GHZ8XCBK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/21F8mBDUSiL._SL500_.jpg",
+    "brand": "Integral",
+    "price": 96.75,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 98642.0,
+    "score": 0.5006
    },
    {
     "asin": "B0C5SDQVNL",
@@ -3233,34 +3246,34 @@
     "price": 369.57,
     "old_price": null,
     "discount": null,
-    "sales_rank": 2194.0,
-    "score": 0.4659
+    "sales_rank": 1658.0,
+    "score": 0.478
    },
    {
     "asin": "B0B59FY84W",
     "title": "GWCASE Custodia SSD per SSD portatile SanDisk Extreme PRO/Extreme 500GB-4TB | Guscio rigido con divisorio, cinturino e tasca in rete; si adatta anche a Crucial X8 per organizzare i viaggi solo custodia",
-    "position": 18,
+    "position": 19,
     "url": "https://www.amazon.it/dp/B0B59FY84W?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/51DH2UkXoML._SL500_.jpg",
     "brand": "GWCASE",
-    "price": 91.14,
+    "price": 91.32,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
-    "score": 0.4
+    "score": 0.3667
    },
    {
-    "asin": "B07ZKB4SLK",
-    "title": "ASUS ROG STRIX Arion Lega di Alluminio M.2 NVMe SSD Esterno Portatile Enclosure Case Adapter, USB 3.2 Gen 2 Tipo-C (10 Gbps), USB-C a C e USB-C a A Cavi PCIe 2280/2260/2242/2230 M Key/B + M Key",
-    "position": 29,
-    "url": "https://www.amazon.it/dp/B07ZKB4SLK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41gSQy7ZGNL._SL500_.jpg",
-    "brand": "ASUS",
-    "price": 75.66,
+    "asin": "B08GTXVG9P",
+    "title": "SanDisk 500GB Extreme SSD portatile, Unità a stato solido NVMe esterna, fino a 1050 MB/s, USB-C, USB 3.2 Gen 2x2, Indice di protezione IP65 per la resistenza ad acqua e polvere, Nero",
+    "position": 30,
+    "url": "https://www.amazon.it/dp/B08GTXVG9P?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41zwkV8VfPL._SL500_.jpg",
+    "brand": "SANDISK",
+    "price": 220.0,
     "old_price": null,
     "discount": null,
-    "sales_rank": null,
-    "score": 0.0333
+    "sales_rank": 1658.0,
+    "score": 0.278
    }
   ]
  },
@@ -3269,21 +3282,34 @@
   "tried": "2026-12-28T17:10:29.105865+00:00"
  },
  "migliori-valigette-attrezzi": {
-  "updated": "2026-12-22T13:08:40.539073+00:00",
-  "tried": "2026-12-22T13:08:40.539073+00:00",
+  "updated": "2026-12-29T14:43:55.102300+00:00",
+  "tried": "2026-12-29T14:43:55.102300+00:00",
   "items": [
    {
     "asin": "B01MXBWSJL",
     "title": "HASKYY Set di bussole 1/2 pollice a 12 punte poligonali 8-36 mm - Chiavi a bussola professionali",
-    "position": 6,
+    "position": 7,
     "url": "https://www.amazon.it/dp/B01MXBWSJL?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/51BjDvNlCzL._SL500_.jpg",
     "brand": "HASKYY",
     "price": 37.99,
     "old_price": null,
     "discount": null,
-    "sales_rank": 4670.0,
-    "score": 1.0331
+    "sales_rank": 3950.0,
+    "score": 1.007
+   },
+   {
+    "asin": "B07BPYQMXH",
+    "title": "GEDORE set di chiavi a bussola 1/4\", 5/16\", 3/8\", 1/2\", 172 pezzi, Nero rosso",
+    "position": 5,
+    "url": "https://www.amazon.it/dp/B07BPYQMXH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41nz8NCMgiL._SL500_.jpg",
+    "brand": "Gedore Red",
+    "price": 124.99,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 95658.0,
+    "score": 0.9353
    },
    {
     "asin": "B005EXNT2Y",
@@ -3301,106 +3327,93 @@
    {
     "asin": "B078KFWYKT",
     "title": "Neiko 02440A - Set di chiavi a bussola a percussione da 3/8\", in acciaio CR-V SAE e metriche, 44 pezzi",
-    "position": 5,
+    "position": 6,
     "url": "https://www.amazon.it/dp/B078KFWYKT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/51A9vLYWAYL._SL500_.jpg",
     "brand": "Neiko",
-    "price": 87.46,
+    "price": 98.16,
     "old_price": null,
     "discount": null,
-    "sales_rank": 521487.0,
-    "score": 0.8616
+    "sales_rank": 521763.0,
+    "score": 0.8283
    },
    {
     "asin": "B01IFSX6UY",
     "title": "DEWALT DWMT74737 - Set di chiavi a bussola a percussione profonda, 1/2\", 7 pezzi DEWALT",
-    "position": 7,
+    "position": 8,
     "url": "https://www.amazon.it/dp/B01IFSX6UY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/412ahtRw12L._SL500_.jpg",
     "brand": "DEWALT",
-    "price": 63.72,
+    "price": 65.09,
     "old_price": null,
     "discount": null,
-    "sales_rank": 218636.0,
-    "score": 0.8327
+    "sales_rank": 262833.0,
+    "score": 0.7914
    },
    {
     "asin": "B09XYVV556",
     "title": "Milwaukee, Set di chiavi a bussola MET & SAE IMP 3/8” 49-66-7009",
-    "position": 6,
+    "position": 9,
     "url": "https://www.amazon.it/dp/B09XYVV556?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/416vStGNyYL._SL500_.jpg",
     "brand": "Milwaukee",
-    "price": 161.93,
+    "price": 188.01,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
-    "score": 0.8
+    "score": 0.7
+   },
+   {
+    "asin": "B08DG5DBS4",
+    "title": "Amartisan - Set di 14 chiavi a bussola a forma di stella con attacco E4 -E24",
+    "position": 12,
+    "url": "https://www.amazon.it/dp/B08DG5DBS4?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51UDxZDc9lL._SL500_.jpg",
+    "brand": "AMARTISAN",
+    "price": 43.84,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.6
    },
    {
     "asin": "B07QJ36MNC",
     "title": "CRAFTSMAN CMMT15887 - Set di chiavi a bussola metriche da 1/2\", 12 pezzi",
-    "position": 10,
+    "position": 14,
     "url": "https://www.amazon.it/dp/B07QJ36MNC?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41SJu7vV9gL._SL500_.jpg",
     "brand": "Craftsman",
-    "price": 108.37,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": null,
-    "score": 0.6667
-   },
-   {
-    "asin": "B08WVGJL7N",
-    "title": "Craftsman CMMT87021 - Set di chiavi a cricchetto metriche a 12 punti, 11 pezzi",
-    "position": 13,
-    "url": "https://www.amazon.it/dp/B08WVGJL7N?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41p0pglUBdL._SL500_.jpg",
-    "brand": "Craftsman",
-    "price": 123.89,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": 899701.0,
-    "score": 0.5713
-   },
-   {
-    "asin": "B0HMJ4N4MG",
-    "title": "PRESCH Set Inserti per Avvitatore 34pz - In robusta valigetta (PRX Case S) | Con porta inserti, chiavi a bussola e adattatori - Bit in acciaio speciale per avvitatori a impulsi e a batteria (25/50 mm)",
-    "position": 16,
-    "url": "https://www.amazon.it/dp/B0HMJ4N4MG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/51cT9Y7Dy3L._SL500_.jpg",
-    "brand": "PRESCH",
-    "price": 39.99,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": 94090.0,
-    "score": 0.5693
-   },
-   {
-    "asin": "B0CJYKBYZZ",
-    "title": "KNIPEX Tools 9K 00 80 147 US - Set di 2 chiavi e pinze Cobra, 2 pezzi, 25,4 cm",
-    "position": 14,
-    "url": "https://www.amazon.it/dp/B0CJYKBYZZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/31i0Bc44ObL._SL500_.jpg",
-    "brand": "KNIPEX",
-    "price": 130.44,
+    "price": 108.35,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
     "score": 0.5333
    },
    {
-    "asin": "B0884NB4PK",
-    "title": "Milwaukee Elettrico - 3/8IN 32PC Cricchetto e Set di chiavi a bussola in PACKOUT - MM",
-    "position": 17,
-    "url": "https://www.amazon.it/dp/B0884NB4PK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/31SoQiNdLgL._SL500_.jpg",
-    "brand": "Milwaukee",
-    "price": 179.6,
+    "asin": "B09N992THF",
+    "title": "DURATECH Set di 10 chiavi combinate a cricchetto, testa fissa, estremità aperta, con custodia a rullo, metriche, 6-18 mm, 12 punte, acciaio CR-V",
+    "position": 18,
+    "url": "https://www.amazon.it/dp/B09N992THF?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/51lVZRMmyTL._SL500_.jpg",
+    "brand": "DURATECH",
+    "price": 45.99,
     "old_price": null,
     "discount": null,
-    "sales_rank": 640903.0,
-    "score": 0.4527
+    "sales_rank": 214945.0,
+    "score": 0.4668
+   },
+   {
+    "asin": "B0CJYKBYZZ",
+    "title": "KNIPEX Tools 9K 00 80 147 US - Set di 2 chiavi e pinze Cobra, 2 pezzi, 25,4 cm",
+    "position": 17,
+    "url": "https://www.amazon.it/dp/B0CJYKBYZZ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31i0Bc44ObL._SL500_.jpg",
+    "brand": "KNIPEX",
+    "price": 130.43,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.4333
    }
   ]
  },
