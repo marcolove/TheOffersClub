@@ -752,7 +752,9 @@
   "amz:B0D6NYS7L2": "2026-12-29T14:10:56.927248+00:00",
   "amz:B0GYF78CNV": "2026-12-29T14:10:56.927248+00:00",
   "amz:B0HKNQFPNY": "2026-12-29T14:43:55.102300+00:00",
-  "amz:B079YB7DP6": "2026-12-29T14:43:55.102300+00:00"
+  "amz:B079YB7DP6": "2026-12-29T14:43:55.102300+00:00",
+  "amz:B0D3GXH1C4": "2026-12-29T14:59:48.178567+00:00",
+  "amz:B0BZQ9GNYM": "2026-12-29T14:59:48.178567+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3220,7 +3222,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B08LYH9RFT": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3238,7 +3240,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0FVX5THCF": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3256,7 +3258,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0G2MCVPR8": {
    "posted": "2026-12-29T10:12:26.485210+00:00",
@@ -3274,7 +3276,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0HRFJVTKV": {
    "posted": "2026-12-29T10:45:52.908649+00:00",
@@ -3292,7 +3294,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0H28J8BYM": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3310,7 +3312,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0H4VBRHCD": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3328,7 +3330,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0H37438Y1": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3346,7 +3348,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0HJYZZJMJ": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3364,7 +3366,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0DN2RTJW4": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3382,7 +3384,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B085D7MF2Z": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3400,7 +3402,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0CZPCY8WD": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3418,7 +3420,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0F7M3TM7P": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3436,7 +3438,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0GXYKKTN6": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3454,7 +3456,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0FDH11XMG": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3472,7 +3474,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0BZ2B6X4D": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3490,7 +3492,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B075V1ZSLY": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3508,7 +3510,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0FDF6MGJ7": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3526,7 +3528,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0H5P5LG9R": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3544,7 +3546,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B071L86DCT": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3562,7 +3564,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0FDF5WDKP": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3580,7 +3582,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0DK448X5S": {
    "posted": "2026-12-29T13:12:32.763788+00:00",
@@ -3598,7 +3600,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0HC6S298J": {
    "posted": "2026-12-29T13:46:08.236460+00:00",
@@ -3616,7 +3618,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0D6NYS7L2": {
    "posted": "2026-12-29T14:10:56.927248+00:00",
@@ -3634,7 +3636,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0GYF78CNV": {
    "posted": "2026-12-29T14:10:56.927248+00:00",
@@ -3652,7 +3654,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T14:43:55.102300+00:00"
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B0HKNQFPNY": {
    "posted": "2026-12-29T14:43:55.102300+00:00",
@@ -3669,7 +3671,8 @@
      "text": "Ribasso forte!\n🚨 <b>Proiettore 4K【Google TV 14.0 / Gemini AI/MEMC】4000 ANSI 44W Dolby…</b>\n\n💶 <b>363,99 €</b> <s>599,99 €</s>\n📉 <b>-39%</b> · risparmi 236,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HKNQFPNY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-29T14:59:48.178567+00:00"
   },
   "amz:B079YB7DP6": {
    "posted": "2026-12-29T14:43:55.102300+00:00",
@@ -3686,6 +3689,41 @@
      "text": "🧴 <b>Foppapedretti Buggy Coprigambe, Nero</b>\n\n💸 Ora a <b>27,60 €</b>, prima <s>39,90 €</s>\n🤑 <b>-31%</b>, risparmi 12,30 €\n\n👉 <a href=\"https://www.amazon.it/dp/B079YB7DP6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-29T14:59:48.178567+00:00"
+  },
+  "amz:B0D3GXH1C4": {
+   "posted": "2026-12-29T14:59:48.178567+00:00",
+   "origin": "api",
+   "asin": "B0D3GXH1C4",
+   "price": 53.09,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21QgjRQEhJL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 305,
+     "kind": "photo",
+     "text": "Per chi lo cercava\n🎧 <b>Logitech G G309 - Maus - Gaming - optisch - 6</b>\n\n💰 <b>A 53,09 €</b> invece di <s>79,99 €</s>\n📉 <b>-34%</b> · risparmi 26,90 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D3GXH1C4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BZQ9GNYM": {
+   "posted": "2026-12-29T14:59:48.178567+00:00",
+   "origin": "api",
+   "asin": "B0BZQ9GNYM",
+   "price": 29.84,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31kJlbOeHHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 339,
+     "kind": "photo",
+     "text": "💪 <b>COCUNAT - Pack Rich per capelli secchi - Shampoo e balsamo naturali</b>\n\n🏷️ Scende a <b>29,84 €</b> (era <s>44,90 €</s>)\n📉 Risparmi 15,06 € (<b>-34%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BZQ9GNYM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3699,17 +3737,6 @@
  },
  "last_price_refresh": "2026-12-29T13:12:32.763788+00:00",
  "kw_recent": [
-  "tablet samsung galaxy tab",
-  "friggitrice ad aria ninja",
-  "cassetta attrezzi completa",
-  "aspiratore nasale elettrico",
-  "macchina sottovuoto",
-  "auricolari soundcore",
-  "avvitatore a impulsi",
-  "asciugacapelli dyson",
-  "sciarpa",
-  "giochi da tavolo",
-  "capsule lavastoviglie finish",
   "sistema mesh wifi",
   "compressore",
   "pantaloni tuta adidas",
@@ -3753,15 +3780,15 @@
   "proiettore",
   "lucidatrice auto",
   "passeggino cybex",
-  "maschera per saldatura automatica"
+  "maschera per saldatura automatica",
+  "termostato smart",
+  "set coltelli cucina",
+  "balsamo capelli",
+  "mouse logitech",
+  "padella tefal",
+  "caffè in grani"
  ],
  "hub_kw_recent": [
-  "radiatore a olio de'longhi",
-  "auricolari soundcore",
-  "vestito donna",
-  "scottex",
-  "auricolari samsung galaxy buds",
-  "aspirapolvere dyson",
   "trapano avvitatore bosch",
   "xbox series",
   "multimetro digitale",
@@ -3813,7 +3840,11 @@
   "planetaria kenwood",
   "contorno occhi",
   "robot aspirapolvere roborock",
-  "valigia samsonite"
+  "valigia samsonite",
+  "stampante laser brother",
+  "mascara maybelline",
+  "giradischi audio-technica",
+  "arricciacapelli babyliss"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3869,15 +3900,15 @@
  "report": {
   "day": "2026-12-29",
   "posts": {
-   "@TheOffersClub_Tech": 5,
+   "@TheOffersClub_Tech": 6,
    "@theoffersclub_bimbi": 4,
    "@theoffersclub_hub": 8,
    "@theoffersclub_moda": 7,
-   "@theoffersclub_persona": 4,
+   "@theoffersclub_persona": 5,
    "@theoffersclub_casa": 1
   },
   "expired": 36,
-  "errors": 15,
+  "errors": 16,
   "sent": false
  },
  "recent_posts": [
@@ -4720,6 +4751,18 @@
    "type": "",
    "title": "Foppapedretti Buggy Coprigambe, Nero",
    "at": "2026-12-29T14:43:55.102300+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "",
+   "title": "Logitech G G309 - Maus - Gaming - optisch - 6",
+   "at": "2026-12-29T14:59:48.178567+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "COCUNAT - Pack Rich per capelli secchi - Shampoo e balsamo naturali - Capelli danneggiati o tinti - Idrata, nutre e ristruttura - Senza solfati e sili",
+   "at": "2026-12-29T14:59:48.178567+00:00"
   }
  ]
 }
