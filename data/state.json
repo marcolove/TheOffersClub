@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B09B8RF4PY": "2026-12-19T13:41:24.822920+00:00",
   "amz:B000C1UFPM": "2026-12-19T14:42:45.708682+00:00",
   "amz:B097NC27K7": "2026-12-19T15:43:07.219381+00:00",
   "amz:B07W7MQMDH": "2026-12-19T16:10:35.088024+00:00",
@@ -749,7 +748,8 @@
   "amz:B0H5P5LG9R": "2026-12-29T12:43:46.516856+00:00",
   "amz:B071L86DCT": "2026-12-29T12:43:46.516856+00:00",
   "amz:B0FDF5WDKP": "2026-12-29T12:43:46.516856+00:00",
-  "amz:B0DK448X5S": "2026-12-29T13:12:32.763788+00:00"
+  "amz:B0DK448X5S": "2026-12-29T13:12:32.763788+00:00",
+  "amz:B0HC6S298J": "2026-12-29T13:46:08.236460+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3235,7 +3235,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0D471XHTL": {
    "posted": "2026-12-29T09:04:07.769202+00:00",
@@ -3253,7 +3253,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B08LYH9RFT": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3271,7 +3271,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0FVX5THCF": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3289,7 +3289,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0G2MCVPR8": {
    "posted": "2026-12-29T10:12:26.485210+00:00",
@@ -3307,7 +3307,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0HRFJVTKV": {
    "posted": "2026-12-29T10:45:52.908649+00:00",
@@ -3325,7 +3325,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0H28J8BYM": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3343,7 +3343,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0H4VBRHCD": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3361,7 +3361,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0H37438Y1": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3379,7 +3379,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0HJYZZJMJ": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3397,7 +3397,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0DN2RTJW4": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3415,7 +3415,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B085D7MF2Z": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3433,7 +3433,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0CZPCY8WD": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3451,7 +3451,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0F7M3TM7P": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3469,7 +3469,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0GXYKKTN6": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3487,7 +3487,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0FDH11XMG": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3505,7 +3505,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0BZ2B6X4D": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3523,7 +3523,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B075V1ZSLY": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3541,7 +3541,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0FDF6MGJ7": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3559,7 +3559,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0H5P5LG9R": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3577,7 +3577,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B071L86DCT": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3595,7 +3595,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0FDF5WDKP": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3613,7 +3613,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
+   "checked": "2026-12-29T13:46:08.236460+00:00"
   },
   "amz:B0DK448X5S": {
    "posted": "2026-12-29T13:12:32.763788+00:00",
@@ -3628,6 +3628,24 @@
      "id": 339,
      "kind": "photo",
      "text": "Sconto pazzesco!\n🕶️ <b>GUESS Izzy 2 Comp Tote Izzy 2 Comp Donna, Logo Latte, Taglia unica</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>100,00 €</b>, prima <s>155,00 €</s>\n📉 <b>-35%</b> · risparmi 55,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DK448X5S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-29T13:46:08.236460+00:00"
+  },
+  "amz:B0HC6S298J": {
+   "posted": "2026-12-29T13:46:08.236460+00:00",
+   "origin": "api",
+   "asin": "B0HC6S298J",
+   "price": 299.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41lcoQEWnkL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 493,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔥 <b>Lefant M280 Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa</b>\n\n💶 <b>A 299,99 €</b> invece di <s>699,99 €</s>\n📉 <b>-57%</b> · risparmi 400,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HC6S298J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -3691,10 +3709,6 @@
   "guess borsa"
  ],
  "hub_kw_recent": [
-  "fire tv stick",
-  "lampada da terra",
-  "shampoo anticaduta",
-  "balsamo capelli",
   "orecchini pandora",
   "swiffer",
   "pistola termica",
@@ -3750,7 +3764,11 @@
   "macchina caffè nespresso",
   "power bank anker",
   "proteine whey",
-  "maglione ralph lauren"
+  "maglione ralph lauren",
+  "ssd crucial",
+  "planetaria kenwood",
+  "contorno occhi",
+  "robot aspirapolvere roborock"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3808,13 +3826,13 @@
   "posts": {
    "@TheOffersClub_Tech": 3,
    "@theoffersclub_bimbi": 3,
-   "@theoffersclub_hub": 6,
+   "@theoffersclub_hub": 7,
    "@theoffersclub_moda": 7,
    "@theoffersclub_persona": 4,
    "@theoffersclub_casa": 1
   },
   "expired": 36,
-  "errors": 12,
+  "errors": 13,
   "sent": false
  },
  "recent_posts": [
@@ -4627,6 +4645,12 @@
    "type": "",
    "title": "GUESS Izzy 2 Comp Tote Izzy 2 Comp Donna, Logo Latte, Taglia unica",
    "at": "2026-12-29T13:12:32.763788+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "robot aspirapolvere",
+   "title": "Lefant M280 Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa | Rullo ad Acqua Estensibile 50mm, Contenitore 1000ml, 0 Grovigli, Sollevamento 10mm,",
+   "at": "2026-12-29T13:46:08.236460+00:00"
   }
  ]
 }

@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0HC6S298J",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0HC6S298J",
+  "niche": "casa",
+  "title": "Lefant M280 Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa | Rullo ad Acqua Estensibile 50mm, Contenitore 1000ml, 0 Grovigli, Sollevamento 10mm, 30 Giorni Senza Svuotare",
+  "url": "https://www.amazon.it/dp/B0HC6S298J?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41lcoQEWnkL._SL500_.jpg",
+  "price": 299.99,
+  "old_price": 699.99,
+  "discount": 57,
+  "note": "",
+  "brand": "Lefant",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0HC6S298J?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "29/12",
+  "seen": "2026-12-29T13:46:08.236460+00:00"
+ },
+ {
   "key": "amz:B0DK448X5S",
   "source": "amazon",
   "origin": "api",
@@ -7327,26 +7346,6 @@
   "preview_url": "https://www.amazon.it/dp/B08553PNYK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
   "seen": "2026-12-23T14:41:58.572260+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0H1PWBFFR",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0H1PWBFFR",
-  "niche": "casa",
-  "title": "QEXREED Stufetta Elettrica Basso Consumo, 1500W, PTC, Modalità ECO | 4 Modalità,Termostato,Ultra-silenzioso, Timer 24H, Telecomando, Protezione da Ribaltamento e Surriscaldamento per Uso Interno",
-  "url": "https://www.amazon.it/dp/B0H1PWBFFR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41lGj30hzsL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "QEXREED",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0H1PWBFFR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "23/12",
-  "seen": "2026-12-23T14:12:21.975790+00:00",
   "price_expired": true
  },
  {
