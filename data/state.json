@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B08Y6RCQY2": "2026-12-19T10:45:15.835097+00:00",
-  "amz:B08WX5NLKS": "2026-12-19T10:45:15.835097+00:00",
   "amz:B081K439WF": "2026-12-19T11:42:22.184044+00:00",
   "amz:B0864TCG2Q": "2026-12-19T11:42:22.184044+00:00",
   "amz:B0BLZ2DW5Q": "2026-12-19T11:42:22.184044+00:00",
@@ -757,7 +755,8 @@
   "amz:B0D471XHTL": "2026-12-29T09:04:07.769202+00:00",
   "amz:B08LYH9RFT": "2026-12-29T09:08:42.309739+00:00",
   "amz:B0FVX5THCF": "2026-12-29T09:08:42.309739+00:00",
-  "amz:B0G2MCVPR8": "2026-12-29T10:12:26.485210+00:00"
+  "amz:B0G2MCVPR8": "2026-12-29T10:12:26.485210+00:00",
+  "amz:B0HRFJVTKV": "2026-12-29T10:45:52.908649+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3621,7 +3620,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T10:12:26.485210+00:00"
+   "checked": "2026-12-29T10:45:52.908649+00:00"
   },
   "amz:B0D471XHTL": {
    "posted": "2026-12-29T09:04:07.769202+00:00",
@@ -3639,7 +3638,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T10:12:26.485210+00:00"
+   "checked": "2026-12-29T10:45:52.908649+00:00"
   },
   "amz:B08LYH9RFT": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3657,7 +3656,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T10:12:26.485210+00:00"
+   "checked": "2026-12-29T10:45:52.908649+00:00"
   },
   "amz:B0FVX5THCF": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3675,7 +3674,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T10:12:26.485210+00:00"
+   "checked": "2026-12-29T10:45:52.908649+00:00"
   },
   "amz:B0G2MCVPR8": {
    "posted": "2026-12-29T10:12:26.485210+00:00",
@@ -3690,6 +3689,24 @@
      "id": 334,
      "kind": "photo",
      "text": "🚨 <b>Asics Gel-Nimbus 28 Scarpe da Running</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>120,00 €</b> anziché <s>200,00 €</s>\n🤑 <b>-40%</b>, risparmi 80,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0G2MCVPR8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-scarpe-running/\">Le migliori scarpe da running</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-29T10:45:52.908649+00:00"
+  },
+  "amz:B0HRFJVTKV": {
+   "posted": "2026-12-29T10:45:52.908649+00:00",
+   "origin": "api",
+   "asin": "B0HRFJVTKV",
+   "price": 239.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41amq4aLXkL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 489,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🖱️ <b>NOTODD 2026 PC Portatile 14 Pollici 256GB 1080P 2.4G+5G Win 11</b>\n\n💰 Scende a <b>239,99 €</b> (era <s>599,99 €</s>)\n📉 <b>-60%</b> · risparmi 360,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HRFJVTKV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -3801,7 +3818,8 @@
   "borsa guess",
   "aspirapolvere auto",
   "occhiali da sole oakley",
-  "camicia ralph lauren"
+  "camicia ralph lauren",
+  "notebook asus"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3859,11 +3877,11 @@
   "posts": {
    "@TheOffersClub_Tech": 1,
    "@theoffersclub_bimbi": 1,
-   "@theoffersclub_hub": 2,
+   "@theoffersclub_hub": 3,
    "@theoffersclub_moda": 2
   },
   "expired": 34,
-  "errors": 5,
+  "errors": 6,
   "sent": false
  },
  "recent_posts": [
@@ -4568,6 +4586,12 @@
    "type": "",
    "title": "Asics Gel-Nimbus 28 Scarpe da Running",
    "at": "2026-12-29T10:12:26.485210+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "NOTODD 2026 PC Portatile 14 Pollici 256GB 1080P 2.4G+5G Win 11 - Oro-2 | Wireless Bluetooth Mouse Wifi, Italiana Tastiera",
+   "at": "2026-12-29T10:45:52.908649+00:00"
   }
  ]
 }
