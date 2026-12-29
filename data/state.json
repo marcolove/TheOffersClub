@@ -756,82 +756,14 @@
   "amz:B08LYH9RFT": "2026-12-29T09:08:42.309739+00:00",
   "amz:B0FVX5THCF": "2026-12-29T09:08:42.309739+00:00",
   "amz:B0G2MCVPR8": "2026-12-29T10:12:26.485210+00:00",
-  "amz:B0HRFJVTKV": "2026-12-29T10:45:52.908649+00:00"
+  "amz:B0HRFJVTKV": "2026-12-29T10:45:52.908649+00:00",
+  "amz:B0H28J8BYM": "2026-12-29T11:11:22.845225+00:00",
+  "amz:B0H4VBRHCD": "2026-12-29T11:11:22.845225+00:00",
+  "amz:B0H37438Y1": "2026-12-29T11:11:22.845225+00:00",
+  "amz:B0HJYZZJMJ": "2026-12-29T11:11:22.845225+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HHN51WL3": {
-   "posted": "2026-12-26T11:09:57.522541+00:00",
-   "origin": "api",
-   "asin": "B0HHN51WL3",
-   "price": 25.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/416ea8cxT3L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 262,
-     "kind": "photo",
-     "text": "😱 <b>Smartwatch Uomo Donna, 2026 Bluetooth Chiamate 1.96\"HD Orologio Smart</b>\n\n💰 <b>25,99 €</b> anziché <s>99,99 €</s>\n🤑 <b>-74%</b>, risparmi 74,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HHN51WL3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 26/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T09:44:12.182890+00:00"
-  },
-  "amz:B08CV9GJXH": {
-   "posted": "2026-12-26T11:09:57.522541+00:00",
-   "origin": "api",
-   "asin": "B08CV9GJXH",
-   "price": 43.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/311mEGF0M9L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 294,
-     "kind": "photo",
-     "text": "Non capita spesso\n🚨 <b>Tommy Hilfiger Maglietta Polo Maniche Corte Uomo 1985 Slim Fit</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>43,99 €</b> <s>79,90 €</s>\n🤑 <b>-45%</b>, risparmi 35,91 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08CV9GJXH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T09:44:12.182890+00:00"
-  },
-  "amz:B0GDWLSFDS": {
-   "posted": "2026-12-26T11:09:57.522541+00:00",
-   "origin": "api",
-   "asin": "B0GDWLSFDS",
-   "price": 72.01,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/513hQsdxZ8L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 326,
-     "kind": "photo",
-     "text": "😱 <b>GVODE Macchina da Caffè Portatile con Batteria</b>\n\n💸 <b>72,01 €</b> anziché <s>109,99 €</s>\n📉 <b>-35%</b> · risparmi 37,98 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GDWLSFDS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-macchine-caffe-espresso/\">Le migliori macchine da caffè espresso per casa</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T09:44:12.182890+00:00"
-  },
-  "amz:B0DWDTKSXD": {
-   "posted": "2026-12-26T11:09:57.522541+00:00",
-   "origin": "api",
-   "asin": "B0DWDTKSXD",
-   "price": 29.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51TdYUbyR8L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 458,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n📡 <b>Dakofied Smartwatch Donna Chiamate Bluetooth Orologio Contapassi</b>\n\n💰 <b>29,99 €</b> anziché <s>139,99 €</s>\n🔻 Sconto <b>79%</b> · 110,00 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DWDTKSXD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T09:44:12.182890+00:00"
-  },
   "amz:B0B5N4WGZC": {
    "posted": "2026-12-26T11:44:33.038523+00:00",
    "origin": "api",
@@ -3620,7 +3552,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T10:45:52.908649+00:00"
+   "checked": "2026-12-29T11:11:22.845225+00:00"
   },
   "amz:B0D471XHTL": {
    "posted": "2026-12-29T09:04:07.769202+00:00",
@@ -3638,7 +3570,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T10:45:52.908649+00:00"
+   "checked": "2026-12-29T11:11:22.845225+00:00"
   },
   "amz:B08LYH9RFT": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3656,7 +3588,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T10:45:52.908649+00:00"
+   "checked": "2026-12-29T11:11:22.845225+00:00"
   },
   "amz:B0FVX5THCF": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3674,7 +3606,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T10:45:52.908649+00:00"
+   "checked": "2026-12-29T11:11:22.845225+00:00"
   },
   "amz:B0G2MCVPR8": {
    "posted": "2026-12-29T10:12:26.485210+00:00",
@@ -3692,7 +3624,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T10:45:52.908649+00:00"
+   "checked": "2026-12-29T11:11:22.845225+00:00"
   },
   "amz:B0HRFJVTKV": {
    "posted": "2026-12-29T10:45:52.908649+00:00",
@@ -3709,6 +3641,75 @@
      "text": "Offerta top di oggi\n🖱️ <b>NOTODD 2026 PC Portatile 14 Pollici 256GB 1080P 2.4G+5G Win 11</b>\n\n💰 Scende a <b>239,99 €</b> (era <s>599,99 €</s>)\n📉 <b>-60%</b> · risparmi 360,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HRFJVTKV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-29T11:11:22.845225+00:00"
+  },
+  "amz:B0H28J8BYM": {
+   "posted": "2026-12-29T11:11:22.845225+00:00",
+   "origin": "api",
+   "asin": "B0H28J8BYM",
+   "price": 18.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41v1AqPpWIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 335,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n😱 <b>Zealza Idropulsore Dentale Portatile 300ML Irrigatore Orale 13…</b>\n\n💸 Scende a <b>18,90 €</b> (era <s>39,99 €</s>)\n📉 Risparmi 21,09 € (<b>-53%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0H28J8BYM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H4VBRHCD": {
+   "posted": "2026-12-29T11:11:22.845225+00:00",
+   "origin": "api",
+   "asin": "B0H4VBRHCD",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31+cppLUcoL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 335,
+     "kind": "photo",
+     "text": "🤑 <b>Demegimi Pigiama Uomo Cotone Lungo Invernale Completo Notte Blu L</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Scende a <b>19,99 €</b> (era <s>32,99 €</s>)\n🤑 <b>-39%</b>, risparmi 13,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0H4VBRHCD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H37438Y1": {
+   "posted": "2026-12-29T11:11:22.845225+00:00",
+   "origin": "api",
+   "asin": "B0H37438Y1",
+   "price": 24.63,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41LHbsTOpSL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 214,
+     "kind": "photo",
+     "text": "Questo vola via\n🚨 <b>FIEMOL Sacco Nanna Tog 1.5 Sacco Nanna Con Piedini 3-4 Anni</b>\n\n💸 Ora a <b>24,63 €</b>, prima <s>38,99 €</s>\n🤑 <b>-37%</b>, risparmi 14,36 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0H37438Y1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HJYZZJMJ": {
+   "posted": "2026-12-29T11:11:22.845225+00:00",
+   "origin": "api",
+   "asin": "B0HJYZZJMJ",
+   "price": 79.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/416P9SyShWL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 490,
+     "kind": "photo",
+     "text": "Ribasso forte!\n🧽 <b>Fretta Estrattore Frutta e Verdura</b>\n\n💸 Scende a <b>79,99 €</b> (era <s>159,99 €</s>)\n📉 Risparmi 80,00 € (<b>-50%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0HJYZZJMJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3722,7 +3723,6 @@
  },
  "last_price_refresh": "2026-12-29T07:12:10.682632+00:00",
  "kw_recent": [
-  "parkside kit",
   "chiavetta usb sandisk",
   "bavaglini silicone",
   "pigiama donna",
@@ -3762,7 +3762,20 @@
   "trapano a percussione",
   "aspiratore solidi liquidi",
   "the north face giacca",
-  "scarpe running asics"
+  "scarpe running asics",
+  "notebook lenovo",
+  "pile duracell",
+  "idropulsore dentale",
+  "pigiama uomo",
+  "metro laser",
+  "cancelletto sicurezza",
+  "powerbank anker",
+  "plaid",
+  "trapano avvitatore dewalt",
+  "sacco nanna",
+  "tablet samsung galaxy tab",
+  "friggitrice ad aria ninja",
+  "cassetta attrezzi completa"
  ],
  "hub_kw_recent": [
   "proteine whey myprotein",
@@ -3819,7 +3832,9 @@
   "aspirapolvere auto",
   "occhiali da sole oakley",
   "camicia ralph lauren",
-  "notebook asus"
+  "notebook asus",
+  "hard disk portatile seagate",
+  "estrattore di succo"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3876,12 +3891,13 @@
   "day": "2026-12-29",
   "posts": {
    "@TheOffersClub_Tech": 1,
-   "@theoffersclub_bimbi": 1,
-   "@theoffersclub_hub": 3,
-   "@theoffersclub_moda": 2
+   "@theoffersclub_bimbi": 2,
+   "@theoffersclub_hub": 4,
+   "@theoffersclub_moda": 3,
+   "@theoffersclub_persona": 1
   },
   "expired": 34,
-  "errors": 6,
+  "errors": 7,
   "sent": false
  },
  "recent_posts": [
@@ -4592,6 +4608,30 @@
    "type": "",
    "title": "NOTODD 2026 PC Portatile 14 Pollici 256GB 1080P 2.4G+5G Win 11 - Oro-2 | Wireless Bluetooth Mouse Wifi, Italiana Tastiera",
    "at": "2026-12-29T10:45:52.908649+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "spazzolino",
+   "title": "Zealza Idropulsore Dentale Portatile 300ML Irrigatore Orale 13 Modalità DIY | Water Flosser con 5 Ugelli, Pulizia Denti Idropulsore, IPX7, Ideale per ",
+   "at": "2026-12-29T11:11:22.845225+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Demegimi Pigiama Uomo Cotone Lungo Invernale Completo Notte Blu L | Pigiami Due Pezzi, Maniche Lunghe, Pantaloni Lunghi, Tasche, vestibilità Ampia, Co",
+   "at": "2026-12-29T11:11:22.845225+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "",
+   "title": "FIEMOL Sacco Nanna Tog 1.5 Sacco Nanna Con Piedini 3-4 Anni | Sacco nanna per bambino tutto l’anno sovrascarpe pieghevoli morbido traspirante cerniera",
+   "at": "2026-12-29T11:11:22.845225+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Fretta Estrattore Frutta e Verdura, Estrattore di Succo a Freddo 200W, Apertura da 108 mm, Capacità 1L, 45-65 RPM, Senza BPA, Facile da Pulire",
+   "at": "2026-12-29T11:11:22.845225+00:00"
   }
  ]
 }
