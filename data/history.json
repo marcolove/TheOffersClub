@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0CG2TB6H9",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0CG2TB6H9",
+  "niche": "tech",
+  "title": "Ring Videocamera interna inclinabile con alimentatore | Pan-Tilt Indoor Camera, Videocamera di sicurezza, Panoramica 360°, Inclinazione 169°",
+  "url": "https://www.amazon.it/dp/B0CG2TB6H9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/21DUyRk32ZL._SL500_.jpg",
+  "price": 29.99,
+  "old_price": 69.99,
+  "discount": 57,
+  "note": "",
+  "brand": "Ring",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0CG2TB6H9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "29/12",
+  "seen": "2026-12-29T07:44:27.173639+00:00"
+ },
+ {
   "key": "amz:B0FL7BD3XQ",
   "source": "amazon",
   "origin": "api",
@@ -1250,15 +1269,16 @@
   "title": "3 in 1 Saldatrice a Filo Continuo No Gas 130A, Saldatrice MIG/MMA | Kit pronto all'uso con casco autoscurante, filo animato No Gas 1,0 mm, display LED digitale e inverter IGBT",
   "url": "https://www.amazon.it/dp/B0CP5GHKHH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41L0VzKk3CL._SL500_.jpg",
-  "price": 119.0,
-  "old_price": 169.0,
-  "discount": 30,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "VECTOR WELDING",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CP5GHKHH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "28/12",
-  "seen": "2026-12-28T07:42:26.056587+00:00"
+  "seen": "2026-12-28T07:42:26.056587+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B081X1BHSC",
@@ -6398,26 +6418,6 @@
   "preview_url": "https://www.amazon.it/dp/B0DZ136X3N?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
   "seen": "2026-12-24T14:43:45.914035+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0HV3ZNBLT",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0HV3ZNBLT",
-  "niche": "tech",
-  "title": "AFERIY P280 Power Station con Pannello Solare 400W, 2800W 2048Wh Centrale Elettrica Portatile, Batteria LiFePO4 Espandibile 10240Wh, Ricarica Rapida, MPPT 1200W, UPS, Generatore Solare per Casa Camper",
-  "url": "https://www.amazon.it/dp/B0HV3ZNBLT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/415dcFAw7aL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "AFERIY",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0HV3ZNBLT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "24/12",
-  "seen": "2026-12-24T13:44:56.669141+00:00",
   "price_expired": true
  },
  {

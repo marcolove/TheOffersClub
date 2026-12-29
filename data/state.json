@@ -753,7 +753,8 @@
   "amz:B0BG2XYB1K": "2026-12-28T20:42:00.398831+00:00",
   "amz:B0FCDNWDGK": "2026-12-28T20:42:00.398831+00:00",
   "amz:B0CNN21QK8": "2026-12-28T20:42:00.398831+00:00",
-  "amz:B0FL7BD3XQ": "2026-12-28T20:42:00.398831+00:00"
+  "amz:B0FL7BD3XQ": "2026-12-28T20:42:00.398831+00:00",
+  "amz:B0CG2TB6H9": "2026-12-29T07:44:27.173639+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3924,6 +3925,23 @@
     }
    ],
    "checked": "2026-12-29T06:10:55.854801+00:00"
+  },
+  "amz:B0CG2TB6H9": {
+   "posted": "2026-12-29T07:44:27.173639+00:00",
+   "origin": "api",
+   "asin": "B0CG2TB6H9",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21DUyRk32ZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 300,
+     "kind": "photo",
+     "text": "Non capita spesso\n🤑 <b>Ring Videocamera interna inclinabile con alimentatore</b>\n\n💰 Ora a <b>29,99 €</b>, prima <s>69,99 €</s>\n📉 Risparmi 40,00 € (<b>-57%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0CG2TB6H9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3964,7 +3982,12 @@
   "spazzolino elettrico bambini",
   "metro a nastro stanley",
   "termometro infrarossi bambini",
-  "set chiavi a bussola"
+  "set chiavi a bussola",
+  "monitor gaming 144hz",
+  "biberon philips avent",
+  "videocitofono ring",
+  "trio passeggino",
+  "tiralatte medela"
  ],
  "hub_kw_recent": [
   "proteine whey myprotein",
@@ -4011,7 +4034,11 @@
   "levi's 501",
   "forno microonde samsung",
   "tagliasiepi bosch",
-  "tappetino yoga"
+  "tappetino yoga",
+  "aspirapolvere hoover",
+  "kindle",
+  "profumo uomo eau de toilette",
+  "pistola massaggiante"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4066,9 +4093,11 @@
  "admin": {},
  "report": {
   "day": "2026-12-29",
-  "posts": {},
+  "posts": {
+   "@TheOffersClub_Tech": 1
+  },
   "expired": 20,
-  "errors": 0,
+  "errors": 1,
   "sent": false
  },
  "recent_posts": [
@@ -4737,6 +4766,12 @@
    "type": "",
    "title": "One Fire Proiettore cielo stellato decorazione natalizia regali lampada da | Luce notturna con 15 colori e 15 musica in sonno, Bluetooth e telecomando",
    "at": "2026-12-28T20:42:00.398831+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "",
+   "title": "Ring Videocamera interna inclinabile con alimentatore | Pan-Tilt Indoor Camera, Videocamera di sicurezza, Panoramica 360°, Inclinazione 169°",
+   "at": "2026-12-29T07:44:27.173639+00:00"
   }
  ]
 }
