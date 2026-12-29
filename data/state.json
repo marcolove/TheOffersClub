@@ -754,7 +754,9 @@
   "amz:B0FL7BD3XQ": "2026-12-28T20:42:00.398831+00:00",
   "amz:B0CG2TB6H9": "2026-12-29T07:44:27.173639+00:00",
   "amz:B0BYP63YCW": "2026-12-29T08:09:00.424851+00:00",
-  "amz:B0D471XHTL": "2026-12-29T09:04:07.769202+00:00"
+  "amz:B0D471XHTL": "2026-12-29T09:04:07.769202+00:00",
+  "amz:B08LYH9RFT": "2026-12-29T09:08:42.309739+00:00",
+  "amz:B0FVX5THCF": "2026-12-29T09:08:42.309739+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3906,7 +3908,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T09:04:07.769202+00:00"
+   "checked": "2026-12-29T09:08:42.309739+00:00"
   },
   "amz:B0D471XHTL": {
    "posted": "2026-12-29T09:04:07.769202+00:00",
@@ -3921,6 +3923,41 @@
      "id": 487,
      "kind": "photo",
      "text": "📱 <b>Samsung FlipSuit Case Cover trasparente con Card Keith Haring per…</b>\n\n🏷️ <b>16,73 €</b> <s>54,90 €</s>\n🤑 <b>-70%</b>, risparmi 38,17 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0D471XHTL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-29T09:08:42.309739+00:00"
+  },
+  "amz:B08LYH9RFT": {
+   "posted": "2026-12-29T09:08:42.309739+00:00",
+   "origin": "api",
+   "asin": "B08LYH9RFT",
+   "price": 162.43,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/318IfSpuB3L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 333,
+     "kind": "photo",
+     "text": "🔥 <b>Helly Hansen Hommes Parka transparente, Bleu Marine, M</b>\n✅ Prezzo per la taglia M: altre taglie e colori possono costare di più\n\n💰 Ora a <b>162,43 €</b>, prima <s>320,00 €</s>\n🤑 <b>-49%</b>, risparmi 157,57 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08LYH9RFT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-piumini-invernali/\">I migliori piumini invernali da uomo e donna</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FVX5THCF": {
+   "posted": "2026-12-29T09:08:42.309739+00:00",
+   "origin": "api",
+   "asin": "B0FVX5THCF",
+   "price": 42.65,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41iBxhy8BDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 488,
+     "kind": "photo",
+     "text": "Non capita spesso\n😱 <b>Calvin Klein Uomo Camicia Solid Oxford Classic Shirt Camicia Casual</b>\n⭐ Prezzo per la taglia XL: altre taglie e colori possono costare di più\n\n💰 Ora a <b>42,65 €</b>, prima <s>89,90 €</s>\n📉 <b>-53%</b> · risparmi 47,25 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FVX5THCF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -3974,7 +4011,8 @@
   "lampada da lavoro led",
   "seggiolino auto isofix",
   "trapano a percussione",
-  "aspiratore solidi liquidi"
+  "aspiratore solidi liquidi",
+  "the north face giacca"
  ],
  "hub_kw_recent": [
   "proteine whey myprotein",
@@ -4026,7 +4064,11 @@
   "kindle",
   "profumo uomo eau de toilette",
   "pistola massaggiante",
-  "tablet samsung galaxy tab"
+  "tablet samsung galaxy tab",
+  "borsa guess",
+  "aspirapolvere auto",
+  "occhiali da sole oakley",
+  "camicia ralph lauren"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -4084,10 +4126,11 @@
   "posts": {
    "@TheOffersClub_Tech": 1,
    "@theoffersclub_bimbi": 1,
-   "@theoffersclub_hub": 1
+   "@theoffersclub_hub": 2,
+   "@theoffersclub_moda": 1
   },
   "expired": 21,
-  "errors": 3,
+  "errors": 4,
   "sent": false
  },
  "recent_posts": [
@@ -4774,6 +4817,18 @@
    "type": "",
    "title": "Samsung FlipSuit Case Cover trasparente con Card Keith Haring per Galaxy Z Flip6 | Z Flip7 FE, Bianco",
    "at": "2026-12-29T09:04:07.769202+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "piumino",
+   "title": "Helly Hansen Hommes Parka transparente, Bleu Marine, M",
+   "at": "2026-12-29T09:08:42.309739+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Calvin Klein Uomo Camicia Solid Oxford Classic Shirt Camicia Casual, Beige (White Pepper), XL",
+   "at": "2026-12-29T09:08:42.309739+00:00"
   }
  ]
 }
