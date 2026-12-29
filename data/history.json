@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0C3WQQRD2",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0C3WQQRD2",
+  "niche": "moda",
+  "title": "Eastpak TRANS4 M Valigia, 70 x 39 x 28 cm, 68 L - Ultra Marine (Blu)",
+  "url": "https://www.amazon.it/dp/B0C3WQQRD2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31rc2V3Sm9L._SL500_.jpg",
+  "price": 97.5,
+  "old_price": 195.0,
+  "discount": 50,
+  "note": "Prezzo e sconto possono variare in base a taglia e colore",
+  "brand": "EASTPAK",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0C3WQQRD2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "29/12",
+  "seen": "2026-12-29T15:42:12.075644+00:00"
+ },
+ {
   "key": "amz:B07H3B5TBG",
   "source": "amazon",
   "origin": "api",
@@ -5840,26 +5859,6 @@
   "preview_url": "https://www.amazon.it/dp/B0DJRM5J6B?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "25/12",
   "seen": "2026-12-25T13:45:29.718003+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B07HWY86MY",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B07HWY86MY",
-  "niche": "moda",
-  "title": "Orologio BERING solare da donna con movimento al quarzo, Blu & Argento, Vetro zaffiro, 31 mm",
-  "url": "https://www.amazon.it/dp/B07HWY86MY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41m6u+KU4KL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "Prezzo e sconto possono variare in base a taglia e colore",
-  "brand": "BERING",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B07HWY86MY?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "25/12",
-  "seen": "2026-12-25T12:42:00.259895+00:00",
   "price_expired": true
  },
  {
