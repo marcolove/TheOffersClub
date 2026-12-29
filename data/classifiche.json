@@ -2905,9 +2905,22 @@
   "tried": "2026-12-28T15:43:56.186781+00:00"
  },
  "migliori-smerigliatrici-angolari": {
-  "updated": "2026-12-22T12:44:04.793809+00:00",
-  "tried": "2026-12-22T12:44:04.793809+00:00",
+  "updated": "2026-12-29T14:10:56.927248+00:00",
+  "tried": "2026-12-29T14:10:56.927248+00:00",
   "items": [
+   {
+    "asin": "B075T9ZY4W",
+    "title": "DEWALT Smerigliatrice 125 mm brushless 18V XR, DCG406NT-XJ | Smerigliatrice angolare 18V XR brushless da 125 mm con interruttore a paletta, freno elettronico e frizione.",
+    "position": 4,
+    "url": "https://www.amazon.it/dp/B075T9ZY4W?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41kMVSYjVyL._SL500_.jpg",
+    "brand": "DEWALT",
+    "price": 188.51,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": 3869.0,
+    "score": 1.1079
+   },
    {
     "asin": "B075T59BF2",
     "title": "DEWALT Smerigliatrice testa piatta 125 mm brushless 18V XR, DCG405FN-XJ | Smerigliatrice testa piatta 18V XR brushless da 125 mm per spazi stretti, con freno e frizione per più sicurezza.",
@@ -2915,11 +2928,11 @@
     "url": "https://www.amazon.it/dp/B075T59BF2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/31htcXor99L._SL500_.jpg",
     "brand": "DEWALT",
-    "price": 198.39,
+    "price": 198.63,
     "old_price": null,
     "discount": null,
-    "sales_rank": 8424.0,
-    "score": 1.1074
+    "sales_rank": 11215.0,
+    "score": 1.095
    },
    {
     "asin": "B07BRS1KXS",
@@ -2931,34 +2944,47 @@
     "price": 69.34,
     "old_price": 74.07,
     "discount": 6,
-    "sales_rank": 33867.0,
-    "score": 1.0804
+    "sales_rank": 47562.0,
+    "score": 1.0656
    },
    {
-    "asin": "B075T9ZY4W",
-    "title": "DEWALT Smerigliatrice 125 mm brushless 18V XR, DCG406NT-XJ | Smerigliatrice angolare 18V XR brushless da 125 mm con interruttore a paletta, freno elettronico e frizione.",
-    "position": 4,
-    "url": "https://www.amazon.it/dp/B075T9ZY4W?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41kMVSYjVyL._SL500_.jpg",
-    "brand": "DEWALT",
-    "price": 188.51,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": 13321.0,
-    "score": 1.0542
-   },
-   {
-    "asin": "B0CPQ4KD32",
-    "title": "Bosch Professional Smerigliatrice angolare GWS 12-125 (Ø disco: 125 mm, potenza 1.200 W, protez. riavvio accidentale, incl. mola, cuffia protez., dado serraggio, impugnatura suppl. standard)",
-    "position": 9,
-    "url": "https://www.amazon.it/dp/B0CPQ4KD32?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41cL53c9zNL._SL500_.jpg",
+    "asin": "B09K461TTD",
+    "title": "Bosch Professional Smerigliatrice angolare GWS 24-230 JZ (2.4KW, incl. impugnatura agg. anti-vibrazioni, flangia di montaggio, dado di serraggio, cuffia prot., chiave a due perni, conf. cartone), Blue",
+    "position": 2,
+    "url": "https://www.amazon.it/dp/B09K461TTD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/417ORh7mwpL._SL500_.jpg",
     "brand": "Bosch Professional",
-    "price": 100.2,
+    "price": 207.44,
     "old_price": null,
     "discount": null,
-    "sales_rank": 4265.0,
-    "score": 0.937
+    "sales_rank": 71379.0,
+    "score": 1.048
+   },
+   {
+    "asin": "B00LO31PKQ",
+    "title": "Milwaukee 2780-20 M18 Fuel - Smerigliatrice per carburante, 10,2-1,3 cm, interruttore a leva, senza blocco",
+    "position": 1,
+    "url": "https://www.amazon.it/dp/B00LO31PKQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31I+ia02YgL._SL500_.jpg",
+    "brand": "Milwaukee",
+    "price": 188.47,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.9667
+   },
+   {
+    "asin": "B01M8QTJ3O",
+    "title": "Cavo flessibile per batteria di saldatura rosso e nero + 10 connettori terminali in rame stagnato da 0,95 cm + tubi termorestringenti neri da 0,9 m 4 AWG 25 ft black +25 ft red",
+    "position": 5,
+    "url": "https://www.amazon.it/dp/B01M8QTJ3O?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/511JA8w5vvL._SL500_.jpg",
+    "brand": "WindyNation",
+    "price": 232.11,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.8333
    },
    {
     "asin": "B09RX4R3TR",
@@ -2967,56 +2993,56 @@
     "url": "https://www.amazon.it/dp/B09RX4R3TR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/312NwSONxiL._SL500_.jpg",
     "brand": "Milwaukee",
-    "price": 165.57,
+    "price": 182.16,
     "old_price": null,
     "discount": null,
-    "sales_rank": 53285.0,
-    "score": 0.7607
+    "sales_rank": 77753.0,
+    "score": 0.7443
+   },
+   {
+    "asin": "B0CYMXVVZ8",
+    "title": "GearWrench Cricchetto a goccia con testa flessibile e finitura cromata lucida da 3/8\" 120XP | 81212XP",
+    "position": 9,
+    "url": "https://www.amazon.it/dp/B0CYMXVVZ8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31FJI1jP-fL._SL500_.jpg",
+    "brand": "GEARWRENCH",
+    "price": 46.15,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.7
+   },
+   {
+    "asin": "B0711HRSNT",
+    "title": "BNTECHGO Bobina di cavo di rame stagnato a trefoli rivestito in silicone, 26 AWG, 76,2 m, flessibile, calibro 26, nero",
+    "position": 11,
+    "url": "https://www.amazon.it/dp/B0711HRSNT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/41WjHP0MsrL._SL500_.jpg",
+    "brand": "BNTECHGO",
+    "price": 40.93,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.6333
    },
    {
     "asin": "B00ECVVQQK",
     "title": "PRODIAMANT PKD Mola a Tazza Diamantata Professionale 125 mm x 22,23 mm - 6 segmenti, calcestruzzo, pietra, mattoni, sgrossatura professionale, ideale per smerigliatrice angolare",
-    "position": 15,
+    "position": 16,
     "url": "https://www.amazon.it/dp/B00ECVVQQK?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41cWDd-kj8L._SL500_.jpg",
     "brand": "PRODIAMANT",
     "price": 138.0,
     "old_price": null,
     "discount": null,
-    "sales_rank": 226436.0,
-    "score": 0.5645
-   },
-   {
-    "asin": "B01G5BM0KU",
-    "title": "Makita 9558NBRZ smerigliatrice angolare",
-    "position": 22,
-    "url": "https://www.amazon.it/dp/B01G5BM0KU?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/31Cx2qXYKaL._SL500_.jpg",
-    "brand": "Makita",
-    "price": 130.0,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": 93550.0,
-    "score": 0.3696
-   },
-   {
-    "asin": "B005R3CZCG",
-    "title": "Makita GA4530R 720 W 240 V Smerigliatrice angolare, 115 mm/S",
-    "position": 27,
-    "url": "https://www.amazon.it/dp/B005R3CZCG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/41+TTbaAnQL._SL500_.jpg",
-    "brand": "Makita",
-    "price": 57.8,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": 6071.0,
-    "score": 0.3217
+    "sales_rank": 226846.0,
+    "score": 0.5311
    }
   ]
  },
  "migliori-sneakers-uomo-donna": {
-  "updated": "2026-12-22T12:44:04.793809+00:00",
-  "tried": "2026-12-22T12:44:04.793809+00:00",
+  "updated": "2026-12-29T14:10:56.927248+00:00",
+  "tried": "2026-12-29T14:10:56.927248+00:00",
   "items": [
    {
     "asin": "B09MZ2Z88W",
@@ -3025,7 +3051,7 @@
     "url": "https://www.amazon.it/dp/B09MZ2Z88W?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/31Mzni0SdiL._SL500_.jpg",
     "brand": "Converse",
-    "price": 160.65,
+    "price": 162.68,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
@@ -3038,10 +3064,10 @@
     "url": "https://www.amazon.it/dp/B0813WGDGC?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41HfCQ+yqVL._SL500_.jpg",
     "brand": "adidas Originals",
-    "price": 141.02,
+    "price": 142.97,
     "old_price": null,
     "discount": null,
-    "sales_rank": 2375870.0,
+    "sales_rank": 2383743.0,
     "score": 0.9
    },
    {
@@ -3051,24 +3077,24 @@
     "url": "https://www.amazon.it/dp/B0D2M21FBH?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/31EtnDRANwL._SL500_.jpg",
     "brand": "Skechers",
-    "price": 81.87,
+    "price": 81.97,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
     "score": 0.8667
    },
    {
-    "asin": "B08FBK4DX6",
-    "title": "Skechers Skechers, sneakers Donna, Mint, 41 EU",
-    "position": 7,
-    "url": "https://www.amazon.it/dp/B08FBK4DX6?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/31OZ7zw3XCL._SL500_.jpg",
+    "asin": "B0DV1PPGML",
+    "title": "Skechers Sneakers da Donna Uno-Jungle Nite, Nero, 40, Nero, 40 EU",
+    "position": 10,
+    "url": "https://www.amazon.it/dp/B0DV1PPGML?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31QTYx7wUjL._SL500_.jpg",
     "brand": "Skechers",
-    "price": 57.3,
+    "price": 71.2,
     "old_price": 89.95,
-    "discount": 36,
-    "sales_rank": 138143.0,
-    "score": 0.8526
+    "discount": 21,
+    "sales_rank": 16521.0,
+    "score": 0.8449
    },
    {
     "asin": "B0DSRDFKXG",
@@ -3077,7 +3103,7 @@
     "url": "https://www.amazon.it/dp/B0DSRDFKXG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/31JROW+OgWL._SL500_.jpg",
     "brand": "Tommy Hilfiger",
-    "price": 144.76,
+    "price": 91.08,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
@@ -3093,26 +3119,26 @@
     "price": 85.9,
     "old_price": null,
     "discount": null,
-    "sales_rank": 661151.0,
-    "score": 0.718
+    "sales_rank": 636156.0,
+    "score": 0.7196
    },
    {
     "asin": "B07SZ33NZ9",
     "title": "adidas Originals Superstar, Sneakers Uomo, Core White, 44 EU",
-    "position": 10,
+    "position": 11,
     "url": "https://www.amazon.it/dp/B07SZ33NZ9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/31EVm-CvhZL._SL500_.jpg",
     "brand": "adidas",
-    "price": 178.74,
+    "price": 173.54,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
-    "score": 0.6667
+    "score": 0.6333
    },
    {
     "asin": "B07TKMMCDW",
     "title": "adidas Originals Superstar, Sneakers Uomo, Black White Black, 44 EU",
-    "position": 11,
+    "position": 12,
     "url": "https://www.amazon.it/dp/B07TKMMCDW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/31kVcjLzSPL._SL500_.jpg",
     "brand": "adidas",
@@ -3120,33 +3146,33 @@
     "old_price": null,
     "discount": null,
     "sales_rank": null,
-    "score": 0.6333
-   },
-   {
-    "asin": "B0FLCXWC2Q",
-    "title": "Karl Lagerfeld Meade Everyday - Sneaker da Donna con Lacci, Nero, 7.5",
-    "position": 14,
-    "url": "https://www.amazon.it/dp/B0FLCXWC2Q?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-    "image": "https://m.media-amazon.com/images/I/4102cTD1AEL._SL500_.jpg",
-    "brand": "KARL LAGERFELD",
-    "price": 103.49,
-    "old_price": null,
-    "discount": null,
-    "sales_rank": null,
-    "score": 0.5333
+    "score": 0.6
    },
    {
     "asin": "B0CPQ9S8Q8",
     "title": "Hey Dude Sneaker da uomo Wally Holiday, nero, 47 EU",
-    "position": 15,
+    "position": 16,
     "url": "https://www.amazon.it/dp/B0CPQ9S8Q8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
     "image": "https://m.media-amazon.com/images/I/41wE1KpJQ-L._SL500_.jpg",
     "brand": "HEYDUDE",
-    "price": 101.13,
+    "price": 101.97,
     "old_price": null,
     "discount": null,
     "sales_rank": null,
-    "score": 0.5
+    "score": 0.4667
+   },
+   {
+    "asin": "B0F9V46PPR",
+    "title": "Kenneth Cole Sneaker Nicco da Uomo, Avorio, 40",
+    "position": 19,
+    "url": "https://www.amazon.it/dp/B0F9V46PPR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+    "image": "https://m.media-amazon.com/images/I/31eVVpUiYKL._SL500_.jpg",
+    "brand": "Kenneth Cole New York",
+    "price": 119.45,
+    "old_price": null,
+    "discount": null,
+    "sales_rank": null,
+    "score": 0.3667
    }
   ]
  },

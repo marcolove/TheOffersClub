@@ -749,28 +749,12 @@
   "amz:B071L86DCT": "2026-12-29T12:43:46.516856+00:00",
   "amz:B0FDF5WDKP": "2026-12-29T12:43:46.516856+00:00",
   "amz:B0DK448X5S": "2026-12-29T13:12:32.763788+00:00",
-  "amz:B0HC6S298J": "2026-12-29T13:46:08.236460+00:00"
+  "amz:B0HC6S298J": "2026-12-29T13:46:08.236460+00:00",
+  "amz:B0D6NYS7L2": "2026-12-29T14:10:56.927248+00:00",
+  "amz:B0GYF78CNV": "2026-12-29T14:10:56.927248+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HLKHBFCZ": {
-   "posted": "2026-12-26T14:10:50.006267+00:00",
-   "origin": "api",
-   "asin": "B0HLKHBFCZ",
-   "price": 129.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41S9qDiD2oL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 331,
-     "kind": "photo",
-     "text": "💣 <b>Vacsora VS15 Aspirapolvere Portatile Senza Fili Potente</b>\n\n🏷️ <b>129,99 €</b> <s>239,99 €</s>\n📉 <b>-46%</b> · risparmi 110,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HLKHBFCZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 26/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T13:12:32.763788+00:00"
-  },
   "amz:B0DFRYR9Z6": {
    "posted": "2026-12-26T14:41:52.014021+00:00",
    "origin": "api",
@@ -3253,7 +3237,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B08LYH9RFT": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3271,7 +3255,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0FVX5THCF": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3289,7 +3273,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0G2MCVPR8": {
    "posted": "2026-12-29T10:12:26.485210+00:00",
@@ -3307,7 +3291,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0HRFJVTKV": {
    "posted": "2026-12-29T10:45:52.908649+00:00",
@@ -3325,7 +3309,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0H28J8BYM": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3343,7 +3327,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0H4VBRHCD": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3361,7 +3345,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0H37438Y1": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3379,7 +3363,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0HJYZZJMJ": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3397,7 +3381,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0DN2RTJW4": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3415,7 +3399,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B085D7MF2Z": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3433,7 +3417,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0CZPCY8WD": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3451,7 +3435,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0F7M3TM7P": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3469,7 +3453,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0GXYKKTN6": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3487,7 +3471,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0FDH11XMG": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3505,7 +3489,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0BZ2B6X4D": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3523,7 +3507,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B075V1ZSLY": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3541,7 +3525,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0FDF6MGJ7": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3559,7 +3543,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0H5P5LG9R": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3577,7 +3561,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B071L86DCT": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3595,7 +3579,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0FDF5WDKP": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3613,7 +3597,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0DK448X5S": {
    "posted": "2026-12-29T13:12:32.763788+00:00",
@@ -3631,7 +3615,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T13:46:08.236460+00:00"
+   "checked": "2026-12-29T14:10:56.927248+00:00"
   },
   "amz:B0HC6S298J": {
    "posted": "2026-12-29T13:46:08.236460+00:00",
@@ -3646,6 +3630,41 @@
      "id": 493,
      "kind": "photo",
      "text": "Offerta top di oggi\n🔥 <b>Lefant M280 Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa</b>\n\n💶 <b>A 299,99 €</b> invece di <s>699,99 €</s>\n📉 <b>-57%</b> · risparmi 400,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0HC6S298J?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-29T14:10:56.927248+00:00"
+  },
+  "amz:B0D6NYS7L2": {
+   "posted": "2026-12-29T14:10:56.927248+00:00",
+   "origin": "api",
+   "asin": "B0D6NYS7L2",
+   "price": 45.81,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51gqo-VzRZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 303,
+     "kind": "photo",
+     "text": "🚨 <b>Metal Gear Solid Delta Snake Eater D1 Edition - PS5</b>\n\n💰 <b>45,81 €</b> anziché <s>79,99 €</s>\n🔻 Sconto <b>43%</b> · 34,18 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D6NYS7L2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0GYF78CNV": {
+   "posted": "2026-12-29T14:10:56.927248+00:00",
+   "origin": "api",
+   "asin": "B0GYF78CNV",
+   "price": 79.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41fhCnb3cUL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 494,
+     "kind": "photo",
+     "text": "⌚ <b>MODO by Roncato LUMEN Trolley grande 76 cm - Blu Notte</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>79,99 €</b> <s>179,90 €</s>\n📉 <b>-56%</b> · risparmi 99,91 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GYF78CNV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -3706,12 +3725,11 @@
   "compressore auto portatile",
   "friggitrice ad aria cosori",
   "bracciale pandora",
-  "guess borsa"
+  "guess borsa",
+  "controller ps5",
+  "ps5"
  ],
  "hub_kw_recent": [
-  "orecchini pandora",
-  "swiffer",
-  "pistola termica",
   "radiatore a olio de'longhi",
   "auricolari soundcore",
   "vestito donna",
@@ -3768,7 +3786,8 @@
   "ssd crucial",
   "planetaria kenwood",
   "contorno occhi",
-  "robot aspirapolvere roborock"
+  "robot aspirapolvere roborock",
+  "valigia samsonite"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3824,15 +3843,15 @@
  "report": {
   "day": "2026-12-29",
   "posts": {
-   "@TheOffersClub_Tech": 3,
+   "@TheOffersClub_Tech": 4,
    "@theoffersclub_bimbi": 3,
-   "@theoffersclub_hub": 7,
+   "@theoffersclub_hub": 8,
    "@theoffersclub_moda": 7,
    "@theoffersclub_persona": 4,
    "@theoffersclub_casa": 1
   },
   "expired": 36,
-  "errors": 13,
+  "errors": 14,
   "sent": false
  },
  "recent_posts": [
@@ -4651,6 +4670,18 @@
    "type": "robot aspirapolvere",
    "title": "Lefant M280 Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa | Rullo ad Acqua Estensibile 50mm, Contenitore 1000ml, 0 Grovigli, Sollevamento 10mm,",
    "at": "2026-12-29T13:46:08.236460+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "",
+   "title": "Metal Gear Solid Delta Snake Eater D1 Edition - PS5",
+   "at": "2026-12-29T14:10:56.927248+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "valigia",
+   "title": "MODO by Roncato LUMEN Trolley grande 76 cm - Blu Notte",
+   "at": "2026-12-29T14:10:56.927248+00:00"
   }
  ]
 }
