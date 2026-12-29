@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0G7CDRZQW",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0G7CDRZQW",
+  "niche": "utensili",
+  "title": "HZXVOGEN 200A Saldatrice Inverter 230V, 2 in 1 MMA Lift-TIG Portatile | VRD, Arc-Force, Hot-Start e Anti-Stick. Saldatrice 200A 230V. Ultra portatile 2,17 kg con display LED",
+  "url": "https://www.amazon.it/dp/B0G7CDRZQW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41uuJeTxV4L._SL500_.jpg",
+  "price": 61.58,
+  "old_price": 99.99,
+  "discount": 38,
+  "note": "",
+  "brand": "H HZXVOGEN",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0G7CDRZQW?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "29/12",
+  "seen": "2026-12-29T21:49:55.047259+00:00"
+ },
+ {
   "key": "amz:B0BCXC5TPT",
   "source": "amazon",
   "origin": "api",
@@ -9518,26 +9537,6 @@
   "preview_url": "https://www.amazon.it/dp/B09RP4ZR72?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "15/12",
   "seen": "2026-12-15T14:52:29.084600+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0FS159B5X",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0FS159B5X",
-  "niche": "utensili",
-  "title": "Alloyman Potatore Telescopico a Batteria 20V MAX, sega potatrice elettrica, Sega ad Asta a Batteria, 2 x 4,0 Ah e caricabatterie, Lama da 20 cm, 4KG, Velocità 5,5 m/s, Lubrificazione Automatica",
-  "url": "https://www.amazon.it/dp/B0FS159B5X?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41crJ0xS+4L._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Alloyman",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0FS159B5X?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "15/12",
-  "seen": "2026-12-15T12:34:10.946436+00:00",
   "price_expired": true
  }
 ]
