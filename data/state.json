@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B09WY98WGF": "2026-12-19T17:12:04.064361+00:00",
   "amz:B08CVRGWHW": "2026-12-19T18:11:43.506373+00:00",
   "amz:B09P5HJMTD": "2026-12-19T18:11:43.506373+00:00",
   "amz:B0F75D5GTM": "2026-12-19T18:11:43.506373+00:00",
@@ -755,7 +754,8 @@
   "amz:B07R3MSRWB": "2026-12-29T16:45:06.269899+00:00",
   "amz:B0CF4BXWTG": "2026-12-29T16:45:06.269899+00:00",
   "amz:B0DZ2XMBJM": "2026-12-29T16:45:06.269899+00:00",
-  "amz:B0D6NDM7C9": "2026-12-29T17:11:10.505112+00:00"
+  "amz:B0D6NDM7C9": "2026-12-29T17:11:10.505112+00:00",
+  "amz:B0DSZ2LPLX": "2026-12-29T17:43:42.608458+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3439,7 +3439,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B075V1ZSLY": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3457,7 +3457,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0FDF6MGJ7": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3475,7 +3475,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0H5P5LG9R": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3493,7 +3493,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B071L86DCT": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3511,7 +3511,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0FDF5WDKP": {
    "posted": "2026-12-29T12:43:46.516856+00:00",
@@ -3529,7 +3529,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0DK448X5S": {
    "posted": "2026-12-29T13:12:32.763788+00:00",
@@ -3547,7 +3547,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0HC6S298J": {
    "posted": "2026-12-29T13:46:08.236460+00:00",
@@ -3565,7 +3565,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0D6NYS7L2": {
    "posted": "2026-12-29T14:10:56.927248+00:00",
@@ -3583,7 +3583,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0GYF78CNV": {
    "posted": "2026-12-29T14:10:56.927248+00:00",
@@ -3601,7 +3601,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0HKNQFPNY": {
    "posted": "2026-12-29T14:43:55.102300+00:00",
@@ -3619,7 +3619,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B079YB7DP6": {
    "posted": "2026-12-29T14:43:55.102300+00:00",
@@ -3637,7 +3637,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0D3GXH1C4": {
    "posted": "2026-12-29T14:59:48.178567+00:00",
@@ -3655,7 +3655,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0BZQ9GNYM": {
    "posted": "2026-12-29T14:59:48.178567+00:00",
@@ -3673,7 +3673,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0151NW9EA": {
    "posted": "2026-12-29T15:09:25.546641+00:00",
@@ -3691,7 +3691,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B07H3B5TBG": {
    "posted": "2026-12-29T15:09:25.546641+00:00",
@@ -3709,7 +3709,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0C3WQQRD2": {
    "posted": "2026-12-29T15:42:12.075644+00:00",
@@ -3727,7 +3727,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0GWN6L3JG": {
    "posted": "2026-12-29T16:09:03.828577+00:00",
@@ -3745,7 +3745,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B07R3MSRWB": {
    "posted": "2026-12-29T16:45:06.269899+00:00",
@@ -3763,7 +3763,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0CF4BXWTG": {
    "posted": "2026-12-29T16:45:06.269899+00:00",
@@ -3781,7 +3781,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0DZ2XMBJM": {
    "posted": "2026-12-29T16:45:06.269899+00:00",
@@ -3799,7 +3799,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T17:11:10.505112+00:00"
+   "checked": "2026-12-29T17:43:42.608458+00:00"
   },
   "amz:B0D6NDM7C9": {
    "posted": "2026-12-29T17:11:10.505112+00:00",
@@ -3814,6 +3814,24 @@
      "id": 342,
      "kind": "photo",
      "text": "⌚ <b>Geox U ACTIVART B, Scarpe da Ginnastica Uomo, Sage, 40 EU</b>\n👉 Prezzo per la taglia EU 40: altre taglie e colori possono costare di più\n\n💶 Ora a <b>32,43 €</b>, prima <s>89,90 €</s>\n🔻 Sconto <b>64%</b> · 57,47 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0D6NDM7C9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-29T17:43:42.608458+00:00"
+  },
+  "amz:B0DSZ2LPLX": {
+   "posted": "2026-12-29T17:43:42.608458+00:00",
+   "origin": "api",
+   "asin": "B0DSZ2LPLX",
+   "price": 40.42,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/4153CKXMUHL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 496,
+     "kind": "photo",
+     "text": "🧣 <b>Tommy Hilfiger Maglietta Polo Uomo Maniche Lunghe Slim Basic</b>\n👉 Prezzo per la taglia S: altre taglie e colori possono costare di più\n\n💶 <b>40,42 €</b> <s>89,90 €</s>\n📉 <b>-55%</b> · risparmi 49,48 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DSZ2LPLX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -3872,10 +3890,12 @@
   "smartband xiaomi",
   "new balance 530",
   "echo dot",
-  "cuffie sony"
+  "cuffie sony",
+  "scaldabiberon",
+  "pannolini taglia 4",
+  "seggiolino auto gruppo 2 3"
  ],
  "hub_kw_recent": [
-  "orologio casio edifice",
   "bollitore elettrico",
   "termoventilatore",
   "macchina del pane",
@@ -3930,7 +3950,8 @@
   "arricciacapelli babyliss",
   "zaino porta pc samsonite",
   "macchina caffè lavazza a modo mio",
-  "smart tv lg"
+  "smart tv lg",
+  "tommy hilfiger polo"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3988,13 +4009,13 @@
   "posts": {
    "@TheOffersClub_Tech": 7,
    "@theoffersclub_bimbi": 5,
-   "@theoffersclub_hub": 9,
+   "@theoffersclub_hub": 10,
    "@theoffersclub_moda": 10,
    "@theoffersclub_persona": 6,
    "@theoffersclub_casa": 2
   },
   "expired": 37,
-  "errors": 23,
+  "errors": 24,
   "sent": false
  },
  "recent_posts": [
@@ -4897,6 +4918,12 @@
    "type": "sneakers",
    "title": "Geox U ACTIVART B, Scarpe da Ginnastica Uomo, Sage, 40 EU",
    "at": "2026-12-29T17:11:10.505112+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Tommy Hilfiger Maglietta Polo Uomo Maniche Lunghe Slim Basic, Verde (Ornamental Green), S",
+   "at": "2026-12-29T17:43:42.608458+00:00"
   }
  ]
 }
