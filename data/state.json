@@ -753,118 +753,13 @@
   "amz:B0FDH11XMG": "2026-12-29T11:43:34.054859+00:00",
   "amz:B0BZ2B6X4D": "2026-12-29T12:09:26.151261+00:00",
   "amz:B075V1ZSLY": "2026-12-29T12:09:26.151261+00:00",
-  "amz:B0FDF6MGJ7": "2026-12-29T12:09:26.151261+00:00"
+  "amz:B0FDF6MGJ7": "2026-12-29T12:09:26.151261+00:00",
+  "amz:B0H5P5LG9R": "2026-12-29T12:43:46.516856+00:00",
+  "amz:B071L86DCT": "2026-12-29T12:43:46.516856+00:00",
+  "amz:B0FDF5WDKP": "2026-12-29T12:43:46.516856+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HBWV89PX": {
-   "posted": "2026-12-26T12:11:04.993191+00:00",
-   "origin": "api",
-   "asin": "B0HBWV89PX",
-   "price": 17.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41E1SR8At3L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 296,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n😱 <b>SENBATU Maglione in Maglia Donna Maglia Manica Lunga Donna</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>17,99 €</b>, prima <s>34,99 €</s>\n📉 <b>-49%</b> · risparmi 17,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HBWV89PX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T09:44:12.182890+00:00"
-  },
-  "amz:B07W6GVS5C": {
-   "posted": "2026-12-26T12:11:04.993191+00:00",
-   "origin": "api",
-   "asin": "B07W6GVS5C",
-   "price": 39.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31Hu+oydAbL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 264,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🤑 <b>Logitech G G213 Prodigy Tastiera Gaming Cablata (Nero) ITA QWERTY</b>\n\n💶 <b>39,99 €</b> anziché <s>69,99 €</s>\n🔻 Sconto <b>43%</b> · 30,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B07W6GVS5C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 26/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T09:44:12.182890+00:00"
-  },
-  "amz:B0BXFBJWZP": {
-   "posted": "2026-12-26T12:11:04.993191+00:00",
-   "origin": "api",
-   "asin": "B0BXFBJWZP",
-   "price": 171.25,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51VpBOoXeVL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 328,
-     "kind": "photo",
-     "text": "Non capita spesso\n☕ <b>Completo Lenzuola Copriletto Geo Classic Alviero Martini Matrimoniale</b>\n\n💶 <b>A 171,25 €</b> invece di <s>273,00 €</s>\n🤑 <b>-37%</b>, risparmi 101,75 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BXFBJWZP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T09:44:12.182890+00:00"
-  },
-  "amz:B079KGMSX2": {
-   "posted": "2026-12-26T12:11:04.993191+00:00",
-   "origin": "api",
-   "asin": "B079KGMSX2",
-   "price": 9.97,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41sV6kNv8DL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 298,
-     "kind": "photo",
-     "text": "Occhio a questo 👀\n🩺 <b>Set Coppettazione Viso Silicone - Coppettazione Massaggio</b>\n\n💶 <b>9,97 €</b> <s>15,00 €</s>\n🔻 Sconto <b>34%</b> · 5,03 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B079KGMSX2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 26/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T09:44:12.182890+00:00"
-  },
-  "amz:B0HW1D5Y18": {
-   "posted": "2026-12-26T12:40:55.835713+00:00",
-   "origin": "api",
-   "asin": "B0HW1D5Y18",
-   "price": 36.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31TLlf7zVrL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 265,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n💣 <b>Cuffie Conduzione Ossea Bluetooth 6.0 Cuffie Open Ear Wireless</b>\n\n💸 <b>A 36,99 €</b> invece di <s>109,99 €</s>\n📉 <b>-66%</b> · risparmi 73,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0HW1D5Y18?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-auricolari-wireless-sotto-100-euro/\">I migliori auricolari true wireless sotto i 100 euro</a>\n\n<i>Prezzo rilevato il 26/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T09:44:12.182890+00:00"
-  },
-  "amz:B0FW4WXD9M": {
-   "posted": "2026-12-26T12:40:55.835713+00:00",
-   "origin": "api",
-   "asin": "B0FW4WXD9M",
-   "price": 23.18,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31d6n6OC9TL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 460,
-     "kind": "photo",
-     "text": "💣 <b>Calvin Klein Donna Cintura Round Ck Buckle 3,0 cm con Fibbia con</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Scende a <b>23,18 €</b> (era <s>59,90 €</s>)\n🤑 <b>-61%</b>, risparmi 36,72 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FW4WXD9M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 26/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-29T09:44:12.182890+00:00"
-  },
   "amz:B09GKR56PD": {
    "posted": "2026-12-26T13:01:21.352681+00:00",
    "origin": "api",
@@ -3437,7 +3332,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0D471XHTL": {
    "posted": "2026-12-29T09:04:07.769202+00:00",
@@ -3455,7 +3350,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B08LYH9RFT": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3473,7 +3368,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0FVX5THCF": {
    "posted": "2026-12-29T09:08:42.309739+00:00",
@@ -3491,7 +3386,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0G2MCVPR8": {
    "posted": "2026-12-29T10:12:26.485210+00:00",
@@ -3509,7 +3404,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0HRFJVTKV": {
    "posted": "2026-12-29T10:45:52.908649+00:00",
@@ -3527,7 +3422,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0H28J8BYM": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3545,7 +3440,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0H4VBRHCD": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3563,7 +3458,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0H37438Y1": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3581,7 +3476,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0HJYZZJMJ": {
    "posted": "2026-12-29T11:11:22.845225+00:00",
@@ -3599,7 +3494,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0DN2RTJW4": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3617,7 +3512,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B085D7MF2Z": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3635,7 +3530,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0CZPCY8WD": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3653,7 +3548,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0F7M3TM7P": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3671,7 +3566,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0GXYKKTN6": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3689,7 +3584,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0FDH11XMG": {
    "posted": "2026-12-29T11:43:34.054859+00:00",
@@ -3707,7 +3602,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-29T12:09:26.151261+00:00"
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0BZ2B6X4D": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3724,7 +3619,8 @@
      "text": "Offerta top di oggi\n🔥 <b>Estée Lauder Advanced Night Repair Eye Supercharged Gel-Cream…</b>\n\n💰 <b>A 41,90 €</b> invece di <s>88,00 €</s>\n🤑 <b>-52%</b>, risparmi 46,10 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BZ2B6X4D?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B075V1ZSLY": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3741,7 +3637,8 @@
      "text": "📱 <b>HUION Inspiroy H640P Tavoletta Grafica con 8 Tasti Express</b>\n\n💸 Ora a <b>34,20 €</b>, prima <s>49,99 €</s>\n🤑 <b>-32%</b>, risparmi 15,79 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B075V1ZSLY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-29T12:43:46.516856+00:00"
   },
   "amz:B0FDF6MGJ7": {
    "posted": "2026-12-29T12:09:26.151261+00:00",
@@ -3758,6 +3655,58 @@
      "text": "Segnalazione del giorno\n👠 <b>Tommy Jeans Uomo Maglietta Polo Tipped Regular Fit, Blu (Dark Blue)</b>\n👉 Prezzo per la taglia XXL: altre taglie e colori possono costare di più\n\n💶 Scende a <b>52,49 €</b> (era <s>74,90 €</s>)\n🔻 Sconto <b>30%</b> · 22,41 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FDF6MGJ7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-29T12:43:46.516856+00:00"
+  },
+  "amz:B0H5P5LG9R": {
+   "posted": "2026-12-29T12:43:46.516856+00:00",
+   "origin": "api",
+   "asin": "B0H5P5LG9R",
+   "price": 14.24,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/61pV1RmHGKL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 338,
+     "kind": "photo",
+     "text": "🔥 <b>Crema mani set regalo natale</b>\n\n🏷️ <b>A 14,24 €</b> invece di <s>30,68 €</s>\n📉 <b>-54%</b> · risparmi 16,44 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0H5P5LG9R?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B071L86DCT": {
+   "posted": "2026-12-29T12:43:46.516856+00:00",
+   "origin": "api",
+   "asin": "B071L86DCT",
+   "price": 84.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51AIsOcVO4L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 338,
+     "kind": "photo",
+     "text": "👗 <b>THE NORTH FACE BOREALIS CLASSIC Zaino Sportivo | Materiale resistente</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 84,90 €</b> invece di <s>125,00 €</s>\n📉 <b>-32%</b> · risparmi 40,10 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B071L86DCT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-zaini-per-tutti-i-giorni/\">I migliori zaini per tutti i giorni</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDF5WDKP": {
+   "posted": "2026-12-29T12:43:46.516856+00:00",
+   "origin": "api",
+   "asin": "B0FDF5WDKP",
+   "price": 38.41,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31fEGHTUXBL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 492,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🔥 <b>Tommy Jeans Men Sweaters Slim Essential Light SweaterDM0DM22853 Blue…</b>\n📌 Prezzo per la taglia XXL: altre taglie e colori possono costare di più\n\n💶 <b>38,41 €</b> <s>89,90 €</s>\n🤑 <b>-57%</b>, risparmi 51,49 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FDF5WDKP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3771,21 +3720,6 @@
  },
  "last_price_refresh": "2026-12-29T07:12:10.682632+00:00",
  "kw_recent": [
-  "seggiolino auto isofix",
-  "trapano a percussione",
-  "aspiratore solidi liquidi",
-  "the north face giacca",
-  "scarpe running asics",
-  "notebook lenovo",
-  "pile duracell",
-  "idropulsore dentale",
-  "pigiama uomo",
-  "metro laser",
-  "cancelletto sicurezza",
-  "powerbank anker",
-  "plaid",
-  "trapano avvitatore dewalt",
-  "sacco nanna",
   "tablet samsung galaxy tab",
   "friggitrice ad aria ninja",
   "cassetta attrezzi completa",
@@ -3814,12 +3748,24 @@
   "contorno occhi",
   "silicone sigillante",
   "sterilizzatore biberon philips avent",
-  "aspirapolvere senza fili dyson"
+  "aspirapolvere senza fili dyson",
+  "tiralatte medela",
+  "crema mani",
+  "levi's jeans uomo",
+  "radio dab",
+  "pistola termica",
+  "lavavetri kärcher",
+  "lettino co-sleeping",
+  "zaino eastpak",
+  "smartphone samsung galaxy",
+  "einhell power x-change kit",
+  "carta igienica",
+  "orologio gps bambini",
+  "macbook air",
+  "compressore auto portatile",
+  "friggitrice ad aria cosori"
  ],
  "hub_kw_recent": [
-  "rossetto l'oréal",
-  "memoria ram ddr5",
-  "set inserti avvitatore wera",
   "fire tv stick",
   "lampada da terra",
   "shampoo anticaduta",
@@ -3876,43 +3822,46 @@
   "zaino eastpak",
   "idropulitrice kärcher",
   "notebook lenovo",
-  "macchina caffè nespresso"
+  "macchina caffè nespresso",
+  "power bank anker",
+  "proteine whey",
+  "maglione ralph lauren"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
    "hash": "68e8157f20d09d62a0d2a24e7930d05ef041a41a",
    "id": 10,
-   "at": "2026-12-28T12:10:21.163540+00:00"
+   "at": "2026-12-29T12:43:46.516856+00:00"
   },
   "@TheOffersClub_Tech": {
    "hash": "2b0dda19c058eaa38c25e5256135ae02e6c67eca",
    "id": 7,
-   "at": "2026-12-28T12:10:21.163540+00:00"
+   "at": "2026-12-29T12:43:46.516856+00:00"
   },
   "@theoffersclub_casa": {
    "hash": "556b683b33e08c6c02cae26fedcc64b90912a987",
    "id": 57,
-   "at": "2026-12-28T12:10:21.163540+00:00"
+   "at": "2026-12-29T12:43:46.516856+00:00"
   },
   "@theoffersclub_Utensili": {
    "hash": "920474891c7b60ef7965c9cb69085458b09fbed0",
    "id": 7,
-   "at": "2026-12-28T12:10:21.163540+00:00"
+   "at": "2026-12-29T12:43:46.516856+00:00"
   },
   "@theoffersclub_persona": {
    "hash": "9d78d08e22da93f883e85fed5bfe969c83ad3162",
    "id": 6,
-   "at": "2026-12-28T12:10:21.163540+00:00"
+   "at": "2026-12-29T12:43:46.516856+00:00"
   },
   "@theoffersclub_moda": {
    "hash": "083dc66f8c2f4e5f9be3a52e6e1cd66002c97497",
    "id": 5,
-   "at": "2026-12-28T12:10:21.163540+00:00"
+   "at": "2026-12-29T12:43:46.516856+00:00"
   },
   "@theoffersclub_bimbi": {
    "hash": "61f4592119fad88b659a2f21b6f012b926c3c6cc",
    "id": 6,
-   "at": "2026-12-28T12:10:21.163540+00:00"
+   "at": "2026-12-29T12:43:46.516856+00:00"
   }
  },
  "stats": {
@@ -3934,13 +3883,13 @@
   "posts": {
    "@TheOffersClub_Tech": 3,
    "@theoffersclub_bimbi": 3,
-   "@theoffersclub_hub": 5,
-   "@theoffersclub_moda": 5,
-   "@theoffersclub_persona": 3,
+   "@theoffersclub_hub": 6,
+   "@theoffersclub_moda": 6,
+   "@theoffersclub_persona": 4,
    "@theoffersclub_casa": 1
   },
   "expired": 34,
-  "errors": 10,
+  "errors": 11,
   "sent": false
  },
  "recent_posts": [
@@ -4729,6 +4678,24 @@
    "type": "",
    "title": "Tommy Jeans Uomo Maglietta Polo Tipped Regular Fit, Blu (Dark Blue), XXL",
    "at": "2026-12-29T12:09:26.151261+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "Crema mani set regalo natale, mini crema mani regali di natale 60 pezzi | Creme mani idratanti per mani secche, Creme mani natalizie regalo per calend",
+   "at": "2026-12-29T12:43:46.516856+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "zaino",
+   "title": "THE NORTH FACE BOREALIS CLASSIC Zaino Sportivo | Materiale resistente",
+   "at": "2026-12-29T12:43:46.516856+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Tommy Jeans Men Sweaters Slim Essential Light SweaterDM0DM22853 Blue (Dark Blue), XXL",
+   "at": "2026-12-29T12:43:46.516856+00:00"
   }
  ]
 }
