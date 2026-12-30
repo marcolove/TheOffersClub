@@ -708,46 +708,12 @@
   "amz:B07C8PHWL8": "2026-12-30T12:11:31.650245+00:00",
   "amz:B0FHB6CDPL": "2026-12-30T12:11:31.650245+00:00",
   "amz:B00VGIPQ9U": "2026-12-30T12:41:05.199486+00:00",
-  "amz:B0GZ37YR2M": "2026-12-30T12:41:05.199486+00:00"
+  "amz:B0GZ37YR2M": "2026-12-30T12:41:05.199486+00:00",
+  "amz:B0FPWV82XN": "2026-12-30T13:42:25.920190+00:00",
+  "amz:B0CKXQNG2K": "2026-12-30T13:42:25.920190+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0H8BJLD9R": {
-   "posted": "2026-12-27T13:15:20.956088+00:00",
-   "origin": "api",
-   "asin": "B0H8BJLD9R",
-   "price": 31.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51HS0mQNGrL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 279,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🚨 <b>EA SPORTS FC 27 Standard Edition | XBOX Series X|S and XBOX One</b>\n\n💶 Scende a <b>31,99 €</b> (era <s>80,00 €</s>)\n🔻 Sconto <b>60%</b> · 48,01 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0H8BJLD9R?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T12:41:05.199486+00:00"
-  },
-  "amz:B01IU9KWQE": {
-   "posted": "2026-12-27T13:15:20.956088+00:00",
-   "origin": "api",
-   "asin": "B01IU9KWQE",
-   "price": 29.35,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31pBPMDOogL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 473,
-     "kind": "photo",
-     "text": "⚡ <b>Palladium Pampa Hi, Stivali Sneaker Donna, Beige (238), 38 EU</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>29,35 €</b> anziché <s>84,95 €</s>\n🔻 Sconto <b>65%</b> · 55,60 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B01IU9KWQE?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T12:41:05.199486+00:00"
-  },
   "amz:B0H2S7T2K7": {
    "posted": "2026-12-27T14:10:19.791959+00:00",
    "origin": "api",
@@ -3320,7 +3286,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0D1TV3QDX": {
    "posted": "2026-12-30T09:12:02.925221+00:00",
@@ -3338,7 +3304,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0DV6GMJS2": {
    "posted": "2026-12-30T09:45:01.073298+00:00",
@@ -3356,7 +3322,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0FKSZXW9Y": {
    "posted": "2026-12-30T10:09:04.014968+00:00",
@@ -3374,7 +3340,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0D9457WGY": {
    "posted": "2026-12-30T10:09:04.014968+00:00",
@@ -3392,7 +3358,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0006BKBM0": {
    "posted": "2026-12-30T10:44:40.044690+00:00",
@@ -3410,7 +3376,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B07MCL5LYM": {
    "posted": "2026-12-30T10:44:40.044690+00:00",
@@ -3428,7 +3394,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0G48H297Y": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3446,7 +3412,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0HK84WDFR": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3464,7 +3430,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B096KP8882": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3482,7 +3448,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0HK4B1B3X": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3500,7 +3466,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B07DQ3QLHX": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3518,7 +3484,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0FDGMKY7G": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3536,7 +3502,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0GHN39ZGJ": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3554,7 +3520,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0CNXWBJJ2": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3572,7 +3538,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B07ZHNJN7Z": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3590,7 +3556,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B07C8PHWL8": {
    "posted": "2026-12-30T12:11:31.650245+00:00",
@@ -3608,7 +3574,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0FHB6CDPL": {
    "posted": "2026-12-30T12:11:31.650245+00:00",
@@ -3626,7 +3592,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B00VGIPQ9U": {
    "posted": "2026-12-30T12:41:05.199486+00:00",
@@ -3644,7 +3610,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
   },
   "amz:B0GZ37YR2M": {
    "posted": "2026-12-30T12:41:05.199486+00:00",
@@ -3662,7 +3628,41 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T13:12:28.822021+00:00"
+   "checked": "2026-12-30T13:42:25.920190+00:00"
+  },
+  "amz:B0FPWV82XN": {
+   "posted": "2026-12-30T13:42:25.920190+00:00",
+   "origin": "api",
+   "asin": "B0FPWV82XN",
+   "price": 19.96,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51h7QnsurjL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 311,
+     "kind": "photo",
+     "text": "😱 <b>Cassa Bluetooth Doccia, Cassa Bluetooth 5.3</b>\n\n💰 <b>A 19,96 €</b> invece di <s>39,99 €</s>\n📉 Risparmi 20,03 € (<b>-50%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0FPWV82XN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CKXQNG2K": {
+   "posted": "2026-12-30T13:42:25.920190+00:00",
+   "origin": "api",
+   "asin": "B0CKXQNG2K",
+   "price": 39.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21kvS-HjoFL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 354,
+     "kind": "photo",
+     "text": "Non capita spesso\n🤑 <b>adidas Uomo Terrex Anylander Hiking Shoes</b>\n👉 Prezzo per la taglia EU 44 2/3: altre taglie e colori possono costare di più\n\n💰 <b>A 39,00 €</b> invece di <s>75,00 €</s>\n🤑 <b>-48%</b>, risparmi 36,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CKXQNG2K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3713,7 +3713,11 @@
   "auricolari soundcore",
   "capsule lavastoviglie finish",
   "materasso lettino",
-  "tagliasiepi"
+  "tagliasiepi",
+  "scarpe trekking salomon",
+  "lampadina smart philips hue",
+  "action cam gopro",
+  "cassa bluetooth jbl"
  ],
  "hub_kw_recent": [
   "macchina caffè lavazza a modo mio",
@@ -3822,14 +3826,14 @@
   "posts": {
    "@theoffersclub_persona": 5,
    "@theoffersclub_hub": 2,
-   "@theoffersclub_moda": 6,
+   "@theoffersclub_moda": 7,
    "@theoffersclub_casa": 2,
    "@theoffersclub_Utensili": 4,
-   "@TheOffersClub_Tech": 1,
+   "@TheOffersClub_Tech": 2,
    "@theoffersclub_bimbi": 2
   },
   "expired": 7,
-  "errors": 10,
+  "errors": 11,
   "sent": false
  },
  "recent_posts": [
@@ -5008,6 +5012,18 @@
    "type": "",
    "title": "Bottega Verde - Crema Mani Nutriente, Lavanda&Melatonina, 75 ml | Azione Rilassante, con Melatonina e Lavanda, per Mani Morbide e Protette",
    "at": "2026-12-30T12:41:05.199486+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "cassa bluetooth",
+   "title": "Cassa Bluetooth Doccia, Cassa Bluetooth 5.3, Portatile Shower Speaker IPX7 Impermeabile, 20 Ore di Autonomia 6 RGB, 15W Vero Stereo Senza, Fili Chiama",
+   "at": "2026-12-30T13:42:25.920190+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "adidas Uomo Terrex Anylander Hiking Shoes, Core Black/Core Black/Grey Four, 44 2/3 EU",
+   "at": "2026-12-30T13:42:25.920190+00:00"
   }
  ]
 }
