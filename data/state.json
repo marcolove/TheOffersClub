@@ -720,28 +720,12 @@
   "amz:B0BWKBSKHS": "2026-12-29T20:10:13.626731+00:00",
   "amz:B0DCK8SQ88": "2026-12-29T20:44:54.208139+00:00",
   "amz:B0BCXC5TPT": "2026-12-29T20:44:54.208139+00:00",
-  "amz:B0G7CDRZQW": "2026-12-29T21:49:55.047259+00:00"
+  "amz:B0G7CDRZQW": "2026-12-29T21:49:55.047259+00:00",
+  "amz:B0DPJFQCMZ": "2026-12-30T07:10:50.780930+00:00",
+  "amz:B0CSDN9XB7": "2026-12-30T07:10:50.780930+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B075YGXV4Y": {
-   "posted": "2026-12-27T07:07:47.756876+00:00",
-   "origin": "api",
-   "asin": "B075YGXV4Y",
-   "price": 28.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41p7zIbFRFL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 339,
-     "kind": "photo",
-     "text": "Non capita spesso\n🤑 <b>SEVERIN Bollitore in vetro</b>\n\n💰 <b>A 28,99 €</b> invece di <s>49,99 €</s>\n📉 <b>-42%</b> · risparmi 21,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B075YGXV4Y?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T06:11:19.422351+00:00"
-  },
   "amz:B0CS4GQWG4": {
    "posted": "2026-12-27T07:42:15.345896+00:00",
    "origin": "api",
@@ -3765,6 +3749,40 @@
     }
    ],
    "checked": "2026-12-30T06:11:19.422351+00:00"
+  },
+  "amz:B0DPJFQCMZ": {
+   "posted": "2026-12-30T07:10:50.780930+00:00",
+   "origin": "api",
+   "asin": "B0DPJFQCMZ",
+   "price": 45.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21rsPpbkcIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 347,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n💄 <b>Clinique Even Better Clinical Dark Spot Clearing Serum</b>\n\n💶 <b>A 45,90 €</b> invece di <s>83,00 €</s>\n📉 Risparmi 37,10 € (<b>-45%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DPJFQCMZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0CSDN9XB7": {
+   "posted": "2026-12-30T07:10:50.780930+00:00",
+   "origin": "api",
+   "asin": "B0CSDN9XB7",
+   "price": 36.14,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31bZbdj+e2L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 498,
+     "kind": "photo",
+     "text": "🔥 <b>Tommy Hilfiger Uomo Felpa Essential Fleece Crew Neck Regular Fit</b>\n💡 Prezzo per la taglia S: altre taglie e colori possono costare di più\n\n💶 <b>A 36,14 €</b> invece di <s>99,90 €</s>\n📉 Risparmi 63,76 € (<b>-64%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CSDN9XB7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3800,7 +3818,10 @@
   "monitor 27 pollici",
   "morsa da banco",
   "multicooker",
-  "saldatrice inverter"
+  "saldatrice inverter",
+  "shampoo anticaduta",
+  "maschera capelli",
+  "siero vitamina c"
  ],
  "hub_kw_recent": [
   "kindle",
@@ -3858,7 +3879,9 @@
   "trapunta caleffi",
   "docking station usb c",
   "lego city",
-  "cuffie bose"
+  "cuffie bose",
+  "monitor 27 pollici",
+  "felpa tommy hilfiger"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3913,9 +3936,12 @@
  "admin": {},
  "report": {
   "day": "2026-12-30",
-  "posts": {},
+  "posts": {
+   "@theoffersclub_persona": 1,
+   "@theoffersclub_hub": 1
+  },
   "expired": 2,
-  "errors": 0,
+  "errors": 1,
   "sent": false
  },
  "recent_posts": [
@@ -4962,6 +4988,18 @@
    "type": "",
    "title": "HZXVOGEN 200A Saldatrice Inverter 230V, 2 in 1 MMA Lift-TIG Portatile | VRD, Arc-Force, Hot-Start e Anti-Stick. Saldatrice 200A 230V. Ultra portatile ",
    "at": "2026-12-29T21:49:55.047259+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "Clinique Even Better Clinical Dark Spot Clearing Serum | Siero anti-macchie 30 ml| illuminante e lenitivo",
+   "at": "2026-12-30T07:10:50.780930+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Tommy Hilfiger Uomo Felpa Essential Fleece Crew Neck Regular Fit, Blu (Desert Sky), S",
+   "at": "2026-12-30T07:10:50.780930+00:00"
   }
  ]
 }
