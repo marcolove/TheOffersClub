@@ -720,28 +720,11 @@
   "amz:B0BCXC5TPT": "2026-12-29T20:44:54.208139+00:00",
   "amz:B0G7CDRZQW": "2026-12-29T21:49:55.047259+00:00",
   "amz:B0DPJFQCMZ": "2026-12-30T07:10:50.780930+00:00",
-  "amz:B0CSDN9XB7": "2026-12-30T07:10:50.780930+00:00"
+  "amz:B0CSDN9XB7": "2026-12-30T07:10:50.780930+00:00",
+  "amz:B0F4NXMJZJ": "2026-12-30T08:41:20.310973+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0043VUCGO": {
-   "posted": "2026-12-27T08:41:07.996311+00:00",
-   "origin": "api",
-   "asin": "B0043VUCGO",
-   "price": 22.27,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41bUz-nYGvL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 135,
-     "kind": "photo",
-     "text": "Per chi lo cercava\n🛠️ <b>KWB 7784-00 Supporto Per Trapano, Mandrino 43 mm</b>\n\n🏷️ Ora a <b>22,27 €</b>, prima <s>31,99 €</s>\n🤑 <b>-30%</b>, risparmi 9,72 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0043VUCGO?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T06:11:19.422351+00:00"
-  },
   "amz:B0G8D7TNX7": {
    "posted": "2026-12-27T09:10:00.858114+00:00",
    "origin": "api",
@@ -3692,7 +3675,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T08:12:00.594016+00:00"
+   "checked": "2026-12-30T08:41:20.310973+00:00"
   },
   "amz:B0CSDN9XB7": {
    "posted": "2026-12-30T07:10:50.780930+00:00",
@@ -3710,7 +3693,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T08:12:00.594016+00:00"
+   "checked": "2026-12-30T08:41:20.310973+00:00"
+  },
+  "amz:B0F4NXMJZJ": {
+   "posted": "2026-12-30T08:41:20.310973+00:00",
+   "origin": "api",
+   "asin": "B0F4NXMJZJ",
+   "price": 64.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/316rSsQRc6L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 348,
+     "kind": "photo",
+     "text": "🚨 <b>Calvin Klein Uomo Felpa Terry Badge con Cappuccio, Blu (Navy Teal)</b>\n💡 Prezzo per la taglia 2XL: altre taglie e colori possono costare di più\n\n🏷️ <b>64,99 €</b> anziché <s>99,90 €</s>\n📉 Risparmi 34,91 € (<b>-35%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0F4NXMJZJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3752,7 +3752,11 @@
   "siero vitamina c",
   "scaldabiberon",
   "seggiolino auto gruppo 2 3",
-  "cancelletto sicurezza"
+  "cancelletto sicurezza",
+  "milwaukee avvitatore",
+  "felpa nike",
+  "smerigliatrice angolare",
+  "cric idraulico"
  ],
  "hub_kw_recent": [
   "pistola massaggiante",
@@ -3871,10 +3875,11 @@
   "day": "2026-12-30",
   "posts": {
    "@theoffersclub_persona": 1,
-   "@theoffersclub_hub": 1
+   "@theoffersclub_hub": 1,
+   "@theoffersclub_moda": 1
   },
   "expired": 2,
-  "errors": 1,
+  "errors": 2,
   "sent": false
  },
  "recent_posts": [
@@ -4933,6 +4938,12 @@
    "type": "",
    "title": "Tommy Hilfiger Uomo Felpa Essential Fleece Crew Neck Regular Fit, Blu (Desert Sky), S",
    "at": "2026-12-30T07:10:50.780930+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Calvin Klein Uomo Felpa Terry Badge con Cappuccio, Blu (Navy Teal), 2XL",
+   "at": "2026-12-30T08:41:20.310973+00:00"
   }
  ]
 }
