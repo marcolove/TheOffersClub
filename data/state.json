@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0F1M8FRW3": "2026-12-20T17:10:30.091555+00:00",
-  "amz:B007PTUEFU": "2026-12-20T17:10:30.091555+00:00",
-  "amz:B0DTV4F4SP": "2026-12-20T17:22:57.281433+00:00",
   "amz:B0F8QSLQLK": "2026-12-20T17:42:51.683985+00:00",
   "amz:B0GGVW3BX9": "2026-12-20T18:07:59.027397+00:00",
   "amz:B0CKJ9CCBP": "2026-12-20T18:07:59.027397+00:00",
@@ -705,7 +702,10 @@
   "amz:B0FQ5S6TKQ": "2026-12-30T14:18:11.032287+00:00",
   "amz:B0F332LSTV": "2026-12-30T15:08:33.815502+00:00",
   "amz:B0HFWCC5FD": "2026-12-30T16:10:08.208029+00:00",
-  "amz:B0CZS7F7T1": "2026-12-30T16:10:08.208029+00:00"
+  "amz:B0CZS7F7T1": "2026-12-30T16:10:08.208029+00:00",
+  "amz:B08KSWRRGN": "2026-12-30T17:41:34.508276+00:00",
+  "amz:B086X3M3M8": "2026-12-30T17:41:34.508276+00:00",
+  "amz:B0FVY3PWLN": "2026-12-30T17:41:34.508276+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3047,7 +3047,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:18:11.032287+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B0D1TV3QDX": {
    "posted": "2026-12-30T09:12:02.925221+00:00",
@@ -3335,7 +3335,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B0FHB6CDPL": {
    "posted": "2026-12-30T12:11:31.650245+00:00",
@@ -3353,7 +3353,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B00VGIPQ9U": {
    "posted": "2026-12-30T12:41:05.199486+00:00",
@@ -3371,7 +3371,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B0GZ37YR2M": {
    "posted": "2026-12-30T12:41:05.199486+00:00",
@@ -3389,7 +3389,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B0FPWV82XN": {
    "posted": "2026-12-30T13:42:25.920190+00:00",
@@ -3407,7 +3407,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B0CKXQNG2K": {
    "posted": "2026-12-30T13:42:25.920190+00:00",
@@ -3425,7 +3425,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B07B21W2HN": {
    "posted": "2026-12-30T14:07:46.518239+00:00",
@@ -3443,7 +3443,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B0FQ5S6TKQ": {
    "posted": "2026-12-30T14:18:11.032287+00:00",
@@ -3461,7 +3461,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B0F332LSTV": {
    "posted": "2026-12-30T15:08:33.815502+00:00",
@@ -3479,7 +3479,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B0HFWCC5FD": {
    "posted": "2026-12-30T16:10:08.208029+00:00",
@@ -3497,7 +3497,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
   },
   "amz:B0CZS7F7T1": {
    "posted": "2026-12-30T16:10:08.208029+00:00",
@@ -3515,7 +3515,58 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:09:26.474321+00:00"
+   "checked": "2026-12-30T17:41:34.508276+00:00"
+  },
+  "amz:B08KSWRRGN": {
+   "posted": "2026-12-30T17:41:34.508276+00:00",
+   "origin": "api",
+   "asin": "B08KSWRRGN",
+   "price": 18.98,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31gyuPy8N+L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 221,
+     "kind": "photo",
+     "text": "🚼 <b>Lässig Organizer Passeggino, Borsa Passeggino con Fissaggio</b>\n\n💶 Ora a <b>18,98 €</b>, prima <s>32,95 €</s>\n🤑 <b>-42%</b>, risparmi 13,97 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08KSWRRGN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B086X3M3M8": {
+   "posted": "2026-12-30T17:41:34.508276+00:00",
+   "origin": "api",
+   "asin": "B086X3M3M8",
+   "price": 21.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31VS-P6JYQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 353,
+     "kind": "photo",
+     "text": "Per chi lo cercava\n✨ <b>Bionike Defence Hydractive</b>\n\n💸 <b>A 21,50 €</b> invece di <s>32,50 €</s>\n📉 Risparmi 11,00 € (<b>-34%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B086X3M3M8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FVY3PWLN": {
+   "posted": "2026-12-30T17:41:34.508276+00:00",
+   "origin": "api",
+   "asin": "B0FVY3PWLN",
+   "price": 53.18,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31TdNSbfP+L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 501,
+     "kind": "photo",
+     "text": "⚡ <b>Tommy Hilfiger Uomo Sneakers Court Premium in Pelle</b>\n💡 Prezzo per la taglia EU 40: altre taglie e colori possono costare di più\n\n💶 Scende a <b>53,18 €</b> (era <s>109,90 €</s>)\n📉 <b>-52%</b> · risparmi 56,72 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FVY3PWLN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3573,12 +3624,14 @@
   "tagliaerba a batteria",
   "purificatore d'aria",
   "termometro infrarossi bambini",
-  "einhell power x-change kit"
+  "einhell power x-change kit",
+  "biberon philips avent",
+  "acqua micellare",
+  "fasciatoio",
+  "shampoo kerastase",
+  "crema viso antirughe"
  ],
  "hub_kw_recent": [
-  "orologio citizen",
-  "router tp-link",
-  "tubo da giardino gardena",
   "apple watch",
   "vileda",
   "auricolari jbl",
@@ -3624,7 +3677,10 @@
   "pile duracell",
   "aspirapolvere senza fili dyson",
   "balsamo capelli",
-  "borsone da viaggio eastpak"
+  "borsone da viaggio eastpak",
+  "coperta elettrica imetec",
+  "orologio guess",
+  "sneakers adidas"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3680,16 +3736,16 @@
  "report": {
   "day": "2026-12-30",
   "posts": {
-   "@theoffersclub_persona": 6,
-   "@theoffersclub_hub": 3,
+   "@theoffersclub_persona": 7,
+   "@theoffersclub_hub": 4,
    "@theoffersclub_moda": 8,
    "@theoffersclub_casa": 3,
    "@theoffersclub_Utensili": 5,
    "@TheOffersClub_Tech": 2,
-   "@theoffersclub_bimbi": 2
+   "@theoffersclub_bimbi": 3
   },
   "expired": 8,
-  "errors": 15,
+  "errors": 16,
   "sent": false
  },
  "recent_posts": [
@@ -4910,6 +4966,24 @@
    "type": "",
    "title": "adidas Unisex - Adulto Essentials Linear Duffel Bag Duffel Bag, Black / Black / White, L",
    "at": "2026-12-30T16:10:08.208029+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "",
+   "title": "Lässig Organizer Passeggino, Borsa Passeggino con Fissaggio, Fasciatoio",
+   "at": "2026-12-30T17:41:34.508276+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "Bionike Defence Hydractive - Crema Viso Idro-nutriente Detossinante e Antiossidante per Pelli Secche e Molto Secche, Ripara, Nutre e Dona Idratazione ",
+   "at": "2026-12-30T17:41:34.508276+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "sneakers",
+   "title": "Tommy Hilfiger Uomo Sneakers Court Premium in Pelle, Blu (Brisk Blue), 40",
+   "at": "2026-12-30T17:41:34.508276+00:00"
   }
  ]
 }
