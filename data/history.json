@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B07B21W2HN",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B07B21W2HN",
+  "niche": "persona",
+  "title": "kit Semipermanente Unghie Professionale MesaudaMNP Starter Kit Gel Polish 8ml, Nuova Formula Senza TPO + Lampada Led 48watt e Accessori - Kit Smalto Semipermanente Unghie, Omaggio Olio Cuticole Altéax",
+  "url": "https://www.amazon.it/dp/B07B21W2HN?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41AFwa-TGRL._SL500_.jpg",
+  "price": 59.99,
+  "old_price": 89.99,
+  "discount": 33,
+  "note": "",
+  "brand": "ALTÉAX",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B07B21W2HN?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "30/12",
+  "seen": "2026-12-30T14:07:46.518239+00:00"
+ },
+ {
   "key": "amz:B0CKXQNG2K",
   "source": "amazon",
   "origin": "api",
@@ -1190,15 +1209,16 @@
   "title": "Lefant M280 Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa | Rullo ad Acqua Estensibile 50mm, Contenitore 1000ml, 0 Grovigli, Sollevamento 10mm, 30 Giorni Senza Svuotare",
   "url": "https://www.amazon.it/dp/B0HC6S298J?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41lcoQEWnkL._SL500_.jpg",
-  "price": 299.99,
-  "old_price": 699.99,
-  "discount": 57,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Lefant",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0HC6S298J?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "29/12",
-  "seen": "2026-12-29T13:46:08.236460+00:00"
+  "seen": "2026-12-29T13:46:08.236460+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DK448X5S",
@@ -7478,26 +7498,6 @@
   "preview_url": "https://www.amazon.it/dp/B00IXWOQA2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
   "seen": "2026-12-24T08:43:13.977420+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0FKGJYFC8",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0FKGJYFC8",
-  "niche": "persona",
-  "title": "Dr. Althea 345 crema sollievo, crema gel idratante con niacinamide e pantenolo per pelle sensibile, 50 ml",
-  "url": "https://www.amazon.it/dp/B0FKGJYFC8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/31D6F6Pup2L._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Dr.Althea",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0FKGJYFC8?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "24/12",
-  "seen": "2026-12-24T08:08:26.580053+00:00",
   "price_expired": true
  },
  {
