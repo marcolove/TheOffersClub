@@ -1,12 +1,5 @@
 {
  "posted": {
-  "amz:B0F8QSLQLK": "2026-12-20T17:42:51.683985+00:00",
-  "amz:B0GGVW3BX9": "2026-12-20T18:07:59.027397+00:00",
-  "amz:B0CKJ9CCBP": "2026-12-20T18:07:59.027397+00:00",
-  "amz:B0DY4XV8ZV": "2026-12-20T18:07:59.027397+00:00",
-  "amz:B0BDFDD1ZF": "2026-12-20T18:07:59.027397+00:00",
-  "amz:B0B8N12LXB": "2026-12-20T18:07:59.027397+00:00",
-  "amz:B0C7VJWMT8": "2026-12-20T18:07:59.027397+00:00",
   "amz:B0GYF6H7JL": "2026-12-20T18:41:30.433325+00:00",
   "amz:B0FZHMG8TM": "2026-12-20T18:41:30.433325+00:00",
   "amz:B084QZ3QSM": "2026-12-20T18:41:30.433325+00:00",
@@ -705,100 +698,16 @@
   "amz:B0CZS7F7T1": "2026-12-30T16:10:08.208029+00:00",
   "amz:B08KSWRRGN": "2026-12-30T17:41:34.508276+00:00",
   "amz:B086X3M3M8": "2026-12-30T17:41:34.508276+00:00",
-  "amz:B0FVY3PWLN": "2026-12-30T17:41:34.508276+00:00"
+  "amz:B0FVY3PWLN": "2026-12-30T17:41:34.508276+00:00",
+  "amz:B0GY2Q1NB4": "2026-12-30T18:11:28.092029+00:00",
+  "amz:B0F1M8FRW3": "2026-12-30T18:11:28.092029+00:00",
+  "amz:B0DLQKCPLS": "2026-12-30T18:11:28.092029+00:00",
+  "amz:B07X5HG2HC": "2026-12-30T18:11:28.092029+00:00",
+  "amz:B07W72TF4S": "2026-12-30T18:11:28.092029+00:00",
+  "amz:B000XG3ORW": "2026-12-30T18:11:28.092029+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0FL2G5132": {
-   "posted": "2026-12-27T17:41:37.697293+00:00",
-   "origin": "api",
-   "asin": "B0FL2G5132",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31vJPAtct0L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 346,
-     "kind": "photo",
-     "text": "🍽️ <b>Porta Scottex da Cucina Moderno</b>\n\n💰 <b>19,99 €</b> anziché <s>29,99 €</s>\n🔻 Sconto <b>33%</b> · 10,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FL2G5132?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T15:45:50.446778+00:00"
-  },
-  "amz:B0FK7CJTMN": {
-   "posted": "2026-12-27T17:41:37.697293+00:00",
-   "origin": "api",
-   "asin": "B0FK7CJTMN",
-   "price": 14.51,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31adAbnVtJL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 315,
-     "kind": "photo",
-     "text": "Nuovo arrivo nel club\n💪 <b>Demetra Gocce Multiattive Viso</b>\n\n💰 <b>14,51 €</b> <s>21,50 €</s>\n📉 <b>-33%</b> · risparmi 6,99 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FK7CJTMN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T15:45:50.446778+00:00"
-  },
-  "amz:B0GGZSZ16Q": {
-   "posted": "2026-12-27T18:11:02.516399+00:00",
-   "origin": "api",
-   "asin": "B0GGZSZ16Q",
-   "price": 62.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41SrTGFTISL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 316,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🔥 <b>Braun Silk-Épil 7 Epilatore Elettrico Donna, Accessori, 7-030</b>\n\n💶 Scende a <b>62,00 €</b> (era <s>129,99 €</s>)\n🤑 <b>-52%</b>, risparmi 67,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GGZSZ16Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T15:45:50.446778+00:00"
-  },
-  "amz:B092SDF2R2": {
-   "posted": "2026-12-27T18:11:02.516399+00:00",
-   "origin": "api",
-   "asin": "B092SDF2R2",
-   "price": 31.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31tPKNYffQL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 205,
-     "kind": "photo",
-     "text": "Non capita spesso\n🚨 <b>Chicco Scaldabiberon Portatile da Viaggio e Scalda Pappa con 3…</b>\n\n💰 <b>A 31,90 €</b> invece di <s>49,90 €</s>\n📉 Risparmi 18,00 € (<b>-36%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B092SDF2R2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T15:45:50.446778+00:00"
-  },
-  "amz:B0HHHCVV6T": {
-   "posted": "2026-12-27T18:11:02.516399+00:00",
-   "origin": "api",
-   "asin": "B0HHHCVV6T",
-   "price": 27.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41m815Sbu0L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 282,
-     "kind": "photo",
-     "text": "Nuovo arrivo nel club\n🖱️ <b>MoKo Cover Girevole per 7\" Kindle Paperwhite 13a Gen/Colorsoft 2026</b>\n\n💶 <b>A 27,99 €</b> invece di <s>39,99 €</s>\n📉 Risparmi 12,00 € (<b>-30%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HHHCVV6T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T15:45:50.446778+00:00"
-  },
   "amz:B0DFD4QHD5": {
    "posted": "2026-12-27T18:29:50.009047+00:00",
    "origin": "api",
@@ -3065,7 +2974,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T15:08:33.815502+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0DV6GMJS2": {
    "posted": "2026-12-30T09:45:01.073298+00:00",
@@ -3083,7 +2992,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T15:08:33.815502+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0FKSZXW9Y": {
    "posted": "2026-12-30T10:09:04.014968+00:00",
@@ -3335,7 +3244,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0FHB6CDPL": {
    "posted": "2026-12-30T12:11:31.650245+00:00",
@@ -3353,7 +3262,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B00VGIPQ9U": {
    "posted": "2026-12-30T12:41:05.199486+00:00",
@@ -3371,7 +3280,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0GZ37YR2M": {
    "posted": "2026-12-30T12:41:05.199486+00:00",
@@ -3389,7 +3298,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0FPWV82XN": {
    "posted": "2026-12-30T13:42:25.920190+00:00",
@@ -3407,7 +3316,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0CKXQNG2K": {
    "posted": "2026-12-30T13:42:25.920190+00:00",
@@ -3425,7 +3334,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B07B21W2HN": {
    "posted": "2026-12-30T14:07:46.518239+00:00",
@@ -3443,7 +3352,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0FQ5S6TKQ": {
    "posted": "2026-12-30T14:18:11.032287+00:00",
@@ -3461,7 +3370,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0F332LSTV": {
    "posted": "2026-12-30T15:08:33.815502+00:00",
@@ -3479,7 +3388,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0HFWCC5FD": {
    "posted": "2026-12-30T16:10:08.208029+00:00",
@@ -3497,7 +3406,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0CZS7F7T1": {
    "posted": "2026-12-30T16:10:08.208029+00:00",
@@ -3515,7 +3424,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T17:41:34.508276+00:00"
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B08KSWRRGN": {
    "posted": "2026-12-30T17:41:34.508276+00:00",
@@ -3532,7 +3441,8 @@
      "text": "🚼 <b>Lässig Organizer Passeggino, Borsa Passeggino con Fissaggio</b>\n\n💶 Ora a <b>18,98 €</b>, prima <s>32,95 €</s>\n🤑 <b>-42%</b>, risparmi 13,97 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08KSWRRGN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B086X3M3M8": {
    "posted": "2026-12-30T17:41:34.508276+00:00",
@@ -3549,7 +3459,8 @@
      "text": "Per chi lo cercava\n✨ <b>Bionike Defence Hydractive</b>\n\n💸 <b>A 21,50 €</b> invece di <s>32,50 €</s>\n📉 Risparmi 11,00 € (<b>-34%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B086X3M3M8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-30T18:11:28.092029+00:00"
   },
   "amz:B0FVY3PWLN": {
    "posted": "2026-12-30T17:41:34.508276+00:00",
@@ -3566,6 +3477,109 @@
      "text": "⚡ <b>Tommy Hilfiger Uomo Sneakers Court Premium in Pelle</b>\n💡 Prezzo per la taglia EU 40: altre taglie e colori possono costare di più\n\n💶 Scende a <b>53,18 €</b> (era <s>109,90 €</s>)\n📉 <b>-52%</b> · risparmi 56,72 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FVY3PWLN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-30T18:11:28.092029+00:00"
+  },
+  "amz:B0GY2Q1NB4": {
+   "posted": "2026-12-30T18:11:28.092029+00:00",
+   "origin": "api",
+   "asin": "B0GY2Q1NB4",
+   "price": 529.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51xWYf7La8L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 312,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n⚡ <b>ACEMAGIC 15.6“ PC Portatile,Processore Ryzen5 7430U,16GB RAM 256GB…</b>\n\n🏷️ <b>529,99 €</b> <s>1.299,00 €</s>\n📉 Risparmi 769,01 € (<b>-59%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GY2Q1NB4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F1M8FRW3": {
+   "posted": "2026-12-30T18:11:28.092029+00:00",
+   "origin": "api",
+   "asin": "B0F1M8FRW3",
+   "price": 18.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31pmO5VhyfL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 356,
+     "kind": "photo",
+     "text": "Questo vola via\n🧣 <b>Tuopuda Costume da Bagno Intero Donna Sexy Scollo a V Costumi da…</b>\n📌 Prezzo per la taglia L: altre taglie e colori possono costare di più\n\n🏷️ <b>A 18,50 €</b> invece di <s>35,99 €</s>\n📉 <b>-49%</b> · risparmi 17,49 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0F1M8FRW3?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DLQKCPLS": {
+   "posted": "2026-12-30T18:11:28.092029+00:00",
+   "origin": "api",
+   "asin": "B0DLQKCPLS",
+   "price": 40.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31kMGq5FFfL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 371,
+     "kind": "photo",
+     "text": "🧼 <b>CUISINART Coffee Burr Grinder, macinacaffè domestico, 4-18 tazze</b>\n\n🏷️ <b>40,90 €</b> <s>69,90 €</s>\n📉 Risparmi 29,00 € (<b>-41%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DLQKCPLS?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07X5HG2HC": {
+   "posted": "2026-12-30T18:11:28.092029+00:00",
+   "origin": "api",
+   "asin": "B07X5HG2HC",
+   "price": 65.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/918yOzuwJ4L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 222,
+     "kind": "photo",
+     "text": "💣 <b>Ergobaby Embrace Marsupio Neonati Ergonomico 0 Mesi</b>\n\n💸 Scende a <b>65,00 €</b> (era <s>99,90 €</s>)\n📉 <b>-35%</b> · risparmi 34,90 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07X5HG2HC?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B07W72TF4S": {
+   "posted": "2026-12-30T18:11:28.092029+00:00",
+   "origin": "api",
+   "asin": "B07W72TF4S",
+   "price": 34.55,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31YVlm38jfL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 354,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n💄 <b>BaByliss Hair Crimper, Piastra Frisee Per Capelli Per Texture e…</b>\n\n💸 Scende a <b>34,55 €</b> (era <s>49,90 €</s>)\n🤑 <b>-31%</b>, risparmi 15,35 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07W72TF4S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B000XG3ORW": {
+   "posted": "2026-12-30T18:11:28.092029+00:00",
+   "origin": "api",
+   "asin": "B000XG3ORW",
+   "price": 59.71,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41VXfq2pA8L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 150,
+     "kind": "photo",
+     "text": "🧰 <b>BLACK+DECKER Levigatrice a nastro stretta da 350 W 13 mm, KA900E-QS</b>\n\n🏷️ Scende a <b>59,71 €</b> (era <s>84,95 €</s>)\n🤑 <b>-30%</b>, risparmi 25,24 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B000XG3ORW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3579,45 +3593,6 @@
  },
  "last_price_refresh": "2026-12-30T12:11:31.650245+00:00",
  "kw_recent": [
-  "la roche posay",
-  "vaschetta bagnetto",
-  "detersivo lavatrice dash",
-  "orologio guess",
-  "echo dot",
-  "detergente viso cerave",
-  "lego",
-  "caricatore wireless belkin",
-  "piumone",
-  "levi's jeans uomo",
-  "crema mani",
-  "scaldabiberon",
-  "idropulitrice bosch",
-  "webcam logitech",
-  "macchina caffè de'longhi",
-  "seggiolino auto isofix",
-  "seghetto alternativo",
-  "auricolari soundcore",
-  "capsule lavastoviglie finish",
-  "materasso lettino",
-  "tagliasiepi",
-  "scarpe trekking salomon",
-  "lampadina smart philips hue",
-  "action cam gopro",
-  "cassa bluetooth jbl",
-  "smalto semipermanente",
-  "montalatte",
-  "saldatrice a filo continuo",
-  "wd-40",
-  "pistola termica",
-  "pannolini huggies",
-  "adidas gazelle",
-  "libri tattili neonato",
-  "aspiratore nasale elettrico",
-  "compressore",
-  "robot tagliaerba",
-  "trapano avvitatore bosch",
-  "frullatore a immersione braun",
-  "cuscino allattamento",
   "smerigliatrice angolare",
   "bollitore elettrico",
   "monopattino bambini",
@@ -3629,20 +3604,23 @@
   "acqua micellare",
   "fasciatoio",
   "shampoo kerastase",
-  "crema viso antirughe"
+  "crema viso antirughe",
+  "baby monitor",
+  "proteine whey",
+  "iphone",
+  "livella laser bosch",
+  "occhiali da sole ray-ban",
+  "macinacaffè",
+  "blocca ante cassetti",
+  "piastra capelli",
+  "console nintendo switch",
+  "multimetro digitale",
+  "costume da bagno",
+  "fascia porta bebè",
+  "laptop gaming",
+  "levigatrice orbitale"
  ],
  "hub_kw_recent": [
-  "apple watch",
-  "vileda",
-  "auricolari jbl",
-  "set coltelli cucina",
-  "trapano bosch",
-  "macchina caffè de'longhi",
-  "trapunta caleffi",
-  "docking station usb c",
-  "lego city",
-  "cuffie bose",
-  "monitor 27 pollici",
   "felpa tommy hilfiger",
   "shampoo anticaduta",
   "tuta adidas",
@@ -3680,7 +3658,11 @@
   "borsone da viaggio eastpak",
   "coperta elettrica imetec",
   "orologio guess",
-  "sneakers adidas"
+  "sneakers adidas",
+  "smerigliatrice angolare",
+  "rasoio philips",
+  "levigatrice orbitale",
+  "macchina caffè nespresso"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3736,16 +3718,16 @@
  "report": {
   "day": "2026-12-30",
   "posts": {
-   "@theoffersclub_persona": 7,
+   "@theoffersclub_persona": 8,
    "@theoffersclub_hub": 4,
-   "@theoffersclub_moda": 8,
-   "@theoffersclub_casa": 3,
-   "@theoffersclub_Utensili": 5,
-   "@TheOffersClub_Tech": 2,
-   "@theoffersclub_bimbi": 3
+   "@theoffersclub_moda": 9,
+   "@theoffersclub_casa": 4,
+   "@theoffersclub_Utensili": 6,
+   "@TheOffersClub_Tech": 3,
+   "@theoffersclub_bimbi": 4
   },
   "expired": 8,
-  "errors": 16,
+  "errors": 17,
   "sent": false
  },
  "recent_posts": [
@@ -4984,6 +4966,42 @@
    "type": "sneakers",
    "title": "Tommy Hilfiger Uomo Sneakers Court Premium in Pelle, Blu (Brisk Blue), 40",
    "at": "2026-12-30T17:41:34.508276+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "ssd",
+   "title": "ACEMAGIC 15.6“ PC Portatile,Processore Ryzen5 7430U,16GB RAM 256GB SSD | Processore(Fino a 4.3GHz),16GB RAM 256GB SSD Notebook,Radeon RX Vega 7,180° P",
+   "at": "2026-12-30T18:11:28.092029+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Tuopuda Costume da Bagno Intero Donna Sexy Scollo a V Costumi da Mare Interi Curvy Push Up Imbottito Reggiseno Bikini Controllo della Pancia Cross Cos",
+   "at": "2026-12-30T18:11:28.092029+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "CUISINART Coffee Burr Grinder, macinacaffè domestico, 4-18 tazze, 18 impostazioni di macinatura, varie intensità per espresso, cold brew, latte, cappu",
+   "at": "2026-12-30T18:11:28.092029+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "",
+   "title": "Ergobaby Embrace Marsupio Neonati Ergonomico 0 Mesi, Porta Bebe Extra Morbido ed Ultraleggero, Pure Black",
+   "at": "2026-12-30T18:11:28.092029+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "piastra capelli",
+   "title": "BaByliss Hair Crimper, Piastra Frisee Per Capelli Per Texture e Volume | Riscaldamento Rapido, 10 Impostazioni di Calore Fino a 210°C, Strumento Per A",
+   "at": "2026-12-30T18:11:28.092029+00:00"
+  },
+  {
+   "chat": "@theoffersclub_Utensili",
+   "type": "",
+   "title": "BLACK+DECKER Levigatrice a nastro stretta da 350 W 13 mm, KA900E-QS | 3 nastri abrasivi e sistema di raccolta della polvere inclusi",
+   "at": "2026-12-30T18:11:28.092029+00:00"
   }
  ]
 }
