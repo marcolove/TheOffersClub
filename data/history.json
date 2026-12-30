@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0FQ5S6TKQ",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0FQ5S6TKQ",
+  "niche": "casa",
+  "title": "CUISINART® Macchina da Caffè Slim | Espresso, Americano, Cold Brew | Montalatte integrato | 15 Bar | Portafiltro senza fondo | Compatta | Tazze da viaggio | Serbatoio 1,5L",
+  "url": "https://www.amazon.it/dp/B0FQ5S6TKQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41gik2NObUL._SL500_.jpg",
+  "price": 109.9,
+  "old_price": 199.9,
+  "discount": 45,
+  "note": "",
+  "brand": "CUISINART",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0FQ5S6TKQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "30/12",
+  "seen": "2026-12-30T14:18:11.032287+00:00"
+ },
+ {
   "key": "amz:B07B21W2HN",
   "source": "amazon",
   "origin": "api",
@@ -1171,15 +1190,16 @@
   "title": "MODO by Roncato LUMEN Trolley grande 76 cm - Blu Notte",
   "url": "https://www.amazon.it/dp/B0GYF78CNV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41fhCnb3cUL._SL500_.jpg",
-  "price": 79.99,
-  "old_price": 179.9,
-  "discount": 56,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "MODO BY RV",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0GYF78CNV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "29/12",
-  "seen": "2026-12-29T14:10:56.927248+00:00"
+  "seen": "2026-12-29T14:10:56.927248+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0D6NYS7L2",
@@ -1190,15 +1210,16 @@
   "title": "Metal Gear Solid Delta Snake Eater D1 Edition - PS5",
   "url": "https://www.amazon.it/dp/B0D6NYS7L2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/51gqo-VzRZL._SL500_.jpg",
-  "price": 45.81,
-  "old_price": 79.99,
-  "discount": 43,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Konami",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0D6NYS7L2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "29/12",
-  "seen": "2026-12-29T14:10:56.927248+00:00"
+  "seen": "2026-12-29T14:10:56.927248+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HC6S298J",
@@ -7498,26 +7519,6 @@
   "preview_url": "https://www.amazon.it/dp/B00IXWOQA2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
   "seen": "2026-12-24T08:43:13.977420+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0FVXWBLSV",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0FVXWBLSV",
-  "niche": "casa",
-  "title": "Tommy Hilfiger Giacca trapuntata slim imbottita da donna WW0WW50936, beige (cammello), XL",
-  "url": "https://www.amazon.it/dp/B0FVXWBLSV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/418MfiB2uzL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Tommy Hilfiger",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0FVXWBLSV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "23/12",
-  "seen": "2026-12-23T20:44:41.894434+00:00",
   "price_expired": true
  },
  {

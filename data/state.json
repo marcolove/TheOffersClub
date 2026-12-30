@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B0FP5BX1WZ": "2026-12-20T14:09:57.755421+00:00",
-  "amz:B0GF3BQR55": "2026-12-20T14:09:57.755421+00:00",
   "amz:B07SYV2ZKF": "2026-12-20T14:42:07.115675+00:00",
   "amz:B01EOX0B0C": "2026-12-20T14:42:07.115675+00:00",
   "amz:B083YCDK5T": "2026-12-20T15:07:52.802357+00:00",
@@ -711,64 +709,11 @@
   "amz:B0GZ37YR2M": "2026-12-30T12:41:05.199486+00:00",
   "amz:B0FPWV82XN": "2026-12-30T13:42:25.920190+00:00",
   "amz:B0CKXQNG2K": "2026-12-30T13:42:25.920190+00:00",
-  "amz:B07B21W2HN": "2026-12-30T14:07:46.518239+00:00"
+  "amz:B07B21W2HN": "2026-12-30T14:07:46.518239+00:00",
+  "amz:B0FQ5S6TKQ": "2026-12-30T14:18:11.032287+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0H2S7T2K7": {
-   "posted": "2026-12-27T14:10:19.791959+00:00",
-   "origin": "api",
-   "asin": "B0H2S7T2K7",
-   "price": 229.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41bT8JZfJRL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 312,
-     "kind": "photo",
-     "text": "💆 <b>Braun Serie 9 Sport Rasoio Elettrico Barba, Custodia, 9100si Nero</b>\n\n💶 Ora a <b>229,99 €</b>, prima <s>539,99 €</s>\n📉 Risparmi 310,00 € (<b>-57%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0H2S7T2K7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T12:41:05.199486+00:00"
-  },
-  "amz:B07N1JP56L": {
-   "posted": "2026-12-27T14:10:19.791959+00:00",
-   "origin": "api",
-   "asin": "B07N1JP56L",
-   "price": 31.89,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41qqlKkeZiL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 202,
-     "kind": "photo",
-     "text": "Questo vola via\n🛁 <b>Fisher-Price Peluche, Lontra Coccolosa</b>\n\n💰 Ora a <b>31,89 €</b>, prima <s>49,99 €</s>\n📉 <b>-36%</b> · risparmi 18,10 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07N1JP56L?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T12:41:05.199486+00:00"
-  },
-  "amz:B0FC2VSX1R": {
-   "posted": "2026-12-27T14:10:19.791959+00:00",
-   "origin": "api",
-   "asin": "B0FC2VSX1R",
-   "price": 549.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41K6BS-f04L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 474,
-     "kind": "photo",
-     "text": "🧽 <b>roborock Saros 10R Set Robot Aspirapolvere Lavapavimenti 22.000Pa</b>\n\n💰 <b>549,99 €</b> <s>1.499,99 €</s>\n📉 Risparmi 950,00 € (<b>-63%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FC2VSX1R?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T12:41:05.199486+00:00"
-  },
   "amz:B0DNNY1XBR": {
    "posted": "2026-12-27T14:44:02.856199+00:00",
    "origin": "api",
@@ -3287,7 +3232,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0D1TV3QDX": {
    "posted": "2026-12-30T09:12:02.925221+00:00",
@@ -3305,7 +3250,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0DV6GMJS2": {
    "posted": "2026-12-30T09:45:01.073298+00:00",
@@ -3323,7 +3268,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0FKSZXW9Y": {
    "posted": "2026-12-30T10:09:04.014968+00:00",
@@ -3341,7 +3286,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0D9457WGY": {
    "posted": "2026-12-30T10:09:04.014968+00:00",
@@ -3359,7 +3304,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0006BKBM0": {
    "posted": "2026-12-30T10:44:40.044690+00:00",
@@ -3377,7 +3322,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B07MCL5LYM": {
    "posted": "2026-12-30T10:44:40.044690+00:00",
@@ -3395,7 +3340,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0G48H297Y": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3413,7 +3358,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0HK84WDFR": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3431,7 +3376,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B096KP8882": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3449,7 +3394,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0HK4B1B3X": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3467,7 +3412,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B07DQ3QLHX": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3485,7 +3430,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0FDGMKY7G": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3503,7 +3448,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0GHN39ZGJ": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3521,7 +3466,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0CNXWBJJ2": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3539,7 +3484,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B07ZHNJN7Z": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3557,7 +3502,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B07C8PHWL8": {
    "posted": "2026-12-30T12:11:31.650245+00:00",
@@ -3575,7 +3520,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0FHB6CDPL": {
    "posted": "2026-12-30T12:11:31.650245+00:00",
@@ -3593,7 +3538,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B00VGIPQ9U": {
    "posted": "2026-12-30T12:41:05.199486+00:00",
@@ -3611,7 +3556,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0GZ37YR2M": {
    "posted": "2026-12-30T12:41:05.199486+00:00",
@@ -3629,7 +3574,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0FPWV82XN": {
    "posted": "2026-12-30T13:42:25.920190+00:00",
@@ -3647,7 +3592,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B0CKXQNG2K": {
    "posted": "2026-12-30T13:42:25.920190+00:00",
@@ -3665,7 +3610,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:07:46.518239+00:00"
+   "checked": "2026-12-30T14:18:11.032287+00:00"
   },
   "amz:B07B21W2HN": {
    "posted": "2026-12-30T14:07:46.518239+00:00",
@@ -3680,6 +3625,24 @@
      "id": 352,
      "kind": "photo",
      "text": "✨ <b>kit Semipermanente Unghie Professionale MesaudaMNP Starter Kit Gel…</b>\n\n💶 <b>59,99 €</b> anziché <s>89,99 €</s>\n🤑 <b>-33%</b>, risparmi 30,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07B21W2HN?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-30T14:18:11.032287+00:00"
+  },
+  "amz:B0FQ5S6TKQ": {
+   "posted": "2026-12-30T14:18:11.032287+00:00",
+   "origin": "api",
+   "asin": "B0FQ5S6TKQ",
+   "price": 109.9,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41gik2NObUL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 370,
+     "kind": "photo",
+     "text": "💣 <b>CUISINART® Macchina da Caffè Slim | Espresso, Americano, Cold Brew</b>\n\n💶 <b>109,90 €</b> <s>199,90 €</s>\n📉 <b>-45%</b> · risparmi 90,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0FQ5S6TKQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
@@ -3738,13 +3701,10 @@
   "lampadina smart philips hue",
   "action cam gopro",
   "cassa bluetooth jbl",
-  "smalto semipermanente"
+  "smalto semipermanente",
+  "montalatte"
  ],
  "hub_kw_recent": [
-  "macchina caffè lavazza a modo mio",
-  "smart tv lg",
-  "tommy hilfiger polo",
-  "cuffie sony",
   "sedia gaming",
   "scarpe trekking salomon",
   "powerbank anker",
@@ -3789,7 +3749,11 @@
   "parkside kit",
   "borsa michael kors",
   "lavapavimenti",
-  "crocs"
+  "crocs",
+  "seggiolino auto chicco",
+  "umidificatore",
+  "marsupio neonato",
+  "pentola a pressione lagostina"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3848,13 +3812,13 @@
    "@theoffersclub_persona": 6,
    "@theoffersclub_hub": 2,
    "@theoffersclub_moda": 7,
-   "@theoffersclub_casa": 2,
+   "@theoffersclub_casa": 3,
    "@theoffersclub_Utensili": 4,
    "@TheOffersClub_Tech": 2,
    "@theoffersclub_bimbi": 2
   },
   "expired": 7,
-  "errors": 12,
+  "errors": 13,
   "sent": false
  },
  "recent_posts": [
@@ -5051,6 +5015,12 @@
    "type": "",
    "title": "kit Semipermanente Unghie Professionale MesaudaMNP Starter Kit Gel Polish 8ml, Nuova Formula Senza TPO + Lampada Led 48watt e Accessori - Kit Smalto S",
    "at": "2026-12-30T14:07:46.518239+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "macchina caffè",
+   "title": "CUISINART® Macchina da Caffè Slim | Espresso, Americano, Cold Brew | Montalatte integrato | 15 Bar | Portafiltro senza fondo | Compatta | Tazze da via",
+   "at": "2026-12-30T14:18:11.032287+00:00"
   }
  ]
 }
