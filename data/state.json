@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B0F8J9SKFX": "2026-12-20T19:10:52.478754+00:00",
-  "amz:B0B2WZLXWS": "2026-12-20T19:10:52.478754+00:00",
   "amz:B078ZB3DBJ": "2026-12-20T19:46:00.913736+00:00",
   "amz:B0CNS15D6K": "2026-12-20T19:46:00.913736+00:00",
   "amz:B002JCSSPG": "2026-12-20T19:46:00.913736+00:00",
@@ -707,7 +705,9 @@
   "amz:B006T2YLOE": "2026-12-30T19:09:31.629619+00:00",
   "amz:B0CLB8BQT6": "2026-12-30T19:09:31.629619+00:00",
   "amz:B08HLDDW2C": "2026-12-30T19:09:31.629619+00:00",
-  "amz:B0FDH165NF": "2026-12-30T19:09:31.629619+00:00"
+  "amz:B0FDH165NF": "2026-12-30T19:09:31.629619+00:00",
+  "amz:B0DMTJS611": "2026-12-30T19:44:52.002079+00:00",
+  "amz:B0DDT42XHD": "2026-12-30T19:44:52.002079+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2923,7 +2923,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T16:44:09.220011+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B07MCL5LYM": {
    "posted": "2026-12-30T10:44:40.044690+00:00",
@@ -2941,7 +2941,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T16:44:09.220011+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0G48H297Y": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3229,7 +3229,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0FQ5S6TKQ": {
    "posted": "2026-12-30T14:18:11.032287+00:00",
@@ -3247,7 +3247,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0F332LSTV": {
    "posted": "2026-12-30T15:08:33.815502+00:00",
@@ -3265,7 +3265,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0HFWCC5FD": {
    "posted": "2026-12-30T16:10:08.208029+00:00",
@@ -3283,7 +3283,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0CZS7F7T1": {
    "posted": "2026-12-30T16:10:08.208029+00:00",
@@ -3301,7 +3301,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B08KSWRRGN": {
    "posted": "2026-12-30T17:41:34.508276+00:00",
@@ -3319,7 +3319,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B086X3M3M8": {
    "posted": "2026-12-30T17:41:34.508276+00:00",
@@ -3337,7 +3337,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0FVY3PWLN": {
    "posted": "2026-12-30T17:41:34.508276+00:00",
@@ -3355,7 +3355,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0GY2Q1NB4": {
    "posted": "2026-12-30T18:11:28.092029+00:00",
@@ -3373,7 +3373,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0F1M8FRW3": {
    "posted": "2026-12-30T18:11:28.092029+00:00",
@@ -3391,7 +3391,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0DLQKCPLS": {
    "posted": "2026-12-30T18:11:28.092029+00:00",
@@ -3409,7 +3409,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B07X5HG2HC": {
    "posted": "2026-12-30T18:11:28.092029+00:00",
@@ -3427,7 +3427,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B07W72TF4S": {
    "posted": "2026-12-30T18:11:28.092029+00:00",
@@ -3445,7 +3445,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B000XG3ORW": {
    "posted": "2026-12-30T18:11:28.092029+00:00",
@@ -3463,7 +3463,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B09WRRB1YR": {
    "posted": "2026-12-30T18:44:17.251939+00:00",
@@ -3481,7 +3481,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B07BTDXXBY": {
    "posted": "2026-12-30T18:44:17.251939+00:00",
@@ -3499,7 +3499,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0DBLN4C47": {
    "posted": "2026-12-30T18:44:17.251939+00:00",
@@ -3517,7 +3517,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0H9LWMBHX": {
    "posted": "2026-12-30T18:44:17.251939+00:00",
@@ -3535,24 +3535,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T19:09:31.629619+00:00"
-  },
-  "amz:B006T2YLOE": {
-   "posted": "2026-12-30T19:09:31.629619+00:00",
-   "origin": "api",
-   "asin": "B006T2YLOE",
-   "price": 17.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41YRPC1GKQL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 151,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🤑 <b>Ribimex Aspiracenere Elettrico Cenerill, Aspiratore Cenere da 18 L</b>\n\n💶 <b>17,99 €</b> anziché <s>36,90 €</s>\n📉 <b>-51%</b> · risparmi 18,91 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B006T2YLOE?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ]
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0CLB8BQT6": {
    "posted": "2026-12-30T19:09:31.629619+00:00",
@@ -3569,7 +3552,8 @@
      "text": "Non capita spesso\n🕶️ <b>Fila Uomo Courtbay Basket, Bianco e Nero., 43 EU</b>\n👉 Prezzo per la taglia EU 43: altre taglie e colori possono costare di più\n\n💰 Scende a <b>32,70 €</b> (era <s>60,00 €</s>)\n🤑 <b>-46%</b>, risparmi 27,30 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CLB8BQT6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B08HLDDW2C": {
    "posted": "2026-12-30T19:09:31.629619+00:00",
@@ -3586,7 +3570,8 @@
      "text": "💣 <b>MAMEIDO Borraccia Termica 750 ml (Lemon Tart)</b>\n\n💸 <b>16,46 €</b> anziché <s>29,99 €</s>\n📉 <b>-45%</b> · risparmi 13,53 €\n\n👉 <a href=\"https://www.amazon.it/dp/B08HLDDW2C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-30T19:44:52.002079+00:00"
   },
   "amz:B0FDH165NF": {
    "posted": "2026-12-30T19:09:31.629619+00:00",
@@ -3603,6 +3588,41 @@
      "text": "💣 <b>Calvin Klein Donna Slip Bikini Brazilian con Fascia con Logo</b>\n✅ Prezzo per la taglia L: altre taglie e colori possono costare di più\n\n🏷️ Ora a <b>20,60 €</b>, prima <s>43,90 €</s>\n🔻 Sconto <b>53%</b> · 23,30 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FDH165NF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-30T19:44:52.002079+00:00"
+  },
+  "amz:B0DMTJS611": {
+   "posted": "2026-12-30T19:44:52.002079+00:00",
+   "origin": "api",
+   "asin": "B0DMTJS611",
+   "price": 58.41,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41shJE8E2pL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 359,
+     "kind": "photo",
+     "text": "🔥 <b>Merrell Tempo Sol Mid Wp Men's,Mountain 43.5 EU</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>58,41 €</b> <s>96,64 €</s>\n🤑 <b>-40%</b>, risparmi 38,23 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DMTJS611?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DDT42XHD": {
+   "posted": "2026-12-30T19:44:52.002079+00:00",
+   "origin": "api",
+   "asin": "B0DDT42XHD",
+   "price": 26.59,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41utdpezBZL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 374,
+     "kind": "photo",
+     "text": "🪴 <b>Pecute Tappetino Riscaldante per Cani e Gatti con Controller a 6…</b>\n\n💸 <b>26,59 €</b> anziché <s>38,99 €</s>\n🤑 <b>-32%</b>, risparmi 12,40 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DDT42XHD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3616,26 +3636,24 @@
  },
  "last_price_refresh": "2026-12-30T18:44:17.251939+00:00",
  "kw_recent": [
-  "aspiratore solidi liquidi",
-  "sacchetti spazzatura",
-  "nike air force 1",
-  "cancelletto sicurezza",
-  "echo dot",
-  "proteine whey",
-  "capsule lavastoviglie finish",
-  "passeggino leggero",
-  "mouse gaming razer",
-  "la roche posay",
-  "borraccia termica",
-  "porta merenda bambini",
-  "kindle",
-  "balsamo capelli"
+  "smacchiatore",
+  "prolunga avvolgicavo",
+  "lampada notturna bambini",
+  "contorno occhi",
+  "iphone",
+  "scarpe trekking salomon",
+  "carta igienica",
+  "set chiavi a bussola",
+  "cuscino allattamento",
+  "crema viso antirughe",
+  "xbox series",
+  "coperta elettrica",
+  "parkside kit",
+  "sterilizzatore biberon philips avent",
+  "skincare coreana",
+  "apple watch"
  ],
  "hub_kw_recent": [
-  "controller ps5",
-  "robot aspirapolvere lavapavimenti roborock",
-  "gioielli swarovski",
-  "baby monitor philips avent",
   "the north face giacca",
   "action cam gopro",
   "skincare coreana",
@@ -3673,7 +3691,11 @@
   "cassetta attrezzi completa",
   "notebook hp",
   "nike air force 1",
-  "costume da bagno"
+  "costume da bagno",
+  "forno microonde samsung",
+  "moka bialetti",
+  "orologio casio",
+  "rasoio elettrico braun"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3731,14 +3753,14 @@
   "posts": {
    "@theoffersclub_persona": 9,
    "@theoffersclub_hub": 5,
-   "@theoffersclub_moda": 11,
-   "@theoffersclub_casa": 6,
+   "@theoffersclub_moda": 12,
+   "@theoffersclub_casa": 7,
    "@theoffersclub_Utensili": 7,
    "@TheOffersClub_Tech": 4,
    "@theoffersclub_bimbi": 4
   },
-  "expired": 8,
-  "errors": 19,
+  "expired": 9,
+  "errors": 20,
   "sent": false
  },
  "recent_posts": [
@@ -5061,6 +5083,18 @@
    "type": "",
    "title": "Calvin Klein Donna Slip Bikini Brazilian con Fascia con Logo, Nero (Black), L",
    "at": "2026-12-30T19:09:31.629619+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Merrell Tempo Sol Mid Wp Men's,Mountain 43.5 EU",
+   "at": "2026-12-30T19:44:52.002079+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "Pecute Tappetino Riscaldante per Cani e Gatti con Controller a 6 Stadi | Tappetini Riscaldanti per Cani Gatti, Temperatura e tempo regolabili, Anti-mo",
+   "at": "2026-12-30T19:44:52.002079+00:00"
   }
  ]
 }
