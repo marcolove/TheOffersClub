@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0CRHQ837N",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0CRHQ837N",
+  "niche": "persona",
+  "title": "Acqua alle Rose, Crema Viso Antirughe Illuminante SPF 20, 50 ml | Con Vitamina C di Rosa Canina, per Pelli Spente o Opache, Azione Antiossidante, Antimacchie e Illuminante",
+  "url": "https://www.amazon.it/dp/B0CRHQ837N?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41NQL7EPivL._SL500_.jpg",
+  "price": 9.28,
+  "old_price": 13.99,
+  "discount": 34,
+  "note": "",
+  "brand": "Acqua alle Rose",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0CRHQ837N?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "30/12",
+  "seen": "2026-12-30T21:23:04.893198+00:00"
+ },
+ {
   "key": "amz:B0FDL662QM",
   "source": "amazon",
   "origin": "api",
@@ -1092,15 +1111,16 @@
   "title": "Proteine in Polvere Whey 850 g Vaniglia e Nocciola - EAFIT | 31 g proteine per shaker, whey concentrate e isolate, BCAA, L-glutammina e aminoacidi, 11 vitamine, 21 shaker",
   "url": "https://www.amazon.it/dp/B0BCXC5TPT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/415PBXbyzzL._SL500_.jpg",
-  "price": 34.17,
-  "old_price": 48.5,
-  "discount": 30,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Eafit",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0BCXC5TPT?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "29/12",
-  "seen": "2026-12-29T20:44:54.208139+00:00"
+  "seen": "2026-12-29T20:44:54.208139+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DCK8SQ88",
@@ -1111,15 +1131,16 @@
   "title": "Crocs Brooklyn Cork Buckle Sandalo, Cioccolato al Latte, Donna, EU 38-39 | Struttura Croslite leggera; comfort tutto il giorno; facile da indossare; resistente all'acqua; stile Crocs",
   "url": "https://www.amazon.it/dp/B0DCK8SQ88?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41GV8jhFs7L._SL500_.jpg",
-  "price": 28.1,
-  "old_price": 64.99,
-  "discount": 57,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "Crocs",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DCK8SQ88?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "29/12",
-  "seen": "2026-12-29T20:44:54.208139+00:00"
+  "seen": "2026-12-29T20:44:54.208139+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0BWKBSKHS",
@@ -7559,26 +7580,6 @@
   "preview_url": "https://www.amazon.it/dp/B0HPT1P5Y7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
   "seen": "2026-12-24T16:41:39.252755+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0FXMRTQJR",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0FXMRTQJR",
-  "niche": "persona",
-  "title": "L'Oréal Paris - Duo Mascara Volume Millions de Cils Panorama Chromatic & Crayon Khôl Haute Couleur - Sguardo Panoramico & Ciglia Moltiplicate - Colore Intenso - Tonalità: Blu Suede",
-  "url": "https://www.amazon.it/dp/B0FXMRTQJR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/31Pebi3FzvL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "L'Oreal Paris",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0FXMRTQJR?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "24/12",
-  "seen": "2026-12-24T14:43:45.914035+00:00",
   "price_expired": true
  },
  {
