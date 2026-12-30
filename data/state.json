@@ -726,42 +726,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0CS4GQWG4": {
-   "posted": "2026-12-27T07:42:15.345896+00:00",
-   "origin": "api",
-   "asin": "B0CS4GQWG4",
-   "price": 69.95,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31x+0BmNedL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 200,
-     "kind": "photo",
-     "text": "😱 <b>Marsupio Stokke Limas Flex, Terracotta (OCS)</b>\n\n💰 Scende a <b>69,95 €</b> (era <s>149,00 €</s>)\n📉 Risparmi 79,05 € (<b>-53%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0CS4GQWG4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T06:11:19.422351+00:00"
-  },
-  "amz:B0F7M3P45B": {
-   "posted": "2026-12-27T07:42:15.345896+00:00",
-   "origin": "api",
-   "asin": "B0F7M3P45B",
-   "price": 19.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51aR0++0f6L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 468,
-     "kind": "photo",
-     "text": "🏠 <b>Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 88 Caps</b>\n\n🏷️ Scende a <b>19,99 €</b> (era <s>43,99 €</s>)\n📉 Risparmi 24,00 € (<b>-55%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F7M3P45B?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo del 27/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T06:11:19.422351+00:00"
-  },
   "amz:B0HFS1X996": {
    "posted": "2026-12-27T08:10:13.552780+00:00",
    "origin": "api",
@@ -3765,7 +3729,8 @@
      "text": "Offerta top di oggi\n💄 <b>Clinique Even Better Clinical Dark Spot Clearing Serum</b>\n\n💶 <b>A 45,90 €</b> invece di <s>83,00 €</s>\n📉 Risparmi 37,10 € (<b>-45%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DPJFQCMZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-30T07:44:38.230787+00:00"
   },
   "amz:B0CSDN9XB7": {
    "posted": "2026-12-30T07:10:50.780930+00:00",
@@ -3782,7 +3747,8 @@
      "text": "🔥 <b>Tommy Hilfiger Uomo Felpa Essential Fleece Crew Neck Regular Fit</b>\n💡 Prezzo per la taglia S: altre taglie e colori possono costare di più\n\n💶 <b>A 36,14 €</b> invece di <s>99,90 €</s>\n📉 Risparmi 63,76 € (<b>-64%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0CSDN9XB7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-30T07:44:38.230787+00:00"
   }
  },
  "pins": {
@@ -3821,7 +3787,10 @@
   "saldatrice inverter",
   "shampoo anticaduta",
   "maschera capelli",
-  "siero vitamina c"
+  "siero vitamina c",
+  "scaldabiberon",
+  "seggiolino auto gruppo 2 3",
+  "cancelletto sicurezza"
  ],
  "hub_kw_recent": [
   "kindle",
