@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0DV6GMJS2",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0DV6GMJS2",
+  "niche": "persona",
+  "title": "Collistar Mascara Infinito, Lunghezza Estrema, Colore Extra Nero, 7,5 ml | Azione Allungante Immediata, Ciglia Liftate, Flessibili e Luminose, Zero Sbavature, Zero Grumi, Lunga Durata, Ricaricabile",
+  "url": "https://www.amazon.it/dp/B0DV6GMJS2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31qAaCs6j4L._SL500_.jpg",
+  "price": 17.9,
+  "old_price": 32.0,
+  "discount": 44,
+  "note": "",
+  "brand": "Collistar",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0DV6GMJS2?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "30/12",
+  "seen": "2026-12-30T09:45:01.073298+00:00"
+ },
+ {
   "key": "amz:B0D1TV3QDX",
   "source": "amazon",
   "origin": "api",
@@ -7437,26 +7456,6 @@
   "preview_url": "https://www.amazon.it/dp/B0GMHKTTY1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "23/12",
   "seen": "2026-12-23T20:10:47.047771+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0BXM43WHN",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0BXM43WHN",
-  "niche": "persona",
-  "title": "Bottega Verde - Nero d'Ambra, Eau de Toilette, Profumo Uomo, 50 ml | Fragranza Fresca, Calda e Ambrata",
-  "url": "https://www.amazon.it/dp/B0BXM43WHN?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/31azhW7+vaL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Bottega Verde",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0BXM43WHN?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "23/12",
-  "seen": "2026-12-23T19:57:54.428974+00:00",
   "price_expired": true
  },
  {
