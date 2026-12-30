@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B0BNND6KNL": "2026-12-20T07:45:19.356060+00:00",
-  "amz:B0FVNY5NK9": "2026-12-20T07:45:19.356060+00:00",
   "amz:B0GVKVSFPT": "2026-12-20T08:41:33.186710+00:00",
   "amz:B0CCSRJCF5": "2026-12-20T09:11:59.361958+00:00",
   "amz:B0FG5B1NJF": "2026-12-20T10:07:40.819141+00:00",
@@ -726,42 +724,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0HFS1X996": {
-   "posted": "2026-12-27T08:10:13.552780+00:00",
-   "origin": "api",
-   "asin": "B0HFS1X996",
-   "price": 47.49,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31wgoeyl7ZL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 307,
-     "kind": "photo",
-     "text": "🤑 <b>Haokoo Piastra a Vapore per Capelli, Liscio Rapido e Morbido</b>\n\n🏷️ <b>A 47,49 €</b> invece di <s>83,99 €</s>\n📉 <b>-43%</b> · risparmi 36,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HFS1X996?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T06:11:19.422351+00:00"
-  },
-  "amz:B0HGMWG5N1": {
-   "posted": "2026-12-27T08:10:13.552780+00:00",
-   "origin": "api",
-   "asin": "B0HGMWG5N1",
-   "price": 32.81,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41M+W0+84uL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 340,
-     "kind": "photo",
-     "text": "Questo merita\n☕ <b>Domemit Cestino Auto, Mini Pattumiera Auto con Coperchio e Clip</b>\n\n💶 <b>A 32,81 €</b> invece di <s>46,87 €</s>\n🤑 <b>-30%</b>, risparmi 14,06 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HGMWG5N1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 27/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T06:11:19.422351+00:00"
-  },
   "amz:B0043VUCGO": {
    "posted": "2026-12-27T08:41:07.996311+00:00",
    "origin": "api",
@@ -3730,7 +3692,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T07:44:38.230787+00:00"
+   "checked": "2026-12-30T08:12:00.594016+00:00"
   },
   "amz:B0CSDN9XB7": {
    "posted": "2026-12-30T07:10:50.780930+00:00",
@@ -3748,7 +3710,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T07:44:38.230787+00:00"
+   "checked": "2026-12-30T08:12:00.594016+00:00"
   }
  },
  "pins": {
@@ -3793,8 +3755,6 @@
   "cancelletto sicurezza"
  ],
  "hub_kw_recent": [
-  "kindle",
-  "profumo uomo eau de toilette",
   "pistola massaggiante",
   "tablet samsung galaxy tab",
   "borsa guess",
@@ -3850,7 +3810,11 @@
   "lego city",
   "cuffie bose",
   "monitor 27 pollici",
-  "felpa tommy hilfiger"
+  "felpa tommy hilfiger",
+  "shampoo anticaduta",
+  "tuta adidas",
+  "telecamera wifi tapo",
+  "tavoletta grafica"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
