@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B083YCDK5T": "2026-12-20T15:07:52.802357+00:00",
-  "amz:B0HKJKJWN2": "2026-12-20T15:07:52.802357+00:00",
   "amz:B0DVC9PJC9": "2026-12-20T15:41:14.153815+00:00",
   "amz:B0D9P8VMX2": "2026-12-20T15:41:14.153815+00:00",
   "amz:B0D2KR8M6X": "2026-12-20T16:10:36.523696+00:00",
@@ -708,46 +706,11 @@
   "amz:B0FPWV82XN": "2026-12-30T13:42:25.920190+00:00",
   "amz:B0CKXQNG2K": "2026-12-30T13:42:25.920190+00:00",
   "amz:B07B21W2HN": "2026-12-30T14:07:46.518239+00:00",
-  "amz:B0FQ5S6TKQ": "2026-12-30T14:18:11.032287+00:00"
+  "amz:B0FQ5S6TKQ": "2026-12-30T14:18:11.032287+00:00",
+  "amz:B0F332LSTV": "2026-12-30T15:08:33.815502+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DNNY1XBR": {
-   "posted": "2026-12-27T14:44:02.856199+00:00",
-   "origin": "api",
-   "asin": "B0DNNY1XBR",
-   "price": 70.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31z8LrJ6tQL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 313,
-     "kind": "photo",
-     "text": "👜 <b>Levi's Jeans da Donna Ribcage Bells, Sits Well Together, 29W x 32L</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 70,99 €</b> invece di <s>130,00 €</s>\n📉 Risparmi 59,01 € (<b>-45%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DNNY1XBR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T12:41:05.199486+00:00"
-  },
-  "amz:B07D1KF73V": {
-   "posted": "2026-12-27T14:44:02.856199+00:00",
-   "origin": "api",
-   "asin": "B07D1KF73V",
-   "price": 75.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21nQu9TwoSL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 280,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🤑 <b>SAMSUNG BAR PLUS TITAN GRAY 256GB</b>\n\n💸 Scende a <b>75,90 €</b> (era <s>127,99 €</s>)\n🔻 Sconto <b>41%</b> · 52,09 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07D1KF73V?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 27/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-30T12:41:05.199486+00:00"
-  },
   "amz:B07L1CP99B": {
    "posted": "2026-12-27T15:11:41.769888+00:00",
    "origin": "api",
@@ -3248,7 +3211,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0DV6GMJS2": {
    "posted": "2026-12-30T09:45:01.073298+00:00",
@@ -3266,7 +3229,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0FKSZXW9Y": {
    "posted": "2026-12-30T10:09:04.014968+00:00",
@@ -3284,7 +3247,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0D9457WGY": {
    "posted": "2026-12-30T10:09:04.014968+00:00",
@@ -3302,7 +3265,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0006BKBM0": {
    "posted": "2026-12-30T10:44:40.044690+00:00",
@@ -3320,7 +3283,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B07MCL5LYM": {
    "posted": "2026-12-30T10:44:40.044690+00:00",
@@ -3338,7 +3301,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0G48H297Y": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3356,7 +3319,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0HK84WDFR": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3374,7 +3337,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B096KP8882": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3392,7 +3355,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0HK4B1B3X": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3410,7 +3373,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B07DQ3QLHX": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
@@ -3428,7 +3391,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0FDGMKY7G": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3446,7 +3409,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0GHN39ZGJ": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3464,7 +3427,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0CNXWBJJ2": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3482,7 +3445,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B07ZHNJN7Z": {
    "posted": "2026-12-30T11:41:21.357535+00:00",
@@ -3500,7 +3463,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B07C8PHWL8": {
    "posted": "2026-12-30T12:11:31.650245+00:00",
@@ -3518,7 +3481,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0FHB6CDPL": {
    "posted": "2026-12-30T12:11:31.650245+00:00",
@@ -3536,7 +3499,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B00VGIPQ9U": {
    "posted": "2026-12-30T12:41:05.199486+00:00",
@@ -3554,7 +3517,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0GZ37YR2M": {
    "posted": "2026-12-30T12:41:05.199486+00:00",
@@ -3572,7 +3535,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0FPWV82XN": {
    "posted": "2026-12-30T13:42:25.920190+00:00",
@@ -3590,7 +3553,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0CKXQNG2K": {
    "posted": "2026-12-30T13:42:25.920190+00:00",
@@ -3608,7 +3571,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B07B21W2HN": {
    "posted": "2026-12-30T14:07:46.518239+00:00",
@@ -3626,7 +3589,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
   },
   "amz:B0FQ5S6TKQ": {
    "posted": "2026-12-30T14:18:11.032287+00:00",
@@ -3644,7 +3607,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-30T14:42:27.959259+00:00"
+   "checked": "2026-12-30T15:08:33.815502+00:00"
+  },
+  "amz:B0F332LSTV": {
+   "posted": "2026-12-30T15:08:33.815502+00:00",
+   "origin": "api",
+   "asin": "B0F332LSTV",
+   "price": 27.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/214vKHY4uRL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 355,
+     "kind": "photo",
+     "text": "💣 <b>adidas Unisex - Bambini e Ragazzi VL Court 3.0 Kids Shoes</b>\n⭐ Prezzo per la taglia EU 32: altre taglie e colori possono costare di più\n\n💸 <b>27,50 €</b> <s>50,00 €</s>\n📉 Risparmi 22,50 € (<b>-45%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F332LSTV?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3704,12 +3684,13 @@
   "montalatte",
   "saldatrice a filo continuo",
   "wd-40",
-  "pistola termica"
+  "pistola termica",
+  "pannolini huggies",
+  "adidas gazelle",
+  "libri tattili neonato",
+  "aspiratore nasale elettrico"
  ],
  "hub_kw_recent": [
-  "sedia gaming",
-  "scarpe trekking salomon",
-  "powerbank anker",
   "caricatore wireless belkin",
   "lavapavimenti senza fili tineco",
   "spremiagrumi braun",
@@ -3755,7 +3736,10 @@
   "seggiolino auto chicco",
   "umidificatore",
   "marsupio neonato",
-  "pentola a pressione lagostina"
+  "pentola a pressione lagostina",
+  "purificatore aria xiaomi",
+  "robot da cucina moulinex",
+  "fire tv stick 4k"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3813,14 +3797,14 @@
   "posts": {
    "@theoffersclub_persona": 6,
    "@theoffersclub_hub": 2,
-   "@theoffersclub_moda": 7,
+   "@theoffersclub_moda": 8,
    "@theoffersclub_casa": 3,
    "@theoffersclub_Utensili": 4,
    "@TheOffersClub_Tech": 2,
    "@theoffersclub_bimbi": 2
   },
   "expired": 7,
-  "errors": 13,
+  "errors": 14,
   "sent": false
  },
  "recent_posts": [
@@ -5023,6 +5007,12 @@
    "type": "macchina caffè",
    "title": "CUISINART® Macchina da Caffè Slim | Espresso, Americano, Cold Brew | Montalatte integrato | 15 Bar | Portafiltro senza fondo | Compatta | Tazze da via",
    "at": "2026-12-30T14:18:11.032287+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "adidas Unisex - Bambini e Ragazzi VL Court 3.0 Kids Shoes, Earth Strata/Chalk White/Gum 3, 32 EU",
+   "at": "2026-12-30T15:08:33.815502+00:00"
   }
  ]
 }
