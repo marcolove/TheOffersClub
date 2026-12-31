@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0CB6WCC6J": "2026-12-21T09:11:41.107534+00:00",
-  "amz:B088PHB8SV": "2026-12-21T09:42:48.082191+00:00",
-  "amz:B0D5WXX7Q6": "2026-12-21T09:42:48.082191+00:00",
   "amz:B0FV3FXNNW": "2026-12-21T10:08:27.527083+00:00",
   "amz:B0GSC9J93N": "2026-12-21T11:08:56.281482+00:00",
   "amz:B083YF46KJ": "2026-12-21T11:08:56.281482+00:00",
@@ -706,42 +703,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0GRZLJL6M": {
-   "posted": "2026-12-28T09:10:44.327813+00:00",
-   "origin": "api",
-   "asin": "B0GRZLJL6M",
-   "price": 49.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41EVLviUE9L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 323,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🚨 <b>Asciugacapelli, 110.000 giri/min ad alta velocità con Phon Capelli…</b>\n\n🏷️ <b>49,99 €</b> <s>82,99 €</s>\n📉 <b>-40%</b> · risparmi 33,00 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GRZLJL6M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-asciugacapelli/\">I migliori asciugacapelli</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T09:10:08.300014+00:00"
-  },
-  "amz:B0CX1XM4Y1": {
-   "posted": "2026-12-28T09:10:44.327813+00:00",
-   "origin": "api",
-   "asin": "B0CX1XM4Y1",
-   "price": 59.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31tldYPihIL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 480,
-     "kind": "photo",
-     "text": "🖥️ <b>Sony ULT FIELD 1 Speaker Bluetooth portatile wireless</b>\n\n🏷️ <b>A 59,99 €</b> invece di <s>139,00 €</s>\n🤑 <b>-57%</b>, risparmi 79,01 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0CX1XM4Y1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T09:10:08.300014+00:00"
-  },
   "amz:B08D9V8CJ1": {
    "posted": "2026-12-28T10:42:06.976271+00:00",
    "origin": "api",
@@ -3296,7 +3257,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T09:10:08.300014+00:00"
+   "checked": "2026-12-31T09:45:48.954634+00:00"
   },
   "amz:B0F5Q79SJF": {
    "posted": "2026-12-31T08:43:23.598980+00:00",
@@ -3314,7 +3275,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T09:10:08.300014+00:00"
+   "checked": "2026-12-31T09:45:48.954634+00:00"
   }
  },
  "pins": {
@@ -3403,7 +3364,12 @@
   "integratore magnesio",
   "tastiera logitech",
   "monitor 27 pollici",
-  "zaino eastpak"
+  "zaino eastpak",
+  "spremiagrumi braun",
+  "tuta adidas",
+  "monitor curvo samsung",
+  "carta igienica",
+  "trapano a percussione"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
