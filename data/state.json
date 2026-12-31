@@ -690,28 +690,13 @@
   "amz:B07TYHM6NM": "2026-12-31T17:43:38.686655+00:00",
   "amz:B09FG9W2LM": "2026-12-31T18:10:42.825208+00:00",
   "amz:B0CPQ78KR6": "2026-12-31T18:10:42.825208+00:00",
-  "amz:B0GFLGN3WF": "2026-12-31T18:10:42.825208+00:00"
+  "amz:B0GFLGN3WF": "2026-12-31T18:10:42.825208+00:00",
+  "amz:B0CDMC85F1": "2026-12-31T18:44:37.450559+00:00",
+  "amz:B0FXB1T7F8": "2026-12-31T18:44:37.450559+00:00",
+  "amz:B00L9RPNV4": "2026-12-31T18:44:37.450559+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0FP49Q1Q2": {
-   "posted": "2026-12-28T18:11:28.318413+00:00",
-   "origin": "api",
-   "asin": "B0FP49Q1Q2",
-   "price": 129.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41ozbuQwFlL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 357,
-     "kind": "photo",
-     "text": "💣 <b>AIDTIPS Aspirapolvere Senza Fili</b>\n\n💶 Ora a <b>129,99 €</b>, prima <s>199,99 €</s>\n🔻 Sconto <b>35%</b> · 70,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0FP49Q1Q2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T16:09:46.635637+00:00"
-  },
   "amz:B0B2RC7F6M": {
    "posted": "2026-12-28T18:45:47.018251+00:00",
    "origin": "api",
@@ -2726,7 +2711,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T15:41:14.767440+00:00"
+   "checked": "2026-12-31T18:44:37.450559+00:00"
   },
   "amz:B0H32V4MGG": {
    "posted": "2026-12-31T10:09:07.040571+00:00",
@@ -2744,7 +2729,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T15:41:14.767440+00:00"
+   "checked": "2026-12-31T18:44:37.450559+00:00"
   },
   "amz:B0B6C8HFJR": {
    "posted": "2026-12-31T10:45:38.333491+00:00",
@@ -3068,7 +3053,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T18:10:42.825208+00:00"
+   "checked": "2026-12-31T18:44:37.450559+00:00"
   },
   "amz:B0FSCXG9WM": {
    "posted": "2026-12-31T14:30:44.002645+00:00",
@@ -3086,7 +3071,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T18:10:42.825208+00:00"
+   "checked": "2026-12-31T18:44:37.450559+00:00"
   },
   "amz:B09P5HJMTD": {
    "posted": "2026-12-31T14:45:29.878475+00:00",
@@ -3104,7 +3089,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T18:10:42.825208+00:00"
+   "checked": "2026-12-31T18:44:37.450559+00:00"
   },
   "amz:B09M92P4DR": {
    "posted": "2026-12-31T15:07:58.157484+00:00",
@@ -3122,7 +3107,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T18:10:42.825208+00:00"
+   "checked": "2026-12-31T18:44:37.450559+00:00"
   },
   "amz:B0H35V72L9": {
    "posted": "2026-12-31T16:41:45.819526+00:00",
@@ -3140,7 +3125,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T18:10:42.825208+00:00"
+   "checked": "2026-12-31T18:44:37.450559+00:00"
   },
   "amz:B07TYHM6NM": {
    "posted": "2026-12-31T17:43:38.686655+00:00",
@@ -3158,7 +3143,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T18:10:42.825208+00:00"
+   "checked": "2026-12-31T18:44:37.450559+00:00"
   },
   "amz:B09FG9W2LM": {
    "posted": "2026-12-31T18:10:42.825208+00:00",
@@ -3175,7 +3160,8 @@
      "text": "⚡ <b>Clinique Smart Clinical Repair Wrinkle Correcting Face Serum siero…</b>\n\n💶 <b>51,50 €</b> anziché <s>95,00 €</s>\n🤑 <b>-46%</b>, risparmi 43,50 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09FG9W2LM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 31/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-31T18:44:37.450559+00:00"
   },
   "amz:B0CPQ78KR6": {
    "posted": "2026-12-31T18:10:42.825208+00:00",
@@ -3192,7 +3178,8 @@
      "text": "Sconto pazzesco!\n🚨 <b>Geox Sneaker da Uomo U Nebula + Grip B AbSneaker, Bianco, 39 EU</b>\n📌 Prezzo per la taglia EU 39: altre taglie e colori possono costare di più\n\n💸 Scende a <b>90,26 €</b> (era <s>159,90 €</s>)\n🔻 Sconto <b>44%</b> · 69,64 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CPQ78KR6?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 31/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-31T18:44:37.450559+00:00"
   },
   "amz:B0GFLGN3WF": {
    "posted": "2026-12-31T18:10:42.825208+00:00",
@@ -3209,6 +3196,58 @@
      "text": "Prezzo da non perdere\n🪚 <b>Mini Soffiatore a Batteria</b>\n\n💸 <b>63,17 €</b> <s>99,99 €</s>\n📉 <b>-37%</b> · risparmi 36,82 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0GFLGN3WF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-31T18:44:37.450559+00:00"
+  },
+  "amz:B0CDMC85F1": {
+   "posted": "2026-12-31T18:44:37.450559+00:00",
+   "origin": "api",
+   "asin": "B0CDMC85F1",
+   "price": 19.04,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51o08uKrrXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 382,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🤑 <b>Omino Bianco Detersivo Lavatrice Liquido Color+, 210 Lavaggi</b>\n\n🏷️ <b>19,04 €</b> <s>34,50 €</s>\n📉 Risparmi 15,46 € (<b>-45%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0CDMC85F1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FXB1T7F8": {
+   "posted": "2026-12-31T18:44:37.450559+00:00",
+   "origin": "api",
+   "asin": "B0FXB1T7F8",
+   "price": 59.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41y4LSiLj5L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 154,
+     "kind": "photo",
+     "text": "⚡ <b>TREKURE Avviatore Batteria Auto</b>\n\n🏷️ <b>59,99 €</b> anziché <s>99,99 €</s>\n📉 Risparmi 40,00 € (<b>-40%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FXB1T7F8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B00L9RPNV4": {
+   "posted": "2026-12-31T18:44:37.450559+00:00",
+   "origin": "api",
+   "asin": "B00L9RPNV4",
+   "price": 61.3,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41gQkNytodL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 371,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🚨 <b>EASTPAK Provider 33L Zaino Scuola Grande Multi-Scomparto Laptop 15\"</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>61,30 €</b> anziché <s>100,00 €</s>\n📉 <b>-39%</b> · risparmi 38,70 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B00L9RPNV4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-zaini-per-tutti-i-giorni/\">I migliori zaini per tutti i giorni</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3222,21 +3261,6 @@
  },
  "last_price_refresh": "2026-12-31T18:10:42.825208+00:00",
  "kw_recent": [
-  "lampada notturna bambini",
-  "powerbank anker",
-  "pannolini pampers",
-  "chromecast",
-  "piatto ventosa bambini",
-  "router wifi 6",
-  "torcia led ricaricabile",
-  "stendibiancheria",
-  "culla neonato",
-  "sgrassatore",
-  "seggiolino auto isofix",
-  "caffè in grani",
-  "aerosol bambini",
-  "levi's 501",
-  "multiutensile oscillante",
   "siero viso",
   "ripetitore wifi tp-link",
   "converse chuck taylor",
@@ -3250,13 +3274,22 @@
   "cuffie bose",
   "nike air force 1",
   "frullatore a immersione braun",
-  "scaldabiberon"
+  "scaldabiberon",
+  "termostato smart",
+  "scala in alluminio",
+  "zaino the north face",
+  "profumo uomo",
+  "detersivo lavatrice dash",
+  "cancelletto sicurezza",
+  "tablet samsung galaxy tab",
+  "avviatore emergenza auto",
+  "spazzolino philips sonicare",
+  "orologio gps bambini",
+  "smartwatch garmin",
+  "crema solare viso spf 50",
+  "blocca ante cassetti"
  ],
  "hub_kw_recent": [
-  "sneakers adidas",
-  "smerigliatrice angolare",
-  "rasoio philips",
-  "levigatrice orbitale",
   "macchina caffè nespresso",
   "swiffer",
   "auricolari samsung galaxy buds",
@@ -3310,7 +3343,11 @@
   "rossetto",
   "router tp-link",
   "controller ps5",
-  "microfono usb"
+  "microfono usb",
+  "potatore telescopico",
+  "sacchetti spazzatura",
+  "router wifi 6",
+  "smartphone samsung galaxy"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3366,16 +3403,16 @@
  "report": {
   "day": "2026-12-31",
   "posts": {
-   "@theoffersclub_casa": 5,
+   "@theoffersclub_casa": 6,
    "@TheOffersClub_Tech": 4,
-   "@theoffersclub_moda": 9,
+   "@theoffersclub_moda": 10,
    "@theoffersclub_hub": 3,
    "@theoffersclub_bimbi": 3,
    "@theoffersclub_persona": 5,
-   "@theoffersclub_Utensili": 2
+   "@theoffersclub_Utensili": 3
   },
   "expired": 25,
-  "errors": 15,
+  "errors": 16,
   "sent": false
  },
  "recent_posts": [
@@ -4950,6 +4987,24 @@
    "type": "",
    "title": "Mini Soffiatore a Batteria, 200 km/h Soffiatore er Foglie Con Batteria 5200mAh, Velocità Regolabile, Motore Brushless fino a 100.000 giri/min, per Gia",
    "at": "2026-12-31T18:10:42.825208+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "Omino Bianco Detersivo Lavatrice Liquido Color+, 210 Lavaggi, 1400 ml x 6 | Pulisce in profondità, protegge i colori, tecnologia salva colore anti gri",
+   "at": "2026-12-31T18:44:37.450559+00:00"
+  },
+  {
+   "chat": "@theoffersclub_Utensili",
+   "type": "avviatore",
+   "title": "TREKURE Avviatore Batteria Auto, 10000A 26800mAh Avviatore di Emergenza (Tutti Benzina o 12L Diesel), Booster Avviamento Auto con Luce LED da 800 Lume",
+   "at": "2026-12-31T18:44:37.450559+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "notebook",
+   "title": "EASTPAK Provider 33L Zaino Scuola Grande Multi-Scomparto Laptop 15\"",
+   "at": "2026-12-31T18:44:37.450559+00:00"
   }
  ]
 }
