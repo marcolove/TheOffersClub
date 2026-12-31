@@ -1077,15 +1077,16 @@
   "title": "adidas Unisex - Bambini e Ragazzi VL Court 3.0 Kids Shoes, Earth Strata/Chalk White/Gum 3, 32 EU",
   "url": "https://www.amazon.it/dp/B0F332LSTV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/214vKHY4uRL._SL500_.jpg",
-  "price": 27.5,
-  "old_price": 50.0,
-  "discount": 45,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo per la taglia EU 32: altre taglie e colori possono costare di più",
   "brand": "adidas",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0F332LSTV?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "30/12",
-  "seen": "2026-12-30T15:08:33.815502+00:00"
+  "seen": "2026-12-30T15:08:33.815502+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FQ5S6TKQ",
