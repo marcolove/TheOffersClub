@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B0C37HBNPC": "2026-12-21T17:09:32.823091+00:00",
-  "amz:B07FN4CL35": "2026-12-21T17:09:32.823091+00:00",
   "amz:B0HQ6CZQ2D": "2026-12-21T18:07:59.266744+00:00",
   "amz:B0FPR1BJ38": "2026-12-21T18:07:59.266744+00:00",
   "amz:B0H9RWS1J7": "2026-12-21T18:07:59.266744+00:00",
@@ -697,24 +695,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B091DKV77Q": {
-   "posted": "2026-12-28T16:44:46.081576+00:00",
-   "origin": "api",
-   "asin": "B091DKV77Q",
-   "price": 59.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41RSgImZT0L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 326,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n👖 <b>Geschallino Piumino Lungo da Donna Cappotto Parka con Inverno…</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>A 59,99 €</b> invece di <s>89,99 €</s>\n📉 Risparmi 30,00 € (<b>-33%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B091DKV77Q?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-piumini-invernali/\">I migliori piumini invernali da uomo e donna</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T16:09:46.635637+00:00"
-  },
   "amz:B0FP49Q1Q2": {
    "posted": "2026-12-28T18:11:28.318413+00:00",
    "origin": "api",
@@ -2711,7 +2691,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0F5Q79SJF": {
    "posted": "2026-12-31T08:43:23.598980+00:00",
@@ -2837,7 +2817,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0F449GH3M": {
    "posted": "2026-12-31T11:11:17.296334+00:00",
@@ -2855,7 +2835,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0DNQXCKTZ": {
    "posted": "2026-12-31T11:44:12.083794+00:00",
@@ -2873,7 +2853,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0HF1TWNCX": {
    "posted": "2026-12-31T11:44:12.083794+00:00",
@@ -2891,7 +2871,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0D2KLZF65": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2909,7 +2889,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0F6MS72G1": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2927,7 +2907,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B092CM6L1T": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2945,7 +2925,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0FCFRKLLM": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2963,7 +2943,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0FGDD4TP3": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2981,7 +2961,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0GWC5Z8SY": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2999,7 +2979,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B08XMRVJSD": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3017,7 +2997,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B09GFRXB2P": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3035,7 +3015,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0GS4R3F9X": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3053,7 +3033,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B000NDGCCO": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3071,7 +3051,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0CNWKXDGH": {
    "posted": "2026-12-31T13:09:23.654223+00:00",
@@ -3089,7 +3069,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0FSCXG9WM": {
    "posted": "2026-12-31T14:30:44.002645+00:00",
@@ -3107,7 +3087,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B09P5HJMTD": {
    "posted": "2026-12-31T14:45:29.878475+00:00",
@@ -3125,7 +3105,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B09M92P4DR": {
    "posted": "2026-12-31T15:07:58.157484+00:00",
@@ -3143,7 +3123,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T16:41:45.819526+00:00"
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   },
   "amz:B0H35V72L9": {
    "posted": "2026-12-31T16:41:45.819526+00:00",
@@ -3160,7 +3140,8 @@
      "text": "🧰 <b>Shadowhawk Potente torcia LED ricaricabile 8+1, 1000000 lm, con COB</b>\n\n💰 Scende a <b>41,49 €</b> (era <s>59,75 €</s>)\n🔻 Sconto <b>31%</b> · 18,26 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0H35V72L9?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-31T17:10:53.003777+00:00"
   }
  },
  "pins": {
@@ -3223,7 +3204,13 @@
   "chromecast",
   "piatto ventosa bambini",
   "router wifi 6",
-  "torcia led ricaricabile"
+  "torcia led ricaricabile",
+  "stendibiancheria",
+  "culla neonato",
+  "sgrassatore",
+  "seggiolino auto isofix",
+  "caffè in grani",
+  "aerosol bambini"
  ],
  "hub_kw_recent": [
   "aspirapolvere senza fili dyson",
