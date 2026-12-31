@@ -1,10 +1,5 @@
 {
  "posted": {
-  "amz:B0G2MH767L": "2026-12-21T20:43:32.378131+00:00",
-  "amz:B081RM4KC9": "2026-12-21T20:43:32.378131+00:00",
-  "amz:B0DGG7X3JW": "2026-12-21T20:43:32.378131+00:00",
-  "amz:B0F21HYBNZ": "2026-12-21T20:43:32.378131+00:00",
-  "amz:B00PS159TI": "2026-12-21T20:43:32.378131+00:00",
   "amz:B081T57XHD": "2026-12-22T07:43:09.170140+00:00",
   "amz:B08CVQLZHP": "2026-12-22T08:10:04.644536+00:00",
   "amz:B0H8P38V5Z": "2026-12-22T08:42:06.151554+00:00",
@@ -687,64 +682,11 @@
   "amz:B0FCY9CBMS": "2026-12-31T19:45:36.632497+00:00",
   "amz:B0FKNKBLT7": "2026-12-31T20:08:55.431632+00:00",
   "amz:B01L6L52K4": "2026-12-31T20:41:15.944440+00:00",
-  "amz:B0FKTQPMVR": "2026-12-31T20:41:15.944440+00:00"
+  "amz:B0FKTQPMVR": "2026-12-31T20:41:15.944440+00:00",
+  "amz:B0D7LV1DFZ": "2026-12-31T21:24:01.152095+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0BG2XYB1K": {
-   "posted": "2026-12-28T20:42:00.398831+00:00",
-   "origin": "api",
-   "asin": "B0BG2XYB1K",
-   "price": 32.49,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31A-fkltoGL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 332,
-     "kind": "photo",
-     "text": "😱 <b>Hawkers Occhiali da sole CROUPIER per uomini e donne</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>32,49 €</b> anziché <s>64,99 €</s>\n🤑 <b>-50%</b>, risparmi 32,50 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BG2XYB1K?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T19:45:36.632497+00:00"
-  },
-  "amz:B0CNN21QK8": {
-   "posted": "2026-12-28T20:42:00.398831+00:00",
-   "origin": "api",
-   "asin": "B0CNN21QK8",
-   "price": 12.46,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41w4pGnl8PL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 334,
-     "kind": "photo",
-     "text": "🌿 <b>BioNike Defence Color - Silky Touch Ombretto Occhi Portatile</b>\n\n💶 Ora a <b>12,46 €</b>, prima <s>18,90 €</s>\n🤑 <b>-34%</b>, risparmi 6,44 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CNN21QK8?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T19:45:36.632497+00:00"
-  },
-  "amz:B0FL7BD3XQ": {
-   "posted": "2026-12-28T20:42:00.398831+00:00",
-   "origin": "api",
-   "asin": "B0FL7BD3XQ",
-   "price": 29.15,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51Uc4XjaD8L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 212,
-     "kind": "photo",
-     "text": "🧴 <b>One Fire Proiettore cielo stellato decorazione natalizia regali…</b>\n\n💶 <b>29,15 €</b> <s>42,99 €</s>\n📉 Risparmi 13,84 € (<b>-32%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FL7BD3XQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T19:45:36.632497+00:00"
-  },
   "amz:B0D471XHTL": {
    "posted": "2026-12-29T09:04:07.769202+00:00",
    "origin": "api",
@@ -2435,7 +2377,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:43:38.686655+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0D31WBQS4": {
    "posted": "2026-12-31T10:09:07.040571+00:00",
@@ -2579,7 +2521,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:43:38.686655+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0HF1TWNCX": {
    "posted": "2026-12-31T11:44:12.083794+00:00",
@@ -2597,7 +2539,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:43:38.686655+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0D2KLZF65": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2615,7 +2557,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:43:38.686655+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0F6MS72G1": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2633,7 +2575,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:43:38.686655+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B092CM6L1T": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2651,7 +2593,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:43:38.686655+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0FCFRKLLM": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2669,7 +2611,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:43:38.686655+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0FGDD4TP3": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2687,7 +2629,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:43:38.686655+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0GWC5Z8SY": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2705,7 +2647,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:43:38.686655+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B08XMRVJSD": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -2723,7 +2665,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T18:10:42.825208+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B09GFRXB2P": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -2741,7 +2683,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T18:10:42.825208+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0GS4R3F9X": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -2759,7 +2701,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T18:10:42.825208+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B000NDGCCO": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -2777,7 +2719,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T18:10:42.825208+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0CNWKXDGH": {
    "posted": "2026-12-31T13:09:23.654223+00:00",
@@ -2867,7 +2809,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B07TYHM6NM": {
    "posted": "2026-12-31T17:43:38.686655+00:00",
@@ -2885,7 +2827,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B09FG9W2LM": {
    "posted": "2026-12-31T18:10:42.825208+00:00",
@@ -2903,7 +2845,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0CPQ78KR6": {
    "posted": "2026-12-31T18:10:42.825208+00:00",
@@ -2921,7 +2863,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0GFLGN3WF": {
    "posted": "2026-12-31T18:10:42.825208+00:00",
@@ -2939,7 +2881,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0CDMC85F1": {
    "posted": "2026-12-31T18:44:37.450559+00:00",
@@ -2957,7 +2899,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0FXB1T7F8": {
    "posted": "2026-12-31T18:44:37.450559+00:00",
@@ -2975,7 +2917,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B00L9RPNV4": {
    "posted": "2026-12-31T18:44:37.450559+00:00",
@@ -2993,7 +2935,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0FSLLYL1Q": {
    "posted": "2026-12-31T19:08:47.106397+00:00",
@@ -3011,7 +2953,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B07JYTYFTH": {
    "posted": "2026-12-31T19:08:47.106397+00:00",
@@ -3029,7 +2971,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0B7X7PK9S": {
    "posted": "2026-12-31T19:08:47.106397+00:00",
@@ -3047,7 +2989,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0FS159B5X": {
    "posted": "2026-12-31T19:08:47.106397+00:00",
@@ -3065,7 +3007,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0DKY2LGX2": {
    "posted": "2026-12-31T19:08:47.106397+00:00",
@@ -3083,7 +3025,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0CKX9T2XF": {
    "posted": "2026-12-31T19:45:36.632497+00:00",
@@ -3101,7 +3043,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0CZP5YDJ6": {
    "posted": "2026-12-31T19:45:36.632497+00:00",
@@ -3119,7 +3061,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B085NMGWKF": {
    "posted": "2026-12-31T19:45:36.632497+00:00",
@@ -3137,7 +3079,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0FCY9CBMS": {
    "posted": "2026-12-31T19:45:36.632497+00:00",
@@ -3155,7 +3097,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0FKNKBLT7": {
    "posted": "2026-12-31T20:08:55.431632+00:00",
@@ -3173,7 +3115,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T20:41:15.944440+00:00"
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B01L6L52K4": {
    "posted": "2026-12-31T20:41:15.944440+00:00",
@@ -3190,7 +3132,8 @@
      "text": "💻 <b>Logitech C922 Webcam per streaming professionale, Full HD 1080p</b>\n\n💶 <b>A 67,25 €</b> invece di <s>109,99 €</s>\n🔻 Sconto <b>39%</b> · 42,74 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B01L6L52K4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-31T21:24:01.152095+00:00"
   },
   "amz:B0FKTQPMVR": {
    "posted": "2026-12-31T20:41:15.944440+00:00",
@@ -3205,6 +3148,24 @@
      "id": 365,
      "kind": "photo",
      "text": "Questo merita\n🪒 <b>Cecotec Spazzolino elettrico Sonico ToothCare UltraSonic…</b>\n\n💰 Scende a <b>29,63 €</b> (era <s>42,90 €</s>)\n🔻 Sconto <b>31%</b> · 13,27 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0FKTQPMVR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 31/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-31T21:24:01.152095+00:00"
+  },
+  "amz:B0D7LV1DFZ": {
+   "posted": "2026-12-31T21:24:01.152095+00:00",
+   "origin": "api",
+   "asin": "B0D7LV1DFZ",
+   "price": 37.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31-NE7SpujL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 374,
+     "kind": "photo",
+     "text": "😱 <b>DODENSHA MagSnap Portafoglio da uomo sottile con scomparto per…</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>37,99 €</b>, prima <s>59,99 €</s>\n🔻 Sconto <b>37%</b> · 22,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0D7LV1DFZ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -3237,7 +3198,9 @@
   "webcam logitech",
   "capsule lavastoviglie finish",
   "compressore auto portatile",
-  "spazzolino elettrico oral-b"
+  "spazzolino elettrico oral-b",
+  "ugg stivali",
+  "portafoglio uomo pelle"
  ],
  "hub_kw_recent": [
   "tommy hilfiger polo",
@@ -3355,14 +3318,14 @@
   "posts": {
    "@theoffersclub_casa": 8,
    "@TheOffersClub_Tech": 7,
-   "@theoffersclub_moda": 12,
+   "@theoffersclub_moda": 13,
    "@theoffersclub_hub": 4,
    "@theoffersclub_bimbi": 3,
    "@theoffersclub_persona": 8,
    "@theoffersclub_Utensili": 4
   },
   "expired": 26,
-  "errors": 20,
+  "errors": 21,
   "sent": false
  },
  "recent_posts": [
@@ -5027,6 +4990,12 @@
    "type": "spazzolino",
    "title": "Cecotec Spazzolino elettrico Sonico ToothCare UltraSonic PlatiniumSwing | Oscillazione, 50000rpm, 8 Teste, 5 Modalità, Schermo, Rapporto Pulizia, Rica",
    "at": "2026-12-31T20:41:15.944440+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "DODENSHA MagSnap Portafoglio da uomo sottile con scomparto per monete, portafogli da uomo per 10 carte di credito, chiusura magnetica, portamonete, pr",
+   "at": "2026-12-31T21:24:01.152095+00:00"
   }
  ]
 }
