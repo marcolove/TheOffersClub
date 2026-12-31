@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B009BEO81I": "2026-12-21T14:43:05.297045+00:00",
   "amz:B0DHCYMWG8": "2026-12-21T15:09:32.715753+00:00",
   "amz:B0FGL1VSPZ": "2026-12-21T15:18:37.445162+00:00",
   "amz:B0D4CGZ5J9": "2026-12-21T16:10:39.666817+00:00",
@@ -696,7 +695,8 @@
   "amz:B0GS4R3F9X": "2026-12-31T12:44:22.990356+00:00",
   "amz:B000NDGCCO": "2026-12-31T12:44:22.990356+00:00",
   "amz:B0CNWKXDGH": "2026-12-31T13:09:23.654223+00:00",
-  "amz:B0FSCXG9WM": "2026-12-31T14:30:44.002645+00:00"
+  "amz:B0FSCXG9WM": "2026-12-31T14:30:44.002645+00:00",
+  "amz:B09P5HJMTD": "2026-12-31T14:45:29.878475+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2822,7 +2822,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0H32V4MGG": {
    "posted": "2026-12-31T10:09:07.040571+00:00",
@@ -2840,7 +2840,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0B6C8HFJR": {
    "posted": "2026-12-31T10:45:38.333491+00:00",
@@ -2858,7 +2858,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0H37LPTZT": {
    "posted": "2026-12-31T10:45:38.333491+00:00",
@@ -2876,7 +2876,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B014V6W61E": {
    "posted": "2026-12-31T10:45:38.333491+00:00",
@@ -2894,7 +2894,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0CLQFCJJQ": {
    "posted": "2026-12-31T11:11:17.296334+00:00",
@@ -2912,7 +2912,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0F449GH3M": {
    "posted": "2026-12-31T11:11:17.296334+00:00",
@@ -2930,7 +2930,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0DNQXCKTZ": {
    "posted": "2026-12-31T11:44:12.083794+00:00",
@@ -2948,7 +2948,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0HF1TWNCX": {
    "posted": "2026-12-31T11:44:12.083794+00:00",
@@ -2966,7 +2966,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0D2KLZF65": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2984,7 +2984,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0F6MS72G1": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3002,7 +3002,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B092CM6L1T": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3020,7 +3020,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0FCFRKLLM": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3038,7 +3038,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0FGDD4TP3": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3056,7 +3056,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0GWC5Z8SY": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3074,7 +3074,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B08XMRVJSD": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3092,7 +3092,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B09GFRXB2P": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3110,7 +3110,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0GS4R3F9X": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3128,7 +3128,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B000NDGCCO": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3146,7 +3146,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0CNWKXDGH": {
    "posted": "2026-12-31T13:09:23.654223+00:00",
@@ -3164,7 +3164,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T14:45:29.878475+00:00"
   },
   "amz:B0FSCXG9WM": {
    "posted": "2026-12-31T14:30:44.002645+00:00",
@@ -3179,6 +3179,24 @@
      "id": 225,
      "kind": "photo",
      "text": "🤑 <b>Kidpop Toast Balance Bike Passeggino Bambini, Rosso</b>\n\n🏷️ <b>39,70 €</b> anziché <s>79,99 €</s>\n🤑 <b>-50%</b>, risparmi 40,29 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FSCXG9WM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-31T14:45:29.878475+00:00"
+  },
+  "amz:B09P5HJMTD": {
+   "posted": "2026-12-31T14:45:29.878475+00:00",
+   "origin": "api",
+   "asin": "B09P5HJMTD",
+   "price": 15.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31SeJuUeDBL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 361,
+     "kind": "photo",
+     "text": "🚨 <b>OLAPLEX N°.0 Bond Building Hair Treatment | 155 mL</b>\n\n🏷️ <b>A 15,50 €</b> invece di <s>29,50 €</s>\n🔻 Sconto <b>47%</b> · 14,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B09P5HJMTD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 31/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
@@ -3242,7 +3260,9 @@
   "google pixel",
   "bicicletta senza pedali",
   "monitor lg",
-  "ps5"
+  "ps5",
+  "tinta capelli",
+  "olaplex"
  ],
  "hub_kw_recent": [
   "umidificatore",
@@ -3363,10 +3383,10 @@
    "@theoffersclub_moda": 6,
    "@theoffersclub_hub": 3,
    "@theoffersclub_bimbi": 3,
-   "@theoffersclub_persona": 3
+   "@theoffersclub_persona": 4
   },
   "expired": 24,
-  "errors": 10,
+  "errors": 11,
   "sent": false
  },
  "recent_posts": [
@@ -4899,6 +4919,12 @@
    "type": "",
    "title": "Kidpop Toast Balance Bike Passeggino Bambini, Rosso | Veicolo Convertibile, Telaio a Triplo Anti-Ribaltamento, Sedile Rimovibile, Cestino Sicuro per A",
    "at": "2026-12-31T14:30:44.002645+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "OLAPLEX N°.0 Bond Building Hair Treatment | 155 mL | Protein-Free, Color-Safe for Chemically Treated Hair; Use Before N°.3PLUS to Boost Repair",
+   "at": "2026-12-31T14:45:29.878475+00:00"
   }
  ]
 }
