@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0H35V72L9",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0H35V72L9",
+  "niche": "utensili",
+  "title": "Shadowhawk Potente torcia LED ricaricabile 8+1, 1000000 lm, con COB, 1600 m | Spot/Flutlicht, indicatore percentuale LCD, doppio interruttore, torcia tattica estremamente luminosa per campeggio",
+  "url": "https://www.amazon.it/dp/B0H35V72L9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/51AFfk38fKL._SL500_.jpg",
+  "price": 41.49,
+  "old_price": 59.75,
+  "discount": 31,
+  "note": "",
+  "brand": "Shadowhawk",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0H35V72L9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "31/12",
+  "seen": "2026-12-31T16:41:45.819526+00:00"
+ },
+ {
   "key": "amz:B09M92P4DR",
   "source": "amazon",
   "origin": "api",
@@ -1039,15 +1058,16 @@
   "title": "adidas Unisex - Adulto Essentials Linear Duffel Bag Duffel Bag, Black / Black / White, L",
   "url": "https://www.amazon.it/dp/B0CZS7F7T1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31OCCob--2L._SL500_.jpg",
-  "price": 15.99,
-  "old_price": 40.0,
-  "discount": 60,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo per la taglia L: altre taglie e colori possono costare di più",
   "brand": "adidas",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0CZS7F7T1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "30/12",
-  "seen": "2026-12-30T16:10:08.208029+00:00"
+  "seen": "2026-12-30T16:10:08.208029+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0HFWCC5FD",
@@ -1058,15 +1078,16 @@
   "title": "DYJPOW Trapano Avvitatore a Batteria 21 V, 42 Nm, con 1 Batteria da 2,0 Ah | 18+1 livelli di coppia, 2 velocità, luce LED, caricabatterie e 20 accessori per forare e avvitare in casa e giardino",
   "url": "https://www.amazon.it/dp/B0HFWCC5FD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/51uw0e6WpnL._SL500_.jpg",
-  "price": 28.99,
-  "old_price": 49.99,
-  "discount": 42,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "DYJPOW",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0HFWCC5FD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "30/12",
-  "seen": "2026-12-30T16:10:08.208029+00:00"
+  "seen": "2026-12-30T16:10:08.208029+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0F332LSTV",
@@ -9526,26 +9547,6 @@
   "preview_url": "https://www.amazon.it/dp/B0H36FMKS7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "16/12",
   "seen": "2026-12-16T11:07:50.297680+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0HCHBHJ68",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0HCHBHJ68",
-  "niche": "utensili",
-  "title": "YUSMAN Avviatore di Batteria per Auto con Compressore d'Aria 9000 A, Luce LED da 600 lm, Power Bank USB, Gonfiatore per Pneumatici, Valigetta Portatile - Nero",
-  "url": "https://www.amazon.it/dp/B0HCHBHJ68?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/51GpvCuWcoL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "YUSMAN",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0HCHBHJ68?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "15/12",
-  "seen": "2026-12-15T20:54:43.630055+00:00",
   "price_expired": true
  }
 ]
