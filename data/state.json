@@ -1,10 +1,5 @@
 {
  "posted": {
-  "amz:B0GSC9J93N": "2026-12-21T11:08:56.281482+00:00",
-  "amz:B083YF46KJ": "2026-12-21T11:08:56.281482+00:00",
-  "amz:B0F943GKS3": "2026-12-21T11:08:56.281482+00:00",
-  "amz:B08M3B1DCV": "2026-12-21T11:08:56.281482+00:00",
-  "amz:B0FNWFJ8KK": "2026-12-21T11:08:56.281482+00:00",
   "amz:B0DBJ169Y8": "2026-12-21T11:42:51.710072+00:00",
   "amz:B0H34BG77J": "2026-12-21T11:42:51.710072+00:00",
   "amz:B083X25B6K": "2026-12-21T11:42:51.710072+00:00",
@@ -703,7 +698,10 @@
   "amz:B0H32V4MGG": "2026-12-31T10:09:07.040571+00:00",
   "amz:B0B6C8HFJR": "2026-12-31T10:45:38.333491+00:00",
   "amz:B0H37LPTZT": "2026-12-31T10:45:38.333491+00:00",
-  "amz:B014V6W61E": "2026-12-31T10:45:38.333491+00:00"
+  "amz:B014V6W61E": "2026-12-31T10:45:38.333491+00:00",
+  "amz:B0CLQFCJJQ": "2026-12-31T11:11:17.296334+00:00",
+  "amz:B0F449GH3M": "2026-12-31T11:11:17.296334+00:00",
+  "amz:B0FDL7JMY2": "2026-12-31T11:11:17.296334+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3243,7 +3241,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T10:45:38.333491+00:00"
+   "checked": "2026-12-31T11:11:17.296334+00:00"
   },
   "amz:B0F5Q79SJF": {
    "posted": "2026-12-31T08:43:23.598980+00:00",
@@ -3261,7 +3259,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T10:45:38.333491+00:00"
+   "checked": "2026-12-31T11:11:17.296334+00:00"
   },
   "amz:B0D31WBQS4": {
    "posted": "2026-12-31T10:09:07.040571+00:00",
@@ -3279,7 +3277,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T10:45:38.333491+00:00"
+   "checked": "2026-12-31T11:11:17.296334+00:00"
   },
   "amz:B0H32V4MGG": {
    "posted": "2026-12-31T10:09:07.040571+00:00",
@@ -3297,7 +3295,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T10:45:38.333491+00:00"
+   "checked": "2026-12-31T11:11:17.296334+00:00"
   },
   "amz:B0B6C8HFJR": {
    "posted": "2026-12-31T10:45:38.333491+00:00",
@@ -3314,7 +3312,8 @@
      "text": "🧷 <b>Seagoal Giochi Montessori dai 2 Anni</b>\n\n🏷️ Scende a <b>14,99 €</b> (era <s>24,98 €</s>)\n📉 <b>-40%</b> · risparmi 9,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0B6C8HFJR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-31T11:11:17.296334+00:00"
   },
   "amz:B0H37LPTZT": {
    "posted": "2026-12-31T10:45:38.333491+00:00",
@@ -3331,7 +3330,8 @@
      "text": "Sconto pazzesco!\n💣 <b>Calvin Klein Women Handbags NYLON DRAWSTRING SATCHEL BAGLV04F3703G…</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 64,99 €</b> invece di <s>99,90 €</s>\n🔻 Sconto <b>35%</b> · 34,91 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0H37LPTZT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-31T11:11:17.296334+00:00"
   },
   "amz:B014V6W61E": {
    "posted": "2026-12-31T10:45:38.333491+00:00",
@@ -3346,6 +3346,58 @@
      "id": 378,
      "kind": "photo",
      "text": "Per chi lo cercava\n🛋️ <b>AMO Lens Prodotti per il Bucato - Detersivi in Polvere - 150 ml</b>\n\n💰 Ora a <b>16,00 €</b>, prima <s>24,16 €</s>\n🔻 Sconto <b>34%</b> · 8,16 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B014V6W61E?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-31T11:11:17.296334+00:00"
+  },
+  "amz:B0CLQFCJJQ": {
+   "posted": "2026-12-31T11:11:17.296334+00:00",
+   "origin": "api",
+   "asin": "B0CLQFCJJQ",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41iGyYJWFcL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 364,
+     "kind": "photo",
+     "text": "Non capita spesso\n💣 <b>Vlazom Pigiami da Donna Lunghi a Quadri Pigiama Set per…</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Scende a <b>19,99 €</b> (era <s>32,99 €</s>)\n🔻 Sconto <b>39%</b> · 13,00 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0CLQFCJJQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F449GH3M": {
+   "posted": "2026-12-31T11:11:17.296334+00:00",
+   "origin": "api",
+   "asin": "B0F449GH3M",
+   "price": 18.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41b2sJRRwML._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 317,
+     "kind": "photo",
+     "text": "🎧 <b>Alimentatore 65W 19,5V 3,33A per laptop HP</b>\n\n💰 <b>A 18,99 €</b> invece di <s>26,99 €</s>\n📉 <b>-30%</b> · risparmi 8,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F449GH3M?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FDL7JMY2": {
+   "posted": "2026-12-31T11:11:17.296334+00:00",
+   "origin": "api",
+   "asin": "B0FDL7JMY2",
+   "price": 22.42,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31R2ne-9wDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 505,
+     "kind": "photo",
+     "text": "Questo vola via\n⚡ <b>Tommy Hilfiger Uomo Camicia Flex Poplin Gingham Shirt a Quadri</b>\n👉 Prezzo per la taglia XXL: altre taglie e colori possono costare di più\n\n💶 Ora a <b>22,42 €</b>, prima <s>89,90 €</s>\n🔻 Sconto <b>75%</b> · 67,48 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FDL7JMY2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
      "markup": ""
     }
    ]
@@ -3394,7 +3446,23 @@
   "crocs",
   "detersivo lavatrice dash",
   "gioco educativo montessori",
-  "borsa a tracolla donna"
+  "borsa a tracolla donna",
+  "mascara maybelline",
+  "robot aspirapolvere roborock",
+  "pannolini taglia 4",
+  "notebook asus",
+  "orologio guess",
+  "multimetro digitale",
+  "shampoo kerastase",
+  "capsule lavatrice",
+  "aspiratore nasale elettrico",
+  "notebook hp",
+  "pigiama donna",
+  "pistola colla a caldo",
+  "luce pulsata philips lumea",
+  "sacchetti spazzatura",
+  "copriprese bambini",
+  "multiutensile oscillante"
  ],
  "hub_kw_recent": [
   "google pixel",
@@ -3449,7 +3517,8 @@
   "trapano a percussione",
   "lego technic",
   "pentola a pressione",
-  "ferro da stiro a vapore"
+  "ferro da stiro a vapore",
+  "camicia uomo"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3506,13 +3575,13 @@
   "day": "2026-12-31",
   "posts": {
    "@theoffersclub_casa": 2,
-   "@TheOffersClub_Tech": 1,
-   "@theoffersclub_moda": 2,
-   "@theoffersclub_hub": 1,
+   "@TheOffersClub_Tech": 2,
+   "@theoffersclub_moda": 3,
+   "@theoffersclub_hub": 2,
    "@theoffersclub_bimbi": 1
   },
   "expired": 17,
-  "errors": 4,
+  "errors": 5,
   "sent": false
  },
  "recent_posts": [
@@ -4943,6 +5012,24 @@
    "type": "",
    "title": "AMO Lens Prodotti per il Bucato - Detersivi in Polvere - 150 ml",
    "at": "2026-12-31T10:45:38.333491+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Vlazom Pigiami da Donna Lunghi a Quadri Pigiama Set per Natale,Nero,M | Motivo a quadri trendy, top scollo rotondo con tasca, pantalone abbinato, idea",
+   "at": "2026-12-31T11:11:17.296334+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "notebook",
+   "title": "Alimentatore 65W 19,5V 3,33A per laptop HP, connettore blu 4,5 x 3,0 mm | Per EliteBook, ProBook, Pavilion, Spectre, Stream e Chromebook; sostituisce ",
+   "at": "2026-12-31T11:11:17.296334+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Tommy Hilfiger Uomo Camicia Flex Poplin Gingham Shirt a Quadri, Rosa (Classic Pink/Check), XXL",
+   "at": "2026-12-31T11:11:17.296334+00:00"
   }
  ]
 }
