@@ -700,28 +700,13 @@
   "amz:B0FWB2B3L7": "2026-12-31T08:10:42.048464+00:00",
   "amz:B0F5Q79SJF": "2026-12-31T08:43:23.598980+00:00",
   "amz:B0D31WBQS4": "2026-12-31T10:09:07.040571+00:00",
-  "amz:B0H32V4MGG": "2026-12-31T10:09:07.040571+00:00"
+  "amz:B0H32V4MGG": "2026-12-31T10:09:07.040571+00:00",
+  "amz:B0B6C8HFJR": "2026-12-31T10:45:38.333491+00:00",
+  "amz:B0H37LPTZT": "2026-12-31T10:45:38.333491+00:00",
+  "amz:B014V6W61E": "2026-12-31T10:45:38.333491+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B08D9V8CJ1": {
-   "posted": "2026-12-28T10:42:06.976271+00:00",
-   "origin": "api",
-   "asin": "B08D9V8CJ1",
-   "price": 29.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21vagso-14L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 482,
-     "kind": "photo",
-     "text": "🎒 <b>Hawkers Occhiali da sole ONE X per uomini e donne</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ Ora a <b>29,99 €</b>, prima <s>59,99 €</s>\n📉 Risparmi 30,00 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B08D9V8CJ1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T09:10:08.300014+00:00"
-  },
   "amz:B0000YVP00": {
    "posted": "2026-12-28T11:11:27.375911+00:00",
    "origin": "api",
@@ -3258,7 +3243,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T10:09:07.040571+00:00"
+   "checked": "2026-12-31T10:45:38.333491+00:00"
   },
   "amz:B0F5Q79SJF": {
    "posted": "2026-12-31T08:43:23.598980+00:00",
@@ -3276,7 +3261,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T10:09:07.040571+00:00"
+   "checked": "2026-12-31T10:45:38.333491+00:00"
   },
   "amz:B0D31WBQS4": {
    "posted": "2026-12-31T10:09:07.040571+00:00",
@@ -3293,7 +3278,8 @@
      "text": "🎒 <b>Crocs Handle It Rain Stivale, Blu Navy, Bimbi Piccoli, EU 19-20</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 15,80 €</b> invece di <s>39,99 €</s>\n🔻 Sconto <b>60%</b> · 24,19 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D31WBQS4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2026-12-31T10:45:38.333491+00:00"
   },
   "amz:B0H32V4MGG": {
    "posted": "2026-12-31T10:09:07.040571+00:00",
@@ -3308,6 +3294,58 @@
      "id": 504,
      "kind": "photo",
      "text": "Questo vola via\n⚡ <b>Ferro da stiro a vapore per vestiti, riscaldamento rapido</b>\n\n🏷️ Scende a <b>22,98 €</b> (era <s>45,98 €</s>)\n📉 Risparmi 23,00 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H32V4MGG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2026-12-31T10:45:38.333491+00:00"
+  },
+  "amz:B0B6C8HFJR": {
+   "posted": "2026-12-31T10:45:38.333491+00:00",
+   "origin": "api",
+   "asin": "B0B6C8HFJR",
+   "price": 14.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51Iygn3kJkL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 223,
+     "kind": "photo",
+     "text": "🧷 <b>Seagoal Giochi Montessori dai 2 Anni</b>\n\n🏷️ Scende a <b>14,99 €</b> (era <s>24,98 €</s>)\n📉 <b>-40%</b> · risparmi 9,99 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0B6C8HFJR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H37LPTZT": {
+   "posted": "2026-12-31T10:45:38.333491+00:00",
+   "origin": "api",
+   "asin": "B0H37LPTZT",
+   "price": 64.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31Iv6KtzhCL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 363,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n💣 <b>Calvin Klein Women Handbags NYLON DRAWSTRING SATCHEL BAGLV04F3703G…</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>A 64,99 €</b> invece di <s>99,90 €</s>\n🔻 Sconto <b>35%</b> · 34,91 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0H37LPTZT?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B014V6W61E": {
+   "posted": "2026-12-31T10:45:38.333491+00:00",
+   "origin": "api",
+   "asin": "B014V6W61E",
+   "price": 16.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31acjJET+EL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 378,
+     "kind": "photo",
+     "text": "Per chi lo cercava\n🛋️ <b>AMO Lens Prodotti per il Bucato - Detersivi in Polvere - 150 ml</b>\n\n💰 Ora a <b>16,00 €</b>, prima <s>24,16 €</s>\n🔻 Sconto <b>34%</b> · 8,16 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B014V6W61E?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -3353,7 +3391,10 @@
   "termostato smart",
   "fire tv stick",
   "tastiera logitech",
-  "crocs"
+  "crocs",
+  "detersivo lavatrice dash",
+  "gioco educativo montessori",
+  "borsa a tracolla donna"
  ],
  "hub_kw_recent": [
   "google pixel",
@@ -3464,13 +3505,14 @@
  "report": {
   "day": "2026-12-31",
   "posts": {
-   "@theoffersclub_casa": 1,
+   "@theoffersclub_casa": 2,
    "@TheOffersClub_Tech": 1,
-   "@theoffersclub_moda": 1,
-   "@theoffersclub_hub": 1
+   "@theoffersclub_moda": 2,
+   "@theoffersclub_hub": 1,
+   "@theoffersclub_bimbi": 1
   },
   "expired": 17,
-  "errors": 3,
+  "errors": 4,
   "sent": false
  },
  "recent_posts": [
@@ -4883,6 +4925,24 @@
    "type": "",
    "title": "Ferro da stiro a vapore per vestiti, riscaldamento rapido, ferro da stiro da viaggio 2 in 1, ferro da stiro a vapore con display a LED, ferro da stiro",
    "at": "2026-12-31T10:09:07.040571+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "",
+   "title": "Seagoal Giochi Montessori dai 2 Anni - Smistamento Frutta Legno, Motricità e Studio",
+   "at": "2026-12-31T10:45:38.333491+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Calvin Klein Women Handbags NYLON DRAWSTRING SATCHEL BAGLV04F3703G BLACK (Black), One Size",
+   "at": "2026-12-31T10:45:38.333491+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "AMO Lens Prodotti per il Bucato - Detersivi in Polvere - 150 ml",
+   "at": "2026-12-31T10:45:38.333491+00:00"
   }
  ]
 }
