@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0FV3FXNNW": "2026-12-21T10:08:27.527083+00:00",
   "amz:B0GSC9J93N": "2026-12-21T11:08:56.281482+00:00",
   "amz:B083YF46KJ": "2026-12-21T11:08:56.281482+00:00",
   "amz:B0F943GKS3": "2026-12-21T11:08:56.281482+00:00",
@@ -699,7 +698,9 @@
   "amz:B0FDL662QM": "2026-12-30T20:42:15.099881+00:00",
   "amz:B0CRHQ837N": "2026-12-30T21:23:04.893198+00:00",
   "amz:B0FWB2B3L7": "2026-12-31T08:10:42.048464+00:00",
-  "amz:B0F5Q79SJF": "2026-12-31T08:43:23.598980+00:00"
+  "amz:B0F5Q79SJF": "2026-12-31T08:43:23.598980+00:00",
+  "amz:B0D31WBQS4": "2026-12-31T10:09:07.040571+00:00",
+  "amz:B0H32V4MGG": "2026-12-31T10:09:07.040571+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3257,7 +3258,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T09:45:48.954634+00:00"
+   "checked": "2026-12-31T10:09:07.040571+00:00"
   },
   "amz:B0F5Q79SJF": {
    "posted": "2026-12-31T08:43:23.598980+00:00",
@@ -3275,7 +3276,41 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T09:45:48.954634+00:00"
+   "checked": "2026-12-31T10:09:07.040571+00:00"
+  },
+  "amz:B0D31WBQS4": {
+   "posted": "2026-12-31T10:09:07.040571+00:00",
+   "origin": "api",
+   "asin": "B0D31WBQS4",
+   "price": 15.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31NoSkozpyL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 362,
+     "kind": "photo",
+     "text": "🎒 <b>Crocs Handle It Rain Stivale, Blu Navy, Bimbi Piccoli, EU 19-20</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 15,80 €</b> invece di <s>39,99 €</s>\n🔻 Sconto <b>60%</b> · 24,19 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0D31WBQS4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H32V4MGG": {
+   "posted": "2026-12-31T10:09:07.040571+00:00",
+   "origin": "api",
+   "asin": "B0H32V4MGG",
+   "price": 22.98,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41ZVLxJry0L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 504,
+     "kind": "photo",
+     "text": "Questo vola via\n⚡ <b>Ferro da stiro a vapore per vestiti, riscaldamento rapido</b>\n\n🏷️ Scende a <b>22,98 €</b> (era <s>45,98 €</s>)\n📉 Risparmi 23,00 € (<b>-50%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H32V4MGG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_casa\">Casa &amp; Cucina</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3317,7 +3352,8 @@
   "padella tefal",
   "termostato smart",
   "fire tv stick",
-  "tastiera logitech"
+  "tastiera logitech",
+  "crocs"
  ],
  "hub_kw_recent": [
   "google pixel",
@@ -3369,7 +3405,10 @@
   "tuta adidas",
   "monitor curvo samsung",
   "carta igienica",
-  "trapano a percussione"
+  "trapano a percussione",
+  "lego technic",
+  "pentola a pressione",
+  "ferro da stiro a vapore"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3426,10 +3465,12 @@
   "day": "2026-12-31",
   "posts": {
    "@theoffersclub_casa": 1,
-   "@TheOffersClub_Tech": 1
+   "@TheOffersClub_Tech": 1,
+   "@theoffersclub_moda": 1,
+   "@theoffersclub_hub": 1
   },
   "expired": 17,
-  "errors": 2,
+  "errors": 3,
   "sent": false
  },
  "recent_posts": [
@@ -4830,6 +4871,18 @@
    "type": "tastiera",
    "title": "YUNZII QL75 Tastiera Meccanica Wireless Typewriter (verde, onyx tactile) | 75% Layout, QMK/VIA Programmabile, Hot-Swap, con Supporto Integrato, Retroi",
    "at": "2026-12-31T08:43:23.598980+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Crocs Handle It Rain Stivale, Blu Navy, Bimbi Piccoli, EU 19-20 | Stivale foderato e caldo; struttura Croslite idrorepellente; calzata sicura; comfort",
+   "at": "2026-12-31T10:09:07.040571+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Ferro da stiro a vapore per vestiti, riscaldamento rapido, ferro da stiro da viaggio 2 in 1, ferro da stiro a vapore con display a LED, ferro da stiro",
+   "at": "2026-12-31T10:09:07.040571+00:00"
   }
  ]
 }
