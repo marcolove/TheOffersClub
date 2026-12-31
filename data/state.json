@@ -701,7 +701,8 @@
   "amz:B0CRSLYDYC": "2026-12-30T20:42:15.099881+00:00",
   "amz:B0FDL662QM": "2026-12-30T20:42:15.099881+00:00",
   "amz:B0CRHQ837N": "2026-12-30T21:23:04.893198+00:00",
-  "amz:B0FWB2B3L7": "2026-12-31T08:10:42.048464+00:00"
+  "amz:B0FWB2B3L7": "2026-12-31T08:10:42.048464+00:00",
+  "amz:B0F5Q79SJF": "2026-12-31T08:43:23.598980+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3402,6 +3403,24 @@
      "text": "🏠 <b>Redchef Set Pentole Induzione con manici rimovibili, 16 pezzi, Nero</b>\n\n💶 Scende a <b>89,99 €</b> (era <s>129,99 €</s>)\n📉 Risparmi 40,00 € (<b>-31%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FWB2B3L7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 31/12 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
+   ],
+   "checked": "2026-12-31T08:43:23.598980+00:00"
+  },
+  "amz:B0F5Q79SJF": {
+   "posted": "2026-12-31T08:43:23.598980+00:00",
+   "origin": "api",
+   "asin": "B0F5Q79SJF",
+   "price": 83.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/51hZBemJX9L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 316,
+     "kind": "photo",
+     "text": "Occhio a questo 👀\n🖱️ <b>YUNZII QL75 Tastiera Meccanica Wireless Typewriter (verde</b>\n\n💰 <b>83,99 €</b> anziché <s>119,99 €</s>\n📉 Risparmi 36,00 € (<b>-30%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0F5Q79SJF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 31/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3441,7 +3460,10 @@
   "ralph lauren polo",
   "new balance 530",
   "carta igienica",
-  "padella tefal"
+  "padella tefal",
+  "termostato smart",
+  "fire tv stick",
+  "tastiera logitech"
  ],
  "hub_kw_recent": [
   "google pixel",
@@ -3540,10 +3562,11 @@
  "report": {
   "day": "2026-12-31",
   "posts": {
-   "@theoffersclub_casa": 1
+   "@theoffersclub_casa": 1,
+   "@TheOffersClub_Tech": 1
   },
   "expired": 11,
-  "errors": 1,
+  "errors": 2,
   "sent": false
  },
  "recent_posts": [
@@ -4938,6 +4961,12 @@
    "type": "",
    "title": "Redchef Set Pentole Induzione con manici rimovibili, 16 pezzi, Nero | Rivestimento ceramico antiaderente, set con padelle, pentole e manici rimovibili",
    "at": "2026-12-31T08:10:42.048464+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "tastiera",
+   "title": "YUNZII QL75 Tastiera Meccanica Wireless Typewriter (verde, onyx tactile) | 75% Layout, QMK/VIA Programmabile, Hot-Swap, con Supporto Integrato, Retroi",
+   "at": "2026-12-31T08:43:23.598980+00:00"
   }
  ]
 }
