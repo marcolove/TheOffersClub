@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0FWB2B3L7",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0FWB2B3L7",
+  "niche": "casa",
+  "title": "Redchef Set Pentole Induzione con manici rimovibili, 16 pezzi, Nero | Rivestimento ceramico antiaderente, set con padelle, pentole e manici rimovibili, adatto al forno e a tutti i fornelli",
+  "url": "https://www.amazon.it/dp/B0FWB2B3L7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31IA4gL087L._SL500_.jpg",
+  "price": 89.99,
+  "old_price": 129.99,
+  "discount": 31,
+  "note": "",
+  "brand": "Redchef",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0FWB2B3L7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "31/12",
+  "seen": "2026-12-31T08:10:42.048464+00:00"
+ },
+ {
   "key": "amz:B0CRHQ837N",
   "source": "amazon",
   "origin": "api",
@@ -7565,26 +7584,6 @@
   "preview_url": "https://www.amazon.it/dp/B0GPDKPDTM?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "24/12",
   "seen": "2026-12-24T18:11:42.332766+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0HPT1P5Y7",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0HPT1P5Y7",
-  "niche": "casa",
-  "title": "AIRMSEN Estrattore di Succo a Freddo Elettrico, 2,1L - 300W (Nero) | Slow Juicer con Imboccatura Extra Large 147 mm, Spirale Lenta 7+1, Alta Resa, Meno Ossidazione, Facile da Pulire",
-  "url": "https://www.amazon.it/dp/B0HPT1P5Y7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/51+EH0ExYcL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "AIRMSEN",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0HPT1P5Y7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "24/12",
-  "seen": "2026-12-24T16:41:39.252755+00:00",
   "price_expired": true
  },
  {

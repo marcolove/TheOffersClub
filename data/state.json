@@ -700,46 +700,11 @@
   "amz:B0H6PFN6MJ": "2026-12-30T20:42:15.099881+00:00",
   "amz:B0CRSLYDYC": "2026-12-30T20:42:15.099881+00:00",
   "amz:B0FDL662QM": "2026-12-30T20:42:15.099881+00:00",
-  "amz:B0CRHQ837N": "2026-12-30T21:23:04.893198+00:00"
+  "amz:B0CRHQ837N": "2026-12-30T21:23:04.893198+00:00",
+  "amz:B0FWB2B3L7": "2026-12-31T08:10:42.048464+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B01ENLI66G": {
-   "posted": "2026-12-28T08:07:52.490138+00:00",
-   "origin": "api",
-   "asin": "B01ENLI66G",
-   "price": 6.1,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31iCfDV1gYL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 322,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🔥 <b>La Roche Posay - La Roche Posay Cicaplast Baume B5 SPF50 40ml</b>\n\n💶 <b>A 6,10 €</b> invece di <s>11,50 €</s>\n🤑 <b>-47%</b>, risparmi 5,40 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B01ENLI66G?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo rilevato il 28/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T06:09:33.597526+00:00"
-  },
-  "amz:B0FZK1QYYP": {
-   "posted": "2026-12-28T08:07:52.490138+00:00",
-   "origin": "api",
-   "asin": "B0FZK1QYYP",
-   "price": 46.49,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/5161yyLhDbL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 207,
-     "kind": "photo",
-     "text": "Nuovo arrivo nel club\n🧩 <b>Fisher-Price Palestrina Scalcia e Dondola 3 in 1</b>\n\n💶 <b>46,49 €</b> <s>69,99 €</s>\n📉 <b>-34%</b> · risparmi 23,50 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FZK1QYYP?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T06:09:33.597526+00:00"
-  },
   "amz:B0GRZLJL6M": {
    "posted": "2026-12-28T09:10:44.327813+00:00",
    "origin": "api",
@@ -3421,6 +3386,23 @@
     }
    ],
    "checked": "2026-12-31T06:09:33.597526+00:00"
+  },
+  "amz:B0FWB2B3L7": {
+   "posted": "2026-12-31T08:10:42.048464+00:00",
+   "origin": "api",
+   "asin": "B0FWB2B3L7",
+   "price": 89.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31IA4gL087L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 377,
+     "kind": "photo",
+     "text": "🏠 <b>Redchef Set Pentole Induzione con manici rimovibili, 16 pezzi, Nero</b>\n\n💶 Scende a <b>89,99 €</b> (era <s>129,99 €</s>)\n📉 Risparmi 40,00 € (<b>-31%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FWB2B3L7?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 31/12 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3457,7 +3439,9 @@
   "fascia porta bebè",
   "nike air force 1",
   "ralph lauren polo",
-  "new balance 530"
+  "new balance 530",
+  "carta igienica",
+  "padella tefal"
  ],
  "hub_kw_recent": [
   "google pixel",
@@ -3555,9 +3539,11 @@
  "admin": {},
  "report": {
   "day": "2026-12-31",
-  "posts": {},
+  "posts": {
+   "@theoffersclub_casa": 1
+  },
   "expired": 11,
-  "errors": 0,
+  "errors": 1,
   "sent": false
  },
  "recent_posts": [
@@ -4946,6 +4932,12 @@
    "type": "",
    "title": "Acqua alle Rose, Crema Viso Antirughe Illuminante SPF 20, 50 ml | Con Vitamina C di Rosa Canina, per Pelli Spente o Opache, Azione Antiossidante, Anti",
    "at": "2026-12-30T21:23:04.893198+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "Redchef Set Pentole Induzione con manici rimovibili, 16 pezzi, Nero | Rivestimento ceramico antiaderente, set con padelle, pentole e manici rimovibili",
+   "at": "2026-12-31T08:10:42.048464+00:00"
   }
  ]
 }
