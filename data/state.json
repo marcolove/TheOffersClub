@@ -691,7 +691,8 @@
   "amz:B0FSCXG9WM": "2026-12-31T14:30:44.002645+00:00",
   "amz:B09P5HJMTD": "2026-12-31T14:45:29.878475+00:00",
   "amz:B09M92P4DR": "2026-12-31T15:07:58.157484+00:00",
-  "amz:B0H35V72L9": "2026-12-31T16:41:45.819526+00:00"
+  "amz:B0H35V72L9": "2026-12-31T16:41:45.819526+00:00",
+  "amz:B07TYHM6NM": "2026-12-31T17:43:38.686655+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2709,7 +2710,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:30:44.002645+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0D31WBQS4": {
    "posted": "2026-12-31T10:09:07.040571+00:00",
@@ -2853,7 +2854,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0HF1TWNCX": {
    "posted": "2026-12-31T11:44:12.083794+00:00",
@@ -2871,7 +2872,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0D2KLZF65": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2889,7 +2890,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0F6MS72G1": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2907,7 +2908,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B092CM6L1T": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2925,7 +2926,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0FCFRKLLM": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2943,7 +2944,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0FGDD4TP3": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2961,7 +2962,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0GWC5Z8SY": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -2979,7 +2980,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B08XMRVJSD": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -2997,7 +2998,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B09GFRXB2P": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3015,7 +3016,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0GS4R3F9X": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3033,7 +3034,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B000NDGCCO": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3051,7 +3052,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0CNWKXDGH": {
    "posted": "2026-12-31T13:09:23.654223+00:00",
@@ -3069,7 +3070,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0FSCXG9WM": {
    "posted": "2026-12-31T14:30:44.002645+00:00",
@@ -3087,7 +3088,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B09P5HJMTD": {
    "posted": "2026-12-31T14:45:29.878475+00:00",
@@ -3105,7 +3106,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B09M92P4DR": {
    "posted": "2026-12-31T15:07:58.157484+00:00",
@@ -3123,7 +3124,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
   },
   "amz:B0H35V72L9": {
    "posted": "2026-12-31T16:41:45.819526+00:00",
@@ -3141,7 +3142,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T17:10:53.003777+00:00"
+   "checked": "2026-12-31T17:43:38.686655+00:00"
+  },
+  "amz:B07TYHM6NM": {
+   "posted": "2026-12-31T17:43:38.686655+00:00",
+   "origin": "api",
+   "asin": "B07TYHM6NM",
+   "price": 32.5,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31iqr8UNqIL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 369,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n👗 <b>Levi's 501 Original Shorts, Pantaloncini di jeans Donna</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>32,50 €</b> anziché <s>65,00 €</s>\n📉 <b>-50%</b> · risparmi 32,50 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07TYHM6NM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 31/12 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3154,16 +3172,6 @@
  },
  "last_price_refresh": "2026-12-31T12:10:03.845922+00:00",
  "kw_recent": [
-  "piastra capelli ghd",
-  "lettino da viaggio",
-  "smacchiatore",
-  "saldatore a stagno",
-  "apple watch",
-  "nike dunk",
-  "passeggino leggero",
-  "capsule lavastoviglie finish",
-  "trapano avvitatore bosch",
-  "ripetitore wifi tp-link",
   "baby monitor",
   "seghetto alternativo",
   "crema solare viso spf 50",
@@ -3210,7 +3218,8 @@
   "sgrassatore",
   "seggiolino auto isofix",
   "caffè in grani",
-  "aerosol bambini"
+  "aerosol bambini",
+  "levi's 501"
  ],
  "hub_kw_recent": [
   "aspirapolvere senza fili dyson",
@@ -3328,14 +3337,14 @@
   "posts": {
    "@theoffersclub_casa": 5,
    "@TheOffersClub_Tech": 4,
-   "@theoffersclub_moda": 7,
+   "@theoffersclub_moda": 8,
    "@theoffersclub_hub": 3,
    "@theoffersclub_bimbi": 3,
    "@theoffersclub_persona": 4,
    "@theoffersclub_Utensili": 1
   },
   "expired": 25,
-  "errors": 13,
+  "errors": 14,
   "sent": false
  },
  "recent_posts": [
@@ -4886,6 +4895,12 @@
    "type": "torcia",
    "title": "Shadowhawk Potente torcia LED ricaricabile 8+1, 1000000 lm, con COB, 1600 m | Spot/Flutlicht, indicatore percentuale LCD, doppio interruttore, torcia ",
    "at": "2026-12-31T16:41:45.819526+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Levi's 501 Original Shorts, Pantaloncini di jeans Donna, Blu (Oxnard Athens Mid Short), 27W",
+   "at": "2026-12-31T17:43:38.686655+00:00"
   }
  ]
 }
