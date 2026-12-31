@@ -1,7 +1,5 @@
 {
  "posted": {
-  "amz:B00NHOIWBA": "2026-12-21T14:09:31.469177+00:00",
-  "amz:B0DCVNTSRX": "2026-12-21T14:09:31.469177+00:00",
   "amz:B009BEO81I": "2026-12-21T14:43:05.297045+00:00",
   "amz:B0DHCYMWG8": "2026-12-21T15:09:32.715753+00:00",
   "amz:B0FGL1VSPZ": "2026-12-21T15:18:37.445162+00:00",
@@ -697,46 +695,11 @@
   "amz:B09GFRXB2P": "2026-12-31T12:44:22.990356+00:00",
   "amz:B0GS4R3F9X": "2026-12-31T12:44:22.990356+00:00",
   "amz:B000NDGCCO": "2026-12-31T12:44:22.990356+00:00",
-  "amz:B0CNWKXDGH": "2026-12-31T13:09:23.654223+00:00"
+  "amz:B0CNWKXDGH": "2026-12-31T13:09:23.654223+00:00",
+  "amz:B0FSCXG9WM": "2026-12-31T14:30:44.002645+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0FJ9SM388": {
-   "posted": "2026-12-28T14:08:46.968066+00:00",
-   "origin": "api",
-   "asin": "B0FJ9SM388",
-   "price": 29.3,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41d4s+HIFqL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 356,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🤑 <b>Bialetti Moka Express Stranger Things 3 Tazze</b>\n\n💶 <b>29,30 €</b> <s>59,90 €</s>\n🔻 Sconto <b>51%</b> · 30,60 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0FJ9SM388?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 28/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T12:44:22.990356+00:00"
-  },
-  "amz:B0FNWDB7BL": {
-   "posted": "2026-12-28T14:08:46.968066+00:00",
-   "origin": "api",
-   "asin": "B0FNWDB7BL",
-   "price": 24.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/11HjJ7IL6+L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 293,
-     "kind": "photo",
-     "text": "Questo merita\n🔌 <b>Metapen Air8 Pro Penna per Apple iPad 2018+,20h di Batteria,Rifiuto…</b>\n\n💶 <b>24,99 €</b> <s>35,99 €</s>\n📉 <b>-31%</b> · risparmi 11,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FNWDB7BL?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 28/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2026-12-31T12:44:22.990356+00:00"
-  },
   "amz:B0GLG2X1VG": {
    "posted": "2026-12-28T15:43:56.186781+00:00",
    "origin": "api",
@@ -2841,7 +2804,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0D31WBQS4": {
    "posted": "2026-12-31T10:09:07.040571+00:00",
@@ -2859,7 +2822,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0H32V4MGG": {
    "posted": "2026-12-31T10:09:07.040571+00:00",
@@ -2877,7 +2840,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0B6C8HFJR": {
    "posted": "2026-12-31T10:45:38.333491+00:00",
@@ -2895,7 +2858,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0H37LPTZT": {
    "posted": "2026-12-31T10:45:38.333491+00:00",
@@ -2913,7 +2876,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B014V6W61E": {
    "posted": "2026-12-31T10:45:38.333491+00:00",
@@ -2931,7 +2894,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0CLQFCJJQ": {
    "posted": "2026-12-31T11:11:17.296334+00:00",
@@ -2949,7 +2912,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0F449GH3M": {
    "posted": "2026-12-31T11:11:17.296334+00:00",
@@ -2967,7 +2930,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0DNQXCKTZ": {
    "posted": "2026-12-31T11:44:12.083794+00:00",
@@ -2985,7 +2948,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0HF1TWNCX": {
    "posted": "2026-12-31T11:44:12.083794+00:00",
@@ -3003,7 +2966,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0D2KLZF65": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3021,7 +2984,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0F6MS72G1": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3039,7 +3002,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B092CM6L1T": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3057,7 +3020,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0FCFRKLLM": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3075,7 +3038,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0FGDD4TP3": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3093,7 +3056,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0GWC5Z8SY": {
    "posted": "2026-12-31T12:10:03.845922+00:00",
@@ -3111,7 +3074,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B08XMRVJSD": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3129,7 +3092,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B09GFRXB2P": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3147,7 +3110,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0GS4R3F9X": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3165,7 +3128,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B000NDGCCO": {
    "posted": "2026-12-31T12:44:22.990356+00:00",
@@ -3183,7 +3146,7 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
   },
   "amz:B0CNWKXDGH": {
    "posted": "2026-12-31T13:09:23.654223+00:00",
@@ -3201,7 +3164,24 @@
      "markup": ""
     }
    ],
-   "checked": "2026-12-31T14:07:44.282194+00:00"
+   "checked": "2026-12-31T14:30:44.002645+00:00"
+  },
+  "amz:B0FSCXG9WM": {
+   "posted": "2026-12-31T14:30:44.002645+00:00",
+   "origin": "api",
+   "asin": "B0FSCXG9WM",
+   "price": 39.7,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41jDNqDZ0NL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 225,
+     "kind": "photo",
+     "text": "🤑 <b>Kidpop Toast Balance Bike Passeggino Bambini, Rosso</b>\n\n🏷️ <b>39,70 €</b> anziché <s>79,99 €</s>\n🤑 <b>-50%</b>, risparmi 40,29 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0FSCXG9WM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo rilevato il 31/12 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3258,7 +3238,11 @@
   "set pentole lagostina",
   "pile duracell",
   "piumone",
-  "capsule caffè"
+  "capsule caffè",
+  "google pixel",
+  "bicicletta senza pedali",
+  "monitor lg",
+  "ps5"
  ],
  "hub_kw_recent": [
   "umidificatore",
@@ -3378,11 +3362,11 @@
    "@TheOffersClub_Tech": 4,
    "@theoffersclub_moda": 6,
    "@theoffersclub_hub": 3,
-   "@theoffersclub_bimbi": 2,
+   "@theoffersclub_bimbi": 3,
    "@theoffersclub_persona": 3
   },
   "expired": 24,
-  "errors": 9,
+  "errors": 10,
   "sent": false
  },
  "recent_posts": [
@@ -4909,6 +4893,12 @@
    "type": "",
    "title": "Batteria pentole 11 pezzi Corredo",
    "at": "2026-12-31T13:09:23.654223+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "",
+   "title": "Kidpop Toast Balance Bike Passeggino Bambini, Rosso | Veicolo Convertibile, Telaio a Triplo Anti-Ribaltamento, Sedile Rimovibile, Cestino Sicuro per A",
+   "at": "2026-12-31T14:30:44.002645+00:00"
   }
  ]
 }
