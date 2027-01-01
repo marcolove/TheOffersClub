@@ -680,7 +680,10 @@
   "amz:B0DYJYHNGQ": "2027-01-01T16:45:55.743256+00:00",
   "amz:B0GYDZZF29": "2027-01-01T17:42:55.686118+00:00",
   "amz:B017ROE50C": "2027-01-01T17:42:55.686118+00:00",
-  "amz:B0FK5DHY5X": "2027-01-01T17:42:55.686118+00:00"
+  "amz:B0FK5DHY5X": "2027-01-01T17:42:55.686118+00:00",
+  "amz:B0BNLNPWJD": "2027-01-01T18:08:31.994948+00:00",
+  "amz:B0H2LD32CJ": "2027-01-01T18:08:31.994948+00:00",
+  "amz:B0DNNY8Q28": "2027-01-01T18:08:31.994948+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2914,7 +2917,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B08QJPTRCX": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2932,7 +2935,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B08Y6RCQY2": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2950,7 +2953,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0F21HYBNZ": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2968,7 +2971,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0BNJCLDRP": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -2986,7 +2989,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0FKMLHDB1": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3004,7 +3007,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0BBRY8H3S": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3022,7 +3025,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0GZYT981J": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3040,7 +3043,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0FNWFJ8KK": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3058,7 +3061,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0DK44JGFG": {
    "posted": "2027-01-01T13:45:28.993537+00:00",
@@ -3076,7 +3079,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B06WD7Z8GD": {
    "posted": "2027-01-01T14:56:58.324958+00:00",
@@ -3094,7 +3097,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0DQWWPMD1": {
    "posted": "2027-01-01T16:45:55.743256+00:00",
@@ -3112,7 +3115,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0DYJYHNGQ": {
    "posted": "2027-01-01T16:45:55.743256+00:00",
@@ -3130,7 +3133,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:42:55.686118+00:00"
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0GYDZZF29": {
    "posted": "2027-01-01T17:42:55.686118+00:00",
@@ -3147,7 +3150,8 @@
      "text": "Ribasso forte!\n👖 <b>MODO by Roncato NOXA Trolley grande 76 cm - Verde Militare</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>89,00 €</b> anziché <s>199,90 €</s>\n📉 Risparmi 110,90 € (<b>-55%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GYDZZF29?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 01/01 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B017ROE50C": {
    "posted": "2027-01-01T17:42:55.686118+00:00",
@@ -3164,7 +3168,8 @@
      "text": "Occhio a questo 👀\n🩺 <b>Nuxe Prodigieux Latte Corpo Sublimatore Profumato 200ml</b>\n\n💸 <b>13,66 €</b> anziché <s>19,95 €</s>\n📉 Risparmi 6,29 € (<b>-32%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B017ROE50C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2027-01-01T18:08:31.994948+00:00"
   },
   "amz:B0FK5DHY5X": {
    "posted": "2027-01-01T17:42:55.686118+00:00",
@@ -3181,6 +3186,58 @@
      "text": "Da tenere d'occhio\n🌙 <b>Riduttore Wc Bambini - Upgraded Riduttore Wc 2 in 1</b>\n\n💰 <b>30,86 €</b> anziché <s>44,99 €</s>\n🤑 <b>-31%</b>, risparmi 14,13 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FK5DHY5X?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
+   ],
+   "checked": "2027-01-01T18:08:31.994948+00:00"
+  },
+  "amz:B0BNLNPWJD": {
+   "posted": "2027-01-01T18:08:31.994948+00:00",
+   "origin": "api",
+   "asin": "B0BNLNPWJD",
+   "price": 6.4,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/21zFdOOBoXL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 373,
+     "kind": "photo",
+     "text": "Prezzo da non perdere\n🌿 <b>Max Factor Correttore Facefinity All Day Flawless</b>\n\n💰 Scende a <b>6,40 €</b> (era <s>15,00 €</s>)\n🤑 <b>-57%</b>, risparmi 8,60 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0BNLNPWJD?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0H2LD32CJ": {
+   "posted": "2027-01-01T18:08:31.994948+00:00",
+   "origin": "api",
+   "asin": "B0H2LD32CJ",
+   "price": 18.04,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31lWnwLKqDL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 384,
+     "kind": "photo",
+     "text": "Questo vola via\n😱 <b>Ekouaer Pigiama Donna Raso Maniche Lunghe Biancheria da Notte</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 Ora a <b>18,04 €</b>, prima <s>29,99 €</s>\n📉 Risparmi 11,95 € (<b>-40%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0H2LD32CJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 01/01 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DNNY8Q28": {
+   "posted": "2027-01-01T18:08:31.994948+00:00",
+   "origin": "api",
+   "asin": "B0DNNY8Q28",
+   "price": 46.82,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31CK1Gi6WtL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 512,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🔥 <b>Levi's Jeans da Donna a Maniche Lunghe, Small Course, 28W x 30L</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Scende a <b>46,82 €</b> (era <s>120,00 €</s>)\n🔻 Sconto <b>61%</b> · 73,18 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DNNY8Q28?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3194,38 +3251,6 @@
  },
  "last_price_refresh": "2027-01-01T12:44:38.221363+00:00",
  "kw_recent": [
-  "robot tagliaerba",
-  "notebook lenovo",
-  "sterilizzatore biberon philips avent",
-  "detersivo lavatrice dash",
-  "torcia led ricaricabile",
-  "visore vr meta quest",
-  "baby monitor",
-  "carta igienica",
-  "caffè in grani",
-  "termometro infrarossi bambini",
-  "tagliaerba a batteria",
-  "rasoio elettrico philips",
-  "new balance 574",
-  "console nintendo switch",
-  "smacchiatore",
-  "fascia porta bebè",
-  "pistola massaggiante",
-  "friggitrice ad aria ninja",
-  "aspiratore nasale elettrico",
-  "planetaria kenwood",
-  "einhell power x-change kit",
-  "smart tv 55 pollici",
-  "luce pulsata philips lumea",
-  "converse chuck taylor",
-  "seggiolone pappa",
-  "borraccia termica",
-  "set chiavi a bussola",
-  "auricolari soundcore",
-  "spazzolino elettrico oral-b",
-  "intimo termico",
-  "pile duracell",
-  "saldatrice a filo continuo",
   "siero vitamina c",
   "calvin klein t-shirt",
   "macchina caffè nespresso",
@@ -3236,14 +3261,23 @@
   "guess borsa",
   "crema corpo",
   "riduttore wc",
-  "valigia trolley"
+  "valigia trolley",
+  "maschera per saldatura automatica",
+  "materasso memory",
+  "correttore",
+  "pigiama donna",
+  "aerosol bambini",
+  "fire tv stick",
+  "chiave dinamometrica",
+  "capsule nespresso compatibili",
+  "marsupio neonato",
+  "notebook asus",
+  "smerigliatrice angolare",
+  "pulitore a vapore polti",
+  "salviette umidificate pampers",
+  "ssd esterno samsung"
  ],
  "hub_kw_recent": [
-  "potatore telescopico",
-  "sacchetti spazzatura",
-  "router wifi 6",
-  "smartphone samsung galaxy",
-  "felpa napapijri",
   "orologio guess",
   "fairy platinum",
   "ps5",
@@ -3296,7 +3330,8 @@
   "swiffer",
   "capsule caffè",
   "tostapane",
-  "auricolari soundcore"
+  "auricolari soundcore",
+  "levi's jeans donna"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3352,16 +3387,16 @@
  "report": {
   "day": "2027-01-01",
   "posts": {
-   "@theoffersclub_moda": 9,
+   "@theoffersclub_moda": 10,
    "@theoffersclub_Utensili": 5,
-   "@theoffersclub_hub": 4,
+   "@theoffersclub_hub": 5,
    "@theoffersclub_casa": 4,
    "@TheOffersClub_Tech": 4,
-   "@theoffersclub_persona": 7,
+   "@theoffersclub_persona": 8,
    "@theoffersclub_bimbi": 2
   },
   "expired": 9,
-  "errors": 12,
+  "errors": 13,
   "sent": false
  },
  "recent_posts": [
@@ -5242,6 +5277,24 @@
    "type": "",
    "title": "Riduttore Wc Bambini - Upgraded Riduttore Wc 2 in 1 - Struttura a Triangolo | Pedale Allargato, Paraspruzzi Estesi, Cuscino Morbido, Manico Allargato,",
    "at": "2027-01-01T17:42:55.686118+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "Max Factor Correttore Facefinity All Day Flawless, Correttore liquido, Formula vegan, Tenuta fino a 30 ore - 040, 7,8 ml",
+   "at": "2027-01-01T18:08:31.994948+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Ekouaer Pigiama Donna Raso Maniche Lunghe Biancheria da Notte, Blu M | setoso Chiusura Frontale con Bottoni, Loungewear con Colletto a Revers, Morbido",
+   "at": "2027-01-01T18:08:31.994948+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Levi's Jeans da Donna a Maniche Lunghe, Small Course, 28W x 30L",
+   "at": "2027-01-01T18:08:31.994948+00:00"
   }
  ]
 }
