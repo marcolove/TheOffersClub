@@ -1,8 +1,5 @@
 {
  "posted": {
-  "amz:B0DDY9S8H6": "2026-12-22T13:43:06.970064+00:00",
-  "amz:B0FSCW9YPS": "2026-12-22T13:43:06.970064+00:00",
-  "amz:B0G4CQ3H3R": "2026-12-22T13:43:06.970064+00:00",
   "amz:B0CHJZC1YT": "2026-12-22T13:59:27.868246+00:00",
   "amz:B07BP23J1B": "2026-12-22T13:59:27.868246+00:00",
   "amz:B0GXYTDJQ7": "2026-12-22T14:12:17.937706+00:00",
@@ -683,28 +680,11 @@
   "amz:B0FKMLHDB1": "2027-01-01T12:44:38.221363+00:00",
   "amz:B0BBRY8H3S": "2027-01-01T12:44:38.221363+00:00",
   "amz:B0GZYT981J": "2027-01-01T12:44:38.221363+00:00",
-  "amz:B0FNWFJ8KK": "2027-01-01T12:44:38.221363+00:00"
+  "amz:B0FNWFJ8KK": "2027-01-01T12:44:38.221363+00:00",
+  "amz:B0DK44JGFG": "2027-01-01T13:45:28.993537+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0DK448X5S": {
-   "posted": "2026-12-29T13:12:32.763788+00:00",
-   "origin": "api",
-   "asin": "B0DK448X5S",
-   "price": 100.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31rUA1vaH2L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 339,
-     "kind": "photo",
-     "text": "Sconto pazzesco!\n🕶️ <b>GUESS Izzy 2 Comp Tote Izzy 2 Comp Donna, Logo Latte, Taglia unica</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 Ora a <b>100,00 €</b>, prima <s>155,00 €</s>\n📉 <b>-35%</b> · risparmi 55,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DK448X5S?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T12:44:38.221363+00:00"
-  },
   "amz:B0HC6S298J": {
    "posted": "2026-12-29T13:46:08.236460+00:00",
    "origin": "api",
@@ -2773,7 +2753,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0HCBZVH6J": {
    "posted": "2027-01-01T07:45:32.376824+00:00",
@@ -2791,7 +2771,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0FVPSFCQ2": {
    "posted": "2027-01-01T07:45:32.376824+00:00",
@@ -2809,7 +2789,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B001J9P8LC": {
    "posted": "2027-01-01T08:07:31.071019+00:00",
@@ -2827,7 +2807,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B01NCS45TV": {
    "posted": "2027-01-01T09:12:19.568489+00:00",
@@ -2845,7 +2825,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0HMGHQ2H9": {
    "posted": "2027-01-01T09:12:19.568489+00:00",
@@ -2863,7 +2843,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0DSQ99YCV": {
    "posted": "2027-01-01T09:45:11.252778+00:00",
@@ -2881,7 +2861,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B071JV4NHT": {
    "posted": "2027-01-01T09:45:11.252778+00:00",
@@ -2899,7 +2879,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0HMBJ74LT": {
    "posted": "2027-01-01T10:07:36.980692+00:00",
@@ -2917,7 +2897,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B00154CKGW": {
    "posted": "2027-01-01T10:45:36.463629+00:00",
@@ -2935,7 +2915,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0CTMWJ5QR": {
    "posted": "2027-01-01T10:45:36.463629+00:00",
@@ -2953,7 +2933,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0D4C4BFTL": {
    "posted": "2027-01-01T11:11:57.869938+00:00",
@@ -2971,7 +2951,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B01DT7UPGE": {
    "posted": "2027-01-01T11:11:57.869938+00:00",
@@ -2989,7 +2969,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0H1RDSW4S": {
    "posted": "2027-01-01T11:11:57.869938+00:00",
@@ -3007,7 +2987,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0DJPPYJVD": {
    "posted": "2027-01-01T11:11:57.869938+00:00",
@@ -3025,7 +3005,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0DP4VMDJG": {
    "posted": "2027-01-01T11:11:57.869938+00:00",
@@ -3043,7 +3023,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0FX2LJXQQ": {
    "posted": "2027-01-01T11:43:22.496508+00:00",
@@ -3061,7 +3041,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B01GU7RU8G": {
    "posted": "2027-01-01T11:43:22.496508+00:00",
@@ -3079,7 +3059,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0FFD9FFLX": {
    "posted": "2027-01-01T11:43:22.496508+00:00",
@@ -3097,7 +3077,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B00D3I0INA": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -3115,7 +3095,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B08QJPTRCX": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -3133,7 +3113,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B08Y6RCQY2": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -3151,7 +3131,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0F21HYBNZ": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -3169,7 +3149,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0BNJCLDRP": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3187,7 +3167,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0FKMLHDB1": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3205,7 +3185,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0BBRY8H3S": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3223,7 +3203,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0GZYT981J": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3241,7 +3221,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
   },
   "amz:B0FNWFJ8KK": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3259,7 +3239,24 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:10:20.087282+00:00"
+   "checked": "2027-01-01T13:45:28.993537+00:00"
+  },
+  "amz:B0DK44JGFG": {
+   "posted": "2027-01-01T13:45:28.993537+00:00",
+   "origin": "api",
+   "asin": "B0DK44JGFG",
+   "price": 29.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31woBCTFYBL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 382,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🚨 <b>Calvin Klein Men's SS Hero Monologo Tee 20S Lv04Rb862G Grey (Med…</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 29,99 €</b> invece di <s>49,90 €</s>\n🤑 <b>-40%</b>, risparmi 19,91 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0DK44JGFG?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 01/01 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3306,7 +3303,8 @@
   "intimo termico",
   "pile duracell",
   "saldatrice a filo continuo",
-  "siero vitamina c"
+  "siero vitamina c",
+  "calvin klein t-shirt"
  ],
  "hub_kw_recent": [
   "router tp-link",
@@ -3372,37 +3370,37 @@
   "@theoffersclub_hub": {
    "hash": "68e8157f20d09d62a0d2a24e7930d05ef041a41a",
    "id": 10,
-   "at": "2026-12-31T13:44:44.342854+00:00"
+   "at": "2027-01-01T13:45:28.993537+00:00"
   },
   "@TheOffersClub_Tech": {
    "hash": "2b0dda19c058eaa38c25e5256135ae02e6c67eca",
    "id": 7,
-   "at": "2026-12-31T13:44:44.342854+00:00"
+   "at": "2027-01-01T13:45:28.993537+00:00"
   },
   "@theoffersclub_casa": {
    "hash": "556b683b33e08c6c02cae26fedcc64b90912a987",
    "id": 57,
-   "at": "2026-12-31T13:44:44.342854+00:00"
+   "at": "2027-01-01T13:45:28.993537+00:00"
   },
   "@theoffersclub_Utensili": {
    "hash": "920474891c7b60ef7965c9cb69085458b09fbed0",
    "id": 7,
-   "at": "2026-12-31T13:44:44.342854+00:00"
+   "at": "2027-01-01T13:45:28.993537+00:00"
   },
   "@theoffersclub_persona": {
    "hash": "9d78d08e22da93f883e85fed5bfe969c83ad3162",
    "id": 6,
-   "at": "2026-12-31T13:44:44.342854+00:00"
+   "at": "2027-01-01T13:45:28.993537+00:00"
   },
   "@theoffersclub_moda": {
    "hash": "083dc66f8c2f4e5f9be3a52e6e1cd66002c97497",
    "id": 5,
-   "at": "2026-12-31T13:44:44.342854+00:00"
+   "at": "2027-01-01T13:45:28.993537+00:00"
   },
   "@theoffersclub_bimbi": {
    "hash": "61f4592119fad88b659a2f21b6f012b926c3c6cc",
    "id": 6,
-   "at": "2026-12-31T13:44:44.342854+00:00"
+   "at": "2027-01-01T13:45:28.993537+00:00"
   }
  },
  "stats": {
@@ -3422,7 +3420,7 @@
  "report": {
   "day": "2027-01-01",
   "posts": {
-   "@theoffersclub_moda": 7,
+   "@theoffersclub_moda": 8,
    "@theoffersclub_Utensili": 5,
    "@theoffersclub_hub": 3,
    "@theoffersclub_casa": 3,
@@ -3431,7 +3429,7 @@
    "@theoffersclub_bimbi": 1
   },
   "expired": 9,
-  "errors": 8,
+  "errors": 9,
   "sent": false
  },
  "recent_posts": [
@@ -5270,6 +5268,12 @@
    "type": "robot aspirapolvere",
    "title": "Lefant M210P Robot Aspirapolvere Ultra Sottile 7,8cm Anti-Groviglio | 2200Pa, design senza spazzola centrale e pulizia intelligente. Raggiunge facilme",
    "at": "2027-01-01T12:44:38.221363+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Calvin Klein Men's SS Hero Monologo Tee 20S Lv04Rb862G Grey (Med Grey Htr) M -",
+   "at": "2027-01-01T13:45:28.993537+00:00"
   }
  ]
 }

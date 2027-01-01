@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B0DK44JGFG",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B0DK44JGFG",
+  "niche": "moda",
+  "title": "Calvin Klein Men's SS Hero Monologo Tee 20S Lv04Rb862G Grey (Med Grey Htr) M -",
+  "url": "https://www.amazon.it/dp/B0DK44JGFG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/31woBCTFYBL._SL500_.jpg",
+  "price": 29.99,
+  "old_price": 49.9,
+  "discount": 40,
+  "note": "Prezzo e sconto possono variare in base a taglia e colore",
+  "brand": "Calvin Klein",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B0DK44JGFG?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "01/01",
+  "seen": "2027-01-01T13:45:28.993537+00:00"
+ },
+ {
   "key": "amz:B0FNWFJ8KK",
   "source": "amazon",
   "origin": "api",
@@ -4790,26 +4809,6 @@
   "preview_url": "https://www.amazon.it/dp/B01N3OYA33?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "28/12",
   "seen": "2026-12-28T12:10:21.163540+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B082DJNJK9",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B082DJNJK9",
-  "niche": "moda",
-  "title": "DANISH ENDURANCE Reggiseno in Cotone Biologico, Pacco da 1 o 3, 3 X Multicolore (1 X Nero, 1 X Grigio, 1 X Blu), S",
-  "url": "https://www.amazon.it/dp/B082DJNJK9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/41jgYFd79cL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "Prezzo per la taglia S: altre taglie e colori possono costare di più",
-  "brand": "DANISH ENDURANCE",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B082DJNJK9?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "28/12",
-  "seen": "2026-12-28T11:42:09.400644+00:00",
   "price_expired": true
  },
  {
