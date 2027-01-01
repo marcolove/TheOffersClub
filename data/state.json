@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B081T57XHD": "2026-12-22T07:43:09.170140+00:00",
   "amz:B08CVQLZHP": "2026-12-22T08:10:04.644536+00:00",
   "amz:B0H8P38V5Z": "2026-12-22T08:42:06.151554+00:00",
   "amz:B0FNM1BXMH": "2026-12-22T09:09:44.605584+00:00",
@@ -683,7 +682,10 @@
   "amz:B0FKNKBLT7": "2026-12-31T20:08:55.431632+00:00",
   "amz:B01L6L52K4": "2026-12-31T20:41:15.944440+00:00",
   "amz:B0FKTQPMVR": "2026-12-31T20:41:15.944440+00:00",
-  "amz:B0D7LV1DFZ": "2026-12-31T21:24:01.152095+00:00"
+  "amz:B0D7LV1DFZ": "2026-12-31T21:24:01.152095+00:00",
+  "amz:B0GFGK9YQV": "2027-01-01T07:45:32.376824+00:00",
+  "amz:B0HCBZVH6J": "2027-01-01T07:45:32.376824+00:00",
+  "amz:B0FVPSFCQ2": "2027-01-01T07:45:32.376824+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3008,6 +3010,57 @@
     }
    ],
    "checked": "2027-01-01T06:10:28.373069+00:00"
+  },
+  "amz:B0GFGK9YQV": {
+   "posted": "2027-01-01T07:45:32.376824+00:00",
+   "origin": "api",
+   "asin": "B0GFGK9YQV",
+   "price": 77.4,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41y2nozmorL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 375,
+     "kind": "photo",
+     "text": "👜 <b>Tommy Jeans Essential - Giacca imbottita da uomo con colletto alla…</b>\n👉 Prezzo per la taglia M: altre taglie e colori possono costare di più\n\n💶 <b>A 77,40 €</b> invece di <s>149,90 €</s>\n📉 <b>-48%</b> · risparmi 72,50 €\n\n🛍️ https://amzn.to/4aqyRQp\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0HCBZVH6J": {
+   "posted": "2027-01-01T07:45:32.376824+00:00",
+   "origin": "api",
+   "asin": "B0HCBZVH6J",
+   "price": 34.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41u24sr6UJL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_Utensili",
+     "id": 156,
+     "kind": "photo",
+     "text": "Offerta top di oggi\n🔥 <b>GALAX PRO Trapano a Percussione 850W,Trapano Elettrico a Filo</b>\n\n💸 <b>A 34,99 €</b> invece di <s>59,99 €</s>\n🤑 <b>-42%</b>, risparmi 25,00 €\n\n🔎 https://amzn.to/4unN21M\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 01/01 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FVPSFCQ2": {
+   "posted": "2027-01-01T07:45:32.376824+00:00",
+   "origin": "api",
+   "asin": "B0FVPSFCQ2",
+   "price": 36.41,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31YyztqrMwL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 508,
+     "kind": "photo",
+     "text": "Ribasso forte!\n😱 <b>Tommy Jeans Donna Tjw Reg Ess Logo 1 Crew Ext DW0DW22829 Pullover…</b>\n📌 Prezzo per la taglia L: altre taglie e colori possono costare di più\n\n🏷️ <b>36,41 €</b> <s>79,90 €</s>\n🤑 <b>-54%</b>, risparmi 43,49 €\n\n🔎 https://amzn.to/4DMbjTN\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 01/01 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3039,10 +3092,13 @@
   "compressore auto portatile",
   "spazzolino elettrico oral-b",
   "ugg stivali",
-  "portafoglio uomo pelle"
+  "portafoglio uomo pelle",
+  "superdry giacca",
+  "rilevatore bosch",
+  "einhell power x-change kit",
+  "trapano avvitatore bosch"
  ],
  "hub_kw_recent": [
-  "tommy hilfiger polo",
   "integratore magnesio",
   "tastiera logitech",
   "monitor 27 pollici",
@@ -3099,7 +3155,10 @@
   "rilevatore bosch",
   "dentifricio",
   "action cam gopro",
-  "robot da cucina moulinex"
+  "robot da cucina moulinex",
+  "kit utensili a batteria einhell",
+  "pile columbia",
+  "maglione ralph lauren"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3154,7 +3213,11 @@
  "admin": {},
  "report": {
   "day": "2027-01-01",
-  "posts": {},
+  "posts": {
+   "@theoffersclub_moda": 1,
+   "@theoffersclub_Utensili": 1,
+   "@theoffersclub_hub": 1
+  },
   "expired": 9,
   "errors": 0,
   "sent": false
@@ -4827,6 +4890,24 @@
    "type": "",
    "title": "DODENSHA MagSnap Portafoglio da uomo sottile con scomparto per monete, portafogli da uomo per 10 carte di credito, chiusura magnetica, portamonete, pr",
    "at": "2026-12-31T21:24:01.152095+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "piumino",
+   "title": "Tommy Jeans Essential - Giacca imbottita da uomo con colletto alla coreana, Verde (Rocky Mountain), M",
+   "at": "2027-01-01T07:45:32.376824+00:00"
+  },
+  {
+   "chat": "@theoffersclub_Utensili",
+   "type": "trapano",
+   "title": "GALAX PRO Trapano a Percussione 850W,Trapano Elettrico a Filo | Funzione 2 in 1,Impugnatura Ausiliaria a 360°,0-3000RPM trapano a percussione,per Calc",
+   "at": "2027-01-01T07:45:32.376824+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "",
+   "title": "Tommy Jeans Donna Tjw Reg Ess Logo 1 Crew Ext DW0DW22829 Pullover Felpa, Blu (Dark Night Navy), L",
+   "at": "2027-01-01T07:45:32.376824+00:00"
   }
  ]
 }
