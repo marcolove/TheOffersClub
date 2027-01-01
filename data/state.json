@@ -1,11 +1,5 @@
 {
  "posted": {
-  "amz:B0GSH6FCBN": "2026-12-22T19:42:52.978673+00:00",
-  "amz:B0GGSQJSXB": "2026-12-22T19:42:52.978673+00:00",
-  "amz:B0F388NM23": "2026-12-22T19:42:52.978673+00:00",
-  "amz:B0CB6TBT3Y": "2026-12-22T19:42:52.978673+00:00",
-  "amz:B0HHB474BV": "2026-12-22T19:42:52.978673+00:00",
-  "amz:B0HPMYV4K7": "2026-12-22T19:42:52.978673+00:00",
   "amz:B0DLYTDY21": "2026-12-22T20:09:49.206847+00:00",
   "amz:B0DKLVWZPF": "2026-12-22T20:09:49.206847+00:00",
   "amz:B0H4PGNN16": "2026-12-22T20:09:49.206847+00:00",
@@ -672,100 +666,11 @@
   "amz:B0HVBJPCWX": "2027-01-01T19:11:05.119871+00:00",
   "amz:B0B5N715WK": "2027-01-01T19:11:05.119871+00:00",
   "amz:B0GX8P745T": "2027-01-01T19:11:05.119871+00:00",
-  "amz:B0FC6Z9XCH": "2027-01-01T19:11:05.119871+00:00"
+  "amz:B0FC6Z9XCH": "2027-01-01T19:11:05.119871+00:00",
+  "amz:B0HFR32V64": "2027-01-01T19:43:28.984099+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0GF1RKVHF": {
-   "posted": "2026-12-29T19:41:13.853189+00:00",
-   "origin": "api",
-   "asin": "B0GF1RKVHF",
-   "price": 11.59,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41GvInbg0CL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 366,
-     "kind": "photo",
-     "text": "💣 <b>Mulbijeo Borraccia Termica 1 Litro, Senza BPA, Borraccia Termica</b>\n\n💰 <b>11,59 €</b> anziché <s>23,97 €</s>\n📉 Risparmi 12,38 € (<b>-52%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B0GF1RKVHF?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B0HGM4891N": {
-   "posted": "2026-12-29T19:41:13.853189+00:00",
-   "origin": "api",
-   "asin": "B0HGM4891N",
-   "price": 16.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41V4lKHfSXL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 345,
-     "kind": "photo",
-     "text": "😱 <b>Jifenkla Stivali da Neve Donna,Foderato Caldo Stivaletti invernali</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 <b>16,99 €</b> <s>29,99 €</s>\n📉 <b>-43%</b> · risparmi 13,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HGM4891N?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B0DTJ1B1M5": {
-   "posted": "2026-12-29T19:41:13.853189+00:00",
-   "origin": "api",
-   "asin": "B0DTJ1B1M5",
-   "price": 28.97,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21agPliktYL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 344,
-     "kind": "photo",
-     "text": "🚨 <b>Rilastil Multirepair Retinol Tech</b>\n\n🏷️ Scende a <b>28,97 €</b> (era <s>48,90 €</s>)\n📉 <b>-41%</b> · risparmi 19,93 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0DTJ1B1M5?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B0DJK5GH8F": {
-   "posted": "2026-12-29T19:41:13.853189+00:00",
-   "origin": "api",
-   "asin": "B0DJK5GH8F",
-   "price": 104.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/51SJxm5NVWL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 143,
-     "kind": "photo",
-     "text": "🧰 <b>12 Pollici Motosega a Batteria</b>\n\n🏷️ Scende a <b>104,99 €</b> (era <s>169,99 €</s>)\n🔻 Sconto <b>38%</b> · 65,00 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DJK5GH8F?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B08H5JP1Q4": {
-   "posted": "2026-12-29T19:41:13.853189+00:00",
-   "origin": "api",
-   "asin": "B08H5JP1Q4",
-   "price": 25.72,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/4189+YkRPwL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 309,
-     "kind": "photo",
-     "text": "Questo merita\n💻 <b>BONTEC Supporto TV Parete per Television da Plasma LED LCD Piatti e…</b>\n\n💶 <b>A 25,72 €</b> invece di <s>37,99 €</s>\n📉 <b>-32%</b> · risparmi 12,27 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B08H5JP1Q4?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 29/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
   "amz:B099KD6SVK": {
    "posted": "2026-12-29T20:10:13.626731+00:00",
    "origin": "api",
@@ -2924,7 +2829,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B06WD7Z8GD": {
    "posted": "2027-01-01T14:56:58.324958+00:00",
@@ -2942,7 +2847,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0DQWWPMD1": {
    "posted": "2027-01-01T16:45:55.743256+00:00",
@@ -2960,7 +2865,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0DYJYHNGQ": {
    "posted": "2027-01-01T16:45:55.743256+00:00",
@@ -2978,7 +2883,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0GYDZZF29": {
    "posted": "2027-01-01T17:42:55.686118+00:00",
@@ -2996,7 +2901,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B017ROE50C": {
    "posted": "2027-01-01T17:42:55.686118+00:00",
@@ -3014,7 +2919,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0FK5DHY5X": {
    "posted": "2027-01-01T17:42:55.686118+00:00",
@@ -3032,7 +2937,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0BNLNPWJD": {
    "posted": "2027-01-01T18:08:31.994948+00:00",
@@ -3050,7 +2955,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0H2LD32CJ": {
    "posted": "2027-01-01T18:08:31.994948+00:00",
@@ -3068,7 +2973,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0DNNY8Q28": {
    "posted": "2027-01-01T18:08:31.994948+00:00",
@@ -3086,7 +2991,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0923331FS": {
    "posted": "2027-01-01T18:45:19.045203+00:00",
@@ -3104,7 +3009,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0GT5WJ59W": {
    "posted": "2027-01-01T18:45:19.045203+00:00",
@@ -3122,7 +3027,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0GKGBP2R4": {
    "posted": "2027-01-01T18:45:19.045203+00:00",
@@ -3140,7 +3045,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0HVBJPCWX": {
    "posted": "2027-01-01T19:11:05.119871+00:00",
@@ -3157,7 +3062,8 @@
      "text": "🚗 <b>Haokoo Tiralatte Elettrico Indossabile Senza Mani, Facile da usare</b>\n\n🏷️ Scende a <b>65,99 €</b> (era <s>116,65 €</s>)\n📉 Risparmi 50,66 € (<b>-43%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0HVBJPCWX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0B5N715WK": {
    "posted": "2027-01-01T19:11:05.119871+00:00",
@@ -3174,7 +3080,8 @@
      "text": "😱 <b>Tommy Hilfiger Slip Bikini Allacciatura Laterale Donna Side Tie…</b>\n⭐ Prezzo per la taglia S: altre taglie e colori possono costare di più\n\n💶 <b>24,80 €</b> <s>39,90 €</s>\n🔻 Sconto <b>38%</b> · 15,10 € in meno\n\n🔎 <a href=\"https://www.amazon.it/dp/B0B5N715WK?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n<i>Prezzo del 01/01 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0GX8P745T": {
    "posted": "2027-01-01T19:11:05.119871+00:00",
@@ -3191,7 +3098,8 @@
      "text": "Segnalazione del giorno\n⚙️ <b>Seesii Aspiratore solidi e liquidi 10 L senza filo</b>\n\n💸 <b>94,99 €</b> <s>139,99 €</s>\n📉 Risparmi 45,00 € (<b>-32%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0GX8P745T?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 01/01 · link affiliato · può cambiare</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2027-01-01T19:43:28.984099+00:00"
   },
   "amz:B0FC6Z9XCH": {
    "posted": "2027-01-01T19:11:05.119871+00:00",
@@ -3208,6 +3116,24 @@
      "text": "😱 <b>Levi's 501 - Pantaloncini Originali Never On Time</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n🏷️ <b>26,60 €</b> anziché <s>65,00 €</s>\n🤑 <b>-59%</b>, risparmi 38,40 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0FC6Z9XCH?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 01/01 · link affiliato · può cambiare</i>",
      "markup": ""
     }
+   ],
+   "checked": "2027-01-01T19:43:28.984099+00:00"
+  },
+  "amz:B0HFR32V64": {
+   "posted": "2027-01-01T19:43:28.984099+00:00",
+   "origin": "api",
+   "asin": "B0HFR32V64",
+   "price": 19.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41MOAiTG6iL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 387,
+     "kind": "photo",
+     "text": "Questo vola via\n🎒 <b>Aottori Maglione Donna Natale Motivo Nordico Girocollo Rosso M…</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 19,99 €</b> invece di <s>39,99 €</s>\n📉 <b>-50%</b> · risparmi 20,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HFR32V64?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 01/01 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
    ]
   }
  },
@@ -3221,31 +3147,25 @@
  },
  "last_price_refresh": "2027-01-01T18:45:19.045203+00:00",
  "kw_recent": [
-  "multicooker",
-  "integratore magnesio",
-  "echo dot",
-  "bavaglini silicone",
-  "capsule lavatrice",
-  "kit cura barba",
-  "tiralatte elettrico",
-  "sacchetti spazzatura",
-  "compressore",
-  "costume da bagno",
-  "mouse logitech",
-  "epilatore braun",
-  "lavavetri kärcher",
-  "aspiratore solidi liquidi",
-  "mini pc",
-  "acqua micellare",
-  "padella tefal",
-  "airpods"
+  "airpods",
+  "aspiratore nasale elettrico",
+  "set chiavi a bussola",
+  "ammorbidente lenor",
+  "maglione donna",
+  "detergente viso cerave",
+  "smart tv 55 pollici",
+  "borraccia bambini",
+  "chiave dinamometrica",
+  "borraccia termica",
+  "crema viso antirughe",
+  "memoria ram ddr5",
+  "lampada notturna bambini",
+  "idropulitrice kärcher",
+  "aspirapolvere senza fili dyson",
+  "spazzolino elettrico oral-b",
+  "ssd esterno samsung"
  ],
  "hub_kw_recent": [
-  "padella tefal",
-  "tagliasiepi",
-  "orologio emporio armani",
-  "cassa bluetooth jbl",
-  "rilevatore bosch",
   "dentifricio",
   "action cam gopro",
   "robot da cucina moulinex",
@@ -3294,7 +3214,12 @@
   "irrigatore",
   "monitor gaming 144hz",
   "arricciacapelli",
-  "levi's 501"
+  "levi's 501",
+  "detergente viso cerave",
+  "echo dot",
+  "monitor 4k",
+  "estrattore di succo",
+  "scarpe trekking salomon"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3350,7 +3275,7 @@
  "report": {
   "day": "2027-01-01",
   "posts": {
-   "@theoffersclub_moda": 12,
+   "@theoffersclub_moda": 13,
    "@theoffersclub_Utensili": 7,
    "@theoffersclub_hub": 6,
    "@theoffersclub_casa": 4,
@@ -3359,7 +3284,7 @@
    "@theoffersclub_bimbi": 3
   },
   "expired": 10,
-  "errors": 16,
+  "errors": 17,
   "sent": false
  },
  "recent_posts": [
@@ -5300,6 +5225,12 @@
    "type": "",
    "title": "Levi's 501 - Pantaloncini Originali Never On Time",
    "at": "2027-01-01T19:11:05.119871+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Aottori Maglione Donna Natale Motivo Nordico Girocollo Rosso M Invernale | Caldo, vestibilità Comoda, Lavorazione a Maglia, Tocco Morbido, Maniche Lun",
+   "at": "2027-01-01T19:43:28.984099+00:00"
   }
  ]
 }
