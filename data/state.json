@@ -667,7 +667,10 @@
   "amz:B0B5N715WK": "2027-01-01T19:11:05.119871+00:00",
   "amz:B0GX8P745T": "2027-01-01T19:11:05.119871+00:00",
   "amz:B0FC6Z9XCH": "2027-01-01T19:11:05.119871+00:00",
-  "amz:B0HFR32V64": "2027-01-01T19:43:28.984099+00:00"
+  "amz:B0HFR32V64": "2027-01-01T19:43:28.984099+00:00",
+  "amz:B0BVKG8877": "2027-01-01T20:09:20.628938+00:00",
+  "amz:B0BNW6941F": "2027-01-01T20:09:20.628938+00:00",
+  "amz:B0F7HL65HR": "2027-01-01T20:09:20.628938+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2325,7 +2328,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:45:55.743256+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0HCBZVH6J": {
    "posted": "2027-01-01T07:45:32.376824+00:00",
@@ -2343,7 +2346,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:45:55.743256+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0FVPSFCQ2": {
    "posted": "2027-01-01T07:45:32.376824+00:00",
@@ -2361,7 +2364,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:45:55.743256+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B001J9P8LC": {
    "posted": "2027-01-01T08:07:31.071019+00:00",
@@ -2379,7 +2382,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:45:55.743256+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B01NCS45TV": {
    "posted": "2027-01-01T09:12:19.568489+00:00",
@@ -2847,7 +2850,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0DQWWPMD1": {
    "posted": "2027-01-01T16:45:55.743256+00:00",
@@ -2865,7 +2868,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0DYJYHNGQ": {
    "posted": "2027-01-01T16:45:55.743256+00:00",
@@ -2883,7 +2886,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0GYDZZF29": {
    "posted": "2027-01-01T17:42:55.686118+00:00",
@@ -2901,7 +2904,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B017ROE50C": {
    "posted": "2027-01-01T17:42:55.686118+00:00",
@@ -2919,7 +2922,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0FK5DHY5X": {
    "posted": "2027-01-01T17:42:55.686118+00:00",
@@ -2937,7 +2940,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0BNLNPWJD": {
    "posted": "2027-01-01T18:08:31.994948+00:00",
@@ -2955,7 +2958,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0H2LD32CJ": {
    "posted": "2027-01-01T18:08:31.994948+00:00",
@@ -2973,7 +2976,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0DNNY8Q28": {
    "posted": "2027-01-01T18:08:31.994948+00:00",
@@ -2991,7 +2994,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0923331FS": {
    "posted": "2027-01-01T18:45:19.045203+00:00",
@@ -3009,7 +3012,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0GT5WJ59W": {
    "posted": "2027-01-01T18:45:19.045203+00:00",
@@ -3027,7 +3030,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0GKGBP2R4": {
    "posted": "2027-01-01T18:45:19.045203+00:00",
@@ -3045,7 +3048,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0HVBJPCWX": {
    "posted": "2027-01-01T19:11:05.119871+00:00",
@@ -3063,7 +3066,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0B5N715WK": {
    "posted": "2027-01-01T19:11:05.119871+00:00",
@@ -3081,7 +3084,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0GX8P745T": {
    "posted": "2027-01-01T19:11:05.119871+00:00",
@@ -3099,7 +3102,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0FC6Z9XCH": {
    "posted": "2027-01-01T19:11:05.119871+00:00",
@@ -3117,7 +3120,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T19:43:28.984099+00:00"
+   "checked": "2027-01-01T20:09:20.628938+00:00"
   },
   "amz:B0HFR32V64": {
    "posted": "2027-01-01T19:43:28.984099+00:00",
@@ -3132,6 +3135,58 @@
      "id": 387,
      "kind": "photo",
      "text": "Questo vola via\n🎒 <b>Aottori Maglione Donna Natale Motivo Nordico Girocollo Rosso M…</b>\n✅ Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>A 19,99 €</b> invece di <s>39,99 €</s>\n📉 <b>-50%</b> · risparmi 20,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0HFR32V64?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo rilevato il 01/01 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2027-01-01T20:09:20.628938+00:00"
+  },
+  "amz:B0BVKG8877": {
+   "posted": "2027-01-01T20:09:20.628938+00:00",
+   "origin": "api",
+   "asin": "B0BVKG8877",
+   "price": 63.16,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31NR-4vmAjL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 388,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🚨 <b>Occhiali da Sole Carrera CARRERA 302/S Black White/Grey Shaded…</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💶 Ora a <b>63,16 €</b>, prima <s>139,00 €</s>\n📉 <b>-55%</b> · risparmi 75,84 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B0BVKG8877?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 01/01 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0BNW6941F": {
+   "posted": "2027-01-01T20:09:20.628938+00:00",
+   "origin": "api",
+   "asin": "B0BNW6941F",
+   "price": 269.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41FXPSjhbbL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@TheOffersClub_Tech",
+     "id": 327,
+     "kind": "photo",
+     "text": "💣 <b>Sony BRAVIA KD-32W800 - Smart TV 32 pollici, HD Ready LED, HDR</b>\n\n🏷️ Scende a <b>269,00 €</b> (era <s>449,00 €</s>)\n🤑 <b>-40%</b>, risparmi 180,00 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0BNW6941F?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 01/01 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0F7HL65HR": {
+   "posted": "2027-01-01T20:09:20.628938+00:00",
+   "origin": "api",
+   "asin": "B0F7HL65HR",
+   "price": 16.18,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/317xEeWAOQL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 389,
+     "kind": "photo",
+     "text": "Sconto pazzesco!\n🚨 <b>EasyCosy Set Lenzuola Singolo 105x200 Microfibra Spazzolata Chiaro</b>\n\n🏷️ <b>A 16,18 €</b> invece di <s>26,99 €</s>\n📉 Risparmi 10,81 € (<b>-40%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0F7HL65HR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 01/01 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
    ]
@@ -3163,13 +3218,22 @@
   "idropulitrice kärcher",
   "aspirapolvere senza fili dyson",
   "spazzolino elettrico oral-b",
-  "ssd esterno samsung"
+  "ssd esterno samsung",
+  "mutandine pannolino",
+  "frullatore a immersione braun",
+  "vitamina d",
+  "tv oled",
+  "trapano avvitatore dewalt",
+  "occhiali da sole ray-ban",
+  "sterilizzatore biberon philips avent",
+  "set lenzuola",
+  "mascara maybelline",
+  "metro laser",
+  "fascia porta bebè",
+  "termometro digitale",
+  "morsa da banco"
  ],
  "hub_kw_recent": [
-  "dentifricio",
-  "action cam gopro",
-  "robot da cucina moulinex",
-  "kit utensili a batteria einhell",
   "pile columbia",
   "maglione ralph lauren",
   "gel doccia nivea",
@@ -3219,7 +3283,11 @@
   "echo dot",
   "monitor 4k",
   "estrattore di succo",
-  "scarpe trekking salomon"
+  "scarpe trekking salomon",
+  "mouse logitech",
+  "geox uomo",
+  "trapano a percussione",
+  "aerosol bambini"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3275,16 +3343,16 @@
  "report": {
   "day": "2027-01-01",
   "posts": {
-   "@theoffersclub_moda": 13,
+   "@theoffersclub_moda": 14,
    "@theoffersclub_Utensili": 7,
    "@theoffersclub_hub": 6,
-   "@theoffersclub_casa": 4,
-   "@TheOffersClub_Tech": 4,
+   "@theoffersclub_casa": 5,
+   "@TheOffersClub_Tech": 5,
    "@theoffersclub_persona": 9,
    "@theoffersclub_bimbi": 3
   },
   "expired": 10,
-  "errors": 17,
+  "errors": 18,
   "sent": false
  },
  "recent_posts": [
@@ -5231,6 +5299,24 @@
    "type": "",
    "title": "Aottori Maglione Donna Natale Motivo Nordico Girocollo Rosso M Invernale | Caldo, vestibilità Comoda, Lavorazione a Maglia, Tocco Morbido, Maniche Lun",
    "at": "2027-01-01T19:43:28.984099+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Occhiali da Sole Carrera CARRERA 302/S Black White/Grey Shaded 59/15/145 uomo",
+   "at": "2027-01-01T20:09:20.628938+00:00"
+  },
+  {
+   "chat": "@TheOffersClub_Tech",
+   "type": "",
+   "title": "Sony BRAVIA KD-32W800 - Smart TV 32 pollici, HD Ready LED, HDR, Android TV, KD32W800PAEP [Classe di efficienza energetica F]",
+   "at": "2027-01-01T20:09:20.628938+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "EasyCosy Set Lenzuola Singolo 105x200 Microfibra Spazzolata Chiaro | Set con lenzuolo sopra, lenzuolo con angoli e 1 federa. Microfibra spazzolata, mo",
+   "at": "2027-01-01T20:09:20.628938+00:00"
   }
  ]
 }
