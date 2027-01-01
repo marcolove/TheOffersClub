@@ -685,7 +685,8 @@
   "amz:B0D7LV1DFZ": "2026-12-31T21:24:01.152095+00:00",
   "amz:B0GFGK9YQV": "2027-01-01T07:45:32.376824+00:00",
   "amz:B0HCBZVH6J": "2027-01-01T07:45:32.376824+00:00",
-  "amz:B0FVPSFCQ2": "2027-01-01T07:45:32.376824+00:00"
+  "amz:B0FVPSFCQ2": "2027-01-01T07:45:32.376824+00:00",
+  "amz:B001J9P8LC": "2027-01-01T08:07:31.071019+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3026,7 +3027,8 @@
      "text": "👜 <b>Tommy Jeans Essential - Giacca imbottita da uomo con colletto alla…</b>\n👉 Prezzo per la taglia M: altre taglie e colori possono costare di più\n\n💶 <b>A 77,40 €</b> invece di <s>149,90 €</s>\n📉 <b>-48%</b> · risparmi 72,50 €\n\n🛍️ https://amzn.to/4aqyRQp\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2027-01-01T08:07:31.071019+00:00"
   },
   "amz:B0HCBZVH6J": {
    "posted": "2027-01-01T07:45:32.376824+00:00",
@@ -3043,7 +3045,8 @@
      "text": "Offerta top di oggi\n🔥 <b>GALAX PRO Trapano a Percussione 850W,Trapano Elettrico a Filo</b>\n\n💸 <b>A 34,99 €</b> invece di <s>59,99 €</s>\n🤑 <b>-42%</b>, risparmi 25,00 €\n\n🔎 https://amzn.to/4unN21M\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 01/01 · #affiliato · verifica sulla pagina</i>",
      "markup": ""
     }
-   ]
+   ],
+   "checked": "2027-01-01T08:07:31.071019+00:00"
   },
   "amz:B0FVPSFCQ2": {
    "posted": "2027-01-01T07:45:32.376824+00:00",
@@ -3058,6 +3061,24 @@
      "id": 508,
      "kind": "photo",
      "text": "Ribasso forte!\n😱 <b>Tommy Jeans Donna Tjw Reg Ess Logo 1 Crew Ext DW0DW22829 Pullover…</b>\n📌 Prezzo per la taglia L: altre taglie e colori possono costare di più\n\n🏷️ <b>36,41 €</b> <s>79,90 €</s>\n🤑 <b>-54%</b>, risparmi 43,49 €\n\n🔎 https://amzn.to/4DMbjTN\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 01/01 · link affiliato · può cambiare</i>",
+     "markup": ""
+    }
+   ],
+   "checked": "2027-01-01T08:07:31.071019+00:00"
+  },
+  "amz:B001J9P8LC": {
+   "posted": "2027-01-01T08:07:31.071019+00:00",
+   "origin": "api",
+   "asin": "B001J9P8LC",
+   "price": 27.8,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31sCPsMfenL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 376,
+     "kind": "photo",
+     "text": "🎒 <b>Urban Classics TB014-Blank Hoody 2-Pack, Felpa con Cappuccio Uomo</b>\n📌 Prezzo per la taglia M: altre taglie e colori possono costare di più\n\n💸 <b>27,80 €</b> anziché <s>39,90 €</s>\n🔻 Sconto <b>30%</b> · 12,10 € in meno\n\n🔎 https://amzn.to/4k863R2\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
      "markup": ""
     }
    ]
@@ -3096,7 +3117,8 @@
   "superdry giacca",
   "rilevatore bosch",
   "einhell power x-change kit",
-  "trapano avvitatore bosch"
+  "trapano avvitatore bosch",
+  "felpa nike"
  ],
  "hub_kw_recent": [
   "integratore magnesio",
@@ -3214,7 +3236,7 @@
  "report": {
   "day": "2027-01-01",
   "posts": {
-   "@theoffersclub_moda": 1,
+   "@theoffersclub_moda": 2,
    "@theoffersclub_Utensili": 1,
    "@theoffersclub_hub": 1
   },
@@ -4908,6 +4930,12 @@
    "type": "",
    "title": "Tommy Jeans Donna Tjw Reg Ess Logo 1 Crew Ext DW0DW22829 Pullover Felpa, Blu (Dark Night Navy), L",
    "at": "2027-01-01T07:45:32.376824+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "",
+   "title": "Urban Classics TB014-Blank Hoody 2-Pack, Felpa con Cappuccio Uomo, Marrone, M",
+   "at": "2027-01-01T08:07:31.071019+00:00"
   }
  ]
 }
