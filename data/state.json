@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0DTV7BS5K": "2026-12-22T17:42:37.475404+00:00",
   "amz:B0GTZL11BW": "2026-12-22T18:10:47.524839+00:00",
   "amz:B07FMM2W12": "2026-12-22T18:10:47.524839+00:00",
   "amz:B0FX9Q5M98": "2026-12-22T18:10:47.524839+00:00",
@@ -678,7 +677,10 @@
   "amz:B0DK44JGFG": "2027-01-01T13:45:28.993537+00:00",
   "amz:B06WD7Z8GD": "2027-01-01T14:56:58.324958+00:00",
   "amz:B0DQWWPMD1": "2027-01-01T16:45:55.743256+00:00",
-  "amz:B0DYJYHNGQ": "2027-01-01T16:45:55.743256+00:00"
+  "amz:B0DYJYHNGQ": "2027-01-01T16:45:55.743256+00:00",
+  "amz:B0GYDZZF29": "2027-01-01T17:42:55.686118+00:00",
+  "amz:B017ROE50C": "2027-01-01T17:42:55.686118+00:00",
+  "amz:B0FK5DHY5X": "2027-01-01T17:42:55.686118+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -2858,7 +2860,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B01GU7RU8G": {
    "posted": "2027-01-01T11:43:22.496508+00:00",
@@ -2876,7 +2878,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B0FFD9FFLX": {
    "posted": "2027-01-01T11:43:22.496508+00:00",
@@ -2894,7 +2896,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B00D3I0INA": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2912,7 +2914,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B08QJPTRCX": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2930,7 +2932,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B08Y6RCQY2": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2948,7 +2950,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B0F21HYBNZ": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2966,7 +2968,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B0BNJCLDRP": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -2984,7 +2986,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B0FKMLHDB1": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3002,7 +3004,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B0BBRY8H3S": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3020,7 +3022,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B0GZYT981J": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3038,7 +3040,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B0FNWFJ8KK": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3056,7 +3058,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B0DK44JGFG": {
    "posted": "2027-01-01T13:45:28.993537+00:00",
@@ -3074,7 +3076,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B06WD7Z8GD": {
    "posted": "2027-01-01T14:56:58.324958+00:00",
@@ -3092,7 +3094,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B0DQWWPMD1": {
    "posted": "2027-01-01T16:45:55.743256+00:00",
@@ -3110,7 +3112,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
   },
   "amz:B0DYJYHNGQ": {
    "posted": "2027-01-01T16:45:55.743256+00:00",
@@ -3128,7 +3130,58 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T17:10:51.190558+00:00"
+   "checked": "2027-01-01T17:42:55.686118+00:00"
+  },
+  "amz:B0GYDZZF29": {
+   "posted": "2027-01-01T17:42:55.686118+00:00",
+   "origin": "api",
+   "asin": "B0GYDZZF29",
+   "price": 89.0,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/31osSSYvPRL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_moda",
+     "id": 383,
+     "kind": "photo",
+     "text": "Ribasso forte!\n👖 <b>MODO by Roncato NOXA Trolley grande 76 cm - Verde Militare</b>\n💡 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>89,00 €</b> anziché <s>199,90 €</s>\n📉 Risparmi 110,90 € (<b>-55%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GYDZZF29?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 01/01 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B017ROE50C": {
+   "posted": "2027-01-01T17:42:55.686118+00:00",
+   "origin": "api",
+   "asin": "B017ROE50C",
+   "price": 13.66,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41SPr5E-MoL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 372,
+     "kind": "photo",
+     "text": "Occhio a questo 👀\n🩺 <b>Nuxe Prodigieux Latte Corpo Sublimatore Profumato 200ml</b>\n\n💸 <b>13,66 €</b> anziché <s>19,95 €</s>\n📉 Risparmi 6,29 € (<b>-32%</b>)\n\n🛒 <a href=\"https://www.amazon.it/dp/B017ROE50C?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0FK5DHY5X": {
+   "posted": "2027-01-01T17:42:55.686118+00:00",
+   "origin": "api",
+   "asin": "B0FK5DHY5X",
+   "price": 30.86,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41xfLrDmj3L._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_bimbi",
+     "id": 227,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🌙 <b>Riduttore Wc Bambini - Upgraded Riduttore Wc 2 in 1</b>\n\n💰 <b>30,86 €</b> anziché <s>44,99 €</s>\n🤑 <b>-31%</b>, risparmi 14,13 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0FK5DHY5X?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3141,8 +3194,6 @@
  },
  "last_price_refresh": "2027-01-01T12:44:38.221363+00:00",
  "kw_recent": [
-  "lavavetri kärcher",
-  "crocs",
   "robot tagliaerba",
   "notebook lenovo",
   "sterilizzatore biberon philips avent",
@@ -3178,7 +3229,14 @@
   "siero vitamina c",
   "calvin klein t-shirt",
   "macchina caffè nespresso",
-  "rasoio elettrico braun"
+  "rasoio elettrico braun",
+  "ugg stivali",
+  "mascara maybelline",
+  "pannolini pampers",
+  "guess borsa",
+  "crema corpo",
+  "riduttore wc",
+  "valigia trolley"
  ],
  "hub_kw_recent": [
   "potatore telescopico",
@@ -3294,16 +3352,16 @@
  "report": {
   "day": "2027-01-01",
   "posts": {
-   "@theoffersclub_moda": 8,
+   "@theoffersclub_moda": 9,
    "@theoffersclub_Utensili": 5,
    "@theoffersclub_hub": 4,
    "@theoffersclub_casa": 4,
    "@TheOffersClub_Tech": 4,
-   "@theoffersclub_persona": 6,
-   "@theoffersclub_bimbi": 1
+   "@theoffersclub_persona": 7,
+   "@theoffersclub_bimbi": 2
   },
   "expired": 9,
-  "errors": 11,
+  "errors": 12,
   "sent": false
  },
  "recent_posts": [
@@ -5166,6 +5224,24 @@
    "type": "cuffie",
    "title": "soundcore di Anker C40i, Cuffie Bluetooth Open Ear Clip-On, Comfort Leggero | Design Flessibile, Controlli a Pulsanti, Vestibilità Stabile, Supporti I",
    "at": "2027-01-01T16:45:55.743256+00:00"
+  },
+  {
+   "chat": "@theoffersclub_moda",
+   "type": "valigia",
+   "title": "MODO by Roncato NOXA Trolley grande 76 cm - Verde Militare",
+   "at": "2027-01-01T17:42:55.686118+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "",
+   "title": "Nuxe Prodigieux Latte Corpo Sublimatore Profumato 200ml | Crema idratante illuminante per il corpo con oli botanici per una pelle idratata e satinata",
+   "at": "2027-01-01T17:42:55.686118+00:00"
+  },
+  {
+   "chat": "@theoffersclub_bimbi",
+   "type": "",
+   "title": "Riduttore Wc Bambini - Upgraded Riduttore Wc 2 in 1 - Struttura a Triangolo | Pedale Allargato, Paraspruzzi Estesi, Cuscino Morbido, Manico Allargato,",
+   "at": "2027-01-01T17:42:55.686118+00:00"
   }
  ]
 }
