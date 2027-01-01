@@ -946,15 +946,16 @@
   "title": "YUNZII QL75 Tastiera Meccanica Wireless Typewriter (verde, onyx tactile) | 75% Layout, QMK/VIA Programmabile, Hot-Swap, con Supporto Integrato, Retroilluminazione RGB, 2.4GHz/Type-C/BT, Retrò Keyboard",
   "url": "https://www.amazon.it/dp/B0F5Q79SJF?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/51hZBemJX9L._SL500_.jpg",
-  "price": 83.99,
-  "old_price": 119.99,
-  "discount": 30,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "YUNZII",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0F5Q79SJF?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "31/12",
-  "seen": "2026-12-31T08:43:23.598980+00:00"
+  "seen": "2026-12-31T08:43:23.598980+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FWB2B3L7",
@@ -965,15 +966,16 @@
   "title": "Redchef Set Pentole Induzione con manici rimovibili, 16 pezzi, Nero | Rivestimento ceramico antiaderente, set con padelle, pentole e manici rimovibili, adatto al forno e a tutti i fornelli",
   "url": "https://www.amazon.it/dp/B0FWB2B3L7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31IA4gL087L._SL500_.jpg",
-  "price": 89.99,
-  "old_price": 129.99,
-  "discount": 31,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Redchef",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0FWB2B3L7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "31/12",
-  "seen": "2026-12-31T08:10:42.048464+00:00"
+  "seen": "2026-12-31T08:10:42.048464+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0CRHQ837N",
