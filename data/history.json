@@ -1,5 +1,24 @@
 [
  {
+  "key": "amz:B06WD7Z8GD",
+  "source": "amazon",
+  "origin": "api",
+  "asin": "B06WD7Z8GD",
+  "niche": "casa",
+  "title": "De'Longhi Dedica EC685.R Macchina Caffè Espresso Manuale, Caffè Polvere o Cialde E.S.E., Montalatte classico per Cappuccini, Spegnimento Automatico, Serbatoio 1L, Filtro Singolo/Doppio, Rosso",
+  "url": "https://www.amazon.it/dp/B06WD7Z8GD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "image": "https://m.media-amazon.com/images/I/41DzfV-QjXL._SL500_.jpg",
+  "price": 128.91,
+  "old_price": 203.99,
+  "discount": 37,
+  "note": "",
+  "brand": "De'Longhi",
+  "manual_price": false,
+  "preview_url": "https://www.amazon.it/dp/B06WD7Z8GD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
+  "price_date": "01/01",
+  "seen": "2027-01-01T14:56:58.324958+00:00"
+ },
+ {
   "key": "amz:B0DK44JGFG",
   "source": "amazon",
   "origin": "api",
@@ -982,15 +1001,16 @@
   "title": "OLAPLEX N°.0 Bond Building Hair Treatment | 155 mL | Protein-Free, Color-Safe for Chemically Treated Hair; Use Before N°.3PLUS to Boost Repair",
   "url": "https://www.amazon.it/dp/B09P5HJMTD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31SeJuUeDBL._SL500_.jpg",
-  "price": 15.5,
-  "old_price": 29.5,
-  "discount": 47,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "OLAPLEX",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B09P5HJMTD?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "31/12",
-  "seen": "2026-12-31T14:45:29.878475+00:00"
+  "seen": "2026-12-31T14:45:29.878475+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0FSCXG9WM",
@@ -7670,26 +7690,6 @@
   "preview_url": "https://www.amazon.it/dp/B0FJ8BSCG7?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "25/12",
   "seen": "2026-12-25T15:08:31.630146+00:00",
-  "price_expired": true
- },
- {
-  "key": "amz:B0F7M271NQ",
-  "source": "amazon",
-  "origin": "api",
-  "asin": "B0F7M271NQ",
-  "niche": "casa",
-  "title": "Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 150 Caps, Limone | Detersivo in Capsule, Stoviglie Brillanti, Rimuovi Grasso, Efficace nei Cicli Brevi al Primo Lavaggio, Anti-Opaco, Giga Pack",
-  "url": "https://www.amazon.it/dp/B0F7M271NQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "image": "https://m.media-amazon.com/images/I/515VkRnNxRL._SL500_.jpg",
-  "price": null,
-  "old_price": null,
-  "discount": null,
-  "note": "",
-  "brand": "Fairy",
-  "manual_price": false,
-  "preview_url": "https://www.amazon.it/dp/B0F7M271NQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
-  "price_date": "25/12",
-  "seen": "2026-12-25T14:10:01.880101+00:00",
   "price_expired": true
  },
  {
