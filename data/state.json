@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B0HK855G32": "2026-12-22T16:42:55.055363+00:00",
   "amz:B0DTV7BS5K": "2026-12-22T17:42:37.475404+00:00",
   "amz:B0GTZL11BW": "2026-12-22T18:10:47.524839+00:00",
   "amz:B07FMM2W12": "2026-12-22T18:10:47.524839+00:00",
@@ -677,28 +676,12 @@
   "amz:B0GZYT981J": "2027-01-01T12:44:38.221363+00:00",
   "amz:B0FNWFJ8KK": "2027-01-01T12:44:38.221363+00:00",
   "amz:B0DK44JGFG": "2027-01-01T13:45:28.993537+00:00",
-  "amz:B06WD7Z8GD": "2027-01-01T14:56:58.324958+00:00"
+  "amz:B06WD7Z8GD": "2027-01-01T14:56:58.324958+00:00",
+  "amz:B0DQWWPMD1": "2027-01-01T16:45:55.743256+00:00",
+  "amz:B0DYJYHNGQ": "2027-01-01T16:45:55.743256+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B07R3MSRWB": {
-   "posted": "2026-12-29T16:45:06.269899+00:00",
-   "origin": "api",
-   "asin": "B07R3MSRWB",
-   "price": 32.58,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31OxCE0sIxL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 341,
-     "kind": "photo",
-     "text": "Ribasso forte!\n💣 <b>Calvin Klein Uomo Cintura Formal Plaque Belt 3.5 cm Cintura in Pelle</b>\n⭐ Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>32,58 €</b> anziché <s>54,90 €</s>\n📉 <b>-41%</b> · risparmi 22,32 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B07R3MSRWB?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 29/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
-  },
   "amz:B07PKWCP3F": {
    "posted": "2026-12-29T18:10:54.713918+00:00",
    "origin": "api",
@@ -2587,7 +2570,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:45:28.993537+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0HCBZVH6J": {
    "posted": "2027-01-01T07:45:32.376824+00:00",
@@ -2605,7 +2588,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:45:28.993537+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0FVPSFCQ2": {
    "posted": "2027-01-01T07:45:32.376824+00:00",
@@ -2623,7 +2606,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:45:28.993537+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B001J9P8LC": {
    "posted": "2027-01-01T08:07:31.071019+00:00",
@@ -2641,7 +2624,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T13:45:28.993537+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B01NCS45TV": {
    "posted": "2027-01-01T09:12:19.568489+00:00",
@@ -2785,7 +2768,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B01DT7UPGE": {
    "posted": "2027-01-01T11:11:57.869938+00:00",
@@ -2803,7 +2786,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0H1RDSW4S": {
    "posted": "2027-01-01T11:11:57.869938+00:00",
@@ -2821,7 +2804,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0DJPPYJVD": {
    "posted": "2027-01-01T11:11:57.869938+00:00",
@@ -2839,7 +2822,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0DP4VMDJG": {
    "posted": "2027-01-01T11:11:57.869938+00:00",
@@ -2857,7 +2840,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0FX2LJXQQ": {
    "posted": "2027-01-01T11:43:22.496508+00:00",
@@ -2875,7 +2858,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B01GU7RU8G": {
    "posted": "2027-01-01T11:43:22.496508+00:00",
@@ -2893,7 +2876,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0FFD9FFLX": {
    "posted": "2027-01-01T11:43:22.496508+00:00",
@@ -2911,7 +2894,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B00D3I0INA": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2929,7 +2912,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B08QJPTRCX": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2947,7 +2930,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B08Y6RCQY2": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2965,7 +2948,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0F21HYBNZ": {
    "posted": "2027-01-01T12:08:53.992736+00:00",
@@ -2983,7 +2966,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0BNJCLDRP": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3001,7 +2984,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0FKMLHDB1": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3019,7 +3002,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0BBRY8H3S": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3037,7 +3020,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0GZYT981J": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3055,7 +3038,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0FNWFJ8KK": {
    "posted": "2027-01-01T12:44:38.221363+00:00",
@@ -3073,7 +3056,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B0DK44JGFG": {
    "posted": "2027-01-01T13:45:28.993537+00:00",
@@ -3091,7 +3074,7 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
   },
   "amz:B06WD7Z8GD": {
    "posted": "2027-01-01T14:56:58.324958+00:00",
@@ -3109,7 +3092,41 @@
      "markup": ""
     }
    ],
-   "checked": "2027-01-01T16:10:46.253707+00:00"
+   "checked": "2027-01-01T16:45:55.743256+00:00"
+  },
+  "amz:B0DQWWPMD1": {
+   "posted": "2027-01-01T16:45:55.743256+00:00",
+   "origin": "api",
+   "asin": "B0DQWWPMD1",
+   "price": 39.89,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/41LYpNfwLAL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_persona",
+     "id": 371,
+     "kind": "photo",
+     "text": "💅 <b>Braun Rasoio Elettrico Corpo Uomo Serie 3, +6 Strumenti</b>\n\n🏷️ <b>39,89 €</b> <s>59,99 €</s>\n📉 <b>-34%</b> · risparmi 20,10 €\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DQWWPMD1?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-rasoi-elettrici-uomo/\">I migliori rasoi elettrici da uomo</a>\n\n<i>Prezzo del 01/01 · può variare · link affiliato Amazon</i>",
+     "markup": ""
+    }
+   ]
+  },
+  "amz:B0DYJYHNGQ": {
+   "posted": "2027-01-01T16:45:55.743256+00:00",
+   "origin": "api",
+   "asin": "B0DYJYHNGQ",
+   "price": 39.99,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/411u4TLGPiL._SL500_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_hub",
+     "id": 511,
+     "kind": "photo",
+     "text": "📡 <b>soundcore di Anker C40i, Cuffie Bluetooth Open Ear Clip-On</b>\n\n💶 <b>39,99 €</b> <s>99,99 €</s>\n📉 Risparmi 60,00 € (<b>-60%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B0DYJYHNGQ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/TheOffersClub_Tech\">Tech &amp; Gaming</a>\n\n<i>Prezzo del 01/01 · #affiliato · verifica sulla pagina</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3158,12 +3175,10 @@
   "saldatrice a filo continuo",
   "siero vitamina c",
   "calvin klein t-shirt",
-  "macchina caffè nespresso"
+  "macchina caffè nespresso",
+  "rasoio elettrico braun"
  ],
  "hub_kw_recent": [
-  "router tp-link",
-  "controller ps5",
-  "microfono usb",
   "potatore telescopico",
   "sacchetti spazzatura",
   "router wifi 6",
@@ -3218,7 +3233,10 @@
   "notebook asus",
   "lampada frontale petzl",
   "contorno occhi",
-  "swiffer"
+  "swiffer",
+  "capsule caffè",
+  "tostapane",
+  "auricolari soundcore"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3276,14 +3294,14 @@
   "posts": {
    "@theoffersclub_moda": 8,
    "@theoffersclub_Utensili": 5,
-   "@theoffersclub_hub": 3,
+   "@theoffersclub_hub": 4,
    "@theoffersclub_casa": 4,
    "@TheOffersClub_Tech": 4,
-   "@theoffersclub_persona": 5,
+   "@theoffersclub_persona": 6,
    "@theoffersclub_bimbi": 1
   },
   "expired": 9,
-  "errors": 10,
+  "errors": 11,
   "sent": false
  },
  "recent_posts": [
@@ -5134,6 +5152,18 @@
    "type": "macchina caffè",
    "title": "De'Longhi Dedica EC685.R Macchina Caffè Espresso Manuale, Caffè Polvere o Cialde E.S.E., Montalatte classico per Cappuccini, Spegnimento Automatico, S",
    "at": "2027-01-01T14:56:58.324958+00:00"
+  },
+  {
+   "chat": "@theoffersclub_persona",
+   "type": "rasoio",
+   "title": "Braun Rasoio Elettrico Corpo Uomo Serie 3, +6 Strumenti, BG3575 Grigio | Cura Corpo, con Tecnologia SkinGuard, 6 Strumenti di Rasatura, Impermeabile, ",
+   "at": "2027-01-01T16:45:55.743256+00:00"
+  },
+  {
+   "chat": "@theoffersclub_hub",
+   "type": "cuffie",
+   "title": "soundcore di Anker C40i, Cuffie Bluetooth Open Ear Clip-On, Comfort Leggero | Design Flessibile, Controlli a Pulsanti, Vestibilità Stabile, Supporti I",
+   "at": "2027-01-01T16:45:55.743256+00:00"
   }
  ]
 }
