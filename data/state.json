@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B09BZWZS6S": "2026-12-23T08:10:21.819703+00:00",
   "amz:B0FNY58KNK": "2026-12-23T09:12:01.530544+00:00",
   "amz:B0FDR4ZG93": "2026-12-23T09:12:01.530544+00:00",
   "amz:B0BLCJYLT9": "2026-12-23T09:12:01.530544+00:00",
@@ -660,7 +659,8 @@
   "amz:B0DJC3YBH1": "2027-01-01T21:41:51.519964+00:00",
   "amz:B015CH1PJU": "2027-01-01T21:41:51.519964+00:00",
   "amz:B0F3HV8Q7M": "2027-01-01T21:41:51.519964+00:00",
-  "amz:B07R4CNDRM": "2027-01-02T07:07:38.917240+00:00"
+  "amz:B07R4CNDRM": "2027-01-02T07:07:38.917240+00:00",
+  "amz:B0BQCTF5BW": "2027-01-02T08:41:16.328338+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3179,6 +3179,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0BQCTF5BW": {
+   "posted": "2027-01-02T08:41:16.328338+00:00",
+   "origin": "csv",
+   "asin": "B0BQCTF5BW",
+   "price": null,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/812cOp1R64L._AC_SL1000_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 391,
+     "kind": "photo",
+     "text": "Ve lo segnalo\n☕ <b>American Crew Fiber</b>\n✅ Cera Capelli Uomo\n\n👉 <a href=\"https://link.amazon/B07j2LSxD\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>#ad link affiliato · prezzi soggetti a variazioni</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3237,12 +3254,12 @@
   "profumo donna",
   "bracciale pandora",
   "columbia giacca",
-  "new balance 574"
+  "new balance 574",
+  "macchina caffè de'longhi",
+  "estrattore di succo",
+  "planetaria kenwood"
  ],
  "hub_kw_recent": [
-  "detersivo lavatrice dash",
-  "echo show",
-  "capsule nespresso compatibili",
   "seggiolone evolutivo",
   "proteine whey",
   "pentola lagostina",
@@ -3296,7 +3313,13 @@
   "frullatore ad alta potenza",
   "smart tv 65 pollici",
   "robot aspirapolvere roborock",
-  "integratore multivitaminico"
+  "integratore multivitaminico",
+  "monitor curvo samsung",
+  "idropulsore waterpik",
+  "smart tv lg",
+  "chromebook",
+  "bicchieri bormioli rocco",
+  "zaino eastpak"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3352,7 +3375,7 @@
  "report": {
   "day": "2027-01-02",
   "posts": {
-   "@theoffersclub_casa": 1
+   "@theoffersclub_casa": 2
   },
   "expired": 0,
   "errors": 0,
@@ -5362,6 +5385,12 @@
    "type": "",
    "title": "American Crew Matte Clay cera per capelli uomo 85g",
    "at": "2027-01-02T07:07:38.917240+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "American Crew Fiber",
+   "at": "2027-01-02T08:41:16.328338+00:00"
   }
  ]
 }
