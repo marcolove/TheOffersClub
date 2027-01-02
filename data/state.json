@@ -1,10 +1,5 @@
 {
  "posted": {
-  "amz:B0CYTF1G61": "2026-12-23T11:10:15.877832+00:00",
-  "amz:B000T5O87M": "2026-12-23T11:10:15.877832+00:00",
-  "amz:B0H4PSL43R": "2026-12-23T11:10:15.877832+00:00",
-  "amz:B000KGEUZ0": "2026-12-23T11:10:15.877832+00:00",
-  "amz:B0F6VC8X6D": "2026-12-23T11:10:15.877832+00:00",
   "amz:B0CHNHXVMR": "2026-12-23T11:42:11.104339+00:00",
   "amz:B089Z82TZ9": "2026-12-23T11:42:11.104339+00:00",
   "amz:B0BPBQ6CV6": "2026-12-23T11:42:11.104339+00:00",
@@ -659,150 +654,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0G48H297Y": {
-   "posted": "2026-12-30T11:11:40.069010+00:00",
-   "origin": "api",
-   "asin": "B0G48H297Y",
-   "price": 55.1,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/316boouawmL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 349,
-     "kind": "photo",
-     "text": "Ribasso forte!\n💪 <b>Davidoff Cool Elixir Safran Mineral Eau de Parfum Intense for Men…</b>\n\n🏷️ <b>A 55,10 €</b> invece di <s>110,00 €</s>\n🔻 Sconto <b>50%</b> · 54,90 € in meno\n\n🛒 <a href=\"https://www.amazon.it/dp/B0G48H297Y?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B0HK84WDFR": {
-   "posted": "2026-12-30T11:11:40.069010+00:00",
-   "origin": "api",
-   "asin": "B0HK84WDFR",
-   "price": 368.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31tTDeLXsOL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 147,
-     "kind": "photo",
-     "text": "⚡ <b>AFERIY P180 Pro Power Station Batteria Espansione 1024Wh LiFePO4…</b>\n\n💰 <b>368,99 €</b> anziché <s>699,00 €</s>\n📉 <b>-47%</b> · risparmi 330,01 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HK84WDFR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B096KP8882": {
-   "posted": "2026-12-30T11:11:40.069010+00:00",
-   "origin": "api",
-   "asin": "B096KP8882",
-   "price": 49.7,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31daz6UuKzL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 351,
-     "kind": "photo",
-     "text": "Offerta top di oggi\n🔥 <b>Skechers D'lites 4.0 Fresh Diva, Sneaker Donna</b>\n📌 Prezzo per la taglia EU 37: altre taglie e colori possono costare di più\n\n💶 Scende a <b>49,70 €</b> (era <s>89,95 €</s>)\n📉 Risparmi 40,25 € (<b>-45%</b>)\n\n🔎 <a href=\"https://www.amazon.it/dp/B096KP8882?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B0HK4B1B3X": {
-   "posted": "2026-12-30T11:11:40.069010+00:00",
-   "origin": "api",
-   "asin": "B0HK4B1B3X",
-   "price": 179.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/311UotmHV0L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 310,
-     "kind": "photo",
-     "text": "Da tenere d'occhio\n🖱️ <b>Baseus Spacemate RD1 Plus 14-in-1 Docking Station 2 Monitor per…</b>\n\n💰 <b>179,99 €</b> <s>269,99 €</s>\n🤑 <b>-33%</b>, risparmi 90,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B0HK4B1B3X?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B07DQ3QLHX": {
-   "posted": "2026-12-30T11:11:40.069010+00:00",
-   "origin": "api",
-   "asin": "B07DQ3QLHX",
-   "price": 49.49,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31wEy02G7nL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_hub",
-     "id": 499,
-     "kind": "photo",
-     "text": "Non capita spesso\n🧢 <b>Urban Classics Ladies Oversize Faux Fur Puffer Coat Giacca</b>\n👉 Prezzo e sconto possono variare in base a taglia e colore\n\n💰 <b>49,49 €</b> <s>109,90 €</s>\n🔻 Sconto <b>55%</b> · 60,41 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07DQ3QLHX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Altre offerte: <a href=\"https://t.me/theoffersclub_moda\">Moda &amp; Scarpe</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B0GHN39ZGJ": {
-   "posted": "2026-12-30T11:41:21.357535+00:00",
-   "origin": "api",
-   "asin": "B0GHN39ZGJ",
-   "price": 299.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31ZdtqbPXnL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 369,
-     "kind": "photo",
-     "text": "🏠 <b>roborock Qrevo S Pro Robot Aspirapolvere Lavapavimenti</b>\n\n💶 <b>299,99 €</b> <s>589,99 €</s>\n🔻 Sconto <b>49%</b> · 290,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0GHN39ZGJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-robot-aspirapolvere/\">I migliori robot aspirapolvere</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B0CNXWBJJ2": {
-   "posted": "2026-12-30T11:41:21.357535+00:00",
-   "origin": "api",
-   "asin": "B0CNXWBJJ2",
-   "price": 11.64,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31r3kHCB+2L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_bimbi",
-     "id": 219,
-     "kind": "photo",
-     "text": "Non capita spesso\n🩺 <b>NUK Mini-Me Sip Tazza per bambini | 9+ mesi | 300 ml</b>\n\n💸 <b>A 11,64 €</b> invece di <s>19,23 €</s>\n📉 <b>-39%</b> · risparmi 7,59 €\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0CNXWBJJ2?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B07ZHNJN7Z": {
-   "posted": "2026-12-30T11:41:21.357535+00:00",
-   "origin": "api",
-   "asin": "B07ZHNJN7Z",
-   "price": 32.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31FDwrFT9xL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 350,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n🧼 <b>BaByliss Cordkeeper – Asciugacapelli da 2000W Con Cavo Retrattile</b>\n\n🏷️ Ora a <b>32,90 €</b>, prima <s>49,90 €</s>\n📉 <b>-34%</b> · risparmi 17,00 €\n\n👉 <a href=\"https://www.amazon.it/dp/B07ZHNJN7Z?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-asciugacapelli/\">I migliori asciugacapelli</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
   "amz:B07C8PHWL8": {
    "posted": "2026-12-30T12:11:31.650245+00:00",
    "origin": "api",
@@ -3111,22 +2962,6 @@
  },
  "last_price_refresh": "2027-01-01T18:45:19.045203+00:00",
  "kw_recent": [
-  "giochi ps5",
-  "portafoglio uomo pelle",
-  "saldatrice inverter",
-  "detersivo piatti fairy",
-  "pannolini pampers",
-  "smartband xiaomi",
-  "smerigliatrice angolare",
-  "capsule nespresso compatibili",
-  "bicicletta senza pedali",
-  "smartphone xiaomi",
-  "monitor samsung",
-  "siero vitamina c",
-  "giochi da tavolo",
-  "chiavetta usb sandisk",
-  "asciugacapelli",
-  "rossetto",
   "caffè in grani",
   "olio per capelli",
   "friggitrice ad aria ninja",
@@ -3170,12 +3005,25 @@
   "eyeliner",
   "pigiama uomo",
   "apple watch",
-  "torcia led ricaricabile"
+  "torcia led ricaricabile",
+  "nike air force 1",
+  "mouse logitech",
+  "copriprese bambini",
+  "wd-40",
+  "profumo uomo",
+  "capsule lavastoviglie finish",
+  "the north face giacca",
+  "auricolari soundcore",
+  "salviette umidificate pampers",
+  "valigetta attrezzi",
+  "shampoo kerastase",
+  "aspirapolvere senza fili dyson",
+  "calvin klein boxer",
+  "ssd esterno samsung",
+  "passeggino leggero",
+  "set chiavi a bussola"
  ],
  "hub_kw_recent": [
-  "notebook lenovo",
-  "ugg stivali",
-  "kindle",
   "arricciacapelli babyliss",
   "aspirapolvere dyson",
   "aspiratore solidi liquidi",
@@ -3232,7 +3080,10 @@
   "gioielli swarovski",
   "polo lacoste",
   "ripetitore wifi tp-link",
-  "macchina caffè de'longhi"
+  "macchina caffè de'longhi",
+  "hub usb c anker",
+  "ssd esterno samsung",
+  "padella tefal"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
