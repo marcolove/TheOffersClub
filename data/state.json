@@ -660,7 +660,8 @@
   "amz:B07MCV1F56": "2027-01-01T20:45:21.032118+00:00",
   "amz:B0DJC3YBH1": "2027-01-01T21:41:51.519964+00:00",
   "amz:B015CH1PJU": "2027-01-01T21:41:51.519964+00:00",
-  "amz:B0F3HV8Q7M": "2027-01-01T21:41:51.519964+00:00"
+  "amz:B0F3HV8Q7M": "2027-01-01T21:41:51.519964+00:00",
+  "amz:B07R4CNDRM": "2027-01-02T07:07:38.917240+00:00"
  },
  "hub_pin_id": 10,
  "live": {
@@ -3180,6 +3181,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B07R4CNDRM": {
+   "posted": "2027-01-02T07:07:38.917240+00:00",
+   "origin": "csv",
+   "asin": "B07R4CNDRM",
+   "price": null,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/71hjO2pckBL._AC_SX522_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 390,
+     "kind": "photo",
+     "text": "Da tenere d'occhio\n🧽 <b>American Crew Matte Clay cera per capelli uomo 85g</b>\n📌 Tenuta medio-alta e finish opaco\n\n👉 <a href=\"https://link.amazon/B03oaMwVv\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>#ad link affiliato · prezzi soggetti a variazioni</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3229,7 +3247,13 @@
   "giochi da tavolo",
   "chiavetta usb sandisk",
   "asciugacapelli",
-  "rossetto"
+  "rossetto",
+  "caffè in grani",
+  "olio per capelli",
+  "friggitrice ad aria ninja",
+  "matita sopracciglia",
+  "bilancia da cucina",
+  "profumo donna"
  ],
  "hub_kw_recent": [
   "detersivo lavatrice dash",
@@ -3340,7 +3364,9 @@
  "admin": {},
  "report": {
   "day": "2027-01-02",
-  "posts": {},
+  "posts": {
+   "@theoffersclub_casa": 1
+  },
   "expired": 0,
   "errors": 0,
   "sent": false
@@ -5343,6 +5369,12 @@
    "type": "",
    "title": "OULAC Rossetto Liquido Matte - Tinta Labbra a Lunga Tenuta 12H - Colore Intenso & Coprente - Formula Cremosa Senza Trasferimento - Arricchito con Vita",
    "at": "2027-01-01T21:41:51.519964+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "American Crew Matte Clay cera per capelli uomo 85g",
+   "at": "2027-01-02T07:07:38.917240+00:00"
   }
  ]
 }
