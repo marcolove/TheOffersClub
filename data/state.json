@@ -654,46 +654,11 @@
   "amz:B0F3HV8Q7M": "2027-01-01T21:41:51.519964+00:00",
   "amz:B07R4CNDRM": "2027-01-02T07:07:38.917240+00:00",
   "amz:B0BQCTF5BW": "2027-01-02T08:41:16.328338+00:00",
-  "amz:B09GVHN99N": "2027-01-02T10:07:54.941513+00:00"
+  "amz:B09GVHN99N": "2027-01-02T10:07:54.941513+00:00",
+  "amz:B0F22BB4BV": "2027-01-02T11:08:52.114529+00:00"
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0006BKBM0": {
-   "posted": "2026-12-30T10:44:40.044690+00:00",
-   "origin": "api",
-   "asin": "B0006BKBM0",
-   "price": 25.0,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31fmyH-z7NL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 350,
-     "kind": "photo",
-     "text": "🤑 <b>Converse Chuck Taylor All Star Sneaker Alte | Materiale traspirante</b>\n📌 Prezzo e sconto possono variare in base a taglia e colore\n\n💸 <b>25,00 €</b> anziché <s>55,00 €</s>\n📉 Risparmi 30,00 € (<b>-55%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0006BKBM0?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n📢 Il club ha anche altri canali: <a href=\"https://t.me/theoffersclub_hub\">scoprili tutti</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B07MCL5LYM": {
-   "posted": "2026-12-30T10:44:40.044690+00:00",
-   "origin": "api",
-   "asin": "B07MCL5LYM",
-   "price": 124.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/21wVE88O2oL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 146,
-     "kind": "photo",
-     "text": "Ve lo segnalo\n🔨 <b>WORX wa0194 Garage per Landroid modelli S, M E L</b>\n\n💶 Scende a <b>124,99 €</b> (era <s>182,99 €</s>)\n🤑 <b>-32%</b>, risparmi 58,00 €\n\n🛒 <a href=\"https://www.amazon.it/dp/B07MCL5LYM?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
   "amz:B0G48H297Y": {
    "posted": "2026-12-30T11:11:40.069010+00:00",
    "origin": "api",
@@ -3117,6 +3082,23 @@
      "markup": ""
     }
    ]
+  },
+  "amz:B0F22BB4BV": {
+   "posted": "2027-01-02T11:08:52.114529+00:00",
+   "origin": "csv",
+   "asin": "B0F22BB4BV",
+   "price": null,
+   "manual_price": false,
+   "image": "https://m.media-amazon.com/images/I/717jA4SIMqL._AC_SX522_.jpg",
+   "msgs": [
+    {
+     "chat": "@theoffersclub_casa",
+     "id": 393,
+     "kind": "photo",
+     "text": "🏠 <b>Breeze Men Dry Protection deodorante squeeze 6x100ml</b>\n⭐ Confezione da 6 per fare scorta\n\n🛍️ <a href=\"https://link.amazon/B06GAAyxt\">Apri su Amazon</a>\n\n🎯 Cerchi altro? <a href=\"https://t.me/theoffersclub_hub\">Entra nell'Hub e scegli i canali</a>\n\n<i>Link affiliato · prezzo soggetto a variazioni</i>",
+     "markup": ""
+    }
+   ]
   }
  },
  "pins": {
@@ -3129,23 +3111,6 @@
  },
  "last_price_refresh": "2027-01-01T18:45:19.045203+00:00",
  "kw_recent": [
-  "mutandine pannolino",
-  "frullatore a immersione braun",
-  "vitamina d",
-  "tv oled",
-  "trapano avvitatore dewalt",
-  "occhiali da sole ray-ban",
-  "sterilizzatore biberon philips avent",
-  "set lenzuola",
-  "mascara maybelline",
-  "metro laser",
-  "fascia porta bebè",
-  "termometro digitale",
-  "morsa da banco",
-  "aspiratore solidi liquidi",
-  "capsule lavastoviglie finish",
-  "creatina",
-  "cancelletto sicurezza",
   "giochi ps5",
   "portafoglio uomo pelle",
   "saldatrice inverter",
@@ -3188,14 +3153,26 @@
   "reggiseno sportivo",
   "smartwatch garmin",
   "intimo termico",
-  "monitor 27 pollici"
+  "monitor 27 pollici",
+  "filtri caraffa brita",
+  "crema mani",
+  "zaino eastpak",
+  "notebook lenovo",
+  "cassetta attrezzi completa",
+  "seggiolone pappa",
+  "materasso memory",
+  "tagliacapelli",
+  "zaino the north face",
+  "powerbank anker",
+  "scala in alluminio",
+  "vasino",
+  "moka bialetti",
+  "eyeliner",
+  "pigiama uomo",
+  "apple watch",
+  "torcia led ricaricabile"
  ],
  "hub_kw_recent": [
-  "planetaria kenwood",
-  "plaid",
-  "fire tv stick",
-  "radiatore a olio de'longhi",
-  "detersivo dash",
   "notebook lenovo",
   "ugg stivali",
   "kindle",
@@ -3250,7 +3227,12 @@
   "zaino eastpak",
   "orologio emporio armani",
   "birkenstock",
-  "macchina caffè nespresso"
+  "macchina caffè nespresso",
+  "nike air max",
+  "gioielli swarovski",
+  "polo lacoste",
+  "ripetitore wifi tp-link",
+  "macchina caffè de'longhi"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
@@ -3306,7 +3288,7 @@
  "report": {
   "day": "2027-01-02",
   "posts": {
-   "@theoffersclub_casa": 3
+   "@theoffersclub_casa": 4
   },
   "expired": 0,
   "errors": 0,
@@ -5328,6 +5310,12 @@
    "type": "",
    "title": "Alpro Protein 50g bevanda alla soia gusto cioccolato 8x1L",
    "at": "2027-01-02T10:07:54.941513+00:00"
+  },
+  {
+   "chat": "@theoffersclub_casa",
+   "type": "",
+   "title": "Breeze Men Dry Protection deodorante squeeze 6x100ml",
+   "at": "2027-01-02T11:08:52.114529+00:00"
   }
  ]
 }
