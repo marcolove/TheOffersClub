@@ -1,14 +1,5 @@
 {
  "posted": {
-  "amz:B0HCVJFDM2": "2026-12-23T18:44:33.514987+00:00",
-  "amz:B0F6436L5P": "2026-12-23T18:44:33.514987+00:00",
-  "amz:B0D54PK4X9": "2026-12-23T18:44:33.514987+00:00",
-  "amz:B0FGPTY4CZ": "2026-12-23T18:44:33.514987+00:00",
-  "amz:B0GWCVH86K": "2026-12-23T19:07:52.314234+00:00",
-  "amz:B0F8J3XZSY": "2026-12-23T19:07:52.314234+00:00",
-  "amz:B0CLRQKMKJ": "2026-12-23T19:07:52.314234+00:00",
-  "amz:B0DB8DPNLN": "2026-12-23T19:07:52.314234+00:00",
-  "amz:B09233BZ29": "2026-12-23T19:07:52.314234+00:00",
   "amz:B0H131485B": "2026-12-23T19:45:30.126748+00:00",
   "amz:B0D47LK7GW": "2026-12-23T19:45:30.126748+00:00",
   "amz:B0799CLJ66": "2026-12-23T19:45:30.126748+00:00",
@@ -623,78 +614,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B09WRRB1YR": {
-   "posted": "2026-12-30T18:44:17.251939+00:00",
-   "origin": "api",
-   "asin": "B09WRRB1YR",
-   "price": 14.89,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31f7UEV6bwL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_persona",
-     "id": 355,
-     "kind": "photo",
-     "text": "Questo vola via\n🔥 <b>Rilastil Sun System Transparent Spray SPF 50+</b>\n\n💸 Ora a <b>14,89 €</b>, prima <s>30,90 €</s>\n📉 Risparmi 16,01 € (<b>-52%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B09WRRB1YR?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo del 30/12 · #affiliato · verifica sulla pagina</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B07BTDXXBY": {
-   "posted": "2026-12-30T18:44:17.251939+00:00",
-   "origin": "api",
-   "asin": "B07BTDXXBY",
-   "price": 50.4,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31MUNyZxwsL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 357,
-     "kind": "photo",
-     "text": "🤑 <b>Converse Chuck Taylor Ctas Lift Clean Hi</b>\n📌 Prezzo per la taglia EU 35: altre taglie e colori possono costare di più\n\n💸 Ora a <b>50,40 €</b>, prima <s>100,00 €</s>\n🔻 Sconto <b>50%</b> · 49,60 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B07BTDXXBY?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-sneakers-uomo-donna/\">Le migliori sneakers da uomo e donna</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B0DBLN4C47": {
-   "posted": "2026-12-30T18:44:17.251939+00:00",
-   "origin": "api",
-   "asin": "B0DBLN4C47",
-   "price": 35.9,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31GmpQvnFLL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@TheOffersClub_Tech",
-     "id": 313,
-     "kind": "photo",
-     "text": "🚨 <b>Sony WF-C510 Auricolari True Wireless</b>\n\n💶 Ora a <b>35,90 €</b>, prima <s>59,90 €</s>\n📉 Risparmi 24,00 € (<b>-40%</b>)\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0DBLN4C47?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🧭 Ti interessano altri temi? <a href=\"https://t.me/theoffersclub_hub\">Trovi tutti i canali nell'Hub</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-auricolari-wireless-sotto-100-euro/\">I migliori auricolari true wireless sotto i 100 euro</a>\n\n<i>Prezzo del 30/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
-  "amz:B0H9LWMBHX": {
-   "posted": "2026-12-30T18:44:17.251939+00:00",
-   "origin": "api",
-   "asin": "B0H9LWMBHX",
-   "price": 109.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/31u9cHM7rnL._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_casa",
-     "id": 372,
-     "kind": "photo",
-     "text": "🤑 <b>Deumidificatore Casa 15L/24h</b>\n\n💶 <b>A 109,99 €</b> invece di <s>179,99 €</s>\n🔻 Sconto <b>39%</b> · 70,00 € in meno\n\n🛍️ <a href=\"https://www.amazon.it/dp/B0H9LWMBHX?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🌐 Altre categorie? <a href=\"https://t.me/theoffersclub_hub\">Scopri tutti i canali tematici</a>\n\n🏆 <a href=\"https://theoffersclub.it/classifiche/migliori-deumidificatori/\">I migliori deumidificatori per casa</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
   "amz:B0CLB8BQT6": {
    "posted": "2026-12-30T19:09:31.629619+00:00",
    "origin": "api",
@@ -2679,24 +2598,6 @@
  },
  "last_price_refresh": "2027-01-01T18:45:19.045203+00:00",
  "kw_recent": [
-  "proteine whey",
-  "sterilizzatore biberon philips avent",
-  "adidas superstar",
-  "rossetto",
-  "giochi da tavolo",
-  "scarpe trekking salomon",
-  "fondotinta",
-  "vasino",
-  "vitamina d",
-  "smalto semipermanente",
-  "multivitaminico",
-  "cofanetto profumo",
-  "davines",
-  "luce pulsata philips lumea",
-  "occhiali da sole oakley",
-  "salviette umidificate pampers",
-  "guanti invernali",
-  "termometro infrarossi bambini",
   "ugg stivali",
   "aspiratore nasale elettrico",
   "columbia giacca",
@@ -2738,12 +2639,27 @@
   "baby monitor",
   "nike air max",
   "stampante multifunzione hp",
-  "carta igienica"
+  "carta igienica",
+  "caffè in grani",
+  "aspirapolvere auto",
+  "borsa a tracolla donna",
+  "crema viso antirughe",
+  "laptop gaming",
+  "bavaglini silicone",
+  "radiatore a olio",
+  "set cacciaviti wera",
+  "cappotto donna",
+  "acqua micellare",
+  "webcam logitech",
+  "culla neonato",
+  "estrattore di succo",
+  "pistola termica",
+  "bracciale pandora",
+  "lampada uv unghie",
+  "proiettore",
+  "lego"
  ],
  "hub_kw_recent": [
-  "detergente viso cerave",
-  "echo dot",
-  "monitor 4k",
   "estrattore di succo",
   "scarpe trekking salomon",
   "mouse logitech",
@@ -2800,7 +2716,10 @@
   "chiavetta usb sandisk",
   "stampante multifunzione hp",
   "idropulsore dentale",
-  "pile columbia"
+  "pile columbia",
+  "friggitrice ad aria cosori",
+  "borsa michael kors",
+  "borsa a tracolla donna"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
