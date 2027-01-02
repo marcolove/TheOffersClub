@@ -1,10 +1,5 @@
 {
  "posted": {
-  "amz:B07N339WN1": "2026-12-23T12:45:40.020049+00:00",
-  "amz:B00YUIM2J0": "2026-12-23T12:45:40.020049+00:00",
-  "amz:B0B3JBQY2L": "2026-12-23T12:45:40.020049+00:00",
-  "amz:B0GCZZLLSZ": "2026-12-23T12:45:40.020049+00:00",
-  "amz:B075QHZWNZ": "2026-12-23T13:11:39.912709+00:00",
   "amz:B0CMD67T4M": "2026-12-23T13:42:41.100457+00:00",
   "amz:B09LM5SZ5K": "2026-12-23T13:42:41.100457+00:00",
   "amz:B0CKS2FC97": "2026-12-23T13:47:36.929785+00:00",
@@ -2898,9 +2893,6 @@
  },
  "last_price_refresh": "2027-01-01T18:45:19.045203+00:00",
  "kw_recent": [
-  "tagliacapelli",
-  "zaino the north face",
-  "powerbank anker",
   "scala in alluminio",
   "vasino",
   "moka bialetti",
@@ -2957,13 +2949,12 @@
   "robot cucina neonato",
   "echo dot",
   "motosega a batteria",
-  "set lenzuola"
+  "set lenzuola",
+  "spazzola asciugacapelli",
+  "mascara maybelline",
+  "piastra capelli"
  ],
  "hub_kw_recent": [
-  "lampadina smart philips hue",
-  "spremiagrumi braun",
-  "gelatiera de'longhi",
-  "zaino porta pc samsonite",
   "cialde caffè borbone",
   "soffiatore foglie",
   "robot aspirapolvere dreame",
@@ -3019,7 +3010,11 @@
   "lego duplo",
   "spazzola asciugacapelli",
   "smartband xiaomi",
-  "presa smart"
+  "presa smart",
+  "giacca the north face",
+  "giochi ps5",
+  "shampoo anticaduta",
+  "sneakers puma"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
