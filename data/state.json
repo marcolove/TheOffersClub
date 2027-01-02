@@ -664,24 +664,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0G7CDRZQW": {
-   "posted": "2026-12-29T21:49:55.047259+00:00",
-   "origin": "api",
-   "asin": "B0G7CDRZQW",
-   "price": 61.58,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/41uuJeTxV4L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_Utensili",
-     "id": 144,
-     "kind": "photo",
-     "text": "Ribasso forte!\n🔨 <b>HZXVOGEN 200A Saldatrice Inverter 230V</b>\n\n🏷️ Scende a <b>61,58 €</b> (era <s>99,99 €</s>)\n🔻 Sconto <b>38%</b> · 38,41 € in meno\n\n👉 <a href=\"https://www.amazon.it/dp/B0G7CDRZQW?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🗂️ Tutte le categorie in un posto solo: <a href=\"https://t.me/theoffersclub_hub\">apri l'Hub</a>\n\n<i>Prezzo del 29/12 · può variare · link affiliato Amazon</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
   "amz:B0DPJFQCMZ": {
    "posted": "2026-12-30T07:10:50.780930+00:00",
    "origin": "api",
@@ -3357,18 +3339,10 @@
  },
  "admin": {},
  "report": {
-  "day": "2027-01-01",
-  "posts": {
-   "@theoffersclub_moda": 15,
-   "@theoffersclub_Utensili": 7,
-   "@theoffersclub_hub": 6,
-   "@theoffersclub_casa": 5,
-   "@TheOffersClub_Tech": 6,
-   "@theoffersclub_persona": 11,
-   "@theoffersclub_bimbi": 5
-  },
-  "expired": 10,
-  "errors": 20,
+  "day": "2027-01-02",
+  "posts": {},
+  "expired": 0,
+  "errors": 0,
   "sent": false
  },
  "recent_posts": [
