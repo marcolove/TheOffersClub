@@ -664,24 +664,6 @@
  },
  "hub_pin_id": 10,
  "live": {
-  "amz:B0F4NXMJZJ": {
-   "posted": "2026-12-30T08:41:20.310973+00:00",
-   "origin": "api",
-   "asin": "B0F4NXMJZJ",
-   "price": 64.99,
-   "manual_price": false,
-   "image": "https://m.media-amazon.com/images/I/316rSsQRc6L._SL500_.jpg",
-   "msgs": [
-    {
-     "chat": "@theoffersclub_moda",
-     "id": 348,
-     "kind": "photo",
-     "text": "🚨 <b>Calvin Klein Uomo Felpa Terry Badge con Cappuccio, Blu (Navy Teal)</b>\n💡 Prezzo per la taglia 2XL: altre taglie e colori possono costare di più\n\n🏷️ <b>64,99 €</b> anziché <s>99,90 €</s>\n📉 Risparmi 34,91 € (<b>-35%</b>)\n\n👉 <a href=\"https://www.amazon.it/dp/B0F4NXMJZJ?tag=theoffersclub-21&amp;linkCode=osi&amp;th=1&amp;psc=1\">Apri su Amazon</a>\n\n🚀 Più offerte su altri temi: <a href=\"https://t.me/theoffersclub_hub\">vai all'Hub</a>\n\n<i>Prezzo rilevato il 30/12 · link affiliato · può cambiare</i>",
-     "markup": ""
-    }
-   ],
-   "checked": "2027-01-01T19:11:05.119871+00:00"
-  },
   "amz:B0D1TV3QDX": {
    "posted": "2026-12-30T09:12:02.925221+00:00",
    "origin": "api",
@@ -3257,7 +3239,10 @@
   "new balance 574",
   "macchina caffè de'longhi",
   "estrattore di succo",
-  "planetaria kenwood"
+  "planetaria kenwood",
+  "lettino co-sleeping",
+  "bagnoschiuma bambini",
+  "scaldabiberon"
  ],
  "hub_kw_recent": [
   "seggiolone evolutivo",
