@@ -521,15 +521,16 @@
   "title": "soundcore di Anker C40i, Cuffie Bluetooth Open Ear Clip-On, Comfort Leggero | Design Flessibile, Controlli a Pulsanti, Vestibilità Stabile, Supporti Intercambiabili, Driver Suono Chiaro, Trasparente",
   "url": "https://www.amazon.it/dp/B0DYJYHNGQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/411u4TLGPiL._SL500_.jpg",
-  "price": 39.99,
-  "old_price": 99.99,
-  "discount": 60,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Soundcore",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DYJYHNGQ?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "01/01",
-  "seen": "2027-01-01T16:45:55.743256+00:00"
+  "seen": "2027-01-01T16:45:55.743256+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DQWWPMD1",
@@ -540,15 +541,16 @@
   "title": "Braun Rasoio Elettrico Corpo Uomo Serie 3, +6 Strumenti, BG3575 Grigio | Cura Corpo, con Tecnologia SkinGuard, 6 Strumenti di Rasatura, Impermeabile, Rasoio Intimo Uomo, Ricaricabile",
   "url": "https://www.amazon.it/dp/B0DQWWPMD1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41LYpNfwLAL._SL500_.jpg",
-  "price": 39.89,
-  "old_price": 59.99,
-  "discount": 34,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Braun",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0DQWWPMD1?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "01/01",
-  "seen": "2027-01-01T16:45:55.743256+00:00"
+  "seen": "2027-01-01T16:45:55.743256+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B06WD7Z8GD",

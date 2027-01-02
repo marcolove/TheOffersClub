@@ -1,6 +1,5 @@
 {
  "posted": {
-  "amz:B086PKMZ21": "2026-12-23T16:43:03.021739+00:00",
   "amz:B0DSWLY63K": "2026-12-23T17:45:42.096197+00:00",
   "amz:B0F2HLLY72": "2026-12-23T18:12:30.677413+00:00",
   "amz:B078KGZS3Y": "2026-12-23T18:12:30.677413+00:00",
@@ -2829,9 +2828,6 @@
  },
  "last_price_refresh": "2027-01-01T18:45:19.045203+00:00",
  "kw_recent": [
-  "sciarpa",
-  "borraccia termica",
-  "gel doccia",
   "smartwatch samsung galaxy watch",
   "milwaukee avvitatore",
   "marsupio neonato",
@@ -2888,13 +2884,12 @@
   "guanti invernali",
   "termometro infrarossi bambini",
   "ugg stivali",
-  "aspiratore nasale elettrico"
+  "aspiratore nasale elettrico",
+  "columbia giacca",
+  "intimo termico",
+  "levi's jeans donna"
  ],
  "hub_kw_recent": [
-  "swiffer",
-  "capsule caffè",
-  "tostapane",
-  "auricolari soundcore",
   "levi's jeans donna",
   "smartwatch garmin",
   "irrigatore",
@@ -2950,7 +2945,11 @@
   "felpa adidas",
   "robot da cucina moulinex",
   "scarpe running asics",
-  "laptop gaming"
+  "laptop gaming",
+  "giochi nintendo switch",
+  "set punte trapano bosch",
+  "cuffie bose",
+  "cuffie sony"
  ],
  "pin_meta": {
   "@theoffersclub_hub": {
