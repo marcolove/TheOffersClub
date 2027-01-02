@@ -464,15 +464,16 @@
   "title": "Riduttore Wc Bambini - Upgraded Riduttore Wc 2 in 1 - Struttura a Triangolo | Pedale Allargato, Paraspruzzi Estesi, Cuscino Morbido, Manico Allargato, Antiscivolo Pieghevole Leggero",
   "url": "https://www.amazon.it/dp/B0FK5DHY5X?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41xfLrDmj3L._SL500_.jpg",
-  "price": 30.86,
-  "old_price": 44.99,
-  "discount": 31,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Orzbow",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0FK5DHY5X?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "01/01",
-  "seen": "2027-01-01T17:42:55.686118+00:00"
+  "seen": "2027-01-01T17:42:55.686118+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B017ROE50C",
@@ -483,15 +484,16 @@
   "title": "Nuxe Prodigieux Latte Corpo Sublimatore Profumato 200ml | Crema idratante illuminante per il corpo con oli botanici per una pelle idratata e satinata",
   "url": "https://www.amazon.it/dp/B017ROE50C?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/41SPr5E-MoL._SL500_.jpg",
-  "price": 13.66,
-  "old_price": 19.95,
-  "discount": 32,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "",
   "brand": "Nuxe",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B017ROE50C?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "01/01",
-  "seen": "2027-01-01T17:42:55.686118+00:00"
+  "seen": "2027-01-01T17:42:55.686118+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0GYDZZF29",
@@ -502,15 +504,16 @@
   "title": "MODO by Roncato NOXA Trolley grande 76 cm - Verde Militare",
   "url": "https://www.amazon.it/dp/B0GYDZZF29?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "image": "https://m.media-amazon.com/images/I/31osSSYvPRL._SL500_.jpg",
-  "price": 89.0,
-  "old_price": 199.9,
-  "discount": 55,
+  "price": null,
+  "old_price": null,
+  "discount": null,
   "note": "Prezzo e sconto possono variare in base a taglia e colore",
   "brand": "MODO BY RV",
   "manual_price": false,
   "preview_url": "https://www.amazon.it/dp/B0GYDZZF29?tag=theoffersclub-21&linkCode=osi&th=1&psc=1",
   "price_date": "01/01",
-  "seen": "2027-01-01T17:42:55.686118+00:00"
+  "seen": "2027-01-01T17:42:55.686118+00:00",
+  "price_expired": true
  },
  {
   "key": "amz:B0DYJYHNGQ",
